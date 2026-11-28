@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-2-259",
-  "acquired_at": "2026-11-28T21:23:17.887Z",
-  "expires_at": "2026-11-28T21:38:17.887Z",
-  "heartbeat_at": "2026-11-28T21:23:17.887Z",
-  "last_completed_at": "2026-11-28T21:11:06.810Z",
-  "last_summary": "§258 MAIN-2 receipt ATR v4.4; corrected scoped URL syntax verified, local connection pending. Forecast retained uncalibrated; Work/Codex/CI0. Journal readback PASS.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-28T21:23:24.669Z",
+  "last_summary": "§259 remembered account hint mismatch diagnosed from exact HTML and §239–240 precedent; fresh isolated Guest writer OAuth pending; no real acceptance, Work/Codex/CI0, journal verified.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§259 diagnose retained XOD login binding; safe isolated writer preflight"
+  "task": null
 }
