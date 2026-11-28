@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-2-263",
+  "acquired_at": "2026-11-28T21:50:19.037Z",
+  "expires_at": "2026-11-28T22:05:19.037Z",
+  "heartbeat_at": "2026-11-28T21:50:19.037Z",
   "last_completed_at": "2026-11-28T21:47:14.993Z",
   "last_summary": "§262 two additional ordinary versions, no new conflict; phase unproven; two synthetic JSON files needed for diagnosis. Work/Codex/CI0. Journal verified.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§263 uploaded revision differential and isolated no-op checkpoint"
 }
