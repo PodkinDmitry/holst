@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-2-262",
+  "acquired_at": "2026-11-28T21:47:07.513Z",
+  "expires_at": "2026-11-28T22:02:07.513Z",
+  "heartbeat_at": "2026-11-28T21:47:07.513Z",
   "last_completed_at": "2026-11-28T21:40:15.155Z",
   "last_summary": "§261 live root writes and owner reader update; conflict anomaly, Save/Load partial, controlled resync pending. Archive and journal readback PASS. Work/Codex/CI0.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§262 resync evidence compare; request bounded synthetic revision evidence"
 }
