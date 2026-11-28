@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-2-258-20261128",
-  "acquired_at": "2026-11-28T21:11:00.190Z",
-  "expires_at": "2026-11-28T21:26:00.190Z",
-  "heartbeat_at": "2026-11-28T21:11:00.190Z",
-  "last_completed_at": "2026-11-28T15:07:48.883Z",
-  "last_summary": "§257 ATR v4.4 XOD standards published, readback 3/3, 11 deterministic checks incl journal, archive exact, HAO approved global delta queued (JSON publication pending). OPT done XOD scope; MAIN-2 next receipt and resume §256 live Drive. No product/Work/Codex/CI changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-28T21:11:06.810Z",
+  "last_summary": "§258 MAIN-2 receipt ATR v4.4; corrected scoped URL syntax verified, local connection pending. Forecast retained uncalibrated; Work/Codex/CI0. Journal readback PASS.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§258 ATR v4.4 receipt and correct scoped URL"
+  "task": null
 }
