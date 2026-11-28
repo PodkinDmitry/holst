@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-2-260",
-  "acquired_at": "2026-11-28T21:29:02.035Z",
-  "expires_at": "2026-11-28T21:44:02.035Z",
-  "heartbeat_at": "2026-11-28T21:29:02.035Z",
-  "last_completed_at": "2026-11-28T21:23:24.669Z",
-  "last_summary": "§259 remembered account hint mismatch diagnosed from exact HTML and §239–240 precedent; fresh isolated Guest writer OAuth pending; no real acceptance, Work/Codex/CI0, journal verified.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-28T21:29:08.378Z",
+  "last_summary": "§260 both test sessions connected per owner; no repeat auth; scoped Save/Load steps pending local action. Work/Codex/CI0. Journal verified.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§260 receipt two authorized sessions and bounded real Save/Load instructions"
+  "task": null
 }
