@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-2-261",
+  "acquired_at": "2026-11-28T21:39:26.847Z",
+  "expires_at": "2026-11-28T21:54:26.847Z",
+  "heartbeat_at": "2026-11-28T21:39:26.847Z",
   "last_completed_at": "2026-11-28T21:29:08.378Z",
   "last_summary": "§260 both test sessions connected per owner; no repeat auth; scoped Save/Load steps pending local action. Work/Codex/CI0. Journal verified.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§261 live Save/Load evidence, conflict copy and controlled sequential resync; rollover"
 }
