@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-2-264",
-  "acquired_at": "2026-11-28T21:55:20.499Z",
-  "expires_at": "2026-11-28T22:10:20.499Z",
-  "heartbeat_at": "2026-11-28T21:55:20.499Z",
-  "last_completed_at": "2026-11-28T21:50:25.237Z",
-  "last_summary": "§263 uploaded revision pair differs only in text/time, same board and asset refs. No duplicate established, isolated no-op pending. Work/Codex/CI0. Journal verified.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-28T21:55:29.178Z",
+  "last_summary": "§264 visual no-op PASS, owner convergence; isolated transient-before-write next, archive/journal verified, Work/Codex/CI0.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§264 live no-op evidence and bounded transient-before-write test"
+  "task": null
 }
