@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-3-292",
-  "acquired_at": "2026-11-29T22:32:39.267Z",
-  "expires_at": "2026-11-29T22:47:39.267Z",
-  "heartbeat_at": "2026-11-29T22:32:39.267Z",
-  "last_completed_at": "2026-11-29T22:17:49.143Z",
-  "last_summary": "§291 native text export/render boundaries and parity matrix verified; scoped navigation/progress next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T22:39:39.793Z",
+  "last_summary": "§292 scoped browse/import and byte progress source/component verified; trash/queue design next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§292 scoped browse/import and byte progress"
+  "task": null
 }
