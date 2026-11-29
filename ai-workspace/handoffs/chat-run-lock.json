@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ROADMAP-UX-20261129",
+  "acquired_at": "2026-11-29T20:37:21.332Z",
+  "expires_at": "2026-11-29T20:52:21.332Z",
+  "heartbeat_at": "2026-11-29T20:37:21.332Z",
   "last_completed_at": "2026-11-29T20:28:32.977Z",
   "last_summary": "§283 derived quarantine component evidence; exact archive acquisition next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Owner-approved response §4.20 roadmap UX only"
 }
