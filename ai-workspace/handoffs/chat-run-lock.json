@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-3-267",
-  "acquired_at": "2026-11-29T12:28:09.434Z",
-  "expires_at": "2026-11-29T12:43:09.434Z",
-  "heartbeat_at": "2026-11-29T12:28:09.434Z",
-  "last_completed_at": "2026-11-29T12:15:18.359Z",
-  "last_summary": "§266 account pin refusal observed; restore/check invalid root next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T12:28:15.255Z",
+  "last_summary": "§267 recovery confirmed; complete URL UX; invalid root evidence pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§267 recovery confirmation and complete URL UX"
+  "task": null
 }
