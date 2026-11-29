@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-3-288",
+  "acquired_at": "2026-11-29T21:15:47.580Z",
+  "expires_at": "2026-11-29T21:30:47.580Z",
+  "heartbeat_at": "2026-11-29T21:15:47.580Z",
   "last_completed_at": "2026-11-29T21:05:32.224Z",
   "last_summary": "§287 inbound/source freshness and partition verified; reference-only restoration next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§288 reference-only sync and derived session proof"
 }
