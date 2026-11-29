@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-3-297",
-  "acquired_at": "2026-11-29T23:32:26.670Z",
-  "expires_at": "2026-11-29T23:52:26.670Z",
-  "heartbeat_at": "2026-11-29T23:32:26.670Z",
-  "last_completed_at": "2026-11-29T23:29:32.358Z",
-  "last_summary": "§296 exact source verified; creation provenance integrated; 372 synthetic checks/build PASS; product CAS published; actual remote trash/restore/queue remains blocked.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T23:37:41.927Z",
+  "last_summary": "§297 bounded scoped document reads; 320 synthetic checks and deterministic build PASS; product CAS published; remote trash/restore/queue stays blocked.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§297 trash safety disposition and bounded scoped document reads"
+  "task": null
 }
