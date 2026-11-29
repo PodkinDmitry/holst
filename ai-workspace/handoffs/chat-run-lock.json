@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-3-269",
+  "acquired_at": "2026-11-29T12:38:14.729Z",
+  "expires_at": "2026-11-29T12:53:14.729Z",
+  "heartbeat_at": "2026-11-29T12:38:14.729Z",
   "last_completed_at": "2026-11-29T12:29:53.597Z",
   "last_summary": "§268 invalid root UI refusal observed; restore pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§269 evidence reconciliation of live Drive acceptance"
 }
