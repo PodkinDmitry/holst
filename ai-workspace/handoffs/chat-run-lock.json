@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-3-290",
-  "acquired_at": "2026-11-29T21:57:13.876Z",
-  "expires_at": "2026-11-29T22:12:13.876Z",
-  "heartbeat_at": "2026-11-29T21:57:13.876Z",
-  "last_completed_at": "2026-11-29T21:27:51.407Z",
-  "last_summary": "§289 explicit session digest/preview and cross-profile evaluation verified; remaining parity audit next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T21:57:30.098Z",
+  "last_summary": "§290 scoped attachment download and viewer boundary verified; parity matrix/remaining routes next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§290 scoped attachment download and app-controlled viewer routes"
+  "task": null
 }
