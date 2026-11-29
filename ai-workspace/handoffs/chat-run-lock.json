@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-3-268",
+  "acquired_at": "2026-11-29T12:29:47.100Z",
+  "expires_at": "2026-11-29T12:44:47.100Z",
+  "heartbeat_at": "2026-11-29T12:29:47.100Z",
   "last_completed_at": "2026-11-29T12:28:15.255Z",
   "last_summary": "§267 recovery confirmed; complete URL UX; invalid root evidence pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§268 invalid root visible refusal and restore"
 }
