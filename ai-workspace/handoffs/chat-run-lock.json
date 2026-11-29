@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-3-293",
+  "acquired_at": "2026-11-29T22:44:10.713Z",
+  "expires_at": "2026-11-29T23:04:10.713Z",
+  "heartbeat_at": "2026-11-29T22:44:10.713Z",
   "last_completed_at": "2026-11-29T22:39:39.793Z",
   "last_summary": "§292 scoped browse/import and byte progress source/component verified; trash/queue design next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§293 scoped reversible trash/restore/deletion queue; synthetic only"
 }
