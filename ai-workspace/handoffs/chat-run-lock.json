@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-3-274",
-  "acquired_at": "2026-11-29T19:13:20.022Z",
-  "expires_at": "2026-11-29T19:28:20.022Z",
-  "heartbeat_at": "2026-11-29T19:13:20.022Z",
-  "last_completed_at": "2026-11-29T19:07:16.740Z",
-  "last_summary": "§273 reader export equality verified; SAVE/LOAD evidence met; scope pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T19:13:27.010Z",
+  "last_summary": "§274 duplicate-assets visible refusal; recovery pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§274 duplicate assets refusal evidence"
+  "task": null
 }
