@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-3-287",
+  "acquired_at": "2026-11-29T21:03:30.602Z",
+  "expires_at": "2026-11-29T21:18:30.602Z",
+  "heartbeat_at": "2026-11-29T21:03:30.602Z",
   "last_completed_at": "2026-11-29T20:49:40.389Z",
   "last_summary": "§286 structured outbound mitigation and backup verified; provenance/inbound next; ATR4.5 received.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§287 inbound context and source freshness"
 }
