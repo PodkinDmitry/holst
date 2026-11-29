@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-3-266",
+  "acquired_at": "2026-11-29T12:15:12.233Z",
+  "expires_at": "2026-11-29T12:30:12.233Z",
+  "heartbeat_at": "2026-11-29T12:15:12.233Z",
   "last_completed_at": "2026-11-28T22:13:15.611Z",
   "last_summary": "§265 observed live transient retry PASS; invalid scope next; Work/Codex/CI0.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§266 mismatch screenshot and recovery/invalid root next"
 }
