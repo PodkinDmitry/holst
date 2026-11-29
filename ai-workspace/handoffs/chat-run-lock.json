@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-3-282",
-  "acquired_at": "2026-11-29T20:22:44.798Z",
-  "expires_at": "2026-11-29T20:37:44.798Z",
-  "heartbeat_at": "2026-11-29T20:22:44.798Z",
-  "last_completed_at": "2026-11-29T20:16:51.282Z",
-  "last_summary": "§281 source breadcrumb patch verified; browser gate next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T20:23:29.081Z",
+  "last_summary": "§282 component integration and scoped text source checkpoint verified by readback; full browser pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§282 component integration and scoped text read candidate"
+  "task": null
 }
