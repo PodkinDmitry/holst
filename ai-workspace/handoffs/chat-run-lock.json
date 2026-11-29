@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-3-291",
-  "acquired_at": "2026-11-29T22:10:12.650Z",
-  "expires_at": "2026-11-29T22:25:12.650Z",
-  "heartbeat_at": "2026-11-29T22:10:12.650Z",
-  "last_completed_at": "2026-11-29T21:57:30.098Z",
-  "last_summary": "§290 scoped attachment download and viewer boundary verified; parity matrix/remaining routes next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T22:14:58.587Z",
+  "last_summary": "§291 incomplete; inspect product HEAD/archive/checkpoint before retry",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§291 scoped native export, remaining render boundaries and parity matrix"
+  "task": null
 }
