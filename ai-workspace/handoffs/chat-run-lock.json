@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-3-283",
-  "acquired_at": "2026-11-29T20:27:10.807Z",
-  "expires_at": "2026-11-29T20:42:10.807Z",
-  "heartbeat_at": "2026-11-29T20:27:10.807Z",
-  "last_completed_at": "2026-11-29T20:23:29.081Z",
-  "last_summary": "§282 component integration and scoped text source checkpoint verified by readback; full browser pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T20:28:32.977Z",
+  "last_summary": "§283 derived quarantine component evidence; exact archive acquisition next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§283 derived cache quarantine and exact-build route"
+  "task": null
 }
