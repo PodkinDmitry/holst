@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-3-276",
+  "acquired_at": "2026-11-29T19:23:36.479Z",
+  "expires_at": "2026-11-29T19:38:36.479Z",
+  "heartbeat_at": "2026-11-29T19:23:36.479Z",
   "last_completed_at": "2026-11-29T19:17:42.378Z",
   "last_summary": "§275 duplicate-assets recovery observed; old conflict evidence next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§276 conflict artifact comparison"
 }
