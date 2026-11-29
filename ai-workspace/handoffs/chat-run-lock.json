@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-3-286",
-  "acquired_at": "2026-11-29T20:47:30.733Z",
-  "expires_at": "2026-11-29T21:02:30.733Z",
-  "heartbeat_at": "2026-11-29T20:47:30.733Z",
-  "last_completed_at": "2026-11-29T20:41:07.961Z",
-  "last_summary": "§285 exact archive/build verified; browser policy blocked; serialization boundary next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T20:49:40.389Z",
+  "last_summary": "§286 structured outbound mitigation and backup verified; provenance/inbound next; ATR4.5 received.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§286 serialization quarantine and local backup preservation"
+  "task": null
 }
