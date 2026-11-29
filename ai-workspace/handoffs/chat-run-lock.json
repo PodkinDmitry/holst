@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-3-279",
-  "acquired_at": "2026-11-29T19:47:26.801Z",
-  "expires_at": "2026-11-29T20:02:26.801Z",
-  "heartbeat_at": "2026-11-29T19:47:26.801Z",
-  "last_completed_at": "2026-11-29T19:31:49.187Z",
-  "last_summary": "§278 final fixture provisioned; baseline next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T19:47:38.103Z",
+  "last_summary": "§279 positive HAR audited; resume instruction published; actual root loss next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§279 HAR baseline and multi-day resume UX rule"
+  "task": null
 }
