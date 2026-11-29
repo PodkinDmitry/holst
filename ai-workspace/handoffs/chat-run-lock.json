@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-3-272",
-  "acquired_at": "2026-11-29T19:01:42.544Z",
-  "expires_at": "2026-11-29T19:16:42.544Z",
-  "heartbeat_at": "2026-11-29T19:01:42.544Z",
-  "last_completed_at": "2026-11-29T18:57:39.684Z",
-  "last_summary": "§271 PNG verified; SAVE evidence met, strict live PARTIAL.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T19:01:51.756Z",
+  "last_summary": "§272 rollover verified; reader export next, strict live PARTIAL.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§272 evidence consolidation and rollover"
+  "task": null
 }
