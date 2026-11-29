@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-3-298",
-  "acquired_at": "2026-11-29T23:39:51.225Z",
-  "expires_at": "2026-11-29T23:59:51.225Z",
-  "heartbeat_at": "2026-11-29T23:39:51.225Z",
-  "last_completed_at": "2026-11-29T23:37:41.927Z",
-  "last_summary": "§297 bounded scoped document reads; 320 synthetic checks and deterministic build PASS; product CAS published; remote trash/restore/queue stays blocked.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T23:48:52.831Z",
+  "last_summary": "§298 scoped DOCX plain-text preview/import; 50 offline synthetic Chromium checks, 320 Node regressions and deterministic builds PASS; CAS published; remote trash disabled.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§298 bounded read-only Word text support"
+  "task": null
 }
