@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-3-285",
-  "acquired_at": "2026-11-29T20:40:57.150Z",
-  "expires_at": "2026-11-29T20:55:57.150Z",
-  "heartbeat_at": "2026-11-29T20:40:57.150Z",
-  "last_completed_at": "2026-11-29T20:37:32.243Z",
-  "last_summary": "Roadmap UX v4.5 published/readback; MAIN engineering unchanged; receipt pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T20:41:07.961Z",
+  "last_summary": "§285 exact archive/build verified; browser policy blocked; serialization boundary next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§285 exact archive build, browser policy blocker and serialization evidence"
+  "task": null
 }
