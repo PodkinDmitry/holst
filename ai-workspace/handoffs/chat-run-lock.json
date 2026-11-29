@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-3-277",
-  "acquired_at": "2026-11-29T19:27:30.534Z",
-  "expires_at": "2026-11-29T19:42:30.534Z",
-  "heartbeat_at": "2026-11-29T19:27:30.534Z",
-  "last_completed_at": "2026-11-29T19:23:43.761Z",
-  "last_summary": "§276 conflict geometry distinct; residual scope audit next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T19:27:41.769Z",
+  "last_summary": "§277 strict audit; new disposable fixture setup next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§277 strict Drive residual audit and proactive rollover"
+  "task": null
 }
