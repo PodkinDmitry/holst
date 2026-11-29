@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-3-294",
-  "acquired_at": "2026-11-29T22:57:23.983Z",
-  "expires_at": "2026-11-29T23:17:23.983Z",
-  "heartbeat_at": "2026-11-29T22:57:23.983Z",
-  "last_completed_at": "2026-11-29T22:50:38.813Z",
-  "last_summary": "§293 isolated trash/restore queue prototype 34 PASS; exact checkout/remote guard blocked; product unchanged.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-29T23:00:23.393Z",
+  "last_summary": "§294 prior source archive located but raw access blocked; 3 synthetic atomic ancestry tests PASS; product unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§294 alternative source retrieval and conditional trash scope proof; no live writes"
+  "task": null
 }
