@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-3-302",
-  "acquired_at": "2026-11-30T00:26:19.041Z",
-  "expires_at": "2026-11-30T00:46:19.041Z",
-  "heartbeat_at": "2026-11-30T00:26:19.041Z",
-  "last_completed_at": "2026-11-30T00:23:02.694Z",
-  "last_summary": "§301 measured frame ordering optimization: 1407 coincident frames median 1216.09→13.62ms, 9 differential +93 affected checks, deterministic build and CAS publication PASS. Browser performance open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T00:34:29.074Z",
+  "last_summary": "§302 measured sector and pin lookups: 1407 objects dense render 8.092→0.600ms and 700 pins 5.742→1.011ms; 9 differential +102 affected checks, deterministic build and CAS publication PASS. Actual browser performance open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§302 measured render lookup and layout performance"
+  "task": null
 }
