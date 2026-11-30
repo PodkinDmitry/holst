@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-3-312",
-  "acquired_at": "2026-11-30T15:06:38.957Z",
-  "expires_at": "2026-11-30T15:26:38.957Z",
-  "heartbeat_at": "2026-11-30T15:06:38.957Z",
-  "last_completed_at": "2026-11-30T15:01:11.646Z",
-  "last_summary": "§311 source-backed organizer mirror false conflict fix CAS-published; 39+126 component checks, deterministic builds, app-only native retest kit ready. Await safe_summary.json; actual Windows resolution unverified.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T15:09:31.601Z",
+  "last_summary": "§312 repaired omitted test dependency, exact §311 product unchanged; extracted CLI import and negative verification PASS. Await Windows retest safe_summary.json.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§312 repair omitted test dependency; no product change"
+  "task": null
 }
