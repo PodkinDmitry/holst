@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-5-345-2026-11-30T22:35:01.851Z",
-  "acquired_at": "2026-11-30T22:35:01.851Z",
-  "expires_at": "2026-11-30T22:55:01.851Z",
-  "heartbeat_at": "2026-11-30T22:35:01.851Z",
-  "last_completed_at": "2026-11-30T22:32:01.113Z",
-  "last_summary": "§344 private display-only Drive delta published, exact readback and 89/89 isolated checks; full build/live acceptance open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T22:35:40.260Z",
+  "last_summary": "§345 exact three-file recovery from §334 archive confirmed; full build blocked by unavailable source attachment; no repeat tests or OAuth.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Record exact three-file recovery delta and source-availability blocker; no repeat denied operations"
+  "task": null
 }
