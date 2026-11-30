@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-4-321",
+  "acquired_at": "2026-11-30T17:12:41.841Z",
+  "expires_at": "2026-11-30T17:32:41.841Z",
+  "heartbeat_at": "2026-11-30T17:12:41.841Z",
   "last_completed_at": "2026-11-30T17:04:25.910Z",
   "last_summary": "§320 exact historical inputs recovered; matched native paired endurance kit ready.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§321 diagnose failed locator and repair paired endurance preparation"
 }
