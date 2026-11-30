@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-4-332",
+  "acquired_at": "2026-11-30T20:08:53.637Z",
+  "expires_at": "2026-11-30T20:28:53.637Z",
+  "heartbeat_at": "2026-11-30T20:08:53.637Z",
   "last_completed_at": "2026-11-30T20:00:38.386Z",
   "last_summary": "§331 source tree verification route and read-only disposable account pilot packaged and offline checked; source archive and native report pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Record user-reported OAuth refusal; stop rejected pilot and preserve independent source recovery"
 }
