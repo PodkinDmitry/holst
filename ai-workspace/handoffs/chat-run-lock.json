@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-3-306",
+  "acquired_at": "2026-11-30T01:16:48.843Z",
+  "expires_at": "2026-11-30T01:36:48.843Z",
+  "heartbeat_at": "2026-11-30T01:16:48.843Z",
   "last_completed_at": "2026-11-30T01:09:41.606Z",
   "last_summary": "§305 native STORE ZIP atomic additive restore: 25 candidate groups +1 baseline +263 affected checks, two identical builds, CAS publication and rollover PASS. DEFLATE denied. Next external-file backup completeness; browser/IDB acceptance open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§306 bounded complete local backup producer"
 }
