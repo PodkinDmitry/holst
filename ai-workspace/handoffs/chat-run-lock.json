@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-4-317",
+  "acquired_at": "2026-11-30T16:27:56.910Z",
+  "expires_at": "2026-11-30T16:47:56.910Z",
+  "heartbeat_at": "2026-11-30T16:27:56.910Z",
   "last_completed_at": "2026-11-30T16:22:39.134Z",
   "last_summary": "§316 residual kit verified and Library readback exact; next USER one Windows run/safe_summary; no app_regression repeat.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§317 validate §316 report and isolate transfer failure"
 }
