@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-4-341",
-  "acquired_at": "2026-11-30T21:49:54.482Z",
-  "expires_at": "2026-11-30T22:09:54.482Z",
-  "heartbeat_at": "2026-11-30T21:49:54.482Z",
-  "last_completed_at": "2026-11-30T21:38:30.088Z",
-  "last_summary": "§340 picker refusal confirmed, same product with corrected Downloads launcher verified locally; native pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T21:50:45.542Z",
+  "last_summary": "§341 two native backup copies and exact PNG disk proof accepted; second UI unknown, no full PASS; Drive open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Record native backup disk proof with unknown second UI, preserve scope and next independent gate"
+  "task": null
 }
