@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-4-335",
+  "acquired_at": "2026-11-30T20:25:55.262Z",
+  "expires_at": "2026-11-30T20:45:55.262Z",
+  "heartbeat_at": "2026-11-30T20:25:55.262Z",
   "last_completed_at": "2026-11-30T20:21:59.405Z",
   "last_summary": "§334 exact full source recovered; reproducible candidate HTML matches native diagnostic; candidate app regression kit verified, native and Drive gates open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Accept §334 native report; determine supported ordinary-browser Drive route and independent remaining gates"
 }
