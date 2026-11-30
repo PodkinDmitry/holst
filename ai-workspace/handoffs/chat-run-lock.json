@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-4-329",
+  "acquired_at": "2026-11-30T19:27:22.303Z",
+  "expires_at": "2026-11-30T19:47:22.303Z",
+  "heartbeat_at": "2026-11-30T19:27:22.303Z",
   "last_completed_at": "2026-11-30T19:25:33.961Z",
   "last_summary": "§328 native causal attribution accepted; separate tested source-only optimization candidate published; reproducible build and native validation pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§329 source recovery, regression and bounded native candidate kit"
 }
