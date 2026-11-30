@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-4-316",
-  "acquired_at": "2026-11-30T16:11:41.063Z",
-  "expires_at": "2026-11-30T16:31:41.063Z",
-  "heartbeat_at": "2026-11-30T16:11:41.063Z",
-  "last_completed_at": "2026-11-30T15:51:07.761Z",
-  "last_summary": "§315: exact §314 native app PASS 45 markers; reviewed exact test overlay integrated in private candidate, only test changed. Next missing acceptance gates.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T16:22:39.134Z",
+  "last_summary": "§316 residual kit verified and Library readback exact; next USER one Windows run/safe_summary; no app_regression repeat.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§316 isolated missing native acceptance kit; no app regression repeat"
+  "task": null
 }
