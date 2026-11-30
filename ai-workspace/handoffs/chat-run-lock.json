@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-4-323",
+  "acquired_at": "2026-11-30T17:31:23.166Z",
+  "expires_at": "2026-11-30T17:51:23.166Z",
+  "heartbeat_at": "2026-11-30T17:31:23.166Z",
   "last_completed_at": "2026-11-30T17:23:19.471Z",
   "last_summary": "§322 input repair verified, second early failure preserved; smoke-only diagnostic ready.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§323 preserve native diagnostic and repair common camera reset for matched endurance"
 }
