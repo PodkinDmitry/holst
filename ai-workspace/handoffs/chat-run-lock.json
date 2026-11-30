@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-4-318",
-  "acquired_at": "2026-11-30T16:37:08.210Z",
-  "expires_at": "2026-11-30T16:57:08.210Z",
-  "heartbeat_at": "2026-11-30T16:37:08.210Z",
-  "last_completed_at": "2026-11-30T16:31:54.067Z",
-  "last_summary": "§317 verified Windows report; 11/14 markers; HTML-only kit ready. Preserve passed stages.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T16:40:00.231Z",
+  "last_summary": "§318 HTML retest PASS; native short benchmark kit ready; paired baseline remains open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§318 HTML pass acceptance and exact candidate benchmark package"
+  "task": null
 }
