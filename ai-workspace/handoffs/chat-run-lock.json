@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-4-327",
-  "acquired_at": "2026-11-30T19:04:19.456Z",
-  "expires_at": "2026-11-30T19:24:19.456Z",
-  "heartbeat_at": "2026-11-30T19:04:19.456Z",
-  "last_completed_at": "2026-11-30T19:00:33.733Z",
-  "last_summary": "§326 exact matched native endurance 120/120 measured; memory/rare latency disposition open; evidence preserved.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T19:11:22.397Z",
+  "last_summary": "§327 source-backed save hypothesis, focused native diagnostic kit verified, strict Drive plan prepared; native pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§327 bounded memory causality diagnosis and strict Drive preparation"
+  "task": null
 }
