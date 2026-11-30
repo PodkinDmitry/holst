@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-5-352-2026-11-30T23:18:46.794Z",
-  "acquired_at": "2026-11-30T23:18:46.794Z",
-  "expires_at": "2026-11-30T23:38:46.794Z",
-  "heartbeat_at": "2026-11-30T23:18:46.794Z",
-  "last_completed_at": "2026-11-30T23:13:05.671Z",
-  "last_summary": "§351 exact candidate auth preflight verified; passive retained positive tab status needed, no OAuth repeat.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T23:19:38.530Z",
+  "last_summary": "§352 positive connected UI observed; offline exact script fingerprints verified; native build identity pending passive check; no repeated OAuth.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§352 retain positive UI observation and derive safe running-build fingerprint; rollover"
+  "task": null
 }
