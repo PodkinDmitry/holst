@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-3-299",
-  "acquired_at": "2026-11-29T23:51:22.048Z",
-  "expires_at": "2026-11-30T00:11:22.048Z",
-  "heartbeat_at": "2026-11-29T23:51:22.048Z",
-  "last_completed_at": "2026-11-29T23:48:52.831Z",
-  "last_summary": "§298 scoped DOCX plain-text preview/import; 50 offline synthetic Chromium checks, 320 Node regressions and deterministic builds PASS; CAS published; remote trash disabled.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T00:00:53.761Z",
+  "last_summary": "§299 explicit scoped legacy reference re-adoption; 54 synthetic Chromium component, 320 Node and 50 Word regressions PASS; CAS published; native IDB and full migration remain open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§299 explicit scoped legacy reference re-adoption"
+  "task": null
 }
