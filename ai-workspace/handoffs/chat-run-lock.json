@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-5-351-2026-11-30T23:12:59.218Z",
-  "acquired_at": "2026-11-30T23:12:59.218Z",
-  "expires_at": "2026-11-30T23:32:59.218Z",
-  "heartbeat_at": "2026-11-30T23:12:59.218Z",
-  "last_completed_at": "2026-11-30T23:10:29.944Z",
-  "last_summary": "§350 native retained account mismatch observation PASS (strict A2 open), owner Ctrl+Shift+Ш standard published/readback; no repeats.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T23:13:05.671Z",
+  "last_summary": "§351 exact candidate auth preflight verified; passive retained positive tab status needed, no OAuth repeat.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§351 source-backed non-authenticating preflight for retained positive test session"
+  "task": null
 }
