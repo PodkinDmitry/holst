@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-4-314",
+  "acquired_at": "2026-11-30T15:38:00.589Z",
+  "expires_at": "2026-11-30T15:58:00.589Z",
+  "heartbeat_at": "2026-11-30T15:38:00.589Z",
   "last_completed_at": "2026-11-30T15:28:36.476Z",
   "last_summary": "§313 native Life OS conflict scenario passed; app suite stopped at fallback startup contract mismatch. Test-only adaptation, exact product unchanged, await Windows §313 report.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§314 ingest native §313 report; bounded synthetic import diagnosis; no product/Work/CI changes"
 }
