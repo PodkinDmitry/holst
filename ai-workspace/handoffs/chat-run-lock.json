@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-5-LINK-346-2026-11-30T22:37:30.745Z",
+  "acquired_at": "2026-11-30T22:37:30.745Z",
+  "expires_at": "2026-11-30T22:57:30.745Z",
+  "heartbeat_at": "2026-11-30T22:37:30.745Z",
   "last_completed_at": "2026-11-30T22:35:40.260Z",
   "last_summary": "§345 exact three-file recovery from §334 archive confirmed; full build blocked by unavailable source attachment; no repeat tests or OAuth.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Owner-directed GitHub link verification standard and correction of archive handoff"
 }
