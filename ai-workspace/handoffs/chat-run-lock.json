@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-5-347-2026-11-30T22:48:58.705Z",
+  "acquired_at": "2026-11-30T22:48:58.705Z",
+  "expires_at": "2026-11-30T23:08:58.705Z",
+  "heartbeat_at": "2026-11-30T22:48:58.705Z",
   "last_completed_at": "2026-11-30T22:39:12.991Z",
   "last_summary": "§346 GITHUB-LINK-01 published/readback; invalid archive URL withdrawn; source dependency remains; global HAO-OBS verified.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Owner-confirmed tree/SHA download route and recovered exact source"
 }
