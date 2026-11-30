@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-4-336",
-  "acquired_at": "2026-11-30T20:47:26.494Z",
-  "expires_at": "2026-11-30T21:07:26.494Z",
-  "heartbeat_at": "2026-11-30T20:47:26.494Z",
-  "last_completed_at": "2026-11-30T20:36:05.478Z",
-  "last_summary": "§335 native candidate 45/45 verified; manual ordinary Chrome backup/Drive kit prepared and byte-verified; live gates open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T20:48:14.310Z",
+  "last_summary": "§336 native backup red error screenshot; preserve evidence, existing safe report pending; no retry.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Record actual backup failure screenshot and collect existing safe result without blind retry"
+  "task": null
 }
