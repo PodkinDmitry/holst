@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "HUB-ET43-mx3ktz66",
+  "acquired_at": "2026-11-30T18:03:36.654Z",
+  "expires_at": "2026-11-30T18:08:36.654Z",
+  "heartbeat_at": "2026-11-30T18:03:36.654Z",
   "last_completed_at": "2026-11-30T17:42:25.582Z",
   "last_summary": "§324 Work route checked; §323 native Windows paired run and ordinary MAIN report acceptance pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Record owner-requested standalone Knowledge Hub ET-4.3 result only; MAIN §324 gate retained."
 }
