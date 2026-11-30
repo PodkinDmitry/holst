@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-5-354-2026-11-30T23:24:12.013Z",
-  "acquired_at": "2026-11-30T23:24:12.013Z",
-  "expires_at": "2026-11-30T23:44:12.013Z",
-  "heartbeat_at": "2026-11-30T23:24:12.013Z",
-  "last_completed_at": "2026-11-30T23:22:44.039Z",
-  "last_summary": "§353 Console paste blocked, retained local connection refused; native build unknown, no bypass or repeats; independent gates next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T23:27:06.670Z",
+  "last_summary": "§354 new backup overwrite counterexample (case-fold FS model), proposed fix 10/10 isolated; native history blocked; implementation next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§354 independent real IndexedDB history/restart and startup fail-closed tests, offline synthetic only"
+  "task": null
 }
