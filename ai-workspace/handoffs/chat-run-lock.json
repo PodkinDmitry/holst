@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-3-307-R2",
-  "acquired_at": "2026-11-30T02:22:09.892Z",
-  "expires_at": "2026-11-30T02:42:09.892Z",
-  "heartbeat_at": "2026-11-30T02:22:09.892Z",
-  "last_completed_at": "2026-11-30T01:31:09.587Z",
-  "last_summary": "§306 complete local backup snapshots and strict native ZIP producer: 299 component groups, two identical builds, CAS publication and rollover PASS. Next version history and startup restore. Browser/FS acceptance open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T02:34:47.350Z",
+  "last_summary": "§307 local complete daily history and additive restore: 42 restore groups +323 affected checks, deterministic builds, CAS publication and rollover PASS. Cloud history UI temporarily closed; native browser/IDB acceptance open. Next startup recovery.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§307 user-authorized resume; complete history snapshots/additive restore; reclaim expired previous run"
+  "task": null
 }
