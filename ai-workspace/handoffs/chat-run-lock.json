@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-4-334",
+  "acquired_at": "2026-11-30T20:16:05.730Z",
+  "expires_at": "2026-11-30T20:36:05.730Z",
+  "heartbeat_at": "2026-11-30T20:16:05.730Z",
   "last_completed_at": "2026-11-30T20:14:33.570Z",
   "last_summary": "§333 actual blocked OAuth pilot report recorded; corrected commit tree navigation; exact source ZIP pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Verify uploaded exact candidate source, deterministic build and available regressions"
 }
