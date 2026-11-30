@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-3-302",
+  "acquired_at": "2026-11-30T00:26:19.041Z",
+  "expires_at": "2026-11-30T00:46:19.041Z",
+  "heartbeat_at": "2026-11-30T00:26:19.041Z",
   "last_completed_at": "2026-11-30T00:23:02.694Z",
   "last_summary": "§301 measured frame ordering optimization: 1407 coincident frames median 1216.09→13.62ms, 9 differential +93 affected checks, deterministic build and CAS publication PASS. Browser performance open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§302 measured render lookup and layout performance"
 }
