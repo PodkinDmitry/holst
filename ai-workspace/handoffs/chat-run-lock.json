@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-4-322",
-  "acquired_at": "2026-11-30T17:20:09.569Z",
-  "expires_at": "2026-11-30T17:40:09.569Z",
-  "heartbeat_at": "2026-11-30T17:20:09.569Z",
-  "last_completed_at": "2026-11-30T17:16:05.454Z",
-  "last_summary": "§321 failed preparation recorded; corrected matched endurance kit verified locally, native pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T17:23:19.471Z",
+  "last_summary": "§322 input repair verified, second early failure preserved; smoke-only diagnostic ready.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§322 preserve second early failure, isolate browser preflight with smoke-only diagnostic"
+  "task": null
 }
