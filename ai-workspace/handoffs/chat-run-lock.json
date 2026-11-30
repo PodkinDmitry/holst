@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-5-353-2026-11-30T23:22:35.572Z",
-  "acquired_at": "2026-11-30T23:22:35.572Z",
-  "expires_at": "2026-11-30T23:42:35.572Z",
-  "heartbeat_at": "2026-11-30T23:22:35.572Z",
-  "last_completed_at": "2026-11-30T23:19:38.530Z",
-  "last_summary": "§352 positive connected UI observed; offline exact script fingerprints verified; native build identity pending passive check; no repeated OAuth.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T23:22:44.039Z",
+  "last_summary": "§353 Console paste blocked, retained local connection refused; native build unknown, no bypass or repeats; independent gates next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§353 native passive version probe blocked; preserve existing evidence and redirect to independent gates"
+  "task": null
 }
