@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-5-354-2026-11-30T23:24:12.013Z",
+  "acquired_at": "2026-11-30T23:24:12.013Z",
+  "expires_at": "2026-11-30T23:44:12.013Z",
+  "heartbeat_at": "2026-11-30T23:24:12.013Z",
   "last_completed_at": "2026-11-30T23:22:44.039Z",
   "last_summary": "§353 Console paste blocked, retained local connection refused; native build unknown, no bypass or repeats; independent gates next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§354 independent real IndexedDB history/restart and startup fail-closed tests, offline synthetic only"
 }
