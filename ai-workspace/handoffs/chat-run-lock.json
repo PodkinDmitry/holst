@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-4-320",
+  "acquired_at": "2026-11-30T16:56:41.030Z",
+  "expires_at": "2026-11-30T17:16:41.030Z",
+  "heartbeat_at": "2026-11-30T16:56:41.030Z",
   "last_completed_at": "2026-11-30T16:52:31.755Z",
   "last_summary": "§319 short benchmark measured 3/3; exact baseline recovery kit ready; paired endurance open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§320 accept recovered inputs and prepare matched native endurance"
 }
