@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-4-326",
+  "acquired_at": "2026-11-30T18:58:32.329Z",
+  "expires_at": "2026-11-30T19:18:32.329Z",
+  "heartbeat_at": "2026-11-30T18:58:32.329Z",
   "last_completed_at": "2026-11-30T18:04:25.815Z",
   "last_summary": "§325 Knowledge Hub ET-4.3 delivered and byte-verified; MAIN §324/§323 Windows report still pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§326 accept paired endurance evidence, assess memory discrepancy, preserve next gates"
 }
