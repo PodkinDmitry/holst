@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-4-333",
-  "acquired_at": "2026-11-30T20:13:52.361Z",
-  "expires_at": "2026-11-30T20:33:52.361Z",
-  "heartbeat_at": "2026-11-30T20:13:52.361Z",
-  "last_completed_at": "2026-11-30T20:09:41.639Z",
-  "last_summary": "§332 Google OAuth refused in §331 pilot; stop rejected route; normal-browser safe route and exact source ZIP pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T20:14:33.570Z",
+  "last_summary": "§333 actual blocked OAuth pilot report recorded; corrected commit tree navigation; exact source ZIP pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Record OAuth pilot actual report and corrected archive navigation"
+  "task": null
 }
