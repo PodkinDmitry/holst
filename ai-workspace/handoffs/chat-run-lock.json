@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-5-356-2026-11-30T23:33:23.964Z",
-  "acquired_at": "2026-11-30T23:33:23.964Z",
-  "expires_at": "2026-11-30T23:53:23.964Z",
-  "heartbeat_at": "2026-11-30T23:33:23.964Z",
-  "last_completed_at": "2026-11-30T23:31:49.454Z",
-  "last_summary": "§355 private backup collision fix 48f91b95; 91/91 affected groups, deterministic pair PASS; native and independent residual gates open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T23:36:12.420Z",
+  "last_summary": "§356 14/14 new install persistence boundary groups PASS; test-only private commit33628f6f; §355 product unchanged; native acceptance remains open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§356 independent paired-install interruption/recovery boundary audit"
+  "task": null
 }
