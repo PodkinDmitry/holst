@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-3-300",
-  "acquired_at": "2026-11-30T00:02:12.189Z",
-  "expires_at": "2026-11-30T00:22:12.189Z",
-  "heartbeat_at": "2026-11-30T00:02:12.189Z",
-  "last_completed_at": "2026-11-30T00:00:53.761Z",
-  "last_summary": "§299 explicit scoped legacy reference re-adoption; 54 synthetic Chromium component, 320 Node and 50 Word regressions PASS; CAS published; native IDB and full migration remain open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T00:14:04.878Z",
+  "last_summary": "§300 MCP fail-closed audit (16 negative checks), local backup reliability (26 new checks, 354 regressions); deterministic builds and CAS publication PASS. Live backup/restore and performance OPEN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§300 MCP boundary audit and independent backup/performance gate"
+  "task": null
 }
