@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-4-340",
-  "acquired_at": "2026-11-30T21:36:02.729Z",
-  "expires_at": "2026-11-30T21:56:02.729Z",
-  "heartbeat_at": "2026-11-30T21:36:02.729Z",
-  "last_completed_at": "2026-11-30T21:20:38.417Z",
-  "last_summary": "§339 path differential accepted; isolated compact-sidecar candidate locally verified; focused Windows kit and separate Drive pilot ready, native pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T21:38:30.088Z",
+  "last_summary": "§340 picker refusal confirmed, same product with corrected Downloads launcher verified locally; native pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Record blocked folder picker; repair only native test launcher and preserve exact candidate"
+  "task": null
 }
