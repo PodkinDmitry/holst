@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-3-311",
-  "acquired_at": "2026-11-30T14:55:05.459Z",
-  "expires_at": "2026-11-30T15:15:05.459Z",
-  "heartbeat_at": "2026-11-30T14:55:05.459Z",
-  "last_completed_at": "2026-11-30T11:51:41.117Z",
-  "last_summary": "§310 Windows first-pass evidence verified; app FAIL at Life OS conflict assertion482; other three stages PASS_EXIT. Await narrow existing-log diagnostic; no full rerun.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T15:01:11.646Z",
+  "last_summary": "§311 source-backed organizer mirror false conflict fix CAS-published; 39+126 component checks, deterministic builds, app-only native retest kit ready. Await safe_summary.json; actual Windows resolution unverified.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§311 reproduce and fix false conflict for same organizer projection"
+  "task": null
 }
