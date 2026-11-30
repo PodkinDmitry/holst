@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "leased",
-  "owner": "MAIN-HANDOFF-324",
-  "acquired_at": "2026-11-30T17:41:40.962Z",
-  "expires_at": "2026-11-30T17:51:40.962Z",
-  "heartbeat_at": "2026-11-30T17:41:40.962Z",
-  "last_completed_at": "2026-11-30T17:34:08.597Z",
-  "last_summary": "§323 native smoke diagnosis accepted; common natural camera reset endurance kit verified locally.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T17:42:25.582Z",
+  "last_summary": "§324 Work route checked; §323 native Windows paired run and ordinary MAIN report acceptance pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§324 Work route check and portable XOD continuation"
+  "task": null
 }
