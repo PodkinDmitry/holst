@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-3-310",
-  "acquired_at": "2026-11-30T11:49:29.023Z",
-  "expires_at": "2026-11-30T12:09:29.023Z",
-  "heartbeat_at": "2026-11-30T11:49:29.023Z",
-  "last_completed_at": "2026-11-30T03:02:26.750Z",
-  "last_summary": "§309 first-pass exact §308 isolated Windows acceptance kit prepared; local integrity and 9 wrapper checks PASS, native target execution pending. No product changes. USER runs kit and returns safe_summary.json.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T11:51:41.117Z",
+  "last_summary": "§310 Windows first-pass evidence verified; app FAIL at Life OS conflict assertion482; other three stages PASS_EXIT. Await narrow existing-log diagnostic; no full rerun.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§310 first-pass native evidence triage, no product changes"
+  "task": null
 }
