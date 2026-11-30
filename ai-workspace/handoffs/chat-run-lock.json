@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-5-348-2026-11-30T22:56:37.923Z",
+  "acquired_at": "2026-11-30T22:56:37.923Z",
+  "expires_at": "2026-11-30T23:16:37.923Z",
+  "heartbeat_at": "2026-11-30T22:56:37.923Z",
   "last_completed_at": "2026-11-30T22:52:25.686Z",
   "last_summary": "§347 owner-confirmed tree/SHA link rule, source recovered, exact minimal assembled delta, reproducible builds and 12/12 transport; live gates open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§348 targeted assembled Drive UI regression and exact paired attestation; journal rollover"
 }
