@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-5-349-2026-11-30T23:05:49.183Z",
-  "acquired_at": "2026-11-30T23:05:49.183Z",
-  "expires_at": "2026-11-30T23:25:49.183Z",
-  "heartbeat_at": "2026-11-30T23:05:49.183Z",
-  "last_completed_at": "2026-11-30T22:58:35.509Z",
-  "last_summary": "§348 offline Chromium dialog30/30, actual candidate pair attestation PASS, old app rejected; live Drive open; rollover exact.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T23:06:20.529Z",
+  "last_summary": "§349 strict Drive gaps reconciled; exact report inconclusive; retained native console observation is next dependency; no repeats or product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§349 reconcile existing Drive acceptance evidence, resolve shortest passive native evidence dependency"
+  "task": null
 }
