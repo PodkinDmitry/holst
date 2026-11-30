@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-4-330",
+  "acquired_at": "2026-11-30T19:45:00.765Z",
+  "expires_at": "2026-11-30T20:05:00.765Z",
+  "heartbeat_at": "2026-11-30T19:45:00.765Z",
   "last_completed_at": "2026-11-30T19:34:51.263Z",
   "last_summary": "§329 exact source-module VM regression parity and bounded candidate diagnostic kit; A2 offline trace core verified; native, full source build and real provider pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§330 accept candidate diagnostic; advance A2 independent observer"
 }
