@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-5-355-2026-11-30T23:28:45.784Z",
+  "acquired_at": "2026-11-30T23:28:45.784Z",
+  "expires_at": "2026-11-30T23:48:45.784Z",
+  "heartbeat_at": "2026-11-30T23:28:45.784Z",
   "last_completed_at": "2026-11-30T23:27:06.670Z",
   "last_summary": "§354 new backup overwrite counterexample (case-fold FS model), proposed fix 10/10 isolated; native history blocked; implementation next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§355 case-insensitive current backup protection, targeted regression and private candidate"
 }
