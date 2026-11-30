@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-3-309",
+  "acquired_at": "2026-11-30T02:57:06.013Z",
+  "expires_at": "2026-11-30T03:17:06.013Z",
+  "heartbeat_at": "2026-11-30T02:57:06.013Z",
   "last_completed_at": "2026-11-30T02:52:54.677Z",
   "last_summary": "§308 startup recovery, strict seed/HTML complete local import/export: 53 restore groups +323 affected, deterministic builds, CAS publication and rollover PASS. Unified D1-D6/A1-A5 owner decision and exact-target acceptance packet proposed; no native acceptance yet.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§309 isolated acceptance preparation, no product changes"
 }
