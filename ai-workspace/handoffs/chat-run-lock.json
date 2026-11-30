@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-3-301",
-  "acquired_at": "2026-11-30T00:16:12.267Z",
-  "expires_at": "2026-11-30T00:36:12.267Z",
-  "heartbeat_at": "2026-11-30T00:16:12.267Z",
-  "last_completed_at": "2026-11-30T00:14:04.878Z",
-  "last_summary": "§300 MCP fail-closed audit (16 negative checks), local backup reliability (26 new checks, 354 regressions); deterministic builds and CAS publication PASS. Live backup/restore and performance OPEN.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T00:23:02.694Z",
+  "last_summary": "§301 measured frame ordering optimization: 1407 coincident frames median 1216.09→13.62ms, 9 differential +93 affected checks, deterministic build and CAS publication PASS. Browser performance open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§301 measured large-board performance"
+  "task": null
 }
