@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-4-334",
-  "acquired_at": "2026-11-30T20:16:05.730Z",
-  "expires_at": "2026-11-30T20:36:05.730Z",
-  "heartbeat_at": "2026-11-30T20:16:05.730Z",
-  "last_completed_at": "2026-11-30T20:14:33.570Z",
-  "last_summary": "§333 actual blocked OAuth pilot report recorded; corrected commit tree navigation; exact source ZIP pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T20:21:59.405Z",
+  "last_summary": "§334 exact full source recovered; reproducible candidate HTML matches native diagnostic; candidate app regression kit verified, native and Drive gates open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Verify uploaded exact candidate source, deterministic build and available regressions"
+  "task": null
 }
