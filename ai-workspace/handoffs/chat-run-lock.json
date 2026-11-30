@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-4-315",
+  "acquired_at": "2026-11-30T15:46:04.459Z",
+  "expires_at": "2026-11-30T16:06:04.459Z",
+  "heartbeat_at": "2026-11-30T15:46:04.459Z",
   "last_completed_at": "2026-11-30T15:42:21.603Z",
   "last_summary": "§314: native §313 fallback check passed,29 markers, timeout1264. Additive restore test contract corrected; exact product unchanged; await new Windows §314 summary.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§315 verify native app PASS, review validated test deltas and prepare next missing isolated acceptance gate"
 }
