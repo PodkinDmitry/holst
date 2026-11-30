@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-5-357-2026-11-30T23:38:04.972Z",
-  "acquired_at": "2026-11-30T23:38:04.972Z",
-  "expires_at": "2026-11-30T23:58:04.972Z",
-  "heartbeat_at": "2026-11-30T23:38:04.972Z",
-  "last_completed_at": "2026-11-30T23:36:12.420Z",
-  "last_summary": "§356 14/14 new install persistence boundary groups PASS; test-only private commit33628f6f; §355 product unchanged; native acceptance remains open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-11-30T23:42:33.732Z",
+  "last_summary": "§357 exact §355 native history/baseline read-only kit verified offline and Library cmp; USER one local run next; native A1–A5 remain open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§357 consolidated residual native acceptance route, exact candidate, no real data"
+  "task": null
 }
