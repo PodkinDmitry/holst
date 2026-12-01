@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "POST-3-PLANNING-CHAT-20261201",
+  "acquired_at": "2026-12-01T10:53:04.160Z",
+  "expires_at": "2026-12-01T10:59:04.160Z",
+  "heartbeat_at": "2026-12-01T10:53:04.160Z",
   "last_completed_at": "2026-12-01T00:08:28.261Z",
   "last_summary": "§359 exact §355 native format/atomic/FS kit prepared; 19 offline contract groups PASS, Library byte readback; USER one local run next, native NOT_RUN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Record owner-requested process retrospective proposal only; MAIN retains §359 execution."
 }
