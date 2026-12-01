@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-5-359-2026-12-01T00:01:46.920Z",
+  "acquired_at": "2026-12-01T00:01:46.920Z",
+  "expires_at": "2026-12-01T00:21:46.920Z",
+  "heartbeat_at": "2026-12-01T00:01:46.920Z",
   "last_completed_at": "2026-12-01T00:00:10.603Z",
   "last_summary": "§358 exact §355 native history/restart/restore 13/13 PASS accepted; old baseline skipped; residual FS/compatibility next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§359 remaining native FS/format acceptance and performance evidence reconciliation"
 }
