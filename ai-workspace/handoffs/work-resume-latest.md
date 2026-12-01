@@ -1,7 +1,7 @@
 # XOD · current canonical handoff (CONTEXT-226)
 
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=361 · SCHEMA=2 · 01.12.2026 · GOVERNANCE-146 / CONTEXT-226.** §§307–358 archived; §359 remains MAIN's operational gate. §§360–361 record the separate owner-requested post-3.0 planning discussion; proposals await owner preferences. New MAIN operational continuation explicitly assigned by USER 30.11. Verify physical section, archive index, authority, CAS and relevant refs. D1–D6/A1–A5 packet exactly archived §308 (f0196b6f1650a52389155f7f11f060158a03162c); first-pass kit details archived §309 (d8394925a5712ceec1e94f6ea438a74925ed145a). Read only needed excerpt from archived sections, no history sweep.
+**CHECKPOINT_SECTION=362 · SCHEMA=2 · 02.12.2026 · GOVERNANCE-146 / CONTEXT-226.** §§307–358 archived; §359 remains MAIN's operational gate. §§360–362: post-3.0 plan; owner wants iterative trials before hardening. New MAIN operational continuation explicitly assigned by USER 30.11. Verify physical section, archive index, authority, CAS and relevant refs. D1–D6/A1–A5 packet exactly archived §308 (f0196b6f1650a52389155f7f11f060158a03162c); first-pass kit details archived §309 (d8394925a5712ceec1e94f6ea438a74925ed145a). Read only needed excerpt from archived sections, no history sweep.
 
 **Authority/resources:** USER owner; SOL retains strategic appointment §221, SOL_STATE=AWAKE last confirmed, WORK_EXECUTION=BLOCKED §242, WORK_BUDGET=PAUSED_BY_OWNER. MAIN ordinary CHAT explicitly assigned. Owner's §324 Work permission is conditional on fewer human interventions; Work route did not qualify for the current Windows gate. No strategic takeover/automatic transfer. OPT economics mandate finished, §247/257/258. BUDGET-243: 15pp weekly ceiling per owner-allocated Work/Codex day, 2 days consumed; last owner snapshot32%5h/70%week/0credits, actual UNKNOWN; reserve25%, $0 paid extras, no premium allocation. Actions §250 stale Nov27 $1.78/$12 included compute, $10.22 remainder,0 storage, billable$0, account budget$0 Usage blocked; recheck before any CI. No Work/Codex/CI this run. Router §247 experimental Q40/H30/D20/R10,S_adj>=60,E>=20 + hard gates; no paid calibration. No unattended work.
 
@@ -113,3 +113,7 @@
 ## 361. Claude follow-through audit; post-3.0 pilot prepared (01.12.2026 MSK)
 
 Planning CHAT verified §§72–74/80/95/105–106/137/145 and §31.7.12. 2.24 builder and A+B browser CI worked; owner dispatch recurred; faster usable delivery unproven. Worker §0.10.6 has the proposed per-part depth/timing and sectors example. MAIN keeps §359. Next: on first suitable post-3.0 task, compare first usable trial, acceptance, owner effort and rework. Pilot not run; no release or global adoption.
+
+## 362. Living owner plan (02.12.2026 MSK)
+
+Planning CHAT verified xod-development-plan.html v1.0. Trial → owner feedback → revised trial until owner likes the UX → harden. Worker §0.10.6 updated. Pilot pending after 3.0; MAIN §359.
