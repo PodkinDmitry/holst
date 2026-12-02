@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-6-384-2026-12-02T21:32:56.082Z",
-  "acquired_at": "2026-12-02T21:32:56.082Z",
-  "expires_at": "2026-12-02T22:22:56.082Z",
-  "heartbeat_at": "2026-12-02T21:32:56.082Z",
-  "last_completed_at": "2026-12-02T21:31:38.492Z",
-  "last_summary": "§383 private full backup inventory/extras corrected, 29 model groups PASS; profile recovery remains next MAIN.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-02T21:58:54.095Z",
+  "last_summary": "§384 private isolated profile core published 28 model groups PASS; actual profile coverage secondary DB/unsupported formats and native open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§384 isolated profile recovery"
+  "task": null
 }
