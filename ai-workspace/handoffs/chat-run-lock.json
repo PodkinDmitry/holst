@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-383-2026-12-02T21:19:18.067Z",
+  "acquired_at": "2026-12-02T21:19:18.067Z",
+  "expires_at": "2026-12-02T22:09:18.067Z",
+  "heartbeat_at": "2026-12-02T21:19:18.067Z",
   "last_completed_at": "2026-12-02T21:17:55.682Z",
   "last_summary": "§382 scoped HTML completeness private published; 16 model groups PASS, 3 profile gaps; next MAIN full-profile route.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§383 full profile recovery scoped implementation"
 }
