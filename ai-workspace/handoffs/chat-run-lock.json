@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-6-387-2026-12-02T23:06:14.930Z",
-  "acquired_at": "2026-12-02T23:06:14.930Z",
-  "expires_at": "2026-12-02T23:51:14.930Z",
-  "heartbeat_at": "2026-12-02T23:06:14.930Z",
-  "last_completed_at": "2026-12-02T23:01:20.442Z",
-  "last_summary": "§386 private candidate 40 model groups PASS; combined Windows kit verified offline; USER native run next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-02T23:10:32.449Z",
+  "last_summary": "§387 native receipt PARTIAL 0/10; test-only false-negative corrected 31 offline PASS, USER corrected run next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§387 native receipt and harness root cause"
+  "task": null
 }
