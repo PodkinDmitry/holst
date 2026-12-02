@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-5-370-2026-12-02T19:03:24.432Z",
+  "acquired_at": "2026-12-02T19:03:24.432Z",
+  "expires_at": "2026-12-02T19:23:24.432Z",
+  "heartbeat_at": "2026-12-02T19:03:24.432Z",
   "last_completed_at": "2026-12-02T16:03:41.695Z",
   "last_summary": "§369 exact private candidate592c799a; 109 component groups PASS, reproducible pair, stable names and scoped writer guard; native acceptance open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§370 exact native residual acceptance kit and scope"
 }
