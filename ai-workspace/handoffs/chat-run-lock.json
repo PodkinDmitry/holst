@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-372-20261202T193036Z",
+  "acquired_at": "2026-12-02T19:30:36Z",
+  "expires_at": "2026-12-02T20:40:36Z",
+  "heartbeat_at": "2026-12-02T19:30:36Z",
   "last_completed_at": "2026-12-02T19:30:00.000Z",
   "last_summary": "§371 verified exact report: native startup/Web Locks and short PERF PASS; CASEFOLD_UNCONFIRMED before FS writes; next MAIN bounded diagnostic.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§372 isolated casefold diagnostic-only kit, no product changes"
 }
