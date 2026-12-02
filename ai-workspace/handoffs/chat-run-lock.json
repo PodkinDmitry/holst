@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-380-2026-12-02T20:57:30.812Z",
+  "acquired_at": "2026-12-02T20:57:30.812Z",
+  "expires_at": "2026-12-02T21:27:30.812Z",
+  "heartbeat_at": "2026-12-02T20:57:30.812Z",
   "last_completed_at": "2026-12-02T20:52:35.459Z",
   "last_summary": "§379 exact source/build114/114 and125 affected groups PASS; USER scoped native run.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§380 accept exact compact native report and preserve residual gates"
 }
