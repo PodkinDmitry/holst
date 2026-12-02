@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-5-363-2026-12-02T13:41:30.550Z",
+  "acquired_at": "2026-12-02T13:41:30.550Z",
+  "expires_at": "2026-12-02T14:01:30.550Z",
+  "heartbeat_at": "2026-12-02T13:41:30.550Z",
   "last_completed_at": "2026-12-01T21:30:21.311Z",
   "last_summary": "§362 verified: same-file owner plan v1.0 and iterative trial preference. Pilot pending. MAIN continues §359.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§363 accept partial §359 Windows report, reconcile timeout and next residual route"
 }
