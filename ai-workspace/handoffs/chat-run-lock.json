@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-388-2026-12-02T23:16:11.686Z",
+  "acquired_at": "2026-12-02T23:16:11.686Z",
+  "expires_at": "2026-12-03T00:01:11.686Z",
+  "heartbeat_at": "2026-12-02T23:16:11.686Z",
   "last_completed_at": "2026-12-02T23:10:32.449Z",
   "last_summary": "§387 native receipt PARTIAL 0/10; test-only false-negative corrected 31 offline PASS, USER corrected run next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§388 scoped native receipt and remaining-only recovery test"
 }
