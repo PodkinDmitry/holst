@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-5-368-2026-12-02T15:42:21.314Z",
+  "acquired_at": "2026-12-02T15:42:21.314Z",
+  "expires_at": "2026-12-02T16:02:21.314Z",
+  "heartbeat_at": "2026-12-02T15:42:21.314Z",
   "last_completed_at": "2026-12-02T15:37:24.735Z",
   "last_summary": "§367 native §366 all 3 phases/13 markers PASS; ZIP restore, real IDB abort, HTML disk+idempotence accepted; FS and strict gate open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§368 residual gate reconciliation and cross-writer filename counterexample/proposal"
 }
