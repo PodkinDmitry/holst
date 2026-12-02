@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-377-2026-12-02T20:21:59.998Z",
+  "acquired_at": "2026-12-02T20:21:59.998Z",
+  "expires_at": "2026-12-02T21:26:59.998Z",
+  "heartbeat_at": "2026-12-02T20:21:59.998Z",
   "last_completed_at": "2026-12-02T20:15:25Z",
   "last_summary": "§376 compact layout model 9+9 PASS; next MAIN isolated implementation; native deep open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§377 implement compact backup root layout, scoped component tests and safe branch only"
 }
