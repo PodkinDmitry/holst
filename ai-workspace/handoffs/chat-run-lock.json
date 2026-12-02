@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-5-367-2026-12-02T15:36:04.602Z",
+  "acquired_at": "2026-12-02T15:36:04.602Z",
+  "expires_at": "2026-12-02T15:56:04.602Z",
+  "heartbeat_at": "2026-12-02T15:36:04.602Z",
   "last_completed_at": "2026-12-02T14:38:26.564Z",
   "last_summary": "§366 independent fixture/profile kit; 19 exact-code/model and 8 new report groups PASS; Library exact; USER native format/atomic run next, no picker.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§367 accept actual Windows §366 formats and atomic rollback report; reconcile residual gates"
 }
