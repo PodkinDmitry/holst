@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-5-366-2026-12-02T14:27:43.977Z",
-  "acquired_at": "2026-12-02T14:27:43.977Z",
-  "expires_at": "2026-12-02T14:47:43.977Z",
-  "heartbeat_at": "2026-12-02T14:27:43.977Z",
-  "last_completed_at": "2026-12-02T14:11:34.978Z",
-  "last_summary": "§365 report PARTIAL; HTML guard refusal localized, 7 extracted control-flow checks PASS; no native progress; no further blind user runs.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-02T14:38:26.564Z",
+  "last_summary": "§366 independent fixture/profile kit; 19 exact-code/model and 8 new report groups PASS; Library exact; USER native format/atomic run next, no picker.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§366 independent synthetic restore fixture and supported profile offline preflight"
+  "task": null
 }
