@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-389-2026-12-02T23:25:29.613Z",
+  "acquired_at": "2026-12-02T23:25:29.613Z",
+  "expires_at": "2026-12-02T23:55:29.613Z",
+  "heartbeat_at": "2026-12-02T23:25:29.613Z",
   "last_completed_at": "2026-12-02T23:21:03.706Z",
   "last_summary": "§388 five native prefix checks observed; remaining-only kit offline28 PASS, USER run no picker.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§389 validate native remainder receipt and preserve acceptance scope"
 }
