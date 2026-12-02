@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-6-371-2026-12-02T19:25:00Z",
-  "acquired_at": "2026-12-02T19:25:00.000Z",
-  "expires_at": "2026-12-02T20:35:00.000Z",
-  "heartbeat_at": "2026-12-02T19:25:00.000Z",
-  "last_completed_at": "2026-12-02T19:17:51.961Z",
-  "last_summary": "§370 exact Windows residual kit verified and published; FS/lock/JSON/deep-path/perf native NOT_RUN, USER next once then report.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-02T19:30:00.000Z",
+  "last_summary": "§371 verified exact report: native startup/Web Locks and short PERF PASS; CASEFOLD_UNCONFIRMED before FS writes; next MAIN bounded diagnostic.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§371 verify USER native residual report; evidence checkpoint only"
+  "task": null
 }
