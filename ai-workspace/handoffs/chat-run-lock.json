@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-381-2026-12-02T21:00:02.943Z",
+  "acquired_at": "2026-12-02T21:00:02.943Z",
+  "expires_at": "2026-12-02T21:50:02.943Z",
+  "heartbeat_at": "2026-12-02T21:00:02.943Z",
   "last_completed_at": "2026-12-02T20:58:53.313Z",
   "last_summary": "§380 scoped native compact 8/8 strict PASS; residual acceptance MAIN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§381 consolidate residual A1/A5/A2 acceptance and reuse exact evidence"
 }
