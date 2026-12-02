@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-373-20261202T195154Z",
+  "acquired_at": "2026-12-02T19:51:54Z",
+  "expires_at": "2026-12-02T20:56:54Z",
+  "heartbeat_at": "2026-12-02T19:51:54Z",
   "last_completed_at": "2026-12-02T19:33:11Z",
   "last_summary": "§372 diagnostic-only kit verified, USER once then MAIN review; no product tests repeated.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§373 review diagnostic evidence and next safe acceptance method"
 }
