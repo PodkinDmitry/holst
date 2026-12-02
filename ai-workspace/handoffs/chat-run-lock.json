@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-386-2026-12-02T22:41:43.190Z",
+  "acquired_at": "2026-12-02T22:41:43.190Z",
+  "expires_at": "2026-12-02T23:31:43.190Z",
+  "heartbeat_at": "2026-12-02T22:41:43.190Z",
   "last_completed_at": "2026-12-02T22:21:45.922Z",
   "last_summary": "§385 private secondary storage and binary recovery published, 32 model groups PASS; image fid ownership and native scope open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§386 image originals and combined Windows preparation"
 }
