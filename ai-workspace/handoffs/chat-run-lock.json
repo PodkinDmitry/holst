@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-390-rollover-2026-12-02T23:37:51.482Z",
+  "acquired_at": "2026-12-02T23:37:51.482Z",
+  "expires_at": "2026-12-02T23:57:51.482Z",
+  "heartbeat_at": "2026-12-02T23:37:51.482Z",
   "last_completed_at": "2026-12-02T23:36:32.589Z",
   "last_summary": "§390 identity probe verified; checkpoint incomplete, recover before continuation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§390 compact checkpoint recovery"
 }
