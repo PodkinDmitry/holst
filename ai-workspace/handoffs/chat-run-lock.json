@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-377-checkpoint-2026-12-02T20:36:25.978Z",
+  "acquired_at": "2026-12-02T20:36:25.978Z",
+  "expires_at": "2026-12-02T21:06:25.978Z",
+  "heartbeat_at": "2026-12-02T20:36:25.978Z",
   "last_completed_at": "2026-12-02T20:35:32.568Z",
   "last_summary": "§377 product branch published; checkpoint not verified; recover before continuing",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§377 checkpoint only, compact archived exact record"
 }
