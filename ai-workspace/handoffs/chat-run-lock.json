@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-6-376-20261202T201525Z",
-  "acquired_at": "2026-12-02T20:15:25Z",
-  "expires_at": "2026-12-02T21:20:25Z",
-  "heartbeat_at": "2026-12-02T20:15:25Z",
-  "last_completed_at": "2026-12-02T20:03:30Z",
-  "last_summary": "§375 native FS normal scenarios verified; deep limit open, next MAIN offline.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-02T20:15:25Z",
+  "last_summary": "§376 compact layout model 9+9 PASS; next MAIN isolated implementation; native deep open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§376 offline compact backup layout decision and model evidence"
+  "task": null
 }
