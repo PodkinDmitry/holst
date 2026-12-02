@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-6-379-2026-12-02T20:50:01.907Z",
-  "acquired_at": "2026-12-02T20:50:01.907Z",
-  "expires_at": "2026-12-02T21:55:01.907Z",
-  "heartbeat_at": "2026-12-02T20:50:01.907Z",
-  "last_completed_at": "2026-12-02T20:46:54.864Z",
-  "last_summary": "§378 gated build prep26 PASS; exact source access blocked, USER upload exact candidate ZIP.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-02T20:52:35.459Z",
+  "last_summary": "§379 exact source/build114/114 and125 affected groups PASS; USER scoped native run.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§379 verify supplied exact source, build/regressions, focused native acceptance"
+  "task": null
 }
