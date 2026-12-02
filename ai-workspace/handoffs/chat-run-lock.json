@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-390-2026-12-02T23:28:50.818Z",
+  "acquired_at": "2026-12-02T23:28:50.818Z",
+  "expires_at": "2026-12-03T00:08:50.818Z",
+  "heartbeat_at": "2026-12-02T23:28:50.818Z",
   "last_completed_at": "2026-12-02T23:27:28.707Z",
   "last_summary": "§389 strict native remaining5 PASS, 10/10 targeted evidence across two reports; MAIN next baseline preparation.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§390 baseline safety route and existing mechanism audit"
 }
