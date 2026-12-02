@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-5-369-2026-12-02T15:55:17.914Z",
-  "acquired_at": "2026-12-02T15:55:17.914Z",
-  "expires_at": "2026-12-02T16:15:17.914Z",
-  "heartbeat_at": "2026-12-02T15:55:17.914Z",
-  "last_completed_at": "2026-12-02T15:44:53.153Z",
-  "last_summary": "§368 two modeled cross-writer loss counterexamples, long filename boundary, 4/4 proposed name groups; no product/native change; gates reconciled.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-02T16:03:41.695Z",
+  "last_summary": "§369 exact private candidate592c799a; 109 component groups PASS, reproducible pair, stable names and scoped writer guard; native acceptance open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§369 bounded backup names, concurrency and compatibility tests"
+  "task": null
 }
