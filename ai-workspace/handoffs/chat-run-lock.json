@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-6-382-2026-12-02T21:06:45.606Z",
+  "acquired_at": "2026-12-02T21:06:45.606Z",
+  "expires_at": "2026-12-02T21:56:45.606Z",
+  "heartbeat_at": "2026-12-02T21:06:45.606Z",
   "last_completed_at": "2026-12-02T21:05:40.989Z",
   "last_summary": "§381 residual route; five new modeled observations, six identity groups; next MAIN targeted completeness remedy.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§382 scoped completeness correction and profile restore audit"
 }
