@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-6-392-rollover-2026-12-02T23:58:17.002Z",
-  "acquired_at": "2026-12-02T23:58:17.002Z",
-  "expires_at": "2026-12-03T00:18:17.002Z",
-  "heartbeat_at": "2026-12-02T23:58:17.002Z",
-  "last_completed_at": "2026-12-02T23:57:16.558Z",
-  "last_summary": "§392 probe saved private, checkpoint incomplete; recover before continuation",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-02T23:58:26.571Z",
+  "last_summary": "§392 hosted recovery component probe22 PASS, private branch, extension/SW/host and backup coverage next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§392 compact checkpoint"
+  "task": null
 }
