@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-6-391-2026-12-02T23:48:32.652Z",
-  "acquired_at": "2026-12-02T23:48:32.652Z",
-  "expires_at": "2026-12-03T00:08:32.652Z",
-  "heartbeat_at": "2026-12-02T23:48:32.652Z",
-  "last_completed_at": "2026-12-02T23:37:58.530Z",
-  "last_summary": "§390 legacy source audit, optional identity-only probe17 synthetic PASS, USER topology/optional hash next; no real profile read.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-02T23:48:42.966Z",
+  "last_summary": "§391 owner hosted topology and §219.2 parallel versions preserved, questionnaire superseded; MAIN hosted backup/isolation prep next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§391 user correction hosted baseline and remove questionnaire friction"
+  "task": null
 }
