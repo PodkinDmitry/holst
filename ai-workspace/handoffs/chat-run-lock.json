@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-6-392-2026-12-02T23:49:54.647Z",
-  "acquired_at": "2026-12-02T23:49:54.647Z",
-  "expires_at": "2026-12-03T00:29:54.647Z",
-  "heartbeat_at": "2026-12-02T23:49:54.647Z",
-  "last_completed_at": "2026-12-02T23:48:42.966Z",
-  "last_summary": "§391 owner hosted topology and §219.2 parallel versions preserved, questionnaire superseded; MAIN hosted backup/isolation prep next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-02T23:57:16.558Z",
+  "last_summary": "§392 probe saved private, checkpoint incomplete; recover before continuation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§392 hosted isolation and migration preparation"
+  "task": null
 }
