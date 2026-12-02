@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-6-375-20261202T200253Z",
-  "acquired_at": "2026-12-02T20:02:53Z",
-  "expires_at": "2026-12-02T21:07:53Z",
-  "heartbeat_at": "2026-12-02T20:02:53Z",
-  "last_completed_at": "2026-12-02T19:56:20Z",
-  "last_summary": "§§373–374 diagnostic evidence localized, exact FS-only kit offline verified; USER once then MAIN review.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-02T20:03:30Z",
+  "last_summary": "§375 native FS normal scenarios verified; deep limit open, next MAIN offline.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§375 accept scoped native FS evidence and isolate deep-path remainder"
+  "task": null
 }
