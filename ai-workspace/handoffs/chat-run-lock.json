@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-451-PREFLIGHT",
-  "acquired_at": "2026-12-03T19:08:34.792Z",
-  "expires_at": "2026-12-03T19:18:34.792Z",
-  "heartbeat_at": "2026-12-03T19:08:34.792Z",
-  "last_completed_at": "2026-12-03T19:03:57.382Z",
-  "last_summary": "§450 exact §449 archive + compact index 152/152, offline existing workflow selective Windows routes 6600/6600 structural/semantic assertions PASS, draft only; CI not activated, product paused, mailbox disabled; actual runner/cap pending natural task and consent.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T19:10:09.532Z",
+  "last_summary": "§451 conditional owner approval recorded; CHECK routing-only probe offline499/499; historical three suites identical, no repeat; billing endpoint blocked, no CI/private writes, product paused; exact archive450 verified.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§451 bounded hosted routing-only pilot preflight; billing blocked"
+  "task": null
 }
