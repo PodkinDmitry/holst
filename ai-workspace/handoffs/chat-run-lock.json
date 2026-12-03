@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-397-2026-12-03T00:51:25.047Z",
+  "acquired_at": "2026-12-03T00:51:25.047Z",
+  "expires_at": "2026-12-03T01:06:25.047Z",
+  "heartbeat_at": "2026-12-03T00:51:25.047Z",
   "last_completed_at": "2026-12-03T00:48:32.523Z",
   "last_summary": "§396 atomic single-target clip core 14/14 model PASS, private two-file delta verified; not integrated, native/backup/extension open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§397 hosted clip profile recovery and editor reconciliation"
 }
