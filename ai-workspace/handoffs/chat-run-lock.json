@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "AI-HAO-STOP-SCOPE-473-7688560b",
-  "acquired_at": "2026-12-03T22:09:24.645Z",
-  "expires_at": "2026-12-03T22:19:24.645Z",
-  "heartbeat_at": "2026-12-03T22:09:24.645Z",
-  "last_completed_at": "2026-12-03T22:06:30.391Z",
-  "last_summary": "§472 stop applies to dot route only; independent local CLI/model feasibility assessed, no installed runtime identified in isolated environment, §471 native gate preserved. No deployment or new permissions.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T22:09:38.689Z",
+  "last_summary": "§473 protocol-only STOP scope and HAO event bridge verified; §472 and MAIN unchanged; no Work/Codex/CI.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Protocol-only §473: scope STOP and reuse HAO incident channel; no MAIN takeover"
+  "task": null
 }
