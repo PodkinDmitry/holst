@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-410-2026-12-03T12:41:07.415Z",
-  "acquired_at": "2026-12-03T12:41:07.415Z",
-  "expires_at": "2026-12-03T12:53:07.415Z",
-  "heartbeat_at": "2026-12-03T12:41:07.415Z",
-  "last_completed_at": "2026-12-03T12:37:09.134Z",
-  "last_summary": "XOD-SKILLS-GAP-01 planning integration: plan v1.1, worker §0.10.6 and §409 handoff readback verified; post-foundation pilot pending, MAIN gate unchanged.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T12:43:01.729Z",
+  "last_summary": "§410 recurring Comodo friction recorded; actual native409 report package PASS, CRYPTOGRAPHY_REQUIRED, 16 unverified. Reuse existing package after dependency check; no security changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§410 report diagnosis and recurring Comodo environment constraint"
+  "task": null
 }
