@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-488",
-  "acquired_at": "2026-12-03T23:25:32.388Z",
-  "expires_at": "2026-12-03T23:33:32.388Z",
-  "heartbeat_at": "2026-12-03T23:25:32.388Z",
-  "last_completed_at": "2026-12-03T23:23:32.972Z",
-  "last_summary": "§487 one exact local synthetic model trial approved; owner launch pending. §486 executor and MAIN preserved. No PC/resource changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T23:25:38.886Z",
+  "last_summary": "§488 MAIN rev460 selection and invocation blocker verified; no real run; other scopes preserved.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§488 rev460 invocation boundary and owner selection"
+  "task": null
 }
