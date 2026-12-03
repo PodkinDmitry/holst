@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-477-PORTABLE-PREFLIGHT",
-  "acquired_at": "2026-12-03T22:36:45.237Z",
-  "expires_at": "2026-12-03T22:44:45.237Z",
-  "heartbeat_at": "2026-12-03T22:36:45.237Z",
-  "last_completed_at": "2026-12-03T22:35:45.534Z",
-  "last_summary": "§477 rollover not written; existing journal unchanged, exact archive created; retry after preflight.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T22:36:52.558Z",
+  "last_summary": "§477 portable model metadata and tagged CLI verified; binary inaccessible, unified preflight/trial spec, executable not built/admitted; §475 no receipt, marker unchanged. No PC/MAIN/resource changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§477 shortened portable inference checkpoint"
+  "task": null
 }
