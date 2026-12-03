@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-459-2026-12-03T19:46:09.144Z",
+  "acquired_at": "2026-12-03T19:46:09.144Z",
+  "expires_at": "2026-12-03T19:54:09.144Z",
+  "heartbeat_at": "2026-12-03T19:46:09.144Z",
   "last_completed_at": "2026-12-03T19:39:20.635Z",
   "last_summary": "§458 conditional single-slot consent unconsumed; historical scheduled ChatGPT run and GitHub checkpoint corroborated; current runtime UNKNOWN, task unchanged/paused, no activation. MAIN457 preserved.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish MAIN source-backed complex attachment/identity and local-only capture boundary; no actual data or product changes"
 }
