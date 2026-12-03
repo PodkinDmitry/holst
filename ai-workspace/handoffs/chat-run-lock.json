@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-468-SCHEDULED-SCOPE",
-  "acquired_at": "2026-12-03T20:40:46.704Z",
-  "expires_at": "2026-12-03T20:48:46.704Z",
-  "heartbeat_at": "2026-12-03T20:40:46.704Z",
-  "last_completed_at": "2026-12-03T20:37:38.040Z",
-  "last_summary": "§467 actual task audit: stale folder excluded, hosted evidence reused, MAIN461 one-run consent unchanged, no justified immediate recurring native prototype use; role continuation/alerts remain open. No execution or permissions changed.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T20:42:47.854Z",
+  "last_summary": "§468 RELAY-463 paused, safety stop preserved; Work-only event boundary, distinct read-only exception monitor acceptance conditional; no activation or product work.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§468 supported mechanism and read-only notification acceptance preparation"
+  "task": null
 }
