@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-415-2026-12-03T13:56:12.069Z",
+  "acquired_at": "2026-12-03T13:56:12.069Z",
+  "expires_at": "2026-12-03T14:08:12.069Z",
+  "heartbeat_at": "2026-12-03T13:56:12.069Z",
   "last_completed_at": "2026-12-03T13:51:34.139Z",
   "last_summary": "§414 remaining acceptance criteria reconciled; exact unchanged app/ext/server, new 11-check native delta package self-test and adapter predicates PASS, native NOT RUN; one user run pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§415 verify owner native delta and preserve acceptance evidence"
 }
