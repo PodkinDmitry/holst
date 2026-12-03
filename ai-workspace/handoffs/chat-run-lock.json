@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-474-REV460-RECEIPT-20261203T221517Z",
-  "acquired_at": "2026-12-03T22:15:30.065Z",
-  "expires_at": "2026-12-03T22:25:30.065Z",
-  "heartbeat_at": "2026-12-03T22:15:30.065Z",
-  "last_completed_at": "2026-12-03T22:09:38.689Z",
-  "last_summary": "§473 protocol-only STOP scope and HAO event bridge verified; §472 and MAIN unchanged; no Work/Codex/CI.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T22:17:11.216Z",
+  "last_summary": "§474 rev460 narrow receipt review integrated; exact Library readback and offline55/55 PASS; Windows/real data/receipt NOT_RUN; issue4 disabled; owner consent pending; MAIN and §472/473 preserved.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§474 record offline rev460 receipt integration and pending owner consent"
+  "task": null
 }
