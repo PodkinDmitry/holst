@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-444-NATIVE",
-  "acquired_at": "2026-12-03T17:45:09.396Z",
-  "expires_at": "2026-12-03T17:55:09.396Z",
-  "heartbeat_at": "2026-12-03T17:45:09.396Z",
-  "last_completed_at": "2026-12-03T17:39:26.264Z",
-  "last_summary": "§443 version 0.1.1 token UI corrected, 50/50 Linux tests and Library readback; old mailbox disabled, exact version-bound mailbox enabled; READY pending; product paused.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T17:46:36.878Z",
+  "last_summary": "§444 native one-shot synthetic round trip PASS, 16s job-to-receipt, mailbox disabled exact readback; token revocation pending; product paused.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-LOCAL-AUTO native synthetic session §444"
+  "task": null
 }
