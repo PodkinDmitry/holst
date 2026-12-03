@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUDIT-435-2026-12-03T16:30:42.673Z",
-  "acquired_at": "2026-12-03T16:30:42.673Z",
-  "expires_at": "2026-12-03T16:35:42.673Z",
-  "heartbeat_at": "2026-12-03T16:30:42.673Z",
-  "last_completed_at": "2026-12-03T16:25:52.294Z",
-  "last_summary": "§434 owner native835 binary bounded byte matches and7 bookmark matches, sheet/name mapping/local state/restore open; no product or live data changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T16:30:50.469Z",
+  "last_summary": "§435 audit proposal published; §434 operational gate unchanged. No execution.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Documentation-only proposal to MAIN; no product or local execution"
+  "task": null
 }
