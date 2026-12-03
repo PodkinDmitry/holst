@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-405-2026-12-03T02:11:51.033Z",
-  "acquired_at": "2026-12-03T02:11:51.033Z",
-  "expires_at": "2026-12-03T02:21:51.033Z",
-  "heartbeat_at": "2026-12-03T02:11:51.033Z",
-  "last_completed_at": "2026-12-03T02:08:54.846Z",
-  "last_summary": "§404 exact candidate/baseline trees verified, alternative Library raw denied, V8 composed worker startup/negative/fail-closed checks passed both origins; owner exact source ZIP pair needed, no full build.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T02:12:24.596Z",
+  "last_summary": "§405 owner reported direct ZIP links failed; corrected under existing GITHUB-LINK-01 §347 to exact tree pages + Code > Download ZIP. Await archives; no product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§405 correct GitHub source links under existing GITHUB-LINK-01"
+  "task": null
 }
