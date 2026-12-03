@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-478-LAB-KIT",
-  "acquired_at": "2026-12-03T22:43:01.101Z",
-  "expires_at": "2026-12-03T22:51:01.101Z",
-  "heartbeat_at": "2026-12-03T22:43:01.101Z",
-  "last_completed_at": "2026-12-03T22:36:52.558Z",
-  "last_summary": "§477 portable model metadata and tagged CLI verified; binary inaccessible, unified preflight/trial spec, executable not built/admitted; §475 no receipt, marker unchanged. No PC/MAIN/resource changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T22:43:13.650Z",
+  "last_summary": "§478 lab kit0.1 saved exact readback, integrated25/25 and two-process fixture PASS only; actual model0/native blocked, no MAIN/PC/resource changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§478 offline lab kit and exact verified evidence checkpoint"
+  "task": null
 }
