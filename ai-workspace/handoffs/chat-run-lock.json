@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-433-2026-12-03T16:18:54.318Z",
+  "acquired_at": "2026-12-03T16:18:54.318Z",
+  "expires_at": "2026-12-03T16:26:54.318Z",
+  "heartbeat_at": "2026-12-03T16:18:54.318Z",
   "last_completed_at": "2026-12-03T16:13:03.172Z",
   "last_summary": "§432 owner native scope accepted, metadata refusal cause unknown; minimal diagnostic patch12/12 synthetic, one bounded retry or connector fallback. No real data or product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§433 owner screenshot OAuth test-user refusal; exact consent prerequisite"
 }
