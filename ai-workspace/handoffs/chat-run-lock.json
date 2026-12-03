@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-476-LOCAL-MODEL-GATE",
-  "acquired_at": "2026-12-03T22:29:19.872Z",
-  "expires_at": "2026-12-03T22:37:19.872Z",
-  "heartbeat_at": "2026-12-03T22:29:19.872Z",
-  "last_completed_at": "2026-12-03T22:25:02.249Z",
-  "last_summary": "§475 owner-authorized one rev460 Windows pilot; channel RECEIPT_ONLY_ENABLED; journal f88300a9f54eeb44d865d056b5c7a6210738a041; no local run observed; next user local session only if admitted; MAIN unchanged.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T22:30:24.058Z",
+  "last_summary": "§476 local short-context candidate selected; lab cap/no runtime or weights; reference oracle13/13 not model; §475 receipt enabled/five historical comments/no new receipt. No product, PC or transport changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§476 local model feasibility, independent acceptance oracle and read-only MAIN receipt status"
+  "task": null
 }
