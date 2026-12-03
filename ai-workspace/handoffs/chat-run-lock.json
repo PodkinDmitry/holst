@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-462-RECEIPT",
-  "acquired_at": "2026-12-03T20:00:56.704Z",
-  "expires_at": "2026-12-03T20:08:56.704Z",
-  "heartbeat_at": "2026-12-03T20:00:56.704Z",
-  "last_completed_at": "2026-12-03T19:58:48.976Z",
-  "last_summary": "§461 MAIN archive-map kit rev460 synthetic24/24 PASS, Library exact readback, actual owner launch consent/report pending; §460 LOCAL-AUTO preserved, no live data/CI/product changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T20:01:50.872Z",
+  "last_summary": "§462 Luna/low new_chat read-only probe completed and exact §460 source verified; MAIN_TRIGGER unavailable; schedule timing and quota delta unverified; task paused, active slots0; propose role-based continuation, MAIN461 preserved.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§462 verify fresh-chat Luna probe receipt and slot cleanup, record next route"
+  "task": null
 }
