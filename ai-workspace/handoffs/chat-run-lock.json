@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-412-2026-12-03T13:15:02.589Z",
+  "acquired_at": "2026-12-03T13:15:02.589Z",
+  "expires_at": "2026-12-03T13:27:02.589Z",
+  "heartbeat_at": "2026-12-03T13:15:02.589Z",
   "last_completed_at": "2026-12-03T12:59:55.749Z",
   "last_summary": "§411 actual native Chromium159 10/17 PASS; binding readiness race model reproduced, actual cause unknown; replacement runner locally checked, native rerun pending; no product/security setting changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§412 native binding timeout root-cause review"
 }
