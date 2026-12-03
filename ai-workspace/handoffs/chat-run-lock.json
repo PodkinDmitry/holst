@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-META-ROUTE-20261203-01",
+  "acquired_at": "2026-12-03T16:42:47.939Z",
+  "expires_at": "2026-12-03T16:57:47.939Z",
+  "heartbeat_at": "2026-12-03T16:42:47.939Z",
   "last_completed_at": "2026-12-03T16:40:56.645Z",
   "last_summary": "§437 private mailbox connector verified; native executor not installed; product paused.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "META-ROUTE audit-only; no product/automation implementation"
 }
