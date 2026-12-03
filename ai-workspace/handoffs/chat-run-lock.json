@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-481-REV460-WINDOWS-REVIEW",
+  "acquired_at": "2026-12-03T22:49:27.712Z",
+  "expires_at": "2026-12-03T22:57:27.712Z",
+  "heartbeat_at": "2026-12-03T22:49:27.712Z",
   "last_completed_at": "2026-12-03T22:48:12.313Z",
   "last_summary": "§480 no admitted independent runtime or weights in 4GiB lab; exact 0.1 readback, no repeated tests; minimum owner acquisition/review gate, MAIN §479 stop preserved. No PC/MAIN/resource changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§481 record offline Windows fix review; no live admission"
 }
