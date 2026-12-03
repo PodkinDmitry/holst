@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-446-OFFLINE",
+  "acquired_at": "2026-12-03T17:53:10.472Z",
+  "expires_at": "2026-12-03T18:08:10.472Z",
+  "heartbeat_at": "2026-12-03T17:53:10.472Z",
   "last_completed_at": "2026-12-03T17:51:00.580Z",
   "last_summary": "§445 safe operating mode proposal verified journal; owner reports PAT removed, mailbox disabled; fixed existing Windows fixture test selected; offline preparation/approval pending, product paused.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§446 offline bounded representative test preparation"
 }
