@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-413-2026-12-03T13:32:53.034Z",
+  "acquired_at": "2026-12-03T13:32:53.034Z",
+  "expires_at": "2026-12-03T13:44:53.034Z",
+  "heartbeat_at": "2026-12-03T13:32:53.034Z",
   "last_completed_at": "2026-12-03T13:22:15.299Z",
   "last_summary": "§412 actual report(3) cold correct, timeout; confirmed hidden header defect; hosted-only repair commit 432d2924, 257 model groups + ordinary parity PASS, exact new runner package; native retest pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§413 bounded native acceptance evidence and remaining gate review"
 }
