@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-408-2026-12-03T11:56:20.860Z",
-  "acquired_at": "2026-12-03T11:56:20.860Z",
-  "expires_at": "2026-12-03T12:11:20.860Z",
-  "heartbeat_at": "2026-12-03T11:56:20.860Z",
-  "last_completed_at": "2026-12-03T11:23:23.697Z",
-  "last_summary": "§407 two test-only files integrated, exact SHA readback; 257 synthetic groups +16 TLS transport PASS; Chromium navigation ERR_BLOCKED_BY_ADMINISTRATOR, native acceptance open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T12:06:26.762Z",
+  "last_summary": "§408 exact tree+loopback rebuild parity, bounded Windows package prepared/static verified; native trusted cert/runtime prerequisite open; no browser retry or trust edits.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§408 native acceptance route and safe synthetic harness reuse"
+  "task": null
 }
