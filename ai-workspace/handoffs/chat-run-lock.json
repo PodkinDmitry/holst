@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-6-393-rollover-2026-12-03T00:15:43.418Z",
-  "acquired_at": "2026-12-03T00:15:43.418Z",
-  "expires_at": "2026-12-03T00:35:43.418Z",
-  "heartbeat_at": "2026-12-03T00:15:43.418Z",
-  "last_completed_at": "2026-12-03T00:14:40.169Z",
-  "last_summary": "§393 private build/test saved; journal incomplete; recover before continuation",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T00:15:50.093Z",
+  "last_summary": "§393 opt-in hosted test build20 model PASS, default exact, native blocked; full-feature/legacy route next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§393 compact checkpoint"
+  "task": null
 }
