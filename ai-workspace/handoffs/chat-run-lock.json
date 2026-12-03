@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-489",
-  "acquired_at": "2026-12-03T23:36:41.475Z",
-  "expires_at": "2026-12-03T23:44:41.475Z",
-  "heartbeat_at": "2026-12-03T23:36:41.475Z",
-  "last_completed_at": "2026-12-03T23:25:38.886Z",
-  "last_summary": "§488 MAIN rev460 selection and invocation blocker verified; no real run; other scopes preserved.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T23:36:50.104Z",
+  "last_summary": "§489 worker review package and readback verified; native/channel admission open; no real execution.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§489 independent daily worker review"
+  "task": null
 }
