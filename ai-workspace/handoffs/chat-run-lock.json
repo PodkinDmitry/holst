@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-421-2026-12-03T14:42:55.010Z",
-  "acquired_at": "2026-12-03T14:42:55.010Z",
-  "expires_at": "2026-12-03T14:50:55.010Z",
-  "heartbeat_at": "2026-12-03T14:42:55.010Z",
-  "last_completed_at": "2026-12-03T14:40:21.943Z",
-  "last_summary": "§420 owner reports latest data in Drive; §418 local run cancelled; next safe source/backup preparation without real-data access. Product unchanged.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T14:47:00.884Z",
+  "last_summary": "§421 cloud-first route, five synthetic legacy sync counterexamples, product unchanged; exact existing Drive folder URL and bounded metadata consent needed next.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§421 legacy cloud coverage and safe migration route verification"
+  "task": null
 }
