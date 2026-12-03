@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-430-2026-12-03T15:44:10.996Z",
-  "acquired_at": "2026-12-03T15:44:10.996Z",
-  "expires_at": "2026-12-03T15:52:10.996Z",
-  "heartbeat_at": "2026-12-03T15:44:10.996Z",
-  "last_completed_at": "2026-12-03T15:39:35.440Z",
-  "last_summary": "§429 root22 source SHA256 metadata captured, offline root multiset verifier19/19 synthetic; local owner run pending, other821 unverified; no content download or product changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T15:47:26.087Z",
+  "last_summary": "§430 owner root22 SHA256 byte multiset PASS_BOUNDED, scoped inventory843 and 7 shortcut descriptors; consolidated metadata route approval gate, no raw data or product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§430 accept owner core SHA256 result; resolve remaining metadata route without additional owner runs"
+  "task": null
 }
