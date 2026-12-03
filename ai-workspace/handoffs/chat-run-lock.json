@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-463-RELAY",
-  "acquired_at": "2026-12-03T20:05:02.095Z",
-  "expires_at": "2026-12-03T20:13:02.095Z",
-  "heartbeat_at": "2026-12-03T20:05:02.095Z",
-  "last_completed_at": "2026-12-03T20:01:50.872Z",
-  "last_summary": "§462 Luna/low new_chat read-only probe completed and exact §460 source verified; MAIN_TRIGGER unavailable; schedule timing and quota delta unverified; task paused, active slots0; propose role-based continuation, MAIN461 preserved.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T20:07:44.048Z",
+  "last_summary": "§463 preparation halted by safety block. Exact archival snapshot §§461–462 exists; hot remains §462, archive not yet indexed. Relay task paused, no activation or runs.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§463 finite scheduled LOCAL-AUTO role continuation, prepare bounded prompt/schedule; no product scope"
+  "task": null
 }
