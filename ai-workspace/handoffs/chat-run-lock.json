@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-395-2026-12-03T00:36:09.995Z",
-  "acquired_at": "2026-12-03T00:36:09.995Z",
-  "expires_at": "2026-12-03T00:51:09.995Z",
-  "heartbeat_at": "2026-12-03T00:36:09.995Z",
-  "last_completed_at": "2026-12-03T00:33:35.866Z",
-  "last_summary": "§394 panes/offline template model21, private loopback TLS16, synthetic legacy capture9; native/cloud/legacy/remote open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T00:40:24.933Z",
+  "last_summary": "§395 exact-source generic clip lost ACK reproducer 1/2/3 records, acceptance FAIL; test-only private branch verified; narrow route next, product untouched.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§395 narrow external clipper/network route audit and legacy prerequisites"
+  "task": null
 }
