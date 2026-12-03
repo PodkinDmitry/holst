@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-396-2026-12-03T00:43:23.617Z",
-  "acquired_at": "2026-12-03T00:43:23.617Z",
-  "expires_at": "2026-12-03T00:58:23.617Z",
-  "heartbeat_at": "2026-12-03T00:43:23.617Z",
-  "last_completed_at": "2026-12-03T00:40:24.933Z",
-  "last_summary": "§395 exact-source generic clip lost ACK reproducer 1/2/3 records, acceptance FAIL; test-only private branch verified; narrow route next, product untouched.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T00:48:32.523Z",
+  "last_summary": "§396 atomic single-target clip core 14/14 model PASS, private two-file delta verified; not integrated, native/backup/extension open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§396 isolated metadata clip atomic receipt core"
+  "task": null
 }
