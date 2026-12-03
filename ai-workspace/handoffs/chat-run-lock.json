@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-410-2026-12-03T12:41:07.415Z",
+  "acquired_at": "2026-12-03T12:41:07.415Z",
+  "expires_at": "2026-12-03T12:53:07.415Z",
+  "heartbeat_at": "2026-12-03T12:41:07.415Z",
   "last_completed_at": "2026-12-03T12:37:09.134Z",
   "last_summary": "XOD-SKILLS-GAP-01 planning integration: plan v1.1, worker §0.10.6 and §409 handoff readback verified; post-foundation pilot pending, MAIN gate unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§410 report diagnosis and recurring Comodo environment constraint"
 }
