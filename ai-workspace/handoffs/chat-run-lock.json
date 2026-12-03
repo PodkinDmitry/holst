@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-467-TASK-AUDIT",
+  "acquired_at": "2026-12-03T20:36:20.417Z",
+  "expires_at": "2026-12-03T20:44:20.417Z",
+  "heartbeat_at": "2026-12-03T20:36:20.417Z",
   "last_completed_at": "2026-12-03T20:33:43.843Z",
   "last_summary": "§466 lab-only synthetic reuse 4 operations and 12/12 targeted tests PASS; artifact exact Library readback; native/real-data/dispatch unverified. No owner PC or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§467 scope audit and prioritization of actual remaining manual operations only"
 }
