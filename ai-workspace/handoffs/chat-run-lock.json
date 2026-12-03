@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-402-reclaim-2026-12-03T01:40:15.135Z",
-  "acquired_at": "2026-12-03T01:40:15.135Z",
-  "expires_at": "2026-12-03T01:55:15.135Z",
-  "heartbeat_at": "2026-12-03T01:40:15.135Z",
-  "last_completed_at": "2026-12-03T01:20:21.987Z",
-  "last_summary": "§401 read-only same-epoch receipt reconciliation, 66 model groups on exact private commit; UI/assembly/unresolved UX/native proof open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T01:47:23.219Z",
+  "last_summary": "§402 expired lease reclaimed; cold fix and hosted popup source integrated candidate, 70 exact-source model groups PASS; actual assembly/old test migrations/native pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§402 expired lease reclaim, cold read fix and hosted UI integration"
+  "task": null
 }
