@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-471-PRESERVE-ADAPTER",
-  "acquired_at": "2026-12-03T22:03:05.771Z",
-  "expires_at": "2026-12-03T22:11:05.771Z",
-  "heartbeat_at": "2026-12-03T22:03:05.771Z",
-  "last_completed_at": "2026-12-03T21:59:17.983Z",
-  "last_summary": "§470 dot BLOCKED report received; unintended creation/disable owner-relayed, ordinary eight tasks paused, dot Activity not independently inspectable. Stop repeat probes; no activation or MAIN change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T22:04:01.287Z",
+  "last_summary": "§471 exact rev460 staging/report adapter review bundle verified offline25/25; Library readback exact; no actual Windows/data, transport or install. MAIN real gate pending owner consent, §468/470 stops preserved.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§471 record offline exact rev460 local staging/report adapter and remaining transport/consent gates"
+  "task": null
 }
