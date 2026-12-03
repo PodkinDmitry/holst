@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-479-REV460-STOP",
-  "acquired_at": "2026-12-03T22:43:57.992Z",
-  "expires_at": "2026-12-03T22:51:57.992Z",
-  "heartbeat_at": "2026-12-03T22:43:57.992Z",
-  "last_completed_at": "2026-12-03T22:43:13.650Z",
-  "last_summary": "§478 lab kit0.1 saved exact readback, integrated25/25 and two-process fixture PASS only; actual model0/native blocked, no MAIN/PC/resource changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T22:44:13.581Z",
+  "last_summary": "§479 rev460 native STOP; DISABLED_VERIFIED; missing ctypes import identified; journal fbe791698e78ae8944ffa67cd4e5850d74c178e8; no retry; owner PAT revocation pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§479 close stopped rev460 receipt-only session"
+  "task": null
 }
