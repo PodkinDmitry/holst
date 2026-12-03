@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-401-2026-12-03T01:16:20.146Z",
-  "acquired_at": "2026-12-03T01:16:20.146Z",
-  "expires_at": "2026-12-03T01:31:20.146Z",
-  "heartbeat_at": "2026-12-03T01:16:20.146Z",
-  "last_completed_at": "2026-12-03T01:14:58.774Z",
-  "last_summary": "§400 durable extension journal: 17/17 source model + 15/15 transport regression; read-only reconciliation, UI/assembly/native proof open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T01:20:21.987Z",
+  "last_summary": "§401 read-only same-epoch receipt reconciliation, 66 model groups on exact private commit; UI/assembly/unresolved UX/native proof open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§401 read-only hosted clip receipt reconciliation"
+  "task": null
 }
