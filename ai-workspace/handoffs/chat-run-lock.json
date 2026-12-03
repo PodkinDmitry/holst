@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-418-2026-12-03T14:17:42.179Z",
+  "acquired_at": "2026-12-03T14:17:42.179Z",
+  "expires_at": "2026-12-03T14:29:42.179Z",
+  "heartbeat_at": "2026-12-03T14:17:42.179Z",
   "last_completed_at": "2026-12-03T14:15:32.690Z",
   "last_summary": "§417 exact legacy fixture counterexamples 9/9 model groups; test-only 4a60fd97, source and product unchanged; existing legacy folder supplementary only; narrow local-only inspection consent pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§418 read-only existing legacy folder diagnostic, synthetic tests and bounded delivery"
 }
