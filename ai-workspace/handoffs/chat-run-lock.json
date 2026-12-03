@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-AUDIT-424-2026-12-03T15:03:24.673Z",
-  "acquired_at": "2026-12-03T15:03:24.673Z",
-  "expires_at": "2026-12-03T15:11:24.673Z",
-  "heartbeat_at": "2026-12-03T15:03:24.673Z",
-  "last_completed_at": "2026-12-03T15:02:27.318Z",
-  "last_summary": "§423 owner-held scoped Takeout route and synthetic 24/24 evidence model; real export/local verification require owner action and consent; no real data/product changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T15:05:19.146Z",
+  "last_summary": "§424 audit-only: existing GATE-0 material premise guard published/readback, 22/22 synthetic branches; HAO editor delta readback, actual independent application pending. §423 owner export gate unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§424 protocol-only premise relevance guard; preserve §423 operational gate"
+  "task": null
 }
