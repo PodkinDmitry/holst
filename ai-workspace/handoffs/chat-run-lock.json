@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-469-DOT-SCOPE",
-  "acquired_at": "2026-12-03T21:50:34.599Z",
-  "expires_at": "2026-12-03T21:58:34.599Z",
-  "heartbeat_at": "2026-12-03T21:50:34.599Z",
-  "last_completed_at": "2026-12-03T20:42:47.854Z",
-  "last_summary": "§468 RELAY-463 paused, safety stop preserved; Work-only event boundary, distinct read-only exception monitor acceptance conditional; no activation or product work.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T21:50:42.039Z",
+  "last_summary": "§469 dot official native background/PC capabilities reviewed; bounded own-runtime analytical trial proposed, not activated. No access/MAIN/product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§469 dot official capability assessment and finite read-only acceptance proposal"
+  "task": null
 }
