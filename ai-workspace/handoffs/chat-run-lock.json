@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-477-PORTABLE-PREFLIGHT",
-  "acquired_at": "2026-12-03T22:35:38.622Z",
-  "expires_at": "2026-12-03T22:43:38.622Z",
-  "heartbeat_at": "2026-12-03T22:35:38.622Z",
-  "last_completed_at": "2026-12-03T22:30:24.058Z",
-  "last_summary": "§476 local short-context candidate selected; lab cap/no runtime or weights; reference oracle13/13 not model; §475 receipt enabled/five historical comments/no new receipt. No product, PC or transport changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T22:35:45.534Z",
+  "last_summary": "§477 rollover not written; existing journal unchanged, exact archive created; retry after preflight.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§477 portable local model pinned component metadata and integrated preflight/acceptance specification"
+  "task": null
 }
