@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-449-ROUTE",
+  "acquired_at": "2026-12-03T18:55:30.219Z",
+  "expires_at": "2026-12-03T19:05:30.219Z",
+  "heartbeat_at": "2026-12-03T18:55:30.219Z",
   "last_completed_at": "2026-12-03T18:52:14.771Z",
   "last_summary": "§448 native 0.2.0 frozen XOD fixture25/25 PASS 6972ms; single receipt verified; mailbox disabled exact readback; temporary PAT revocation pending; product paused.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§449 cost/security route and token cleanup owner confirmation"
 }
