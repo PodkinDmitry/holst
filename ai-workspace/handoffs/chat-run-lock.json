@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-422-2026-12-03T14:52:01.051Z",
-  "acquired_at": "2026-12-03T14:52:01.051Z",
-  "expires_at": "2026-12-03T15:00:01.051Z",
-  "heartbeat_at": "2026-12-03T14:52:01.051Z",
-  "last_completed_at": "2026-12-03T14:47:00.884Z",
-  "last_summary": "§421 cloud-first route, five synthetic legacy sync counterexamples, product unchanged; exact existing Drive folder URL and bounded metadata consent needed next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T14:56:40.745Z",
+  "last_summary": "§422 exact named Drive folder metadata-only inventory: 16 folders incl root,843 file entries; generic search omissions corrected; next owner-held snapshot verification preparation, no content or production changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§422 user-authorized exact Holst folder discovery and metadata inventory only"
+  "task": null
 }
