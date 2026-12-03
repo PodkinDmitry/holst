@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-427-2026-12-03T15:19:55.422Z",
-  "acquired_at": "2026-12-03T15:19:55.422Z",
-  "expires_at": "2026-12-03T15:27:55.422Z",
-  "heartbeat_at": "2026-12-03T15:19:55.422Z",
-  "last_completed_at": "2026-12-03T15:17:46.074Z",
-  "last_summary": "§426 consent recorded; exact §425 tool unavailable here; retrieve tool only, no duplicate implementation.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T15:23:36.749Z",
+  "last_summary": "§427 actual §425 OUTSIDE_SCOPE; adaptive exact named root checker 28/28 synthetic, package verified; owner scoped retry pending, no real data/product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§427 exact §425 report OUTSIDE_SCOPE; adapt scoped offline reader without expanding content authority"
+  "task": null
 }
