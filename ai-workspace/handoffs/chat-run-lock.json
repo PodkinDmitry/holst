@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-470-DOT-RECEIPT",
+  "acquired_at": "2026-12-03T21:59:05.380Z",
+  "expires_at": "2026-12-03T22:07:05.380Z",
+  "heartbeat_at": "2026-12-03T21:59:05.380Z",
   "last_completed_at": "2026-12-03T21:50:42.039Z",
   "last_summary": "§469 dot official native background/PC capabilities reviewed; bounded own-runtime analytical trial proposed, not activated. No access/MAIN/product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Record §469 dot incident report and stop repeated trials"
 }
