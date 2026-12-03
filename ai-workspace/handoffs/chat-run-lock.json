@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-428-2026-12-03T15:28:17.923Z",
+  "acquired_at": "2026-12-03T15:28:17.923Z",
+  "expires_at": "2026-12-03T15:36:17.923Z",
+  "heartbeat_at": "2026-12-03T15:28:17.923Z",
   "last_completed_at": "2026-12-03T15:23:36.749Z",
   "last_summary": "§427 actual §425 OUTSIDE_SCOPE; adaptive exact named root checker 28/28 synthetic, package verified; owner scoped retry pending, no real data/product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§428 accept bounded native archive screening; reconcile aggregates and prepare source comparison consent"
 }
