@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-403-2026-12-03T01:48:30.423Z",
+  "acquired_at": "2026-12-03T01:48:30.423Z",
+  "expires_at": "2026-12-03T02:03:30.423Z",
+  "heartbeat_at": "2026-12-03T01:48:30.423Z",
   "last_completed_at": "2026-12-03T01:47:23.219Z",
   "last_summary": "§402 expired lease reclaimed; cold fix and hosted popup source integrated candidate, 70 exact-source model groups PASS; actual assembly/old test migrations/native pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§403 actual assembly and regression migration, ordinary parity"
 }
