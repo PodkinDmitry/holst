@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-472-INDEPENDENT-ROUTE",
+  "acquired_at": "2026-12-03T22:06:17.547Z",
+  "expires_at": "2026-12-03T22:14:17.547Z",
+  "heartbeat_at": "2026-12-03T22:06:17.547Z",
   "last_completed_at": "2026-12-03T22:04:01.287Z",
   "last_summary": "§471 exact rev460 staging/report adapter review bundle verified offline25/25; Library readback exact; no actual Windows/data, transport or install. MAIN real gate pending owner consent, §468/470 stops preserved.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§472 correct overly broad stop; independent local model route assessment"
 }
