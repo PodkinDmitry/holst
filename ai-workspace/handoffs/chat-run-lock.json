@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-411-2026-12-03T12:56:37.682Z",
+  "acquired_at": "2026-12-03T12:56:37.682Z",
+  "expires_at": "2026-12-03T13:08:37.682Z",
+  "heartbeat_at": "2026-12-03T12:56:37.682Z",
   "last_completed_at": "2026-12-03T12:43:01.729Z",
   "last_summary": "§410 recurring Comodo friction recorded; actual native409 report package PASS, CRYPTOGRAPHY_REQUIRED, 16 unverified. Reuse existing package after dependency check; no security changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§411 actual native evidence and binding test diagnosis"
 }
