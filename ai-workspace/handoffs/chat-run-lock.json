@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-429-2026-12-03T15:33:41.949Z",
+  "acquired_at": "2026-12-03T15:33:41.949Z",
+  "expires_at": "2026-12-03T15:41:41.949Z",
+  "heartbeat_at": "2026-12-03T15:33:41.949Z",
   "last_completed_at": "2026-12-03T15:29:37.283Z",
   "last_summary": "§428 owner native screening 843/843 CRC PASS_BOUNDED, prior aggregate reconciled, source comparison consent pending; no real content or product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§429 metadata-only scoped comparison feasibility and local preparation"
 }
