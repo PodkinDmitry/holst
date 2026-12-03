@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-442-2026-12-03T17:19:48.338Z",
-  "acquired_at": "2026-12-03T17:19:48.338Z",
-  "expires_at": "2026-12-03T17:29:48.338Z",
-  "heartbeat_at": "2026-12-03T17:19:48.338Z",
-  "last_completed_at": "2026-12-03T16:57:58.149Z",
-  "last_summary": "§441 pilot offline 44/44 verified; Windows not run, mailbox disabled, owner bounded access pending; product paused.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T17:19:58.301Z",
+  "last_summary": "§442 pilot checkpoint not verified; inspect hot.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§442 owner authorized one bounded native synthetic session"
+  "task": null
 }
