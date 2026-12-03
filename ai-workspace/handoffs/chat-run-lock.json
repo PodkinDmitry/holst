@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-META-ROUTE-20261203-440",
-  "acquired_at": "2026-12-03T16:55:50.430Z",
-  "expires_at": "2026-12-03T17:10:50.430Z",
-  "heartbeat_at": "2026-12-03T16:55:50.430Z",
-  "last_completed_at": "2026-12-03T16:48:27.479Z",
-  "last_summary": "§439 META-ROUTE GATE-0 pilot + archive/readback verified; product pause retained",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T16:55:57.749Z",
+  "last_summary": "§440 HAO 2.24.2 publication verified; product pause retained",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "META-ROUTE HAO publication checkpoint only"
+  "task": null
 }
