@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-423-2026-12-03T14:58:25.421Z",
+  "acquired_at": "2026-12-03T14:58:25.421Z",
+  "expires_at": "2026-12-03T15:06:25.421Z",
+  "heartbeat_at": "2026-12-03T14:58:25.421Z",
   "last_completed_at": "2026-12-03T14:56:40.745Z",
   "last_summary": "§422 exact named Drive folder metadata-only inventory: 16 folders incl root,843 file entries; generic search omissions corrected; next owner-held snapshot verification preparation, no content or production changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§423 synthetic verification of owner-held backup route; no live user data"
 }
