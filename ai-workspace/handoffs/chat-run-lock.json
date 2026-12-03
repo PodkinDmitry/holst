@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-454-2026-12-03T19:23:35.889Z",
-  "acquired_at": "2026-12-03T19:23:35.889Z",
-  "expires_at": "2026-12-03T19:31:35.889Z",
-  "heartbeat_at": "2026-12-03T19:23:35.889Z",
-  "last_completed_at": "2026-12-03T19:20:09.475Z",
-  "last_summary": "§453 hosted CHECK E2E PASS run47183080219/job144527413720 exact63686f77, manifest and Windows2025 receipt, six skipped, product_tests0; bounded pilot complete; no additional CI; product paused.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T19:27:35.659Z",
+  "last_summary": "§454 MAIN bounded preservation planning resumed; 4 exact source probes, minimal manifest/ref/sheet/local restore route; no live data/product/CI, automation scope retained.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§454 owner continuation under updated canon; bounded MAIN preservation route preparation only"
+  "task": null
 }
