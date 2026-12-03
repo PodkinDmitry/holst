@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-400-2026-12-03T01:10:50.005Z",
+  "acquired_at": "2026-12-03T01:10:50.005Z",
+  "expires_at": "2026-12-03T01:25:50.005Z",
+  "heartbeat_at": "2026-12-03T01:10:50.005Z",
   "last_completed_at": "2026-12-03T01:08:48.531Z",
   "last_summary": "§399 document-pinned hosted transport candidate, 15/15 V8 source-model on exact private commit; durable extension journal, UI/assembly and native proof open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§400 durable hosted clip extension ledger"
 }
