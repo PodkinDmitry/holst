@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-484-REUSE-BOUNDARY",
-  "acquired_at": "2026-12-03T23:06:09.285Z",
-  "expires_at": "2026-12-03T23:14:09.285Z",
-  "heartbeat_at": "2026-12-03T23:06:09.285Z",
-  "last_completed_at": "2026-12-03T22:56:21.184Z",
-  "last_summary": "§483 exact CPU ZIP reviewed, CLI internal server incompatible; direct completion candidate, native adapter/admission pending. §482 preserved. No PC/MAIN/resource changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T23:06:25.296Z",
+  "last_summary": "§484 executor-only scope correction and static reuse audit; journal 88b1a81e8a275c64568a0d5cc50fb7a8bbbfa2cc; no new build, activation, local inference or PC execution; §483 and MAIN retained.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§484 record scope separation and existing runner reuse assessment"
+  "task": null
 }
