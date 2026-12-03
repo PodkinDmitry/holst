@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-412-2026-12-03T13:15:02.589Z",
-  "acquired_at": "2026-12-03T13:15:02.589Z",
-  "expires_at": "2026-12-03T13:27:02.589Z",
-  "heartbeat_at": "2026-12-03T13:15:02.589Z",
-  "last_completed_at": "2026-12-03T12:59:55.749Z",
-  "last_summary": "§411 actual native Chromium159 10/17 PASS; binding readiness race model reproduced, actual cause unknown; replacement runner locally checked, native rerun pending; no product/security setting changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T13:22:15.299Z",
+  "last_summary": "§412 actual report(3) cold correct, timeout; confirmed hidden header defect; hosted-only repair commit 432d2924, 257 model groups + ordinary parity PASS, exact new runner package; native retest pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§412 native binding timeout root-cause review"
+  "task": null
 }
