@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-404-2026-12-03T02:05:26.851Z",
-  "acquired_at": "2026-12-03T02:05:26.851Z",
-  "expires_at": "2026-12-03T02:20:26.851Z",
-  "heartbeat_at": "2026-12-03T02:05:26.851Z",
-  "last_completed_at": "2026-12-03T02:01:42.056Z",
-  "last_summary": "§403 migrated regressions, actual SW transform and syntax checked both origins, exact 129 ordinary source blobs unchanged; full build blocked by exact checkout unavailability; private 437da9d4.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T02:08:54.846Z",
+  "last_summary": "§404 exact candidate/baseline trees verified, alternative Library raw denied, V8 composed worker startup/negative/fail-closed checks passed both origins; owner exact source ZIP pair needed, no full build.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§404 exact source access and independent source proof; no production/Work/CI"
+  "task": null
 }
