@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-475-REV460-ADMISSION",
-  "acquired_at": "2026-12-03T22:23:47.771Z",
-  "expires_at": "2026-12-03T22:31:47.771Z",
-  "heartbeat_at": "2026-12-03T22:23:47.771Z",
-  "last_completed_at": "2026-12-03T22:17:11.216Z",
-  "last_summary": "§474 rev460 narrow receipt review integrated; exact Library readback and offline55/55 PASS; Windows/real data/receipt NOT_RUN; issue4 disabled; owner consent pending; MAIN and §472/473 preserved.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T22:25:02.249Z",
+  "last_summary": "§475 owner-authorized one rev460 Windows pilot; channel RECEIPT_ONLY_ENABLED; journal f88300a9f54eeb44d865d056b5c7a6210738a041; no local run observed; next user local session only if admitted; MAIN unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§475 single owner-authorized receipt-only Windows admission"
+  "task": null
 }
