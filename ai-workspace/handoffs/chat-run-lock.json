@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-META-ROUTE-20261203-439",
+  "acquired_at": "2026-12-03T16:48:12.157Z",
+  "expires_at": "2026-12-03T17:18:12.157Z",
+  "heartbeat_at": "2026-12-03T16:48:12.157Z",
   "last_completed_at": "2026-12-03T16:42:54.664Z",
   "last_summary": "§438 META-ROUTE audit proposal published; §437 active automation and product pause preserved; no rule changes",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "META-ROUTE protocol-only §439"
 }
