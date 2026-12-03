@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-463-PC-SCOPE",
+  "acquired_at": "2026-12-03T20:11:11.557Z",
+  "expires_at": "2026-12-03T20:19:11.557Z",
+  "heartbeat_at": "2026-12-03T20:11:11.557Z",
   "last_completed_at": "2026-12-03T20:07:44.048Z",
   "last_summary": "§463 preparation halted by safety block. Exact archival snapshot §§461–462 exists; hot remains §462, archive not yet indexed. Relay task paused, no activation or runs.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§463 record owner PC automation acceptance target and bounded local design; no activation"
 }
