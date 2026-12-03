@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-461-2026-12-03T19:57:11.158Z",
-  "acquired_at": "2026-12-03T19:57:11.158Z",
-  "expires_at": "2026-12-03T20:05:11.158Z",
-  "heartbeat_at": "2026-12-03T19:57:11.158Z",
-  "last_completed_at": "2026-12-03T19:54:09.973Z",
-  "last_summary": "§460 owner authorizes one new finite fresh-chat dispatcher probe; screenshot confirms new-chat switch/model; API lacks selectors, UI setup required; all seven tasks unchanged/paused, no activation. MAIN459 preserved.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T19:58:48.976Z",
+  "last_summary": "§461 MAIN archive-map kit rev460 synthetic24/24 PASS, Library exact readback, actual owner launch consent/report pending; §460 LOCAL-AUTO preserved, no live data/CI/product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish MAIN verified archive-map kit revision460; preserve LOCAL-AUTO460"
+  "task": null
 }
