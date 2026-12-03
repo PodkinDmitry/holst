@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "PLAN-SKILLS-2026-12-03T12:35:41.299Z",
+  "acquired_at": "2026-12-03T12:35:41.299Z",
+  "expires_at": "2026-12-03T12:40:41.299Z",
+  "heartbeat_at": "2026-12-03T12:35:41.299Z",
   "last_completed_at": "2026-12-03T12:21:31.363Z",
   "last_summary": "§409 profile-local HTTPS package prepared; exact §408 app/ext/server, fresh leaf TLS 3/3 and static negatives PASS; explicit local consent and native runtime remain open; no trust changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Owner-authorized post-3.0 process-method integration only; no product or MAIN gate changes"
 }
