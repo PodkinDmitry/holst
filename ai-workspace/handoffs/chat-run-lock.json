@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-406-2026-12-03T02:15:25.455Z",
+  "acquired_at": "2026-12-03T02:15:25.455Z",
+  "expires_at": "2026-12-03T02:27:25.455Z",
+  "heartbeat_at": "2026-12-03T02:15:25.455Z",
   "last_completed_at": "2026-12-03T02:12:24.596Z",
   "last_summary": "§405 owner reported direct ZIP links failed; corrected under existing GITHUB-LINK-01 §347 to exact tree pages + Code > Download ZIP. Await archives; no product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§406 exact source ZIP verification and isolated build/test"
 }
