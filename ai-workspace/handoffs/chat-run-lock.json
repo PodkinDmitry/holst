@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-453-RECEIPT",
-  "acquired_at": "2026-12-03T19:19:13.418Z",
-  "expires_at": "2026-12-03T19:29:13.418Z",
-  "heartbeat_at": "2026-12-03T19:19:13.418Z",
-  "last_completed_at": "2026-12-03T19:17:06.978Z",
-  "last_summary": "§452 current owner $12 included/$0 stop cap; detached exact one-workflow commit0524d9cc verified and activated once; run47183080219 Windows job144527413720 in progress, six skipped, routing PASS, receipt pending. Product paused.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T19:20:09.475Z",
+  "last_summary": "§453 hosted CHECK E2E PASS run47183080219/job144527413720 exact63686f77, manifest and Windows2025 receipt, six skipped, product_tests0; bounded pilot complete; no additional CI; product paused.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§453 record verified hosted CHECK E2E receipt, no further CI"
+  "task": null
 }
