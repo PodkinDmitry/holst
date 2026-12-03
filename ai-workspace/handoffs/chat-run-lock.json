@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-481-REV460-WINDOWS-REVIEW",
-  "acquired_at": "2026-12-03T22:49:27.712Z",
-  "expires_at": "2026-12-03T22:57:27.712Z",
-  "heartbeat_at": "2026-12-03T22:49:27.712Z",
-  "last_completed_at": "2026-12-03T22:48:12.313Z",
-  "last_summary": "§480 no admitted independent runtime or weights in 4GiB lab; exact 0.1 readback, no repeated tests; minimum owner acquisition/review gate, MAIN §479 stop preserved. No PC/MAIN/resource changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T22:50:06.030Z",
+  "last_summary": "§481 Windows guard defect reproduced/fixed; offline70/70, exact Library readback, review-only run refused; journal 9bb04aab37a89dabcdb3b8349be1e89ebeaaa4ee; no live activation/PC; MAIN and §480 retained.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§481 record offline Windows fix review; no live admission"
+  "task": null
 }
