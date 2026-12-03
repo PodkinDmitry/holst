@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-457-2026-12-03T19:36:34.217Z",
+  "acquired_at": "2026-12-03T19:36:34.217Z",
+  "expires_at": "2026-12-03T19:44:34.217Z",
+  "heartbeat_at": "2026-12-03T19:36:34.217Z",
   "last_completed_at": "2026-12-03T19:35:45.474Z",
   "last_summary": "§456 real paused existing XOD CHAT scheduler discovered; finite read-only reuse pilot proposed, needs temporary-slot consent and ordinary Chat runtime confirmation; no activation/product change. MAIN scope retained.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN synthetic preservation proof publication; LOCAL-AUTO §455–456 preserved"
 }
