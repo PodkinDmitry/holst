@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-434-2026-12-03T16:25:38.720Z",
+  "acquired_at": "2026-12-03T16:25:38.720Z",
+  "expires_at": "2026-12-03T16:33:38.720Z",
+  "heartbeat_at": "2026-12-03T16:25:38.720Z",
   "last_completed_at": "2026-12-03T16:19:06.855Z",
   "last_summary": "§433 Google 403 testing audience refusal; primary test-user allowlist check and existing kit retry only, no data/product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§434 accept owner bounded archive remainder match and choose next preservation gate"
 }
