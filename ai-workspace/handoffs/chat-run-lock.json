@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-399-2026-12-03T01:04:42.005Z",
-  "acquired_at": "2026-12-03T01:04:42.005Z",
-  "expires_at": "2026-12-03T01:19:42.005Z",
-  "heartbeat_at": "2026-12-03T01:04:42.005Z",
-  "last_completed_at": "2026-12-03T01:03:07.414Z",
-  "last_summary": "§398 strict explicit profile binding 17/17 V8 model + 14/14 regression on exact private commit; extension transport and native proof OPEN.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T01:08:48.531Z",
+  "last_summary": "§399 document-pinned hosted transport candidate, 15/15 V8 source-model on exact private commit; durable extension journal, UI/assembly and native proof open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§399 narrow hosted clip document transport"
+  "task": null
 }
