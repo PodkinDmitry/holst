@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-425-2026-12-03T15:11:10.142Z",
-  "acquired_at": "2026-12-03T15:11:10.142Z",
-  "expires_at": "2026-12-03T15:19:10.142Z",
-  "heartbeat_at": "2026-12-03T15:11:10.142Z",
-  "last_completed_at": "2026-12-03T15:05:19.146Z",
-  "last_summary": "§424 audit-only: existing GATE-0 material premise guard published/readback, 22/22 synthetic branches; HAO editor delta readback, actual independent application pending. §423 owner export gate unchanged.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T15:15:28.590Z",
+  "last_summary": "§425 offline scoped Takeout checker 30/30 synthetic tests, package verified; owner local run/consent pending; no real data or product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§425 offline selected Takeout ZIP screening tool, synthetic only"
+  "task": null
 }
