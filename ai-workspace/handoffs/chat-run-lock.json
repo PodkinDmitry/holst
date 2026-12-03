@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-443-TOKEN-UI",
+  "acquired_at": "2026-12-03T17:37:08.822Z",
+  "expires_at": "2026-12-03T17:47:08.822Z",
+  "heartbeat_at": "2026-12-03T17:37:08.822Z",
   "last_completed_at": "2026-12-03T17:20:33.969Z",
   "last_summary": "§442 one bounded native synthetic pilot authorized; mailbox enabled readback; no job, READY pending; product paused.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-LOCAL-AUTO token input correction §443"
 }
