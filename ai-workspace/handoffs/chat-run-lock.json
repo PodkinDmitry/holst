@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-458-SCHEDULER",
-  "acquired_at": "2026-12-03T19:38:25.359Z",
-  "expires_at": "2026-12-03T19:46:25.359Z",
-  "heartbeat_at": "2026-12-03T19:38:25.359Z",
-  "last_completed_at": "2026-12-03T19:37:43.029Z",
-  "last_summary": "§457 MAIN synthetic map23+strict5 PASS, private Library artifact readback, combined real procedure NOT_RUN; §456 LOCAL-AUTO retained, no live data/CI/product changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T19:39:20.635Z",
+  "last_summary": "§458 conditional single-slot consent unconsumed; historical scheduled ChatGPT run and GitHub checkpoint corroborated; current runtime UNKNOWN, task unchanged/paused, no activation. MAIN457 preserved.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§458 owner conditional consent, historical scheduler E2E corroboration, current runtime gate blocked; no activation"
+  "task": null
 }
