@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-441-2026-12-03T16:57:46.539Z",
+  "acquired_at": "2026-12-03T16:57:46.539Z",
+  "expires_at": "2026-12-03T17:07:46.539Z",
+  "heartbeat_at": "2026-12-03T16:57:46.539Z",
   "last_completed_at": "2026-12-03T16:55:57.749Z",
   "last_summary": "§440 HAO 2.24.2 publication verified; product pause retained",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§441 pilot offline proof, no installation or product changes"
 }
