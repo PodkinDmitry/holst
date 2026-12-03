@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-484-REUSE-BOUNDARY",
+  "acquired_at": "2026-12-03T23:06:09.285Z",
+  "expires_at": "2026-12-03T23:14:09.285Z",
+  "heartbeat_at": "2026-12-03T23:06:09.285Z",
   "last_completed_at": "2026-12-03T22:56:21.184Z",
   "last_summary": "§483 exact CPU ZIP reviewed, CLI internal server incompatible; direct completion candidate, native adapter/admission pending. §482 preserved. No PC/MAIN/resource changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§484 record scope separation and existing runner reuse assessment"
 }
