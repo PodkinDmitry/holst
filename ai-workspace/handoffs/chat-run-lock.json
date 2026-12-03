@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-457-2026-12-03T19:36:34.217Z",
-  "acquired_at": "2026-12-03T19:36:34.217Z",
-  "expires_at": "2026-12-03T19:44:34.217Z",
-  "heartbeat_at": "2026-12-03T19:36:34.217Z",
-  "last_completed_at": "2026-12-03T19:35:45.474Z",
-  "last_summary": "§456 real paused existing XOD CHAT scheduler discovered; finite read-only reuse pilot proposed, needs temporary-slot consent and ordinary Chat runtime confirmation; no activation/product change. MAIN scope retained.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T19:37:43.029Z",
+  "last_summary": "§457 MAIN synthetic map23+strict5 PASS, private Library artifact readback, combined real procedure NOT_RUN; §456 LOCAL-AUTO retained, no live data/CI/product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN synthetic preservation proof publication; LOCAL-AUTO §455–456 preserved"
+  "task": null
 }
