@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-437-2026-12-03T16:40:49.666Z",
-  "acquired_at": "2026-12-03T16:40:49.666Z",
-  "expires_at": "2026-12-03T16:45:49.666Z",
-  "heartbeat_at": "2026-12-03T16:40:49.666Z",
-  "last_completed_at": "2026-12-03T16:39:26.525Z",
-  "last_summary": "§436 automation task assigned; product development paused by owner; next bounded pilot.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T16:40:56.645Z",
+  "last_summary": "§437 private mailbox connector verified; native executor not installed; product paused.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§437 transport proof checkpoint only"
+  "task": null
 }
