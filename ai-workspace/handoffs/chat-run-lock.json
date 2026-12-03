@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-414-2026-12-03T13:46:23.812Z",
+  "acquired_at": "2026-12-03T13:46:23.812Z",
+  "expires_at": "2026-12-03T13:58:23.812Z",
+  "heartbeat_at": "2026-12-03T13:46:23.812Z",
   "last_completed_at": "2026-12-03T13:34:01.392Z",
   "last_summary": "§413 owner report exact candidate 432d2924 runner412 PASS_BOUNDED_NATIVE 17/17; cleanup complete, simulated lost ACK; scoped gate verified, broader gates open. No rerun unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§414 acceptance matrix and consolidated native delta"
 }
