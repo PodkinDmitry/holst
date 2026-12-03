@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-465-STATIC",
-  "acquired_at": "2026-12-03T20:19:45.852Z",
-  "expires_at": "2026-12-03T20:27:45.852Z",
-  "heartbeat_at": "2026-12-03T20:19:45.852Z",
-  "last_completed_at": "2026-12-03T20:15:26.217Z",
-  "last_summary": "§464 operation-separated reusable local architecture recorded; exact historical contracts re-read; ZIP text unavailable, source review/native setup pending. No install/activation/private data/product changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T20:21:04.957Z",
+  "last_summary": "§465 exact ZIP bytes verified, targeted static review and bounded acceptance design recorded; no execution/install/new access. Existing launchers do not satisfy repeatable local-only Windows gate unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§465 static package review and bounded acceptance plan only"
+  "task": null
 }
