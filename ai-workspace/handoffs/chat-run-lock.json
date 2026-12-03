@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-447-NATIVE",
+  "acquired_at": "2026-12-03T18:15:11.822Z",
+  "expires_at": "2026-12-03T18:25:11.822Z",
+  "heartbeat_at": "2026-12-03T18:15:11.822Z",
   "last_completed_at": "2026-12-03T18:06:52.933Z",
   "last_summary": "§446 pinned fixture executor 0.2.0 offline PASS original25/25 wrapper31/31 ZIP/Library readback; mailbox disabled, native and receipt approval pending; product paused.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§447 one owner-approved receipt-only native fixture pilot"
 }
