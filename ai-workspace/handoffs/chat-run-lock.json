@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-490",
-  "acquired_at": "2026-12-03T23:49:13.291Z",
-  "expires_at": "2026-12-03T23:57:13.291Z",
-  "heartbeat_at": "2026-12-03T23:49:13.291Z",
-  "last_completed_at": "2026-12-03T23:36:50.104Z",
-  "last_summary": "§489 worker review package and readback verified; native/channel admission open; no real execution.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T23:49:23.500Z",
+  "last_summary": "§490 exact archive and cloud transport proof recorded; native sync/MAIN admission open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§490 cloud transport review and rollover"
+  "task": null
 }
