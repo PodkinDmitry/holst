@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-480-RUNTIME-ADMISSION",
-  "acquired_at": "2026-12-03T22:48:00.222Z",
-  "expires_at": "2026-12-03T22:56:00.222Z",
-  "heartbeat_at": "2026-12-03T22:48:00.222Z",
-  "last_completed_at": "2026-12-03T22:44:13.581Z",
-  "last_summary": "§479 rev460 native STOP; DISABLED_VERIFIED; missing ctypes import identified; journal fbe791698e78ae8944ffa67cd4e5850d74c178e8; no retry; owner PAT revocation pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T22:48:12.313Z",
+  "last_summary": "§480 no admitted independent runtime or weights in 4GiB lab; exact 0.1 readback, no repeated tests; minimum owner acquisition/review gate, MAIN §479 stop preserved. No PC/MAIN/resource changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§480 actual model environment admission and finite decision package"
+  "task": null
 }
