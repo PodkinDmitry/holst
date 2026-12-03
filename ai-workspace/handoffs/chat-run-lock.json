@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "LOCAL-AUTO2-486",
+  "acquired_at": "2026-12-03T23:15:57.351Z",
+  "expires_at": "2026-12-03T23:25:57.351Z",
+  "heartbeat_at": "2026-12-03T23:15:57.351Z",
   "last_completed_at": "2026-12-03T23:10:10.611Z",
   "last_summary": "§485 exact model trial0.2 review package saved/readback, prior24 checks retained; native approval pending. §484 executor scope and MAIN unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§486 LOCAL-AUTO2 role receipt and GATE-0"
 }
