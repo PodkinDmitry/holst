@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-6-393-2026-12-02T23:59:41.680Z",
-  "acquired_at": "2026-12-02T23:59:41.680Z",
-  "expires_at": "2026-12-03T00:44:41.680Z",
-  "heartbeat_at": "2026-12-02T23:59:41.680Z",
-  "last_completed_at": "2026-12-02T23:58:26.571Z",
-  "last_summary": "§392 hosted recovery component probe22 PASS, private branch, extension/SW/host and backup coverage next.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T00:14:40.169Z",
+  "last_summary": "§393 private build/test saved; journal incomplete; recover before continuation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§393 hosted build isolation"
+  "task": null
 }
