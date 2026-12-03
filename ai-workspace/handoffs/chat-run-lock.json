@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-432-2026-12-03T16:10:43.206Z",
-  "acquired_at": "2026-12-03T16:10:43.206Z",
-  "expires_at": "2026-12-03T16:18:43.206Z",
-  "heartbeat_at": "2026-12-03T16:10:43.206Z",
-  "last_completed_at": "2026-12-03T15:56:19.803Z",
-  "last_summary": "§431 tested metadata-only bulk kit21/21 synthetic; dedicated desktop OAuth/local run pending, no real auth/content/product changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T16:13:03.172Z",
+  "last_summary": "§432 owner native scope accepted, metadata refusal cause unknown; minimal diagnostic patch12/12 synthetic, one bounded retry or connector fallback. No real data or product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§432 native OAuth/metadata refusal: safe redacted diagnosis and route decision"
+  "task": null
 }
