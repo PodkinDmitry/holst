@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-450-OFFLINE",
+  "acquired_at": "2026-12-03T18:58:56.285Z",
+  "expires_at": "2026-12-03T19:08:56.285Z",
+  "heartbeat_at": "2026-12-03T18:58:56.285Z",
   "last_completed_at": "2026-12-03T18:56:54.584Z",
   "last_summary": "§449 owner-reported PAT revoked; historical hosted Windows byte-identical fixture PASS verified; off-PC first, bounded local fallback; no new CI/workflow/product changes; budget unknown; next hot rollover required (35239 chars).",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§450 archive rollover and offline existing CI lane adaptation"
 }
