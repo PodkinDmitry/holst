@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-416-2026-12-03T14:01:08.607Z",
-  "acquired_at": "2026-12-03T14:01:08.607Z",
-  "expires_at": "2026-12-03T14:13:08.607Z",
-  "heartbeat_at": "2026-12-03T14:01:08.607Z",
-  "last_completed_at": "2026-12-03T13:57:18.066Z",
-  "last_summary": "§415 exact owner report runner414 PASS_BOUNDED_NATIVE_DELTA 11/11; cumulative 28 scoped checks over two runs; cleanup complete; broader gates open; next review highest-value remaining acceptance.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T14:06:41.394Z",
+  "last_summary": "§416 cross-build profile recovery integration 10/10 model checks; test-only publish 6904080e; hosted/ordinary app/ext byte parity; native 28 preserved; next legacy compatibility/backup prerequisites.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§416 hosted profile preservation and cross-build recovery integration"
+  "task": null
 }
