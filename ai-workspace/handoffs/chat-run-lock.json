@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-466-SYNTHETIC",
-  "acquired_at": "2026-12-03T20:33:36.764Z",
-  "expires_at": "2026-12-03T20:41:36.764Z",
-  "heartbeat_at": "2026-12-03T20:33:36.764Z",
-  "last_completed_at": "2026-12-03T20:21:04.957Z",
-  "last_summary": "§465 exact ZIP bytes verified, targeted static review and bounded acceptance design recorded; no execution/install/new access. Existing launchers do not satisfy repeatable local-only Windows gate unchanged.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T20:33:43.843Z",
+  "last_summary": "§466 lab-only synthetic reuse 4 operations and 12/12 targeted tests PASS; artifact exact Library readback; native/real-data/dispatch unverified. No owner PC or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§466 bounded synthetic prototype and evidence only"
+  "task": null
 }
