@@ -1,0 +1,169 @@
+# XOD · current canonical handoff (CONTEXT-226)
+
+<!-- XOD_LIVE_START -->
+**CHECKPOINT_SECTION=425 · SCHEMA=2 · 03.12.2026 · GOVERNANCE-146 / CONTEXT-226.** §§307–424 archived; §425 active MAIN operational gate; §424 audit-only and §419 protocol-only retained. §§360–362 post-3.0 plan/iterative trial preference preserved. New MAIN operational continuation explicitly assigned by USER 30.11. Verify physical section, archive index, authority, CAS and relevant refs. D1–D6/A1–A5 packet exactly archived §308 (f0196b6f1650a52389155f7f11f060158a03162c); first-pass kit details archived §309 (d8394925a5712ceec1e94f6ea438a74925ed145a). Read only needed excerpt from archived sections, no history sweep.
+
+**Authority/resources:** USER owner; SOL retains strategic appointment §221, SOL_STATE=AWAKE last confirmed, WORK_EXECUTION=BLOCKED §242, WORK_BUDGET=PAUSED_BY_OWNER. MAIN ordinary CHAT explicitly assigned. Owner's §324 Work permission is conditional on fewer human interventions; Work route did not qualify for the current Windows gate. No strategic takeover/automatic transfer. OPT economics mandate finished, §247/257/258. BUDGET-243: 15pp weekly ceiling per owner-allocated Work/Codex day, 2 days consumed; last owner snapshot32%5h/70%week/0credits, actual UNKNOWN; reserve25%, $0 paid extras, no premium allocation. Actions §250 stale Nov27 $1.78/$12 included compute, $10.22 remainder,0 storage, billable$0, account budget$0 Usage blocked; recheck before any CI. No Work/Codex/CI this run. Router §247 experimental Q40/H30/D20/R10,S_adj>=60,E>=20 + hard gates; no paid calibration. No unattended work.
+
+**Scope/refs:** 3.0 OPEN→3.0b→3.1–3.6; 8/37 roadmap §27/31 is index, 0/8 releases accepted. Preserve old working release, isolated beta and single-writer/cutover §219.2. Public main and backup/legacy-2026-11-20 last verified56f4b3074acf7c05e4a04f92a2a63dd8ab3e5fdc. No main/release/deploy/real data changes. Earlier C/fix candidate §225 work/xod3-render-id-index-20261125=467558824d16c06752817b5cedc2b37b309c3199; frozen draft/open/unmerged PR3 C63686f771ee18a63bb9327a638860bb2d59e2b63, PR2 infra3028f75d9c1d06afb089e112936795194e653557, PR1 6a5536e44f562489c9ed5251ee0b1d76dc02798f. Historical exact acceptance evidence §§203–230 scoped to historical SHAs, not current candidate.
+
+**Current Drive gate (P0):** candidate 0076663a3c14151f335d3b4e865097247eb37a17, five classes observed §§261–280, strict PARTIAL; negative trace/zero content I/O/carryover incomplete; lost receipt synthetic only. Parity chat/xod3-drive-breadcrumbs-281-20261129 HEAD785c2b9d7b217b444d4f5b59342103c3f6e3e29c (§315), product a3e370cfa32d008410e3a783ca8e6aac9f44c764. Native provider/MIME/bytes/UI/auth/freshness/replay/revocation OPEN. §291 matrix+deltas: no broad browse, MCP broker proof absent, team/share/second account/remote trash/restore/queue disabled; §296 creation receipt, §297 no atomic ancestry+revision guard. Word/preview restricted, §298–299 legacy re-adoption/backup PASS, migration OPEN. §§300–308 backup allowlist, performance partial, strict additive restore/owned bytes/ZIP/group paths/atomic startup/history, limits and unsupported schemas/native FS/IDB/sync open. Full prior details and evidence unchanged in exact archive421 live and linked archives. No implicit fallback/external render/policy bypass.
+
+**Remaining gates:** §230 historical Windows comparison incomplete; §326 exact paired endurance120/120, p95/p99 16.8ms both; postGC +38.54%, active heap median5.264×, private commit+7.48%, 16 frames >50ms/60 long tasks vs0. Memory/rare stalls disposition, physical UX open. §315 native45 markers PASS_EXIT, §358 scoped history/restart PASS. Installed baseline, real backup/restore/FS/multitab, strict Drive negative/receipt carryover, compatibility/single writer/cutover/owner acceptance open. Comodo no bypass, no unreasoned retests. Detailed exact archive421 live.
+
+**Next / approval:** ordinary private chat/xod3-image-original-386-20261202 commit7ed846465bba3220fb95112e8fd727e743610126/treea1bb9784f08bf224c29eddfc27e704949b149d8d 500 blobs, 2 deterministic builds115 identical,40 model groups, §388–389 native10/10 across two scoped reports. A1/D4 PARTIAL profile/allowlisted prefs/personal LO/KB/Watch/holst-orig, exact unique raster fid bytes, no historical repair; authority omitted, unknown/mixed/unsupported/remote refs/history/trash/legacy converter/nonempty holst-ctx/private-trash/maintenance refused; limits128MiB/64MiB/500 boards. §390 legacy224 LS190 keys (156 allowlisted/21 nonportable/13 unknown), no blanket discard. A5 old website owner-reported §391, identity UNKNOWN; preserve indefinitely §219.2, distinct origin/profile/extension/Drive root, no shared writers. §394 synthetic-only legacy capture, no live use/Console/debugger/credentials, no real profile consent. Rehydrate exact refs/evidence via archive421 live, archive389/399. §394 TLS16/host21/legacy9, no remote hosting.
+§395–402 atomic receipts, binding, strict transport, no auto replay/rebind. §407 257 models/TLS16; §412 native revision432d2924d79f13c7d0f6e8c9c2a95a309842ae49, hosted app SHA256 0f1a97cb99e5862709144c47b67d65cc344f163411ad3d11ce3e1763bd558cf5/ext 91791f7ec5afb08db96f1a36eebc1f317dd3de5f563d342dec5b8ad62d071f2e. §413 17/17 + §415 11/11 distinct native checks accepted, not abrupt crash; §416 10/10 synthetic cross-build + byte parity; §417 hosted HEAD4a60fd970d4c1988a2c7b667cb2e77ce59a0eafd/tree864c04faba37d1bccee0d4bc34786109fa6da8c1 test-only nine legacy counterexamples. §418 local inventory26/26 synthetic parked, stale backups §420. §421 five legacy cloud-sync model risks; no forced sync, old archive alone, auto-connect or profile clone. §422 USER authorizes exact-name folder discovery and metadata-only inspection: unique private root «Холст», folder lineage verified via parent search, 16 folders incl root, 843 listed file entries incl 19 board JSON+3 root meta, 204 JSON total,388 images,196 HTML,43 DOCX,4 PDF,1 native sheet,7 shortcuts (not dereferenced), reported sizes sum176980793 bytes; latest reported modified 28.11.2026. Normal search omits JSON/images, corrected via list_folder_page complete returned pages. Parent IDs missing in page output; each subfolder independently matched parent search; individual files need pin/parent/byte checks before copying, no global atomic snapshot/unique ID or content guarantee. No real content, profile or Drive writes. §423 chose conditional owner-held scoped Google Takeout once/email ZIP over ordinary folder download (shortcut bookmark + native sheet richer export per Google docs; exact folder selection must be available, no full account/other folders/target dereference; trashed/retained versions may add entries, isolate rather than discard). 24/24 synthetic acceptance-model tests with in-memory 843-entry ZIP fixture, NOT actual Takeout/Sheet/Windows or live restore proof. §425 USER reports Takeout downloaded; exact scope/part count unknown. Offline screening package XOD-Takeout-check-425.zip SHA256 7be1f169ad069bc06f6d6c76a4b2145eb80fe348cf1e1b134c1bec881eced32b (4781B), Python30/30 synthetic, package readback PASS, Windows NOT_RUN. NEXT USER extract tool ZIP only, run CMD, select all local Takeout ZIP parts, explicit YES consents to local CRC read only; paste XOD_REPORT line. No extraction of data, no archive writes or network APIs; actual Windows/dialog isolation unverified. READABLE_NOT_ACCEPTED even if counts match. Source ID/parent/checksums, native fidelity, snapshot stability, local unsynced and isolated restore open, separate approval. §424 GATE-0 premise guard applied, no repeated inventory or old backup scan. Stop on scope/format/security block; no security bypass. No real file reads/Drive writes. All exact private IDs/names withheld from journal. A1/A3 PARTIAL A2/A4/A5 OPEN D4 temporary D6 unapproved 0/8 releases. No Work/Codex/CI/paid.
+A2 P0 OPEN existing isolated session UNKNOWN/route blocked §353; no Console/reload/relogin/OAuth/paste/credentials; exact candidate provider five live classes/strict negative zero content I/O/receipt/replay/revocation/freshness, §350/352 scoped, §343 INCONCLUSIVE. A3 PARTIAL §326 long120 elevated heap/rare stalls §330 derivative; physical UX/iframe/absolute memory/extension compatibility open. A4 D1–D5 temporary,D6 unapproved. A1/A3 PARTIAL,A2/A4/A5 OPEN,0/8 releases accepted. Human minutes/engineering/calendar/quota unknown. GITHUB-LINK-01 tree/SHA; Ctrl+Shift+Ш instead of F12. Archive399 exact prior hot retains every previous detail and gate; no status changes by compression.
+
+**Roadmap/roles:** §246 8/37 roadmap not progress, historical bounded3.0 11–27h;3.0–3.6 220–463h+5–10h reserve, unpriced parity may add, not updated estimates or budget. Work allocation0; no automatic launch. ATR v4.5 active §257/284/419/AGENTS10e, response§4.20/§9, worker§0.10.5; actual current quotas/time unknown. MAIN owns operational gates; SOL retains local acceptance role pending availability/explicit start. Navigation via archive index: §§146–149 governance, §§203–230 Windows/CI, §219 cutover, §§231–242 Drive scope, §§243–258 budget/router/ATR, §§259–280 original live evidence, §§281–299 parity, §300 backup/MCP, §§301–303 performance, §§304–308 backup/restore/history/startup. Details and historical exact refs in prior verified archives.
+
+**Knowledge Hub (§325):** Owner-requested offline panel ET-4.3 delivered; no product gate changed. §326 report measurement accepted by MAIN. Panel review remains owner optional.
+
+**Post-3.0 planning handoff (03.12, XOD-SKILLS-GAP-01):** USER authorized durable integration, not current foundation changes. Worker §0.10.6 now contains bounded reuse/integration, cognitive UX walkthrough, uncovered invariants methods; pilot first appropriate 3.0b/3.1, existing metrics/acceptance, no external installs. Owner-facing plan v1.1 `/LIFE OS/xod-development-plan.html` stable Library ID `libfile_37da7f0554248191b35281940944df34`; planning chat not required. Full method status: published/readback, pilot NOT RUN. MAIN retains current native gate, SOL appointment and resource limits unchanged.
+**§424 audit-only:** AGENTS §8a now applies material premise/relevance gate before costly or route-dependent steps and at invalidating evidence; HAO-02/05 IMP-01/02/03, existing GATE-0. Rule published/readback PASS, synthetic routing 22/22; model recognition/independent application not verified. §423 owner-held Drive export remains next operational gate; no change to permissions/product or prior acceptance. Global HAO observation pending editor integration.
+
+<!-- XOD_LIVE_END -->
+
+**Account administration (§238, owner directive):** Ordinary CHAT gives the user a compact runbook for administrative account operations with repeated confirmations; the user completes those operations. Work resumes for engineering and acceptance after handoff of verified readiness.
+
+**Drive acceptance profile (§240, owner directive):** Chrome profile `XOD TEST GPT` is dedicated to this class of tests. Keep production profiles out of the run; use a separate clean reader when verifying cross-profile recovery.
+
+## Archive index — read only on demand
+- §§1–225 and original complete live snapshots: [archive](archive/work-resume-through-225.md), blob `d4369748800237e83564088807d8511a485fa6eb`.
+- §§226–232: [archive](archive/work-resume-226-through-232.md), blob `36aa76f3dc054829cb7474fa247bf460f7fe5cd2`.
+- §§233–244: [archive](archive/work-resume-233-through-244.md), blob `ce851b039957510db6f816b697a87f4196f36e61`.
+- §§245–246: [archive](archive/work-resume-245-through-246.md), blob `ffd3d3c93dbf915db2b07481a3f6104c01049477`.
+- §§247–251: [archive](archive/work-resume-247-through-251.md), blob `f653482bac5e4e0bdfe2f369b0e474f7b7ff86e2`.
+- §§252–256: [archive](archive/work-resume-252-through-256.md), blob `60e7d84f4ce75daddeb568615208d0dba5961784`.
+- §§257–260: [archive](archive/work-resume-257-through-260.md), blob `b856421aaf37bb9aa3ef8dc187b0414498b1584f`.
+- §§261–263: [archive](archive/work-resume-261-through-263.md), blob `169d46f4788d898fb572934268fb65150dba3268`.
+- §§264–271: [archive](archive/work-resume-264-through-271.md), blob `b0def86aaa4f1ff28b9a7a481af067197768ae57`.
+- §§272–276: [archive](archive/work-resume-272-through-276.md), blob `c404e690c18e615e4e72db7eaac64aa29afde68b`.
+- §§277–279: [archive](archive/work-resume-277-through-279.md), blob `b987e8e15c95c34c6bbd22630367f91f382a55f0`.
+- §§280–281: [archive](archive/work-resume-280-through-281.md), blob `4ce5a1b2025eaff31265a7aab18fe9292484ec79`.
+- §§282–284: [archive](archive/work-resume-282-through-284.md), blob `9ff37390d2ce210299d9482500159ff9beb07174`.
+- §285: [archive](archive/work-resume-285-through-285.md), blob `0ef6a5f17805a5db08b4dba3c8d145b40bca905f`.
+- §286: [archive](archive/work-resume-286-through-286.md), blob `d4575d63efa26082e1de68c2618e49e75eaa2dd2`.
+- §287: [archive](archive/work-resume-287-through-287.md), blob `bc419704c8163231979eb6cfc7b9feb3bcf9c285`.
+- §288: [archive](archive/work-resume-288-through-288.md), blob `976aefbe5acf234e3f5ea06a3b3817b60773b9b4`.
+- §289: [archive](archive/work-resume-289-through-289.md), blob `64d5e06075701c698e0c95ae300c82b3c6dff208`.
+- §290: [archive](archive/work-resume-290-through-290.md), blob `b549d9085c3385be5aebb2d82b2161a03ad2d855`.
+- §291: [archive](archive/work-resume-291-through-291.md), blob `639418ee689b9fbf02dc76c38499dfa3bc29de68`.
+- §292: [archive](archive/work-resume-292-through-292.md), blob `09e4998f6bdd0488e22d5373c516a858f8966768`.
+- §293: [archive](archive/work-resume-293-through-293.md), blob `999145f7a1fcf322b341b9199f5c0677d7a2b3b8`.
+- §294: [archive](archive/work-resume-294-through-294.md), blob `42f73755b2509e577cfc2cc213e4191b0d4b2dd4`.
+- §295: [archive](archive/work-resume-295-through-295.md), blob `34f9046edecf17581e4802521ffa65540d2238b4`.
+- §296: [archive](archive/work-resume-296-through-296.md), blob `e45a98106dc0947e52b11338c1fba94713e24225`.
+- §297: [archive](archive/work-resume-297-through-297.md), blob `bba5759f72fad72faa3959aec7f6a2657a1c9617`.
+- §298: [archive](archive/work-resume-298-through-298.md), blob `5cb72d9191ca4903754ed52bb4dc1035ef4b6e9f`.
+- §299: [archive](archive/work-resume-299-through-299.md), blob `df0a07bdb6a9bfc60ffebe65209b138a6ca382cd`.
+- §300: [archive](archive/work-resume-300-through-300.md), blob `01db8944f892591c9dd79c70583cf82411724303`.
+- §301: [archive](archive/work-resume-301-through-301.md), blob `6420aecd5baaf7c2ee8e4854f4b0a79541c11170`.
+- §302: [archive](archive/work-resume-302-through-302.md), blob `a280d74c32240a94a7b6903f585a181d5df80cd5`.
+- §303: [archive](archive/work-resume-303-through-303.md), blob `5d27701836eb74305cdeaedec2f08e00d13952a2`.
+- §304: [archive](archive/work-resume-304-through-304.md), blob `80e2509aa9d5c45784f8626fb6c8a1f6aef33e1e`.
+- §305: [archive](archive/work-resume-305-through-305.md), blob `0bbd312593fb9674313137105be429f5307c7640`.
+- §306: [archive](archive/work-resume-306-through-306.md), blob `563a2885905254d33b016342be2b9f4f8f7bb5f9`.
+- §307: [archive](archive/work-resume-307-through-307.md), blob `c3bfbbd5dbd03b12bcefe786c6e61f41d3d6e8c3`.
+- §308: [archive](archive/work-resume-308-through-308.md), blob `f0196b6f1650a52389155f7f11f060158a03162c`.
+- §309: [archive](archive/work-resume-309-through-309.md), blob `d8394925a5712ceec1e94f6ea438a74925ed145a`.
+- §310: [archive](archive/work-resume-310-through-310.md), blob `f1f550f95fc6dcdf4b63519fec87a7a5035a8d54`.
+- §311: [archive](archive/work-resume-311-through-311.md), blob `a6535203d58bf8bcac235714725996186ce0299a`.
+- §312: [archive](archive/work-resume-312-through-312.md), blob `83aea628daa300188c09289560a454811f30703a`.
+- §§313–315: [archive](archive/work-resume-313-through-315.md), blob `a6b9ea663c304ac32659cb7fab1f4c516ef22a07`.
+- §§316–317: [archive](archive/work-resume-316-through-317.md), blob `ba9436525167fc2b920d2fb92db1053c3d0d4bca`.
+- §318: [archive](archive/work-resume-318-through-318.md), blob `5c46e84981cf419411127cb3a6a663c097a7b9ae`.
+- §319: [archive](archive/work-resume-319-through-319.md), blob `58d4d39da9cc3a87c1c75905a6f1329156ca5d0a`.
+- §320: [archive](archive/work-resume-320-through-320.md), blob `4bebf4b9984ec4d6d30cee91ec7ee847fc5e7630`.
+- §321: [archive](archive/work-resume-321-through-321.md), blob `0cd966d250dbbc140ded81ca0abd39e9da7912b7`.
+- §322: [archive](archive/work-resume-322-through-322.md), blob `04ac2913adabc5a5d7f4e9292be4e542a3468ac5`.
+- §§323–325: [archive](archive/work-resume-323-through-325.md), blob `7138ca37941f695d77fc83d7eaafda0ce17fb8f2`.
+- §326: [archive](archive/work-resume-326-through-326.md), blob `8640a26bf3d221abd2409539f1196efe0639c7e9`.
+- §327: [archive](archive/work-resume-327-through-327.md), blob `56ad5ac90b0446f4ce7f2138546ee0eff46efa54`.
+- §328: [archive](archive/work-resume-328-through-328.md), blob `8bab4e045dbd3a270cee36358bba49731fe7feab`.
+- §329: [archive](archive/work-resume-329-through-329.md), blob `5e74e3a13a553aa2785086d221e6fbe1402379ee`.
+- §330: [archive](archive/work-resume-330-through-330.md), blob `f8ecaf41815debfcf1f00648f30d9787f7a3719b`.
+- §331: [archive](archive/work-resume-331-through-331.md), blob `0e7ff89f0b97433e91ed0ceaa4ac9b1af998d3a0`.
+- §332: [archive](archive/work-resume-332-through-332.md), blob `851b8451e74cbc77244995bb3d4bfcea1edd7e99`.
+- §333: [archive](archive/work-resume-333-through-333.md), blob `4f2ddc80ab476cac70f42adb855d79c523880803`.
+- §334: [archive](archive/work-resume-334-through-334.md), blob `b6efccebcfab103bec6ed928ba926c474004c8b9`.
+- §335: [archive](archive/work-resume-335-through-335.md), blob `148dfd65037a381b097d0a3d04f4d141456792af`.
+- §336: [archive](archive/work-resume-336-through-336.md), blob `e1e9f7a7a7ec26b940b24a45584bf1ad913f9f1e`.
+- §337: [archive](archive/work-resume-337-through-337.md), blob `c411c03194ed5c3aa4ffcfc7c9621c7fba6e045d`.
+- §338: [archive](archive/work-resume-338-through-338.md), blob `c4c2b124444ab43a3268994b202131c49f5619bc`.
+- §339: [archive](archive/work-resume-339-through-339.md), blob `78eaa67bf69df888d76f07ab8f3afab3d1c80d8b`.
+- §340: [archive](archive/work-resume-340-through-340.md), blob `acbeab9892f05c96abc4d8949491ce17e4db5ef3`.
+- §341: [archive](archive/work-resume-341-through-341.md), blob `97ac2ffee798ffcd8b7dfe68e030d7ae4f043428`.
+- §342: [archive](archive/work-resume-342-through-342.md), blob `38e0e2771d528edc47a79fdfceaf63619bf434b5`.
+- §§343–347: [archive](archive/work-resume-343-through-347.md), blob `6245dcd7f739c3336ffaafa1c32ae5ceaddf26fa`.
+- §§348–351: [archive](archive/work-resume-348-through-351.md), blob `399f82032bc365154f9cbc60a664d9b29a38ef4d`.
+- §§352–354: [archive](archive/work-resume-352-through-354.md), blob `06b49ccd08c6c8a85233f581c77e519bf13b2746`.
+- §§355–356: [archive](archive/work-resume-355-through-356.md), blob `58a9539af7f7ec468fefc7debcdc268b6f4114a8`.
+- §357: [archive](archive/work-resume-357-through-357.md), blob `4c0ec7d8186493547f32659838899887ba0cc049`.
+- §358: [archive](archive/work-resume-358-through-358.md), blob `08b8d2b19689b34730517b9e8c33ac74c0e4f726`.
+- §§359–362: [archive](archive/work-resume-359-through-362.md), blob `3614369a71c015a41265f96846b4aa4927cd966d`.
+- §363: [archive](archive/work-resume-363-through-363.md), blob `823945111a543408f16ba6899c6a082585983fa3`.
+- §364: [archive](archive/work-resume-364-through-364.md), blob `2675668ffb940a759d6394c5d8aea10ca6a47de3`.
+- §365: [archive](archive/work-resume-365-through-365.md), blob `7129c681e89ab913d4db7eda12820e58a45e710e`.
+- §366: [archive](archive/work-resume-366-through-366.md), blob `fc5e3bc3eda4c1b5d5b8e941c53e6f7411d32fb2`.
+- §367: [archive](archive/work-resume-367-through-367.md), blob `aac2fe18663a8dc1e3acd9cecaf82b1dceaec62c`.
+- §368: [archive](archive/work-resume-368-through-368.md), blob `1f05c32d7da6345807a99d18cc7aa2d59e647348`.
+- §369: [archive](archive/work-resume-369-through-369.md), blob `83cab47f41fa5fe5c376787ca9237a216e0583e9`.
+- §§370–371: [archive](archive/work-resume-370-through-371.md), blob `716c7fc7031e63d2217c637fae36b6621b5e675e`.
+- §372: [archive](archive/work-resume-372.md), blob `123911385367dd172dde966424515909c4b81e6a`.
+- §§373–374: [archive](archive/work-resume-373-through-374.md), blob `2592a4b2125e39aea71bd3afa2a23862de8cee47`.
+- §375: [archive](archive/work-resume-375-through-375.md), blob `7e286418145d440fc9a84cb8c4b158b7e5856f28`.
+- §376: [archive](archive/work-resume-376-through-376.md), blob `9b817184e75096ee02fb2eb7def08916459be578`.
+- §377: [archive](archive/work-resume-377-through-377.md), blob `ba3a1845fdafeca1348c7c98a88abb0c059e43cc`.
+- §378: [archive](archive/work-resume-378-through-378.md), blob `b6734d04d9edf2068ca09451fc27be322ed6f082`.
+- §379: [archive](archive/work-resume-379-through-379.md), blob `4166f04f60a745af5581e51d1be741357562a0fd`.
+- §380: [archive](archive/work-resume-380-through-380.md), blob `23fa88d80403addb7c21ac52b20103593fc4fec6`.
+- §381: [archive](archive/work-resume-381-through-381.md), blob `2560d6cbd7a85511d7ee5e8df370ca51f9bf4634`.
+- §382: [archive](archive/work-resume-382-through-382.md), blob `1797fb75322636121ba16f917ebc6d2118927720`.
+- §383: [archive](archive/work-resume-383-through-383.md), blob `d458ed51108dd5d8692789a2d6f9d40b927d83be`.
+- §384: [archive](archive/work-resume-384-through-384.md), blob `7fa0fc978eaa99bddf6fca634dde413afe417540`, exact readback PASS.
+- §385: [archive](archive/work-resume-385-through-385.md), blob `eda5fe62533c1d580c17c5b9b9fb32c47e1c07e9`, exact readback PASS.
+- §386: [archive](archive/work-resume-386-through-386.md), blob `f4cc42eca2566ae1a03d88c36721fb3f2c0b7b17`, exact readback PASS.
+- §387: [archive](archive/work-resume-387-through-387.md), blob `7d2843cb1831c2f7bb58d4ddbf649b603e2dd87d`, exact readback PASS.
+- §388: [archive](archive/work-resume-388-through-388.md), blob `6314cde2d007ecffef9d44d0e76df62859839245`, exact readback PASS.
+- §389: [archive](archive/work-resume-389-through-389.md), blob `2fee4779c83477a3ddd29c1185389bcbf5264bc4`, exact readback PASS.
+- §390: [archive](archive/work-resume-390-through-390.md), blob `dc70e0b46f68f9d2fd4df11ca9e1e31751f59a4c`, exact readback PASS.
+- §391: [archive](archive/work-resume-391-through-391.md), blob `5e9ba17aac06d395fb79468414c8f27158e7458e`, exact readback PASS.
+- §392: [archive](archive/work-resume-392-through-392.md), blob `acb1ccf01e68a8ffa3f41b6cbbaf853281409694`, exact readback PASS.
+- §393: [archive](archive/work-resume-393-through-393.md), blob `9f7ec93de5d6a62c1a1d6df0fc702ad84d6c50e7`, exact readback PASS.
+- §394: [archive](archive/work-resume-394-through-394.md), blob `89f8fcbed85905bb2d8858b3c0bc9ebbd370a304`, exact readback PASS.
+- §395: [archive](archive/work-resume-395-through-395.md), blob `5fba2598fbed2815ebcc622cc4a3c625b3113474`, exact readback PASS.
+- §396: [archive](archive/work-resume-396-through-396.md), blob `ff0332020b751bf383c5c735fa00c5cfdb40a1b4`, exact readback PASS.
+- §397: [archive](archive/work-resume-397-through-397.md), blob `f9f9090c073f25e18743e1ff4116cc6ee183b24c`, exact readback PASS.
+- §398: [archive](archive/work-resume-398-through-398.md), blob `58050865ca3e71981b5027053af11b83e0d38b7b`, exact readback PASS.
+- §399: [archive](archive/work-resume-399-through-399.md), blob `ff1e1f6bd5314eb2388a6cf5335a7f3fc76dee7f`, exact readback PASS.
+- §400: [archive](archive/work-resume-400-through-400.md), blob `ed4926aefb20e77e57d235517ae8b07ab4d66be5`, exact readback PASS.
+- §401: [archive](archive/work-resume-401-through-401.md), blob `d95351e9b3d964a5dd18fd8983896d35bd33faab`, exact readback PASS.
+- §402: [archive](archive/work-resume-402-through-402.md), blob `df13204fc654fb0941f9cc0d57d3ed2139f8b46f`, exact readback PASS.
+- §403: [archive](archive/work-resume-403-through-403.md), blob `80ca12dcd4d3894c436c98639987feaf681ee6e3`, exact readback PASS.
+- §§404–405: [archive](archive/work-resume-404-through-405.md), blob `d38866a351adc0210c2b86f1ed1bd0740b5d35c6`, exact readback PASS.
+- §406: [archive](archive/work-resume-406-through-406.md), blob `c916b4bc74c3c6016b22d1d36f6a4be240e2d506`, exact readback PASS.
+- §407: [archive](archive/work-resume-407-through-407.md), blob `8b2098644bdc3523d6efb94e358044e0f6274c5a`, exact readback PASS.
+- §408: [archive](archive/work-resume-408-through-408.md), blob `c7825a08a793d0972e2d616eb1f0e15317bbceb9`, exact readback PASS.
+- §409: [archive](archive/work-resume-409-through-409.md), blob `bd704097de3592259144b0ef1a2b18ac0ad1b0c7`, exact readback PASS (includes planning contribution).
+- §410: [archive](archive/work-resume-410-through-410.md), blob `7187b99d95a01603cb350b02ca11200dadbd89c4`, exact readback PASS.
+- §411: [archive](archive/work-resume-411-through-411.md), blob `513fe68c12bb940628d0fa7088297f6fd47c9d15`, exact readback PASS.
+- §412: [archive](archive/work-resume-412-through-412.md), blob `3a39f28e9bec500b6e2cd9c096bb85b42f61ed21`, exact readback PASS.
+- §413: [archive](archive/work-resume-413-through-413.md), blob `e3e094014f8e9e5257babe49714bcd4b38ced9fc`, exact readback PASS.
+- §414: [archive](archive/work-resume-414-through-414.md), blob `edac06d209d657ea166b99b766be9fb8e81dd058`, exact readback PASS.
+- §415: [archive](archive/work-resume-415-through-415.md), blob `5629c55fe71a11ebff1618e5f3ab9ed98adae804`, exact readback PASS.
+- §416: [archive](archive/work-resume-416-through-416.md), blob `51219c76b1dfe9d9360d58b2c1770ddd0a287710`, exact readback PASS.
+- §417: [archive](archive/work-resume-417-through-417.md), blob `1f66830ea49a28dd3e50ef911c2c43732e3812af`, exact readback PASS.
+- §§418–419: [archive](archive/work-resume-418-through-419.md), blob `1df6d5b1885b4c5469c09c56871bf45e38b13799`, exact readback PASS.
+- §420: [archive](archive/work-resume-420-through-420.md), blob `ba77989fac249496dcbeb3b4bd5e7fe076199aae`, exact readback PASS.
+- §421: [archive](archive/work-resume-421-through-421.md), blob `ced57b7b82b303e884f03888f29581a3a9edefe7`, exact readback PASS.
+- §422: [archive](archive/work-resume-422-through-422.md), blob `321470c6bfd69c23cf02f161c7af8f5e7f379d2f`, exact readback PASS.
+- §423: [archive](archive/work-resume-423-through-423.md), blob `b53fe0fe5573870ff2f50a497e26e2a1630e6863`, exact readback PASS.
+- §424: [archive](archive/work-resume-424-through-424.md), blob `24da22e80b0a473bd55befea4cbe92ae4bc007a5`, exact readback PASS.
+- §404 onward: current journal below. Archives are disjoint; historical live markers are not current. Prior full index annotations preserved in exact §342 archive.
+- Never output full archived journal, whole old protocols, source trees, logs, JSON or diffs into the model. Retrieve only a named section or bounded lines through a programmatic filter **before** emitting tool result. If direct connector range is empty for large files, use an authorized local git/API process with extraction or a separate ordinary CHAT that returns the specific excerpt; do not call raw unfiltered `fetch_blob` in a Work model. If no safe filtered access, report exact missing excerpt/blocker.
+
+## 425. Owner-downloaded Takeout; tested local read-only screening (03.12.2026 UTC)
+- USER reports archive downloaded, requests preparation only; no live data access without separate consent, no Work/Codex/CI. Fresh HAO2.24.1 raw880501 SHA256 427424b255b5a627b2997a5ad2975bab1804f156d71fd63b33b001c3f8074d37 locally parsed, HAO-02/03/04/05/10 DOC-04 IMP-03 XOD-13/14/17/22 active. AGENTS49548575 incl §8a, worker cd32e183, response ce99a75e, hot424 24da22e8 idle c624e8b3; verified lease MAIN-425-2026-12-03T15:11:10.142Z. Product HEAD4a60fd970d4c1988a2c7b667cb2e77ce59a0eafd unchanged. §424 premise guard natural application: owner report changes route to local structure first; §418 scanner wrong format, stock ZIP test lacks scope/redacted counts; no new Drive listing, no previous 28 native or24 model checks repeated. Exact actual archive scope/parts unknown. No actual data access.
+- Package XOD-Takeout-check-425.zip 4781B SHA256 7be1f169ad069bc06f6d6c76a4b2145eb80fe348cf1e1b134c1bec881eced32b, session deliverable not repo/product. Members RUN-XOD-CHECK.cmd SHA256 fbc8e89b80f02f7bf98bc6ae78f82f06eeca5220de96a1cc0a0f6bc276a7bcaa; check_takeout.py SHA256 0b4be483b719eb87a0b518bce4c360568794c7921a3b7a2f9db0c378c7ed29cf. Package CRC and exact member byte comparison PASS. Stdlib Python/Tk multifile chooser, explicit YES before reading selected ZIPs, py -3 -I -B -X utf8, progress and pause, fixed error codes, redacted console XOD_REPORT only. No output files. Local regular ZIP fixed-drive and parent reparse/offline/UNC checks;20 parts,1GiB/part,2GiB selected,16MiB single directory read,512MiB entry,4GiB expanded,20k entries. Scope validate all central directories before payload; allow Takeout/Drive/Холст or Drive/Холст NFC, wrapper directories and ignored archive_browser.html, otherwise STOP. Stream via ZipInfo even repeated names, length/CRC, stat identity before/after; no extraction, code execution or link target following; no network API/browser/credentials. OS/Tk/dialog and TOCTOU isolation not formally proven. Count suffix categories against §422 prior baseline, normalized/casefold duplicates and conflicts, no titles/IDs/paths/content/hash of private files. READABLE_NOT_ACCEPTED; source completeness/mapping, native fidelity/local state UNVERIFIED, restore NOT_RUN. CRC not Drive checksum proof. No acceptance by counts alone; actual Takeout layout/localization and Windows GUI/CMD not tested.
+- Actual 30/30 synthetic implementation tests PASS (0.159s Linux Python), test source xod425_tool_test.py SHA256 7af7d2a19ad85f82d0767c9bb6a01cac6add8ea3a4ebe68faff839c6aff85e78: 843-entry two-part fixture, exact/case/NFC/cross-part repeats, outside scope before payload, missing/wrong/ambiguous root, ignored index, traversal/backslash/absolute/ADS/control, symlink entry/file/parent, repeated selection, file-dir conflicts, malformed/CRC corruption, empty, no false complete, redacted unchanged bytes/no shortcut follow, no parts, read/entry limits, archive mutation, deflate. User must extract TOOL ZIP only, run CMD, explicitly select all local Takeout parts and enter YES for local read-only scan; paste XOD_REPORT line not archive. If endpoint block report code, no disabling/exclusions. Scope mismatch/missing parts stop and replan, never widen. Next separately authorized identity/parent/revision/checksum comparison, native/shortcut fidelity and local unsynced reconciliation, isolated restore and later cutover. §424 independent generalization not proven. Forecast one CHAT prep achieved, owner one local execution/report, conditional one CHAT interpretation; remainder unknown. Actual CHAT1 Work/Codex/CI0/$0 extras, user active min/interruptions/engineering/wall/5h/week quota unknown. A1/A3 PARTIAL A2/A4/A5 OPEN D4 temporary D6 unapproved release0/8. Archive424 exact; first checkpoint candidate refused by header invariant before write, corrected header; preserve post-3.0 planning.
