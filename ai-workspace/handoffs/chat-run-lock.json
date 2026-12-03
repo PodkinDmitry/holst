@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-463-RELAY",
+  "acquired_at": "2026-12-03T20:05:02.095Z",
+  "expires_at": "2026-12-03T20:13:02.095Z",
+  "heartbeat_at": "2026-12-03T20:05:02.095Z",
   "last_completed_at": "2026-12-03T20:01:50.872Z",
   "last_summary": "§462 Luna/low new_chat read-only probe completed and exact §460 source verified; MAIN_TRIGGER unavailable; schedule timing and quota delta unverified; task paused, active slots0; propose role-based continuation, MAIN461 preserved.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§463 finite scheduled LOCAL-AUTO role continuation, prepare bounded prompt/schedule; no product scope"
 }
