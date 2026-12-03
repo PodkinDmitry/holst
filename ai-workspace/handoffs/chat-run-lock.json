@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AI-487-ADMISSION",
-  "acquired_at": "2026-12-03T23:23:20.967Z",
-  "expires_at": "2026-12-03T23:31:20.967Z",
-  "heartbeat_at": "2026-12-03T23:23:20.967Z",
-  "last_completed_at": "2026-12-03T23:16:22.517Z",
-  "last_summary": "§486 LOCAL-AUTO2 receipt and GATE-0 WAIT verified; MAIN and LOCAL-AI unchanged.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T23:23:32.972Z",
+  "last_summary": "§487 one exact local synthetic model trial approved; owner launch pending. §486 executor and MAIN preserved. No PC/resource changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§487 finite owner approval and exact trial instructions"
+  "task": null
 }
