@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-460-NEWCHAT",
-  "acquired_at": "2026-12-03T19:53:07.891Z",
-  "expires_at": "2026-12-03T20:01:07.891Z",
-  "heartbeat_at": "2026-12-03T19:53:07.891Z",
-  "last_completed_at": "2026-12-03T19:48:11.303Z",
-  "last_summary": "§459 MAIN graph14+source7 PASS, existing artifact updated/readback, full local runner and browser capture NOT_READY; §458 LOCAL-AUTO conditional consent retained, no live data/CI/product changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T19:54:09.973Z",
+  "last_summary": "§460 owner authorizes one new finite fresh-chat dispatcher probe; screenshot confirms new-chat switch/model; API lacks selectors, UI setup required; all seven tasks unchanged/paused, no activation. MAIN459 preserved.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§460 owner authorizes one new finite fresh-chat dispatcher probe; prepare exact UI settings and read-only acceptance"
+  "task": null
 }
