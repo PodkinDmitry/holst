@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-409-2026-12-03T12:17:22.501Z",
-  "acquired_at": "2026-12-03T12:17:22.501Z",
-  "expires_at": "2026-12-03T12:32:22.501Z",
-  "heartbeat_at": "2026-12-03T12:17:22.501Z",
-  "last_completed_at": "2026-12-03T12:06:26.762Z",
-  "last_summary": "§408 exact tree+loopback rebuild parity, bounded Windows package prepared/static verified; native trusted cert/runtime prerequisite open; no browser retry or trust edits.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T12:21:31.363Z",
+  "last_summary": "§409 profile-local HTTPS package prepared; exact §408 app/ext/server, fresh leaf TLS 3/3 and static negatives PASS; explicit local consent and native runtime remain open; no trust changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§409 profile-local HTTPS trust route; prepare without authorizing trust changes"
+  "task": null
 }
