@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO-436-2026-12-03T16:39:16.790Z",
-  "acquired_at": "2026-12-03T16:39:16.790Z",
-  "expires_at": "2026-12-03T16:49:16.790Z",
-  "heartbeat_at": "2026-12-03T16:39:16.790Z",
-  "last_completed_at": "2026-12-03T16:30:50.469Z",
-  "last_summary": "§435 audit proposal published; §434 operational gate unchanged. No execution.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-03T16:39:26.525Z",
+  "last_summary": "§436 automation task assigned; product development paused by owner; next bounded pilot.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-LOCAL-AUTO authority and checkpoint only"
+  "task": null
 }
