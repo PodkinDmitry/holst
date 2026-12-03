@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-464-DESIGN",
+  "acquired_at": "2026-12-03T20:14:30.287Z",
+  "expires_at": "2026-12-03T20:22:30.287Z",
+  "heartbeat_at": "2026-12-03T20:14:30.287Z",
   "last_completed_at": "2026-12-03T20:12:05.422Z",
   "last_summary": "§463 owner full PC routine elimination goal; MAIN461 archive-only local gap identified, bounded reuse proposal; prior relay safety stop retained, no activation/installation/access expansion.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§464 local operation separation and reusable architecture design only"
 }
