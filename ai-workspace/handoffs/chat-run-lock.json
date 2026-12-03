@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO-482-ADMISSION-REVIEW",
+  "acquired_at": "2026-12-03T22:54:49.803Z",
+  "expires_at": "2026-12-03T23:02:49.803Z",
+  "heartbeat_at": "2026-12-03T22:54:49.803Z",
   "last_completed_at": "2026-12-03T22:54:10.953Z",
   "last_summary": "§482 exact review audit and direct route preference; journal UNVERIFIED; no execution, activation or MAIN change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§482 admission review; no execution or activation"
 }
