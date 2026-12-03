@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AI-485-PACK",
+  "acquired_at": "2026-12-03T23:10:01.725Z",
+  "expires_at": "2026-12-03T23:18:01.725Z",
+  "heartbeat_at": "2026-12-03T23:10:01.725Z",
   "last_completed_at": "2026-12-03T23:06:25.296Z",
   "last_summary": "§484 executor-only scope correction and static reuse audit; journal 88b1a81e8a275c64568a0d5cc50fb7a8bbbfa2cc; no new build, activation, local inference or PC execution; §483 and MAIN retained.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§485 finalize exact local model review kit"
 }
