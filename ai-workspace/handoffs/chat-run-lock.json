@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-496-ACK-REV460-20261204T004302Z",
-  "acquired_at": "2026-12-04T00:44:48.986Z",
-  "expires_at": "2026-12-04T00:59:48.986Z",
-  "heartbeat_at": "2026-12-04T00:44:48.986Z",
-  "last_completed_at": "2026-12-04T00:39:20.993Z",
-  "last_summary": "§495 review adapter recorded; MAIN ACK and separate real gate pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T00:44:57.531Z",
+  "last_summary": "§496 MAIN ACK verified; rev460 REQUIRED; LOCAL-AUTO2 review only, no launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-LOCAL-AUTO2-REV460-495 ACK only"
+  "task": null
 }
