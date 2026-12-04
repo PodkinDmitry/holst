@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-497",
-  "acquired_at": "2026-12-04T00:53:43.749Z",
-  "expires_at": "2026-12-04T01:01:43.749Z",
-  "heartbeat_at": "2026-12-04T00:53:43.749Z",
-  "last_completed_at": "2026-12-04T00:44:57.531Z",
-  "last_summary": "§496 MAIN ACK verified; rev460 REQUIRED; LOCAL-AUTO2 review only, no launch",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T00:53:53.468Z",
+  "last_summary": "§497 integration candidate verified; owner consent before dispatch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§497 fixed rev460 integration candidate owner consent gate"
+  "task": null
 }
