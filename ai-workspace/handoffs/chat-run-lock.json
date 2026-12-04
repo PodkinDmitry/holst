@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AI-512-RETRY-ADMISSION",
-  "acquired_at": "2026-12-04T11:41:29.644Z",
-  "expires_at": "2026-12-04T11:49:29.644Z",
-  "heartbeat_at": "2026-12-04T11:41:29.644Z",
-  "last_completed_at": "2026-12-04T11:37:09.247Z",
-  "last_summary": "§511 native version gate stopped; corrected0.2.1 review candidate verified; retry consent pending. MAIN/LOCAL-AUTO2 unchanged.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T11:41:42.075Z",
+  "last_summary": "§512 exact corrected local AI0.2.1 single retry approved; prior result retained; owner launch pending. MAIN/LOCAL-AUTO2 unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§512 record exact corrected retry approval"
+  "task": null
 }
