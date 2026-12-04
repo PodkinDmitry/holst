@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AI-522-ADMISSION",
-  "acquired_at": "2026-12-04T12:49:31.280Z",
-  "expires_at": "2026-12-04T12:57:31.280Z",
-  "heartbeat_at": "2026-12-04T12:49:31.280Z",
-  "last_completed_at": "2026-12-04T12:41:04.520Z",
-  "last_summary": "§521 prompt candidate0.2.2 verified14/14, native retry consent pending; hierarchical chronological numbering published. Other scopes unchanged.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T12:49:45.436Z",
+  "last_summary": "§522 one corrected local AI0.2.2 H: session approved; owner launch pending; old results preserved. Other scopes unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§522 record one bounded corrected local model approval"
+  "task": null
 }
