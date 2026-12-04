@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-491",
-  "acquired_at": "2026-12-04T00:06:52.682Z",
-  "expires_at": "2026-12-04T00:14:52.682Z",
-  "heartbeat_at": "2026-12-04T00:06:52.682Z",
-  "last_completed_at": "2026-12-03T23:49:23.500Z",
-  "last_summary": "§490 exact archive and cloud transport proof recorded; native sync/MAIN admission open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T00:06:58.929Z",
+  "last_summary": "§491 bridge review package verified; one native synthetic admission pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§491 sync bridge native admission"
+  "task": null
 }
