@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "LOCAL-AUTO2-WORK-525",
+  "acquired_at": "2026-12-04T13:06:22.000Z",
+  "expires_at": "2026-12-04T13:11:22.000Z",
+  "heartbeat_at": "2026-12-04T13:06:22.000Z",
   "last_completed_at": "2026-12-04T13:02:31.438Z",
   "last_summary": "§524 one read-only diagnostic ready; no execution permission",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§525 Windows access/read-only outcome checkpoint"
 }
