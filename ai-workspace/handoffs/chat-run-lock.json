@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-503-MAP-SUMMARY-20261204",
-  "acquired_at": "2026-12-04T01:23:31.874Z",
-  "expires_at": "2026-12-04T01:38:31.874Z",
-  "heartbeat_at": "2026-12-04T01:23:31.874Z",
-  "last_completed_at": "2026-12-04T01:17:44.000Z",
-  "last_summary": "§502 MAIN acceptance received; next helper owned by MAIN; no new jobs",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T01:23:39.299Z",
+  "last_summary": "§503 map summary synthetic34+1 PASS; LOCAL-AUTO2 review only",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §503 synthetic map analyzer publication"
+  "task": null
 }
