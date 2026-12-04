@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-513",
-  "acquired_at": "2026-12-04T11:45:53.873Z",
-  "expires_at": "2026-12-04T11:53:53.873Z",
-  "heartbeat_at": "2026-12-04T11:45:53.873Z",
-  "last_completed_at": "2026-12-04T11:41:42.075Z",
-  "last_summary": "§512 exact corrected local AI0.2.1 single retry approved; prior result retained; owner launch pending. MAIN/LOCAL-AUTO2 unchanged.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T11:46:05.789Z",
+  "last_summary": "§513 second STOP; execution stage unknown; no resend or retry",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§513 second STOP, no retry"
+  "task": null
 }
