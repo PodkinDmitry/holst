@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO2-494",
+  "acquired_at": "2026-12-04T00:31:13.308Z",
+  "expires_at": "2026-12-04T00:39:13.308Z",
+  "heartbeat_at": "2026-12-04T00:31:13.308Z",
   "last_completed_at": "2026-12-04T00:25:15.081Z",
   "last_summary": "§493 native synthetic roundtrip PASS; daily review pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§494 daily review patch and MAIN handoff"
 }
