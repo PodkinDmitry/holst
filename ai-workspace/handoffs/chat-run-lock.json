@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AI-514-RESULT-EXISTS",
-  "acquired_at": "2026-12-04T11:53:48.899Z",
-  "expires_at": "2026-12-04T12:01:48.899Z",
-  "heartbeat_at": "2026-12-04T11:53:48.899Z",
-  "last_completed_at": "2026-12-04T11:46:05.789Z",
-  "last_summary": "§513 second STOP; execution stage unknown; no resend or retry",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T11:54:00.989Z",
+  "last_summary": "§514 corrected trial reported RESULT_EXISTS; first-start stage unknown, owner Comodo two-start practice recorded; existing report only, no repeat. MAIN/LOCAL-AUTO2 unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§514 preserve result-exists report and owner startup sequence"
+  "task": null
 }
