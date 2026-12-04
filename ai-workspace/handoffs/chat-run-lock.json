@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO2-509",
+  "acquired_at": "2026-12-04T11:24:20.168Z",
+  "expires_at": "2026-12-04T11:32:20.168Z",
+  "heartbeat_at": "2026-12-04T11:24:20.168Z",
   "last_completed_at": "2026-12-04T11:12:54.948Z",
   "last_summary": "§508 resumed; metadata diagnosis pending; no retry",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§509 exact location gate diagnosed; no retry"
 }
