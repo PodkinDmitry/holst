@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-508",
-  "acquired_at": "2026-12-04T11:12:45.970Z",
-  "expires_at": "2026-12-04T11:20:45.970Z",
-  "heartbeat_at": "2026-12-04T11:12:45.970Z",
-  "last_completed_at": "2026-12-04T01:57:28.555Z",
-  "last_summary": "§507 diagnostic prepared; owner sleep pause; resume hint standard verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T11:12:54.948Z",
+  "last_summary": "§508 resumed; metadata diagnosis pending; no retry",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§508 resume and metadata-only diagnostic instructions"
+  "task": null
 }
