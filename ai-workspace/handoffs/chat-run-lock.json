@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AI-518-H-ADMISSION",
+  "acquired_at": "2026-12-04T12:13:20.511Z",
+  "expires_at": "2026-12-04T12:21:20.511Z",
+  "heartbeat_at": "2026-12-04T12:13:20.511Z",
   "last_completed_at": "2026-12-04T12:12:35.298Z",
   "last_summary": "§517 missing exchange; restore existing sync only; no retry",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§518 record one bounded H: trial approval"
 }
