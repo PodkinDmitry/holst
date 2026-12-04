@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO2-507",
+  "acquired_at": "2026-12-04T01:57:13.445Z",
+  "expires_at": "2026-12-04T02:05:13.445Z",
+  "heartbeat_at": "2026-12-04T01:57:13.445Z",
   "last_completed_at": "2026-12-04T01:50:28.343Z",
   "last_summary": "§506 STOP before admission; no receipt, no retry; bounded diagnosis",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§507 metadata diagnosis and owner-requested shutdown/resume standard"
 }
