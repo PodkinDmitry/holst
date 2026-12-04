@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO2-505",
+  "acquired_at": "2026-12-04T01:41:25.061Z",
+  "expires_at": "2026-12-04T01:49:25.061Z",
+  "heartbeat_at": "2026-12-04T01:41:25.061Z",
   "last_completed_at": "2026-12-04T01:33:00.987Z",
   "last_summary": "§504 map-summary adapter20/20; consent before dispatch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§505 owner-approved single map-summary dispatch 6ea90ce405b04801982af4ab73513afe"
 }
