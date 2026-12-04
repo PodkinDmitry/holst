@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-510",
-  "acquired_at": "2026-12-04T11:26:50.079Z",
-  "expires_at": "2026-12-04T11:34:50.079Z",
-  "heartbeat_at": "2026-12-04T11:26:50.079Z",
-  "last_completed_at": "2026-12-04T11:24:31.659Z",
-  "last_summary": "§509 native location gate identified; owner relocation/consent pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T11:27:02.867Z",
+  "last_summary": "§510 conditional restart verified cloud prerequisites; local guard remains; no resend",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§510 conditional owner-approved restart; no dispatch"
+  "task": null
 }
