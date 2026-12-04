@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-523",
-  "acquired_at": "2026-12-04T12:57:33.420Z",
-  "expires_at": "2026-12-04T13:05:33.420Z",
-  "heartbeat_at": "2026-12-04T12:57:33.420Z",
-  "last_completed_at": "2026-12-04T12:49:45.436Z",
-  "last_summary": "§522 one corrected local AI0.2.2 H: session approved; owner launch pending; old results preserved. Other scopes unchanged.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T12:57:46.759Z",
+  "last_summary": "§523 Drive mount restored; local checks pending; no retry",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§523 mount restored; state-only check; no retry"
+  "task": null
 }
