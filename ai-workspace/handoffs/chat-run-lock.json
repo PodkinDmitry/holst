@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-501-PRESERVATION-TRIAGE-20261204",
-  "acquired_at": "2026-12-04T01:16:09.106Z",
-  "expires_at": "2026-12-04T01:31:09.106Z",
-  "heartbeat_at": "2026-12-04T01:16:09.106Z",
-  "last_completed_at": "2026-12-04T01:12:00.047Z",
-  "last_summary": "§500 MAIN accepted bounded rev460 receipt; no rerun/restore",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T01:16:16.496Z",
+  "last_summary": "§501 map-only evidence triage verified; no new local job",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §501 preservation evidence triage only"
+  "task": null
 }
