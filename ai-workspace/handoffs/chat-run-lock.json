@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-498",
-  "acquired_at": "2026-12-04T00:57:00.006Z",
-  "expires_at": "2026-12-04T01:05:00.006Z",
-  "heartbeat_at": "2026-12-04T00:57:00.006Z",
-  "last_completed_at": "2026-12-04T00:53:53.468Z",
-  "last_summary": "§497 integration candidate verified; owner consent before dispatch",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T00:58:21.178Z",
+  "last_summary": "§498 exact single job published and verified; owner native session pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§498 owner-approved single rev460 dispatch 67c0e4a2c8d84b4595a5fc397ae22e41"
+  "task": null
 }
