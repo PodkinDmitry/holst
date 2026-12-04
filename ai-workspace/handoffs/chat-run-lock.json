@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AI-521-PROMPT-NUMBERING",
+  "acquired_at": "2026-12-04T12:40:07.331Z",
+  "expires_at": "2026-12-04T12:48:07.331Z",
+  "heartbeat_at": "2026-12-04T12:40:07.331Z",
   "last_completed_at": "2026-12-04T12:34:15.058Z",
   "last_summary": "§520 first real inference exit0, response rejected EXPRESSION_NAME; §518 consumed; conditional Comodo guidance published. MAIN unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§521 prompt candidate and instruction numbering"
 }
