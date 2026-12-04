@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO2-495",
+  "acquired_at": "2026-12-04T00:39:10.423Z",
+  "expires_at": "2026-12-04T00:47:10.423Z",
+  "heartbeat_at": "2026-12-04T00:39:10.423Z",
   "last_completed_at": "2026-12-04T00:31:19.682Z",
   "last_summary": "§494 daily patch readback; MAIN ACK and useful job pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§495 first useful map adapter review and handoff"
 }
