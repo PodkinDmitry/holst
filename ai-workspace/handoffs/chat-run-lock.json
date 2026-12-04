@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO2-499",
+  "acquired_at": "2026-12-04T01:08:54.539Z",
+  "expires_at": "2026-12-04T01:16:54.539Z",
+  "heartbeat_at": "2026-12-04T01:08:54.539Z",
   "last_completed_at": "2026-12-04T00:58:21.178Z",
   "last_summary": "§498 exact single job published and verified; owner native session pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§499 receipt verification and MAIN handoff"
 }
