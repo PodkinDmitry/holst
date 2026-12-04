@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO2-504",
+  "acquired_at": "2026-12-04T01:32:50.743Z",
+  "expires_at": "2026-12-04T01:40:50.743Z",
+  "heartbeat_at": "2026-12-04T01:32:50.743Z",
   "last_completed_at": "2026-12-04T01:23:39.299Z",
   "last_summary": "§503 map summary synthetic34+1 PASS; LOCAL-AUTO2 review only",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§504 map-summary adapter review"
 }
