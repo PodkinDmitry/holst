@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-516",
-  "acquired_at": "2026-12-04T12:07:41.104Z",
-  "expires_at": "2026-12-04T12:15:41.104Z",
-  "heartbeat_at": "2026-12-04T12:07:41.104Z",
-  "last_completed_at": "2026-12-04T12:04:50.086Z",
-  "last_summary": "§515 storage standard/report review; verify latest checkpoint for result.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T12:07:53.821Z",
+  "last_summary": "§516 metadata diagnosis pending; no resend or retry",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§516 path evidence and metadata diagnosis; no retry"
+  "task": null
 }
