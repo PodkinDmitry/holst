@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AI-519-UX",
-  "acquired_at": "2026-12-04T12:24:03.504Z",
-  "expires_at": "2026-12-04T12:32:03.504Z",
-  "heartbeat_at": "2026-12-04T12:24:03.504Z",
-  "last_completed_at": "2026-12-04T12:13:33.937Z",
-  "last_summary": "§518 one H: corrected local AI0.2.1 trial approved; owner launch pending; previous results retained. §517 other executor and MAIN unchanged.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T12:24:22.946Z",
+  "last_summary": "§519 UX §4.14 clarified; exact inputs/chronological bullets; same §518 owner session pending, MAIN unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§519 correct existing UX standard and owner instructions"
+  "task": null
 }
