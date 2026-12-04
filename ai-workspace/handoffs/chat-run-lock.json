@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO2-506",
+  "acquired_at": "2026-12-04T01:50:17.029Z",
+  "expires_at": "2026-12-04T01:58:17.029Z",
+  "heartbeat_at": "2026-12-04T01:50:17.029Z",
   "last_completed_at": "2026-12-04T01:42:45.902Z",
   "last_summary": "§505 single approved map-summary dispatch verified; local session pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§506 native STOP diagnosis; no retry"
 }
