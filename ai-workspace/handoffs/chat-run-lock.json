@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AI-511-VERSION",
-  "acquired_at": "2026-12-04T11:36:56.851Z",
-  "expires_at": "2026-12-04T11:44:56.851Z",
-  "heartbeat_at": "2026-12-04T11:36:56.851Z",
-  "last_completed_at": "2026-12-04T11:27:02.867Z",
-  "last_summary": "§510 conditional restart verified cloud prerequisites; local guard remains; no resend",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T11:37:09.247Z",
+  "last_summary": "§511 native version gate stopped; corrected0.2.1 review candidate verified; retry consent pending. MAIN/LOCAL-AUTO2 unchanged.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§511 record native diagnostic and corrected model review candidate"
+  "task": null
 }
