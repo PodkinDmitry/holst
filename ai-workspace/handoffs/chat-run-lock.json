@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-493",
-  "acquired_at": "2026-12-04T00:25:08.538Z",
-  "expires_at": "2026-12-04T00:33:08.538Z",
-  "heartbeat_at": "2026-12-04T00:25:08.538Z",
-  "last_completed_at": "2026-12-04T00:16:19.072Z",
-  "last_summary": "§492 single dispatch verified; receipt pending; no repeat",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-04T00:25:15.081Z",
+  "last_summary": "§493 native synthetic roundtrip PASS; daily review pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§493 native receipt verified"
+  "task": null
 }
