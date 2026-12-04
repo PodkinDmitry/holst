@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO2-502",
+  "acquired_at": "2026-12-04T01:17:31.086Z",
+  "expires_at": "2026-12-04T01:25:31.086Z",
+  "heartbeat_at": "2026-12-04T01:17:31.086Z",
   "last_completed_at": "2026-12-04T01:16:16.496Z",
   "last_summary": "§501 map-only evidence triage verified; no new local job",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§502 ACK and nonduplicate handoff"
 }
