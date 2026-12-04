@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-500-ACCEPT-REV460-20261204",
+  "acquired_at": "2026-12-04T01:11:50.081Z",
+  "expires_at": "2026-12-04T01:26:50.081Z",
+  "heartbeat_at": "2026-12-04T01:11:50.081Z",
   "last_completed_at": "2026-12-04T01:09:02.096Z",
   "last_summary": "§499 exact real receipt verified; MAIN acceptance pending; no rerun",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-LOCAL-AUTO2-REV460-499 independent acceptance"
 }
