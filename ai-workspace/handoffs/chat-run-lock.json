@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-LOCAL-AUTO2-545",
-  "acquired_at": "2026-12-05T15:40:15.386Z",
-  "expires_at": "2026-12-05T15:48:15.386Z",
-  "heartbeat_at": "2026-12-05T15:40:15.386Z",
-  "last_completed_at": "2026-12-05T15:36:19.024Z",
-  "last_summary": "§544 MAIN source parser receipt model11/11; real capture blocked",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T15:41:01.959Z",
+  "last_summary": "§545 proactive roadmap and MAIN-only policy published; readback verified; no native job",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§545 proactive roadmap and MAIN-only coordination policy"
+  "task": null
 }
