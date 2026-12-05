@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-CHAT-RETIREMENT-595-2026-12-05T19:58:00.645Z",
+  "acquired_at": "2026-12-05T19:58:00.645Z",
+  "expires_at": "2026-12-05T20:03:00.645Z",
+  "heartbeat_at": "2026-12-05T19:58:00.645Z",
   "last_completed_at": "2026-12-05T19:55:51.443Z",
   "last_summary": "§594 exact ordinary pair review metadata published/readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§595 one-task chat retirement standard"
 }
