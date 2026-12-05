@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "OPT-588-2026-12-05T19:38:40.306Z",
-  "acquired_at": "2026-12-05T19:38:40.306Z",
-  "expires_at": "2026-12-05T19:43:40.306Z",
-  "heartbeat_at": "2026-12-05T19:38:40.306Z",
-  "last_completed_at": "2026-12-05T19:34:41.594Z",
-  "last_summary": "§587 prior+7 UI sinks/71 checks verified, forecast r1; native/hosted/SOL open",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T19:38:59.852Z",
+  "last_summary": "§588 waiting dependencies published/readback; natural adoption pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§588 waiting dependencies standards/live only"
+  "task": null
 }
