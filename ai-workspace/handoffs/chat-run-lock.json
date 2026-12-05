@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-INT-PUBLISH-565-2026-12-05T16:58:22Z",
-  "acquired_at": "2026-12-05T16:58:22Z",
-  "expires_at": "2026-12-05T17:03:22Z",
-  "heartbeat_at": "2026-12-05T16:58:22Z",
-  "last_completed_at": "2026-12-05T16:56:49.153Z",
-  "last_summary": "§564 MAIN readiness review; exact optimized ordinary artifact verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T16:59:16Z",
+  "last_summary": "§565 integration review 22/22 published/readback; MAIN564 preserved; no native launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§565 publish completed integration review, preserve MAIN564"
+  "task": null
 }
