@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-RECOVERY-PUBLISH-558-2026-12-05T16:36:07Z",
+  "acquired_at": "2026-12-05T16:36:07Z",
+  "expires_at": "2026-12-05T16:46:07Z",
+  "heartbeat_at": "2026-12-05T16:36:07Z",
   "last_completed_at": "2026-12-05T16:30:11Z",
   "last_summary": "§557 independent receipt/recovery scope reserved; no native operation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§558 publish completed recovery derivative and close scope"
 }
