@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-GATE-617-2026-12-05T22:28:58.907Z",
+  "acquired_at": "2026-12-05T22:28:58.907Z",
+  "expires_at": "2026-12-05T22:33:58.907Z",
+  "heartbeat_at": "2026-12-05T22:28:58.907Z",
   "last_completed_at": "2026-12-05T22:25:48.842Z",
   "last_summary": "§616 LOCAL-AUTO2 reactivated; isolated LA-613-RECEIPT-GATE reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§617 owner-requested continuation standard correction"
 }
