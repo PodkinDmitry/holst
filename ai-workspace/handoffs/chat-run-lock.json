@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO-AUDIT-613-2026-12-05T22:09:21.472Z",
-  "acquired_at": "2026-12-05T22:09:21.472Z",
-  "expires_at": "2026-12-05T22:14:21.472Z",
-  "heartbeat_at": "2026-12-05T22:09:21.472Z",
-  "last_completed_at": "2026-12-05T22:08:31.919Z",
-  "last_summary": "§612 D4/D5 delta published/readback; capacity design next",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T22:09:58.821Z",
+  "last_summary": "§613 LOCAL-AUTO audit published/readback; MAIN audit ACK pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LOCAL-AUTO-AUDIT-613"
+  "task": null
 }
