@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-577-2026-12-05T18:06:50.387Z",
-  "acquired_at": "2026-12-05T18:06:50.387Z",
-  "expires_at": "2026-12-05T18:11:50.387Z",
-  "heartbeat_at": "2026-12-05T18:06:50.387Z",
-  "last_completed_at": "2026-12-05T17:59:19.472Z",
-  "last_summary": "§576 SOL accepted MAIN §574 and reviewed §571–573. First isolated package WAIT_OWNER_APPROVAL §575. Work remains paused.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T18:07:36.826Z",
+  "last_summary": "§577 adaptive budget active; engineering §575 pending; no launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Atomic adaptive resource policy §577"
+  "task": null
 }
