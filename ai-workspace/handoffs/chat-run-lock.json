@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-571-2026-12-05T17:31:37.336Z",
+  "acquired_at": "2026-12-05T17:31:37.336Z",
+  "expires_at": "2026-12-05T17:36:37.336Z",
+  "heartbeat_at": "2026-12-05T17:31:37.336Z",
   "last_completed_at": "2026-12-05T17:24:38Z",
   "last_summary": "§570 A3 per-case recovery review 28/28 verified/readback, native admission open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Register deferred 3.0.4 proposed delta"
 }
