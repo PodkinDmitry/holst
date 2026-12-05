@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-A3-RECOVERY-PUBLISH-570-2026-12-05T17:23:49Z",
+  "acquired_at": "2026-12-05T17:23:49Z",
+  "expires_at": "2026-12-05T17:28:49Z",
+  "heartbeat_at": "2026-12-05T17:23:49Z",
   "last_completed_at": "2026-12-05T17:18:01Z",
   "last_summary": "§569 isolated A3 recovery scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§570 publish A3 per-case recovery review"
 }
