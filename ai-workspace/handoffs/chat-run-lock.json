@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-612-2026-12-05T22:08:20.918Z",
-  "acquired_at": "2026-12-05T22:08:20.918Z",
-  "expires_at": "2026-12-05T22:38:20.918Z",
-  "heartbeat_at": "2026-12-05T22:08:20.918Z",
-  "last_completed_at": "2026-12-05T22:03:07.428Z",
-  "last_summary": "§611 MAIN ACK and A2 admission delta published/readback; independent D5/D4 next",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T22:08:31.919Z",
+  "last_summary": "§612 D4/D5 delta published/readback; capacity design next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4/D5 source delta §612"
+  "task": null
 }
