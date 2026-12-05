@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-RECOVERY-557-2026-12-05T16:30:11Z",
-  "acquired_at": "2026-12-05T16:30:11Z",
-  "expires_at": "2026-12-05T16:40:11Z",
-  "heartbeat_at": "2026-12-05T16:30:11Z",
-  "last_completed_at": "2026-12-05T16:24:01Z",
-  "last_summary": "§556 tested preflight module published and reservation completed; MAIN ACK pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T16:30:11Z",
+  "last_summary": "§557 independent receipt/recovery scope reserved; no native operation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§557 reserve independent daily receipt and recovery derivative"
+  "task": null
 }
