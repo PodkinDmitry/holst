@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-new-542-2026-12-05T15:17:29.994Z",
-  "acquired_at": "2026-12-05T15:17:29.994Z",
-  "expires_at": "2026-12-05T15:32:29.994Z",
-  "heartbeat_at": "2026-12-05T15:17:29.994Z",
-  "last_completed_at": "2026-12-05T15:12:40.260Z",
-  "last_summary": "§541 MAIN synthetic receipt adapter 20/20; real capture blocked",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T15:17:37.005Z",
+  "last_summary": "§542 MAIN handoff receipt; adapter ZIP unavailable",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§542 MAIN handoff receipt"
+  "task": null
 }
