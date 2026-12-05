@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-552-compact-2026-12-05T16:16:54.523Z",
-  "acquired_at": "2026-12-05T16:16:54.523Z",
-  "expires_at": "2026-12-05T16:26:54.523Z",
-  "heartbeat_at": "2026-12-05T16:16:54.523Z",
-  "last_completed_at": "2026-12-05T16:16:12.508Z",
-  "last_summary": "§552 journal unconfirmed; exact probe saved Library",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T16:17:00.312Z",
+  "last_summary": "§552 MAIN passive route blocked; exact synthetic browser probe prepared/readback verified; native consent pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish compact verified §552"
+  "task": null
 }
