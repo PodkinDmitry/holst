@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-587-2026-12-05T19:34:28.056Z",
+  "acquired_at": "2026-12-05T19:34:28.056Z",
+  "expires_at": "2026-12-05T19:39:28.056Z",
+  "heartbeat_at": "2026-12-05T19:34:28.056Z",
   "last_completed_at": "2026-12-05T19:32:56.834Z",
   "last_summary": "§586 forecast and requirement output correction verified; natural adoption pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish exact isolated terminology candidate and §585–586 ACK"
 }
