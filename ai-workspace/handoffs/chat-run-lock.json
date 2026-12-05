@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-580-2026-12-05T18:35:25.734Z",
-  "acquired_at": "2026-12-05T18:35:25.734Z",
-  "expires_at": "2026-12-05T18:40:25.734Z",
-  "heartbeat_at": "2026-12-05T18:35:25.734Z",
-  "last_completed_at": "2026-12-05T18:21:07.870Z",
-  "last_summary": "§579 source candidate and incremental pair verified; clean/native/integration open",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T18:35:36.389Z",
+  "last_summary": "§580 exact static/ext subtree PASS; source transfer/browser blocked",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Record §580 exact static/ext subtrees and clean build input gate"
+  "task": null
 }
