@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-INTEGRATION-621-2026-12-05T22:43:03.524Z",
+  "acquired_at": "2026-12-05T22:43:03.524Z",
+  "expires_at": "2026-12-05T22:48:03.524Z",
+  "heartbeat_at": "2026-12-05T22:43:03.524Z",
   "last_completed_at": "2026-12-05T22:34:49.024Z",
   "last_summary": "§620 MAIN v3 first scoped proof published/readback; next typed package",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Reserve LA-613-INTEGRATION §621"
 }
