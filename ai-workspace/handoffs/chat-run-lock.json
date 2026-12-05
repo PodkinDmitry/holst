@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-534-MIGRATION-STRATEGY-20261205",
+  "acquired_at": "2026-12-05T14:36:10.968Z",
+  "expires_at": "2026-12-05T14:51:10.968Z",
+  "heartbeat_at": "2026-12-05T14:36:10.968Z",
   "last_completed_at": "2026-12-05T14:24:16.621Z",
   "last_summary": "§533 MAIN accepted aggregate; next off-PC disposition",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §534 migration disposition and criteria prep"
 }
