@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-552-2026-12-05T16:15:10.194Z",
+  "acquired_at": "2026-12-05T16:15:10.194Z",
+  "expires_at": "2026-12-05T16:25:10.194Z",
+  "heartbeat_at": "2026-12-05T16:15:10.194Z",
   "last_completed_at": "2026-12-05T16:08:25.216Z",
   "last_summary": "§551 ATR default-on and terminal gate verified; HAO editor pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish §552 bounded passive route and synthetic browser probe"
 }
