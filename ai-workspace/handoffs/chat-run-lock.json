@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-BRANCH-TRANSITION-590-2026-12-05T19:45:17.823Z",
+  "acquired_at": "2026-12-05T19:45:17.823Z",
+  "expires_at": "2026-12-05T19:50:17.823Z",
+  "heartbeat_at": "2026-12-05T19:45:17.823Z",
   "last_completed_at": "2026-12-05T19:43:30.304Z",
   "last_summary": "§589 header aligned and readback verified; HAO observation verified; natural adoption pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§590 terminal transition root cause correction"
 }
