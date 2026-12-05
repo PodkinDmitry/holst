@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-604-2026-12-05T20:59:00.287Z",
-  "acquired_at": "2026-12-05T20:59:00.287Z",
-  "expires_at": "2026-12-05T21:04:00.287Z",
-  "heartbeat_at": "2026-12-05T20:59:00.287Z",
-  "last_completed_at": "2026-12-05T20:52:27.202Z",
-  "last_summary": "§603 SOL ACK §602, exact §414 recovered; hosted304 kit READY_OFFLINE; native WAIT_HOST_AND_CONSENT; return MAIN published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T20:59:12.966Z",
+  "last_summary": "§604 MAIN ACK SOL603, exact kit verified, conditional owner ACTION; native NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Record MAIN receipt and exact kit conditional owner ACTION"
+  "task": null
 }
