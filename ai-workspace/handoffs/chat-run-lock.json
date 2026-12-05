@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-541-2026-12-05T15:12:34.033Z",
+  "acquired_at": "2026-12-05T15:12:34.033Z",
+  "expires_at": "2026-12-05T15:42:34.033Z",
+  "heartbeat_at": "2026-12-05T15:12:34.033Z",
   "last_completed_at": "2026-12-05T15:08:34.233Z",
   "last_summary": "§540 receipt ACK verified; no role change or launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§541 synthetic receipt checkpoint"
 }
