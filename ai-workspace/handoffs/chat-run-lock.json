@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-627-2026-12-05T23:10:37.141Z",
-  "acquired_at": "2026-12-05T23:10:37.141Z",
-  "expires_at": "2026-12-05T23:25:37.141Z",
-  "heartbeat_at": "2026-12-05T23:10:37.141Z",
-  "last_completed_at": "2026-12-05T23:04:21.188Z",
-  "last_summary": "§626 MAIN record codec57/57 memory gate OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T23:11:51.757Z",
+  "last_summary": "§627 custody simplification verified and SOL integration scope proposed; review pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§627 publish custody materialization and SOL integration scope request"
+  "task": null
 }
