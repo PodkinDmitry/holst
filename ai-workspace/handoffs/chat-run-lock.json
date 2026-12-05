@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-625-20261205T230115Z",
+  "acquired_at": "2026-12-05T23:01:15Z",
+  "expires_at": "2026-12-05T23:16:15Z",
+  "heartbeat_at": "2026-12-05T23:01:15Z",
   "last_completed_at": "2026-12-05T22:54:57.148Z",
   "last_summary": "§624 historical preflight compatible; custody delta reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LOCAL-AUTO2 §624 custody delta publication"
 }
