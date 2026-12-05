@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-A3-RECOVERY-569-2026-12-05T17:17:23Z",
+  "acquired_at": "2026-12-05T17:17:23Z",
+  "expires_at": "2026-12-05T17:22:23Z",
+  "heartbeat_at": "2026-12-05T17:17:23Z",
   "last_completed_at": "2026-12-05T17:11:00Z",
   "last_summary": "§568 exact ordinary A3 review 30/30 published/readback; MAIN567 preserved; no native launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§569 reserve A3 per-case recovery review"
 }
