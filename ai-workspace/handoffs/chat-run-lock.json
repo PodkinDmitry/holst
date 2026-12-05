@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-631-2026-12-05T23:31:45.865Z",
+  "acquired_at": "2026-12-05T23:31:45.865Z",
+  "expires_at": "2026-12-06T00:01:45.865Z",
+  "heartbeat_at": "2026-12-05T23:31:45.865Z",
   "last_completed_at": "2026-12-05T23:24:11.621Z",
   "last_summary": "§630 SOL decision for LA-613 verified; exact hosted route adopted in canon, MAIN ACK/application pending; §629 v3 preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-D4D5-V3-615 measured allocation reduction"
 }
