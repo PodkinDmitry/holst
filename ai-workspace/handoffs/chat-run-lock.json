@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-578-2026-12-05T18:11:36.648Z",
-  "acquired_at": "2026-12-05T18:11:36.648Z",
-  "expires_at": "2026-12-05T18:16:36.648Z",
-  "heartbeat_at": "2026-12-05T18:11:36.648Z",
-  "last_completed_at": "2026-12-05T18:07:36.826Z",
-  "last_summary": "§577 adaptive budget active; engineering §575 pending; no launch",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T18:12:04.448Z",
+  "last_summary": "§578 MAIN delegation active; ordinary pilot reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Activate bounded MAIN delegation §578"
+  "task": null
 }
