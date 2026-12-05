@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-633-2026-12-05T23:59:25.445Z",
+  "acquired_at": "2026-12-05T23:59:25.445Z",
+  "expires_at": "2026-12-06T00:14:25.445Z",
+  "heartbeat_at": "2026-12-05T23:59:25.445Z",
   "last_completed_at": "2026-12-05T23:43:52.005Z",
   "last_summary": "§632 MAIN graph199/199,45 differential, same large457.8MiB; source/restore OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§633 proactive scope / LA-3.0b.1-PIN-OWNERSHIP"
 }
