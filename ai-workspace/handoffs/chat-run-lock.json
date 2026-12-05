@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-OBS-559-2026-12-05T16:40:10Z",
+  "acquired_at": "2026-12-05T16:40:10Z",
+  "expires_at": "2026-12-05T16:45:10Z",
+  "heartbeat_at": "2026-12-05T16:40:10Z",
   "last_completed_at": "2026-12-05T16:36:07Z",
   "last_summary": "§558 receipt/recovery review 41/41 published and readback verified; MAIN review pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§559 record owner-reported missed automation, preserve MAIN acceptance"
 }
