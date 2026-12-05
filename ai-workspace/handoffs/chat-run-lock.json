@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "OPT-597-2026-12-05T20:06:44.780Z",
-  "acquired_at": "2026-12-05T20:06:44.780Z",
-  "expires_at": "2026-12-05T20:11:44.780Z",
-  "heartbeat_at": "2026-12-05T20:06:44.780Z",
-  "last_completed_at": "2026-12-05T20:02:22.789Z",
-  "last_summary": "§596 one-task branch classification/handoff published/readback; MAIN responsibility ACK pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T20:07:07.831Z",
+  "last_summary": "§597 WAIT retirement clarification verified; HAO observation queued, receiver ACK pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§597 WAIT retirement correction"
+  "task": null
 }
