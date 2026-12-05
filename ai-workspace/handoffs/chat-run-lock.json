@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-552-compact-2026-12-05T16:16:54.523Z",
+  "acquired_at": "2026-12-05T16:16:54.523Z",
+  "expires_at": "2026-12-05T16:26:54.523Z",
+  "heartbeat_at": "2026-12-05T16:16:54.523Z",
   "last_completed_at": "2026-12-05T16:16:12.508Z",
   "last_summary": "§552 journal unconfirmed; exact probe saved Library",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish compact verified §552"
 }
