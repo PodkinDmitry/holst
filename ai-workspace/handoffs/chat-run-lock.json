@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-555-2026-12-05T16:23:29.721Z",
+  "acquired_at": "2026-12-05T16:23:29.721Z",
+  "expires_at": "2026-12-05T16:33:29.721Z",
+  "heartbeat_at": "2026-12-05T16:23:29.721Z",
   "last_completed_at": "2026-12-05T16:18:00Z",
   "last_summary": "§554 A2 exact-core qualification 28/28 synthetic; native/provider OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish §555 exact consent and browser dependency"
 }
