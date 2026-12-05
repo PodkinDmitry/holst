@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "OPT-606-2026-12-05T21:25:50.392Z",
-  "acquired_at": "2026-12-05T21:25:50.392Z",
-  "expires_at": "2026-12-05T21:30:50.392Z",
-  "heartbeat_at": "2026-12-05T21:25:50.392Z",
-  "last_completed_at": "2026-12-05T21:18:55.919Z",
-  "last_summary": "§605 OWNER-EFFORT v1 published and readback verified; product §604 unchanged",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T21:27:28.396Z",
+  "last_summary": "§606 OWNER-EFFORT N2 risk overlay published/readback; native NOT_GRANTED/NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§606 owner effort retry risk calibration only; no product/native execution"
+  "task": null
 }
