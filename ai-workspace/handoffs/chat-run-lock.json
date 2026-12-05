@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-573-2026-12-05T17:37:14.597Z",
+  "acquired_at": "2026-12-05T17:37:14.597Z",
+  "expires_at": "2026-12-05T17:42:14.597Z",
+  "heartbeat_at": "2026-12-05T17:37:14.597Z",
   "last_completed_at": "2026-12-05T17:36:05Z",
   "last_summary": "§572 conditional A3 scope published/readback; WAIT concrete MAIN need/compliant native host",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish MAIN 3.0.5 disposition review and ACK572"
 }
