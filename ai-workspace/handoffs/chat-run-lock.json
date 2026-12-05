@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-BROWSER-560-2026-12-05T16:44:32Z",
-  "acquired_at": "2026-12-05T16:44:32Z",
-  "expires_at": "2026-12-05T16:49:32Z",
-  "heartbeat_at": "2026-12-05T16:44:32Z",
-  "last_completed_at": "2026-12-05T16:40:10Z",
-  "last_summary": "§559 owner feedback and concrete automation priority correction verified; no rerun",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T16:44:32Z",
+  "last_summary": "§560 browser adapter scope reserved; independent review only",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§560 reserve browser operation adapter review scope"
+  "task": null
 }
