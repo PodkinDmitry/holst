@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO2-528",
+  "acquired_at": "2026-12-05T13:57:08.319Z",
+  "expires_at": "2026-12-05T14:05:08.319Z",
+  "heartbeat_at": "2026-12-05T13:57:08.319Z",
   "last_completed_at": "2026-12-05T13:52:55.404Z",
   "last_summary": "§527 expired abandoned lease recovered under owner authorization; job expired; no launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§528 GATE-0 route reassessment only"
 }
