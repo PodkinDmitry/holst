@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-A3-566-2026-12-05T17:01:35Z",
+  "acquired_at": "2026-12-05T17:01:35Z",
+  "expires_at": "2026-12-05T17:06:35Z",
+  "heartbeat_at": "2026-12-05T17:01:35Z",
   "last_completed_at": "2026-12-05T16:59:16Z",
   "last_summary": "§565 integration review 22/22 published/readback; MAIN564 preserved; no native launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§566 reserve isolated A3 exact §388 candidate harness review"
 }
