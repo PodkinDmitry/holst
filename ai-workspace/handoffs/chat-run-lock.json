@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-599-2026-12-05T20:19:00.243Z",
-  "acquired_at": "2026-12-05T20:19:00.243Z",
-  "expires_at": "2026-12-05T20:24:00.243Z",
-  "heartbeat_at": "2026-12-05T20:19:00.243Z",
-  "last_completed_at": "2026-12-05T20:12:53.983Z",
-  "last_summary": "§598 hosted builds601/601, LOCAL-AUTO ACK/return, admission open",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T20:19:12.529Z",
+  "last_summary": "§599 hosted admission 6/6 static, WAIT host/transport/consent",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Record HOSTED-304-LOOPBACK-DELTA admission conditions and WAIT"
+  "task": null
 }
