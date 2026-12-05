@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-609-2026-12-05T21:54:08.414Z",
-  "acquired_at": "2026-12-05T21:54:08.414Z",
-  "expires_at": "2026-12-05T21:59:08.414Z",
-  "heartbeat_at": "2026-12-05T21:54:08.414Z",
-  "last_completed_at": "2026-12-05T21:49:04.527Z",
-  "last_summary": "§608 native delta PASS3/3, receipt accepted, SOL integration ACK pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T21:56:42.810Z",
+  "last_summary": "§609 SOL ACK §608; exact isolated hosted source pinned and accepted; MAIN operational return published, ACK pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-304-INTEGRATION-609: accept §608, pin the exact isolated hosted tree, verify and return MAIN"
+  "task": null
 }
