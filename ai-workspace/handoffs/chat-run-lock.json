@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-632-2026-12-05T23:43:41.400Z",
-  "acquired_at": "2026-12-05T23:43:41.400Z",
-  "expires_at": "2026-12-06T00:13:41.400Z",
-  "heartbeat_at": "2026-12-05T23:43:41.400Z",
-  "last_completed_at": "2026-12-05T23:31:55.391Z",
-  "last_summary": "§631 MAIN -30.8% peak RSS,152/152 and1102/1102 parser equivalence, SOL630 ACK",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T23:43:52.005Z",
+  "last_summary": "§632 MAIN graph199/199,45 differential, same large457.8MiB; source/restore OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 bounded legacy graph validation"
+  "task": null
 }
