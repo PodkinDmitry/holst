@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-BROWSER-PUBLISH-561-2026-12-05T16:48:24Z",
+  "acquired_at": "2026-12-05T16:48:24Z",
+  "expires_at": "2026-12-05T16:53:24Z",
+  "heartbeat_at": "2026-12-05T16:48:24Z",
   "last_completed_at": "2026-12-05T16:44:32Z",
   "last_summary": "§560 browser adapter scope reserved; independent review only",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§561 publish checked browser adapter and close scope"
 }
