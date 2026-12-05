@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-INT-563-2026-12-05T16:53:46Z",
+  "acquired_at": "2026-12-05T16:53:46Z",
+  "expires_at": "2026-12-05T16:58:46Z",
+  "heartbeat_at": "2026-12-05T16:53:46Z",
   "last_completed_at": "2026-12-05T16:53:06.132Z",
   "last_summary": "§562 MAIN receipt accepted, readiness split approved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§563 reserve isolated browser receipt integration review"
 }
