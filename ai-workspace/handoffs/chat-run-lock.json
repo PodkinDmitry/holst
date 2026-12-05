@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-628-2026-12-05T23:15:11.901Z",
+  "acquired_at": "2026-12-05T23:15:11.901Z",
+  "expires_at": "2026-12-05T23:30:11.901Z",
+  "heartbeat_at": "2026-12-05T23:15:11.901Z",
   "last_completed_at": "2026-12-05T23:11:51.757Z",
   "last_summary": "§627 custody simplification verified and SOL integration scope proposed; review pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§628 minimal consumer-side receipt import route and operation boundary"
 }
