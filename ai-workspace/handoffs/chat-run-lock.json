@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "OPT-583-2026-12-05T19:05:22.866Z",
+  "acquired_at": "2026-12-05T19:05:22.866Z",
+  "expires_at": "2026-12-05T19:10:22.866Z",
+  "heartbeat_at": "2026-12-05T19:05:22.866Z",
   "last_completed_at": "2026-12-05T19:04:21.100Z",
   "last_summary": "§582 exact clean pair byte-identical, 109/109 source-backed regressions; native/SOL open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Record systemic standards reliability design only"
 }
