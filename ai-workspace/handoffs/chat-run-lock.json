@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-ATR-551-20261205T161017Z",
+  "acquired_at": "2026-12-05T16:10:17Z",
+  "expires_at": "2026-12-05T16:25:17Z",
+  "heartbeat_at": "2026-12-05T16:10:17Z",
   "last_completed_at": "2026-12-05T16:08:25.216Z",
   "last_summary": "§550 MAIN exact assembled capture 19/19 + local file transport 13/13; browser/source open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§551 owner-approved ATR default-on / actual terminal gate; standards only"
 }
