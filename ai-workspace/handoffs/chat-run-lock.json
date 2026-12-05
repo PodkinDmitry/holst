@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-598-2026-12-05T20:12:41.982Z",
+  "acquired_at": "2026-12-05T20:12:41.982Z",
+  "expires_at": "2026-12-05T20:17:41.982Z",
+  "heartbeat_at": "2026-12-05T20:12:41.982Z",
   "last_completed_at": "2026-12-05T20:07:07.831Z",
   "last_summary": "§597 WAIT retirement clarification verified; HAO observation queued, receiver ACK pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish exact hosted builds and bounded receipt/return"
 }
