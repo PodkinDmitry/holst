@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-550-2026-12-05T16:04:40.743Z",
+  "acquired_at": "2026-12-05T16:04:40.743Z",
+  "expires_at": "2026-12-05T16:14:40.743Z",
+  "heartbeat_at": "2026-12-05T16:04:40.743Z",
   "last_completed_at": "2026-12-05T16:02:49Z",
   "last_summary": "§549 route qualification published; no native job",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish exact assembled synthetic test + local file transport result §550"
 }
