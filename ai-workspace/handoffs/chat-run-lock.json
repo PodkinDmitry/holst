@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-539-2026-12-05T15:07:10.963Z",
+  "acquired_at": "2026-12-05T15:07:10.963Z",
+  "expires_at": "2026-12-05T15:37:10.963Z",
+  "heartbeat_at": "2026-12-05T15:07:10.963Z",
   "last_completed_at": "2026-12-05T15:02:04.882Z",
   "last_summary": "§538 MAIN version discrepancy; exact installed metadata pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§539 legacy source confirmation"
 }
