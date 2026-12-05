@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-611-2026-12-05T22:02:57.929Z",
-  "acquired_at": "2026-12-05T22:02:57.929Z",
-  "expires_at": "2026-12-05T22:32:57.929Z",
-  "heartbeat_at": "2026-12-05T22:02:57.929Z",
-  "last_completed_at": "2026-12-05T21:58:46.530Z",
-  "last_summary": "§610 cumulative automation standard published/readback; MAIN natural application pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T22:03:07.428Z",
+  "last_summary": "§611 MAIN ACK and A2 admission delta published/readback; independent D5/D4 next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-MAIN-611: SOL receipt and A2 off-PC admission reconciliation"
+  "task": null
 }
