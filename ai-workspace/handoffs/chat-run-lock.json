@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-601-2026-12-05T20:29:45.993Z",
-  "acquired_at": "2026-12-05T20:29:45.993Z",
-  "expires_at": "2026-12-05T20:34:45.993Z",
-  "heartbeat_at": "2026-12-05T20:29:45.993Z",
-  "last_completed_at": "2026-12-05T20:23:49.978Z",
-  "last_summary": "§600 LOCAL-AUTO2 retired; archive OK, delete custody unknown; MAIN return",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T20:29:59.801Z",
+  "last_summary": "§601 terminal route fix verified, global editor delta pending, natural regression OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Fix recurrent terminal transition NO_CTA §599"
+  "task": null
 }
