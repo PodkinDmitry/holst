@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-581-2026-12-05T18:49:52.939Z",
+  "acquired_at": "2026-12-05T18:49:52.939Z",
+  "expires_at": "2026-12-05T18:54:52.939Z",
+  "heartbeat_at": "2026-12-05T18:49:52.939Z",
   "last_completed_at": "2026-12-05T18:35:36.389Z",
   "last_summary": "§580 exact static/ext subtree PASS; source transfer/browser blocked",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Correct manual instruction terminal gate only"
 }
