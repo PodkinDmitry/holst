@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "OPT-605-2026-12-05T21:16:53.993Z",
-  "acquired_at": "2026-12-05T21:16:53.993Z",
-  "expires_at": "2026-12-05T21:21:53.993Z",
-  "heartbeat_at": "2026-12-05T21:16:53.993Z",
-  "last_completed_at": "2026-12-05T20:59:12.966Z",
-  "last_summary": "§604 MAIN ACK SOL603, exact kit verified, conditional owner ACTION; native NOT_RUN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T21:18:55.919Z",
+  "last_summary": "§605 OWNER-EFFORT v1 published and readback verified; product §604 unchanged",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§605 owner-effort standard only; no product/native scope"
+  "task": null
 }
