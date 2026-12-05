@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-536-LOCAL-CAPTURE-FEASIBILITY-20261205",
-  "acquired_at": "2026-12-05T14:53:31.992Z",
-  "expires_at": "2026-12-05T15:08:31.992Z",
-  "heartbeat_at": "2026-12-05T14:53:31.992Z",
-  "last_completed_at": "2026-12-05T14:48:22.624Z",
-  "last_summary": "§535 MAIN synthetic eligibility observations; next capture feasibility",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T14:53:41.592Z",
+  "last_summary": "§536 MAIN local capture feasibility; identity-only preflight needed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §536 local capture feasibility"
+  "task": null
 }
