@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-RETIRE-600-2026-12-05T20:23:39.242Z",
+  "acquired_at": "2026-12-05T20:23:39.242Z",
+  "expires_at": "2026-12-05T20:28:39.242Z",
+  "heartbeat_at": "2026-12-05T20:23:39.242Z",
   "last_completed_at": "2026-12-05T20:19:12.529Z",
   "last_summary": "§599 hosted admission 6/6 static, WAIT host/transport/consent",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish one-task branch retirement acceptance §600"
 }
