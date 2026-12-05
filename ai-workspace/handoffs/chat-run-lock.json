@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-620-2026-12-05T22:34:38.751Z",
-  "acquired_at": "2026-12-05T22:34:38.751Z",
-  "expires_at": "2026-12-05T23:04:38.751Z",
-  "heartbeat_at": "2026-12-05T22:34:38.751Z",
-  "last_completed_at": "2026-12-05T22:32:18.448Z",
-  "last_summary": "§619 receipt gate candidate verified/published; SOL disposition and MAIN integration pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T22:34:49.024Z",
+  "last_summary": "§620 MAIN v3 first scoped proof published/readback; next typed package",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 first bounded proof checkpoint"
+  "task": null
 }
