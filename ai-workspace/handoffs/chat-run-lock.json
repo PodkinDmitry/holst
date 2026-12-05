@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-LOCAL-AUTO2-530",
+  "acquired_at": "2026-12-05T14:10:05.400Z",
+  "expires_at": "2026-12-05T14:18:05.400Z",
+  "heartbeat_at": "2026-12-05T14:10:05.400Z",
   "last_completed_at": "2026-12-05T14:00:34.133Z",
   "last_summary": "§529 MAIN ACK; census necessary, direct review only",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§530 direct launcher review publication only"
 }
