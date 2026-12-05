@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-535-MIGRATION-ELIGIBILITY-20261205",
-  "acquired_at": "2026-12-05T14:48:12.711Z",
-  "expires_at": "2026-12-05T15:03:12.711Z",
-  "heartbeat_at": "2026-12-05T14:48:12.711Z",
-  "last_completed_at": "2026-12-05T14:36:21.190Z",
-  "last_summary": "§534 MAIN migration strategy prepared; synthetic review next",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T14:48:22.624Z",
+  "last_summary": "§535 MAIN synthetic eligibility observations; next capture feasibility",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §535 synthetic eligibility review"
+  "task": null
 }
