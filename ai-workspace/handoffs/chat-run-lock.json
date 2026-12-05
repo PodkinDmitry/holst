@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-CUSTODY-624-2026-12-05T22:54:44.118Z",
-  "acquired_at": "2026-12-05T22:54:44.118Z",
-  "expires_at": "2026-12-05T22:59:44.118Z",
-  "heartbeat_at": "2026-12-05T22:54:44.118Z",
-  "last_completed_at": "2026-12-05T22:50:07.329Z",
-  "last_summary": "§623 integrated review candidate verified/published; MAIN/SOL acceptance pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T22:54:57.148Z",
+  "last_summary": "§624 historical preflight compatible; custody delta reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish historical receipt compatibility and reserve narrow custody delta §624"
+  "task": null
 }
