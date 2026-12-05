@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-579-2026-12-05T18:20:55.775Z",
-  "acquired_at": "2026-12-05T18:20:55.775Z",
-  "expires_at": "2026-12-05T18:25:55.775Z",
-  "heartbeat_at": "2026-12-05T18:20:55.775Z",
-  "last_completed_at": "2026-12-05T18:12:04.448Z",
-  "last_summary": "§578 MAIN delegation active; ordinary pilot reserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T18:21:07.870Z",
+  "last_summary": "§579 source candidate and incremental pair verified; clean/native/integration open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Record isolated source and incremental pair §579"
+  "task": null
 }
