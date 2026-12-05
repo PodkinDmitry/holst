@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-608-2026-12-05T21:48:50.572Z",
-  "acquired_at": "2026-12-05T21:48:50.572Z",
-  "expires_at": "2026-12-05T21:53:50.572Z",
-  "heartbeat_at": "2026-12-05T21:48:50.572Z",
-  "last_completed_at": "2026-12-05T21:28:30.511Z",
-  "last_summary": "§607 MAIN corrected launcher UX, 32/32 offline, native OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T21:49:04.527Z",
+  "last_summary": "§608 native delta PASS3/3, receipt accepted, SOL integration ACK pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Record accepted native receipt and SOL integration handoff"
+  "task": null
 }
