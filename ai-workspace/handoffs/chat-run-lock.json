@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-529-CENSUS-DECISION-20261205",
-  "acquired_at": "2026-12-05T14:00:24.241Z",
-  "expires_at": "2026-12-05T14:15:24.241Z",
-  "heartbeat_at": "2026-12-05T14:00:24.241Z",
-  "last_completed_at": "2026-12-05T13:57:20.462Z",
-  "last_summary": "§528 route revised; MAIN need confirmation pending; no job or launch",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T14:00:34.133Z",
+  "last_summary": "§529 MAIN ACK; census necessary, direct review only",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §529 need decision only"
+  "task": null
 }
