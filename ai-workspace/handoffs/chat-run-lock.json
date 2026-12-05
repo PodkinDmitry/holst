@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-626-2026-12-05T23:03:27.567Z",
-  "acquired_at": "2026-12-05T23:03:27.567Z",
-  "expires_at": "2026-12-05T23:33:27.567Z",
-  "heartbeat_at": "2026-12-05T23:03:27.567Z",
-  "last_completed_at": "2026-12-05T23:02:32.750Z",
-  "last_summary": "§625 verified pinned receipt custody delta; review pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T23:03:34.538Z",
+  "last_summary": "§626 stopped before verified publication; isolated branch preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 record codec evidence"
+  "task": null
 }
