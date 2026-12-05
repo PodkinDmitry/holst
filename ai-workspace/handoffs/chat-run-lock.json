@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-ADMISSION-572-2026-12-05T17:35:55Z",
-  "acquired_at": "2026-12-05T17:35:55Z",
-  "expires_at": "2026-12-05T17:40:55Z",
-  "heartbeat_at": "2026-12-05T17:35:55Z",
-  "last_completed_at": "2026-12-05T17:31:47.589Z",
-  "last_summary": "§571 MAIN 3.0.4 deferred delta registered",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T17:36:05Z",
+  "last_summary": "§572 conditional A3 scope published/readback; WAIT concrete MAIN need/compliant native host",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§572 conditional A3 admission publication"
+  "task": null
 }
