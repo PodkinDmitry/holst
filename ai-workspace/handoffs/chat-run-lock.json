@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-614-2026-12-05T22:13:00.465Z",
-  "acquired_at": "2026-12-05T22:13:00.465Z",
-  "expires_at": "2026-12-05T22:43:00.465Z",
-  "heartbeat_at": "2026-12-05T22:13:00.465Z",
-  "last_completed_at": "2026-12-05T22:09:58.821Z",
-  "last_summary": "§613 LOCAL-AUTO audit published/readback; MAIN audit ACK pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T22:13:12.019Z",
+  "last_summary": "§614 D4/D5 capacity design published/readback; SOL disposition pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4/D5 capacity design §614"
+  "task": null
 }
