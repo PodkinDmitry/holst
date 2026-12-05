@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-630-2026-12-05T23:23:36.048Z",
-  "acquired_at": "2026-12-05T23:23:36.048Z",
-  "expires_at": "2026-12-05T23:28:36.048Z",
-  "heartbeat_at": "2026-12-05T23:23:36.048Z",
-  "last_completed_at": "2026-12-05T23:19:43.927Z",
-  "last_summary": "§629 MAIN semantic traversal31/31 +90/90; memory attribution verified, target gate OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T23:24:11.621Z",
+  "last_summary": "§630 SOL decision for LA-613 verified; exact hosted route adopted in canon, MAIN ACK/application pending; §629 v3 preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA-613-INTEGRATION §630 disposition"
+  "task": null
 }
