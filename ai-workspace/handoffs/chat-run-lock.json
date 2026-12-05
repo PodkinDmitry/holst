@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-592-2026-12-05T19:50:59.432Z",
+  "acquired_at": "2026-12-05T19:50:59.432Z",
+  "expires_at": "2026-12-05T19:55:59.432Z",
+  "heartbeat_at": "2026-12-05T19:50:59.432Z",
   "last_completed_at": "2026-12-05T19:50:06.765Z",
   "last_summary": "§591 limited receipt observed; independent adoption open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish exact hosted compatibility and scoped LOCAL-AUTO2 receipt review"
 }
