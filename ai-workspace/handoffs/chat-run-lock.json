@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-533-CENSUS-ACCEPT-20261205",
-  "acquired_at": "2026-12-05T14:24:05.119Z",
-  "expires_at": "2026-12-05T14:39:05.119Z",
-  "heartbeat_at": "2026-12-05T14:24:05.119Z",
-  "last_completed_at": "2026-12-05T14:20:22.145Z",
-  "last_summary": "§532 direct census aggregate verified and published; MAIN ACK pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T14:24:16.621Z",
+  "last_summary": "§533 MAIN accepted aggregate; next off-PC disposition",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §533 independent aggregate acceptance"
+  "task": null
 }
