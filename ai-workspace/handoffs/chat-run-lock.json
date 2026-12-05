@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-603-2026-12-05T20:49:50.091Z",
-  "acquired_at": "2026-12-05T20:49:50.091Z",
-  "expires_at": "2026-12-05T20:54:50.091Z",
-  "heartbeat_at": "2026-12-05T20:49:50.091Z",
-  "last_completed_at": "2026-12-05T20:33:28.077Z",
-  "last_summary": "§602 SOL bounded route handoff published, native gate closed, ACK pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T20:52:27.202Z",
+  "last_summary": "§603 SOL ACK §602, exact §414 recovered; hosted304 kit READY_OFFLINE; native WAIT_HOST_AND_CONSENT; return MAIN published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish SOL ACK, scoped HOSTED-304-LOOPBACK-DELTA readiness and return to MAIN"
+  "task": null
 }
