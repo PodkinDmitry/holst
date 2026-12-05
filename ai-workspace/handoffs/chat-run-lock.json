@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "OPT-583-2026-12-05T19:05:22.866Z",
-  "acquired_at": "2026-12-05T19:05:22.866Z",
-  "expires_at": "2026-12-05T19:10:22.866Z",
-  "heartbeat_at": "2026-12-05T19:05:22.866Z",
-  "last_completed_at": "2026-12-05T19:04:21.100Z",
-  "last_summary": "§582 exact clean pair byte-identical, 109/109 source-backed regressions; native/SOL open",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T19:05:43.126Z",
+  "last_summary": "§583 systemic standards design recorded, proposal only; §582 preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Record systemic standards reliability design only"
+  "task": null
 }
