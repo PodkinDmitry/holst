@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-601-2026-12-05T20:29:45.993Z",
+  "acquired_at": "2026-12-05T20:29:45.993Z",
+  "expires_at": "2026-12-05T20:34:45.993Z",
+  "heartbeat_at": "2026-12-05T20:29:45.993Z",
   "last_completed_at": "2026-12-05T20:23:49.978Z",
   "last_summary": "§600 LOCAL-AUTO2 retired; archive OK, delete custody unknown; MAIN return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Fix recurrent terminal transition NO_CTA §599"
 }
