@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-607-2026-12-05T21:28:16.881Z",
+  "acquired_at": "2026-12-05T21:28:16.881Z",
+  "expires_at": "2026-12-05T21:33:16.881Z",
+  "heartbeat_at": "2026-12-05T21:28:16.881Z",
   "last_completed_at": "2026-12-05T21:27:28.396Z",
   "last_summary": "§606 OWNER-EFFORT N2 risk overlay published/readback; native NOT_GRANTED/NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Record exact isolated Windows UX repair and owner risk feedback"
 }
