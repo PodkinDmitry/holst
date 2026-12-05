@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-RECEIPT-619-2026-12-05T22:32:07.479Z",
-  "acquired_at": "2026-12-05T22:32:07.479Z",
-  "expires_at": "2026-12-05T22:37:07.479Z",
-  "heartbeat_at": "2026-12-05T22:32:07.479Z",
-  "last_completed_at": "2026-12-05T22:31:02.441Z",
-  "last_summary": "§618 MAIN ACK/reservation verified; bounded engineering started",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T22:32:18.448Z",
+  "last_summary": "§619 receipt gate candidate verified/published; SOL disposition and MAIN integration pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish verified LA-613-RECEIPT-GATE candidate §619"
+  "task": null
 }
