@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-COVERAGE-553-2026-12-05T16:18:00Z",
-  "acquired_at": "2026-12-05T16:18:00Z",
-  "expires_at": "2026-12-05T16:33:00Z",
-  "heartbeat_at": "2026-12-05T16:18:00Z",
-  "last_completed_at": "2026-12-05T16:17:00.312Z",
-  "last_summary": "§552 MAIN passive route blocked; exact synthetic browser probe prepared/readback verified; native consent pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T16:18:00Z",
+  "last_summary": "§553 full-horizon coverage policy and independent package preflight reservation published/readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§553 full-horizon automation standard and independent package verifier reservation"
+  "task": null
 }
