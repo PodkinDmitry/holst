@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-CHECKPOINT-589-2026-12-05T19:43:22.875Z",
+  "acquired_at": "2026-12-05T19:43:22.875Z",
+  "expires_at": "2026-12-05T19:46:22.875Z",
+  "heartbeat_at": "2026-12-05T19:43:22.875Z",
   "last_completed_at": "2026-12-05T19:42:52.235Z",
   "last_summary": "§589 WAIT/STOP coverage gate published/readback; HAO-OBS reply readback verified; natural adoption pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Align CHECKPOINT_SECTION with appended §589"
 }
