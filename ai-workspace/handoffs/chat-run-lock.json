@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-RETIREMENT-596-2026-12-05T20:02:05.137Z",
-  "acquired_at": "2026-12-05T20:02:05.137Z",
-  "expires_at": "2026-12-05T20:07:05.137Z",
-  "heartbeat_at": "2026-12-05T20:02:05.137Z",
-  "last_completed_at": "2026-12-05T19:58:30.369Z",
-  "last_summary": "§595 one-task retirement standard readback; §594 preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T20:02:22.789Z",
+  "last_summary": "§596 one-task branch classification/handoff published/readback; MAIN responsibility ACK pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§596 branch retirement"
+  "task": null
 }
