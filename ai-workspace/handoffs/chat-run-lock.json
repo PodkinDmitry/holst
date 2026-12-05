@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-574-2026-12-05T17:45:35.796Z",
-  "acquired_at": "2026-12-05T17:45:35.796Z",
-  "expires_at": "2026-12-05T17:50:35.796Z",
-  "heartbeat_at": "2026-12-05T17:45:35.796Z",
-  "last_completed_at": "2026-12-05T17:37:24.767Z",
-  "last_summary": "§573 MAIN 3.0.5 disposition review; ACK572; acceptance open",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T17:45:48.327Z",
+  "last_summary": "§574 MAIN integration composition ready; WAIT SOL target/admission",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish MAIN 3.0 integration composition; WAIT SOL"
+  "task": null
 }
