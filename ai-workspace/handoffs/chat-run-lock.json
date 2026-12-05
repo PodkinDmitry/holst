@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-587-2026-12-05T19:34:28.056Z",
-  "acquired_at": "2026-12-05T19:34:28.056Z",
-  "expires_at": "2026-12-05T19:39:28.056Z",
-  "heartbeat_at": "2026-12-05T19:34:28.056Z",
-  "last_completed_at": "2026-12-05T19:32:56.834Z",
-  "last_summary": "§586 forecast and requirement output correction verified; natural adoption pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T19:34:41.594Z",
+  "last_summary": "§587 prior+7 UI sinks/71 checks verified, forecast r1; native/hosted/SOL open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish exact isolated terminology candidate and §585–586 ACK"
+  "task": null
 }
