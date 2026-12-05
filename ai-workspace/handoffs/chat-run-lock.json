@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-618-2026-12-05T22:30:22.707Z",
-  "acquired_at": "2026-12-05T22:30:22.707Z",
-  "expires_at": "2026-12-05T23:00:22.707Z",
-  "heartbeat_at": "2026-12-05T22:30:22.707Z",
-  "last_completed_at": "2026-12-05T22:29:29.645Z",
-  "last_summary": "§617 scope-aware continuation standard published/readback; preserve §616",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-05T22:30:29.107Z",
+  "last_summary": "§618 stopped before verified publication",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 ACK/reservation"
+  "task": null
 }
