@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-689-2026-12-06T16:02:39.830Z",
+  "acquired_at": "2026-12-06T16:02:39.830Z",
+  "expires_at": "2026-12-06T16:12:39.830Z",
+  "heartbeat_at": "2026-12-06T16:02:39.830Z",
   "last_completed_at": "2026-12-06T15:50:23.023Z",
   "last_summary": "§688 verified D4/D5 source test map and published clear next step; browser STOP remains",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish verified isolated D4/D5 v3 recovery source test build"
 }
