@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-683-HAO-PUBLICATION-2026-12-06T15:26:02.012Z",
+  "acquired_at": "2026-12-06T15:26:02.012Z",
+  "expires_at": "2026-12-06T15:41:02.012Z",
+  "heartbeat_at": "2026-12-06T15:26:02.012Z",
   "last_completed_at": "2026-12-06T15:19:58.771Z",
   "last_summary": "§682 local owner language and executor handoff repair published/read back; global HAO editor pending; natural regression OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "683 HAO publication and cancel unwarranted Work handoff"
 }
