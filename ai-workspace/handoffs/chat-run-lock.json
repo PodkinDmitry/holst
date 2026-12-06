@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-640-2026-12-06T00:19:51.543Z",
+  "acquired_at": "2026-12-06T00:19:51.543Z",
+  "expires_at": "2026-12-06T00:24:51.543Z",
+  "heartbeat_at": "2026-12-06T00:19:51.543Z",
   "last_completed_at": "2026-12-06T00:18:43.743Z",
   "last_summary": "§639 LOCAL-AUTO2 static partial-caps counterexample, proposed sequential test-only scope; §638 MAIN preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§637 independent acceptance and §639 sequential assignment"
 }
