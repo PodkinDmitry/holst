@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-XOD-D4D5-V3-615-2026-12-06T01:14:46.016Z",
-  "acquired_at": "2026-12-06T01:14:46.016Z",
-  "expires_at": "2026-12-06T01:34:46.016Z",
-  "heartbeat_at": "2026-12-06T01:14:46.016Z",
-  "last_completed_at": "2026-12-06T01:14:33.402Z",
-  "last_summary": "§650 LOCAL-AUTO2 legacy global frame style test prepared; model PASS, SOL review OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T01:15:51.675Z",
+  "last_summary": "§651 MAIN combined Node 2 stress PASS, 11 characterization; ack-loss RED, SOL review and LOCAL-AUTO2 preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish combined Node test checkpoint, independent MAIN D4/D5"
+  "task": null
 }
