@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-682-OWNER-LANGUAGE-2026-12-06T15:18:00.780Z",
+  "acquired_at": "2026-12-06T15:18:00.780Z",
+  "expires_at": "2026-12-06T15:33:00.780Z",
+  "heartbeat_at": "2026-12-06T15:18:00.780Z",
   "last_completed_at": "2026-12-06T15:02:45.058Z",
   "last_summary": "§681 SOL ACK §680 administrator refusal; alternative eligibility checked, WAIT_AUTHORIZED_OFF_PC_BROWSER",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "682 user communication and Work handoff repair"
 }
