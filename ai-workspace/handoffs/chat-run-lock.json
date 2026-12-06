@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-656-2026-12-06T01:35:42.537Z",
-  "acquired_at": "2026-12-06T01:35:42.537Z",
-  "expires_at": "2026-12-06T01:50:42.537Z",
-  "heartbeat_at": "2026-12-06T01:35:42.537Z",
-  "last_completed_at": "2026-12-06T01:33:15.591Z",
-  "last_summary": "§655 MAIN outcome correction verified and published; LOCAL-AUTO2 preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T01:35:53.934Z",
+  "last_summary": "§656 LOCAL-AUTO2 quote-panel dark contrast candidate; §655 archived exact; §654 SOL review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§656 rollover and independent quote contrast proposal"
+  "task": null
 }
