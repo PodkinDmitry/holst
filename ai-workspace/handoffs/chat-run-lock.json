@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-657-2026-12-06T01:39:41.524Z",
-  "acquired_at": "2026-12-06T01:39:41.524Z",
-  "expires_at": "2026-12-06T01:44:41.524Z",
-  "heartbeat_at": "2026-12-06T01:39:41.524Z",
-  "last_completed_at": "2026-12-06T01:35:53.934Z",
-  "last_summary": "§656 LOCAL-AUTO2 quote-panel dark contrast candidate; §655 archived exact; §654 SOL review OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T01:40:11.892Z",
+  "last_summary": "§657 SOL accepted §654 docked table test and assigned §656 quote contrast; MAIN preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§654 independent patch acceptance and §656 quote panel test assignment"
+  "task": null
 }
