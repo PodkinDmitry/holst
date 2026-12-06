@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-694-2026-12-06T17:39:50.464Z",
+  "acquired_at": "2026-12-06T17:39:50.464Z",
+  "expires_at": "2026-12-06T17:44:50.464Z",
+  "heartbeat_at": "2026-12-06T17:39:50.464Z",
   "last_completed_at": "2026-12-06T17:37:29.657Z",
   "last_summary": "§693 proactive cumulative gate published/readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§694 direct USER standards correction; no product/native"
 }
