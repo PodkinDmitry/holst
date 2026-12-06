@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-649-2026-12-06T01:06:11.002Z",
+  "acquired_at": "2026-12-06T01:06:11.002Z",
+  "expires_at": "2026-12-06T01:11:11.002Z",
+  "heartbeat_at": "2026-12-06T01:06:11.002Z",
   "last_completed_at": "2026-12-06T00:59:24.025Z",
   "last_summary": "§648 LOCAL-AUTO2 isolated creation scratch patch conditional model RED; SOL review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§648 independent prep acceptance and next 3.0b.5 coverage assignment"
 }
