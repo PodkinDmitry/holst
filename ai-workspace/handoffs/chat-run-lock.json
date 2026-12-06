@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-666-2026-12-06T10:54:31.195Z",
+  "acquired_at": "2026-12-06T10:54:31.195Z",
+  "expires_at": "2026-12-06T10:59:31.195Z",
+  "heartbeat_at": "2026-12-06T10:54:31.195Z",
   "last_completed_at": "2026-12-06T10:52:46.760Z",
   "last_summary": "§665 MAIN exact rollover; bridge preflight; LOCAL-AUTO2 preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§662 breadcrumb test acceptance and nested text placement assignment"
 }
