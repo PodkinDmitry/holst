@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-iterator-rollover-2026-12-06T11:10:47.059Z",
-  "acquired_at": "2026-12-06T11:10:47.059Z",
-  "expires_at": "2026-12-06T11:25:47.059Z",
-  "heartbeat_at": "2026-12-06T11:10:47.059Z",
-  "last_completed_at": "2026-12-06T11:06:38.775Z",
-  "last_summary": "§667 MAIN authenticated restore bridge proof; SOL §666/LOCAL-AUTO2 preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T11:10:58.514Z",
+  "last_summary": "§668 mandatory rollover complete; iterator preflight",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 mandatory rollover before iterator"
+  "task": null
 }
