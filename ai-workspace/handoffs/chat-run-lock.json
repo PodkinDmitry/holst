@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-691-2026-12-06T17:21:27.381Z",
+  "acquired_at": "2026-12-06T17:21:27.381Z",
+  "expires_at": "2026-12-06T17:31:27.381Z",
+  "heartbeat_at": "2026-12-06T17:21:27.381Z",
   "last_completed_at": "2026-12-06T16:22:05.307Z",
   "last_summary": "§690 target adapter/cutpoint code verified in model and published; real browser still gated",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish cold restart test runner prepared without browser launch"
 }
