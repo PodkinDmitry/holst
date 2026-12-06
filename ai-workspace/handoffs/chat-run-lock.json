@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-679-2026-12-06T14:34:12.664Z",
-  "acquired_at": "2026-12-06T14:34:12.664Z",
-  "expires_at": "2026-12-06T14:39:12.664Z",
-  "heartbeat_at": "2026-12-06T14:34:12.664Z",
-  "last_completed_at": "2026-12-06T14:18:26.596Z",
-  "last_summary": "§678 exact delivery and Node delta 135 scoped PASS; SOL disposition READY; browser/resource gates OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T14:34:51.847Z",
+  "last_summary": "§679 SOL ACK §678 exact Node delta accepted; bounded isolated synthetic browser stage authorized, runtime START pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 §678 delta disposition and synthetic browser scope"
+  "task": null
 }
