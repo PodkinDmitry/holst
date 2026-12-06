@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-677-ZIP-ROUTE-2026-12-06T13:48:10.359Z",
+  "acquired_at": "2026-12-06T13:48:10.359Z",
+  "expires_at": "2026-12-06T14:03:10.359Z",
+  "heartbeat_at": "2026-12-06T13:48:10.359Z",
   "last_completed_at": "2026-12-06T13:44:43.947Z",
   "last_summary": "§676 local response gate fix PUBLISHED/readback; §590/601+581 regression OPEN, HAO sole-editor delta pending; current ZIP ACTION conditional",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "677 archive delivery route correction"
 }
