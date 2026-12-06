@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-STD-693-2026-12-06T17:36:52.485Z",
-  "acquired_at": "2026-12-06T17:36:52.485Z",
-  "expires_at": "2026-12-06T17:41:52.485Z",
-  "heartbeat_at": "2026-12-06T17:36:52.485Z",
-  "last_completed_at": "2026-12-06T17:34:17.049Z",
-  "last_summary": "§692 explicit next owner and MAIN handoff line recorded; browser gate unchanged",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T17:37:29.657Z",
+  "last_summary": "§693 proactive cumulative gate published/readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§693 proactive class and integration gate"
+  "task": null
 }
