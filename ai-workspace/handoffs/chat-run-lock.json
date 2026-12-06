@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-642-2026-12-06T00:30:36.014Z",
-  "acquired_at": "2026-12-06T00:30:36.014Z",
-  "expires_at": "2026-12-06T00:45:36.014Z",
-  "heartbeat_at": "2026-12-06T00:30:36.014Z",
-  "last_completed_at": "2026-12-06T00:26:03.961Z",
-  "last_summary": "§641 LOCAL-AUTO2 partial caps scratch patch verified, conditional source-model RED; SOL/MAIN acceptance OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T00:30:48.196Z",
+  "last_summary": "§642 LOCAL-AUTO2 zoom interruption proposal, existing suite reused; §641 SOL acceptance pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§642 independent zoom interruption candidate"
+  "task": null
 }
