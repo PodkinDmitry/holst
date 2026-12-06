@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-646-2026-12-06T00:47:32.096Z",
-  "acquired_at": "2026-12-06T00:47:32.096Z",
-  "expires_at": "2026-12-06T01:02:32.096Z",
-  "heartbeat_at": "2026-12-06T00:47:32.096Z",
-  "last_completed_at": "2026-12-06T00:45:45.936Z",
-  "last_summary": "§645 MAIN v3 staged writer scoped model22/22 disk7/7+2 stress; SOL/combined/runtime OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T00:47:42.320Z",
+  "last_summary": "§646 LOCAL-AUTO2 deferred isolation-create proposal published; §645 MAIN preserved; SOL §644 review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§646 publish deferred isolation-create proposal"
+  "task": null
 }
