@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-635-2026-12-06T00:03:24.866Z",
-  "acquired_at": "2026-12-06T00:03:24.866Z",
-  "expires_at": "2026-12-06T00:33:24.866Z",
-  "heartbeat_at": "2026-12-06T00:03:24.866Z",
-  "last_completed_at": "2026-12-06T00:02:31.379Z",
-  "last_summary": "§634 LOCAL-AUTO2 reuse exact existing graph regression, SOL assignment WAIT",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T00:03:36.820Z",
+  "last_summary": "§635 MAIN source candidate 29/29 synthetic, exact composition OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 §635"
+  "task": null
 }
