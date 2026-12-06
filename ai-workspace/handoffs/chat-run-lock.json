@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-XOD-D4D5-V3-615-aeeb8576",
-  "acquired_at": "2026-12-06T00:44:28.905Z",
-  "expires_at": "2026-12-06T01:04:28.905Z",
-  "heartbeat_at": "2026-12-06T00:44:28.905Z",
-  "last_completed_at": "2026-12-06T00:40:58.417Z",
-  "last_summary": "§644 LOCAL-AUTO2 zoom interruption scratch patch full-file PASS, source-model RED; SOL review OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T00:45:45.936Z",
+  "last_summary": "§645 MAIN v3 staged writer scoped model22/22 disk7/7+2 stress; SOL/combined/runtime OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 staged writer checkpoint"
+  "task": null
 }
