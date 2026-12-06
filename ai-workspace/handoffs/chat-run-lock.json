@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-681-2026-12-06T15:02:11.366Z",
-  "acquired_at": "2026-12-06T15:02:11.366Z",
-  "expires_at": "2026-12-06T15:07:11.366Z",
-  "heartbeat_at": "2026-12-06T15:02:11.366Z",
-  "last_completed_at": "2026-12-06T14:47:01.181Z",
-  "last_summary": "§680 §679 ACK; isolated browser preflight BLOCKED_BY_ADMINISTRATOR, small/resource NOT_RUN, SOL return",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T15:02:45.058Z",
+  "last_summary": "§681 SOL ACK §680 administrator refusal; alternative eligibility checked, WAIT_AUTHORIZED_OFF_PC_BROWSER",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5-V3 browser refusal §680 return and alternative eligibility"
+  "task": null
 }
