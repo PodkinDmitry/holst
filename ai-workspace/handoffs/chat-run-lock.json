@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-643-2026-12-06T00:34:05.878Z",
+  "acquired_at": "2026-12-06T00:34:05.878Z",
+  "expires_at": "2026-12-06T00:39:05.878Z",
+  "heartbeat_at": "2026-12-06T00:34:05.878Z",
   "last_completed_at": "2026-12-06T00:30:48.196Z",
   "last_summary": "§642 LOCAL-AUTO2 zoom interruption proposal, existing suite reused; §641 SOL acceptance pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§641 acceptance and §642 zoom assignment"
 }
