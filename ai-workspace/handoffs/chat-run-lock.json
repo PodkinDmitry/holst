@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-647-2026-12-06T00:51:30.073Z",
-  "acquired_at": "2026-12-06T00:51:30.073Z",
-  "expires_at": "2026-12-06T00:56:30.073Z",
-  "heartbeat_at": "2026-12-06T00:51:30.073Z",
-  "last_completed_at": "2026-12-06T00:47:42.320Z",
-  "last_summary": "§646 LOCAL-AUTO2 deferred isolation-create proposal published; §645 MAIN preserved; SOL §644 review OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T00:51:59.116Z",
+  "last_summary": "§647 SOL accepted §644 zoom test prep and assigned §646 isolated-create; MAIN preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§644 acceptance and §646 isolated-create test assignment"
+  "task": null
 }
