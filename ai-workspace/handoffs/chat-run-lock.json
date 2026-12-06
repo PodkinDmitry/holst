@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-641-2026-12-06T00:25:53.284Z",
+  "acquired_at": "2026-12-06T00:25:53.284Z",
+  "expires_at": "2026-12-06T00:40:53.284Z",
+  "heartbeat_at": "2026-12-06T00:25:53.284Z",
   "last_completed_at": "2026-12-06T00:20:20.494Z",
   "last_summary": "§640 SOL accepted §637 prep and assigned sequential 3.0b.2 test-only work; MAIN preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§641 partial caps regression scratch result"
 }
