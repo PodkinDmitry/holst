@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-692-2026-12-06T17:33:21.886Z",
-  "acquired_at": "2026-12-06T17:33:21.886Z",
-  "expires_at": "2026-12-06T17:39:21.886Z",
-  "heartbeat_at": "2026-12-06T17:33:21.886Z",
-  "last_completed_at": "2026-12-06T17:22:40.221Z",
-  "last_summary": "§691 cold-restart runner verified on model; real browser awaits admitted off-PC runtime",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T17:34:17.049Z",
+  "last_summary": "§692 explicit next owner and MAIN handoff line recorded; browser gate unchanged",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Persist visible SOL/MAIN next-owner and handoff status"
+  "task": null
 }
