@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-687-2026-12-06T15:45:40.704Z",
+  "acquired_at": "2026-12-06T15:45:40.704Z",
+  "expires_at": "2026-12-06T15:55:40.704Z",
+  "heartbeat_at": "2026-12-06T15:45:40.704Z",
   "last_completed_at": "2026-12-06T15:43:25.258Z",
   "last_summary": "§686 one owner-authorized Chrome probe ended before page; temp cleaned; route STOP; verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Incremental owner-effort audit §687"
 }
