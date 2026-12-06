@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-702-F1-EXTENDED-2026-12-06T19:29:48.149Z",
+  "acquired_at": "2026-12-06T19:29:48.149Z",
+  "expires_at": "2026-12-06T19:44:48.149Z",
+  "heartbeat_at": "2026-12-06T19:29:48.149Z",
   "last_completed_at": "2026-12-06T19:20:37.594Z",
   "last_summary": "§701 two isolated builds/model checks verified; exact source delta Library readback, private Git object readback failed; no CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§702 F1 extended source and compatibility model verification; publish exact Library result only; no CI"
 }
