@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-690-2026-12-06T16:20:48.240Z",
-  "acquired_at": "2026-12-06T16:20:48.240Z",
-  "expires_at": "2026-12-06T16:30:48.240Z",
-  "heartbeat_at": "2026-12-06T16:20:48.240Z",
-  "last_completed_at": "2026-12-06T16:04:03.420Z",
-  "last_summary": "§689 isolated v3 test build verified and published, source stage only; no browser",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T16:22:05.307Z",
+  "last_summary": "§690 target adapter/cutpoint code verified in model and published; real browser still gated",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish synthetic D4/D5 target interruption and resume code"
+  "task": null
 }
