@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-652-rollover-2026-12-06T01:20:55.944Z",
-  "acquired_at": "2026-12-06T01:20:55.944Z",
-  "expires_at": "2026-12-06T01:35:55.944Z",
-  "heartbeat_at": "2026-12-06T01:20:55.944Z",
-  "last_completed_at": "2026-12-06T01:15:51.675Z",
-  "last_summary": "§651 MAIN combined Node 2 stress PASS, 11 characterization; ack-loss RED, SOL review and LOCAL-AUTO2 preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T01:21:06.273Z",
+  "last_summary": "§652 rollover verified, bounded MAIN correction start",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§651 exact rollover"
+  "task": null
 }
