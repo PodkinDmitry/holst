@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-prefix-rollover-2026-12-06T11:24:59.023Z",
+  "acquired_at": "2026-12-06T11:24:59.023Z",
+  "expires_at": "2026-12-06T11:39:59.023Z",
+  "heartbeat_at": "2026-12-06T11:24:59.023Z",
   "last_completed_at": "2026-12-06T11:22:39.480Z",
   "last_summary": "§669 MAIN full tree correction and bounded reread proof verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-D4D5-V3-615 mandatory rollover"
 }
