@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-676-UX-ROOT-CAUSE-2026-12-06T13:42:26.406Z",
+  "acquired_at": "2026-12-06T13:42:26.406Z",
+  "expires_at": "2026-12-06T13:57:26.406Z",
+  "heartbeat_at": "2026-12-06T13:42:26.406Z",
   "last_completed_at": "2026-12-06T12:21:17.875Z",
   "last_summary": "§675 MAIN ACK §674; exact Node runtime available, input delivery unverified; WAIT_EXACT_INPUT_DELIVERY; checkpoint readback PASS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§675 user confusion incident §590/601: local gate correction and HAO editor delta"
 }
