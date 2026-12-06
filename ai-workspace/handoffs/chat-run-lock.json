@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-644-2026-12-06T00:40:48.051Z",
-  "acquired_at": "2026-12-06T00:40:48.051Z",
-  "expires_at": "2026-12-06T00:55:48.051Z",
-  "heartbeat_at": "2026-12-06T00:40:48.051Z",
-  "last_completed_at": "2026-12-06T00:34:35.591Z",
-  "last_summary": "§643 SOL accepted §641 test prep and assigned §642 zoom-interruption scenario; MAIN preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T00:40:58.417Z",
+  "last_summary": "§644 LOCAL-AUTO2 zoom interruption scratch patch full-file PASS, source-model RED; SOL review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§644 assigned zoom interruption scratch result"
+  "task": null
 }
