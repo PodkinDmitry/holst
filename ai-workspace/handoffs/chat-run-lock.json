@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-XOD-D4D5-restore-model-2026-12-06T02:15:14.685Z",
-  "acquired_at": "2026-12-06T02:15:14.685Z",
-  "expires_at": "2026-12-06T02:30:14.685Z",
-  "heartbeat_at": "2026-12-06T02:15:14.685Z",
-  "last_completed_at": "2026-12-06T02:09:36.132Z",
-  "last_summary": "§663 MAIN exact rollover; restore model preflight; LOCAL-AUTO2 preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T02:15:36.967Z",
+  "last_summary": "§664 MAIN verified synthetic restore model; LOCAL-AUTO2 preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 publish test-only restore model"
+  "task": null
 }
