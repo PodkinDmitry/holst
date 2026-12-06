@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-634-2026-12-06T00:02:21.277Z",
+  "acquired_at": "2026-12-06T00:02:21.277Z",
+  "expires_at": "2026-12-06T00:17:21.277Z",
+  "heartbeat_at": "2026-12-06T00:02:21.277Z",
   "last_completed_at": "2026-12-05T23:59:35.784Z",
   "last_summary": "§633 LOCAL-AUTO2 source-backed 3.0b.1 counterexample; SOL scope proposed, MAIN unchanged",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§634 exact existing regression contour, read-only scope prep"
 }
