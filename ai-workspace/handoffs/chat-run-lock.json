@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-650-2026-12-06T01:14:20.826Z",
+  "acquired_at": "2026-12-06T01:14:20.826Z",
+  "expires_at": "2026-12-06T01:29:20.826Z",
+  "heartbeat_at": "2026-12-06T01:14:20.826Z",
   "last_completed_at": "2026-12-06T01:06:41.549Z",
   "last_summary": "§649 SOL accepted §648 isolated-create test prep and assigned 3.0b.5 coverage review; MAIN preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§650 assigned legacy frame styles coverage"
 }
