@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-700-FULL-BUILD-PREP-2026-12-06T18:57:29.731Z",
+  "acquired_at": "2026-12-06T18:57:29.731Z",
+  "expires_at": "2026-12-06T19:12:29.731Z",
+  "heartbeat_at": "2026-12-06T18:57:29.731Z",
   "last_completed_at": "2026-12-06T18:54:01.287Z",
   "last_summary": "§699 one authorized Ubuntu22.04 Actions run terminal success; synthetic recovery cold restart verified; no further CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§699 source-only review and minimal full-build acceptance scenario, no CI"
 }
