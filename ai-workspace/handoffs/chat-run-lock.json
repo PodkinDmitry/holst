@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-662-2026-12-06T02:06:40.309Z",
-  "acquired_at": "2026-12-06T02:06:40.309Z",
-  "expires_at": "2026-12-06T02:21:40.309Z",
-  "heartbeat_at": "2026-12-06T02:06:40.309Z",
-  "last_completed_at": "2026-12-06T02:05:25.122Z",
-  "last_summary": "§661 MAIN measured memory delta and restore proposal; LOCAL-AUTO2 preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T02:06:51.201Z",
+  "last_summary": "§662 LOCAL-AUTO2 breadcrumb scratch prep; hit sampler 4/4; MAIN §661 preserved; SOL review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§662 assigned breadcrumb test prep"
+  "task": null
 }
