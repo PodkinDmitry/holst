@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-701-FULL-TEST-BUILD-2026-12-06T19:09:21.881Z",
+  "acquired_at": "2026-12-06T19:09:21.881Z",
+  "expires_at": "2026-12-06T19:24:21.881Z",
+  "heartbeat_at": "2026-12-06T19:09:21.881Z",
   "last_completed_at": "2026-12-06T18:59:29.373Z",
   "last_summary": "§700 source review and full-build test scenario prepared, no CI or product changes",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§700 F1 test-only adapter and full-build model evidence publication; no CI"
 }
