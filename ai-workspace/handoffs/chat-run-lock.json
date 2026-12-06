@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-653-2026-12-06T01:22:24.208Z",
-  "acquired_at": "2026-12-06T01:22:24.208Z",
-  "expires_at": "2026-12-06T01:27:24.208Z",
-  "heartbeat_at": "2026-12-06T01:22:24.208Z",
-  "last_completed_at": "2026-12-06T01:21:06.273Z",
-  "last_summary": "§652 rollover verified, bounded MAIN correction start",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T01:22:53.890Z",
+  "last_summary": "§653 SOL accepts §650 coverage, five-patch composition verified, next empty-table scope assigned; MAIN preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§650 independent prep acceptance and next §27.4 coverage assignment"
+  "task": null
 }
