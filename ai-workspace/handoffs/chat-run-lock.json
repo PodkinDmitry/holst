@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-685-2026-12-06T15:34:22.128Z",
+  "acquired_at": "2026-12-06T15:34:22.128Z",
+  "expires_at": "2026-12-06T15:44:22.128Z",
+  "heartbeat_at": "2026-12-06T15:34:22.128Z",
   "last_completed_at": "2026-12-06T15:30:53.479Z",
   "last_summary": "§684 anti-loop protocol/journal verified; product gates unchanged; natural regression open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4/D5 acceptance route and independent D5 backup coverage wording"
 }
