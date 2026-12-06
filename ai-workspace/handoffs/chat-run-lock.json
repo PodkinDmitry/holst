@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-688-2026-12-06T15:49:25.787Z",
-  "acquired_at": "2026-12-06T15:49:25.787Z",
-  "expires_at": "2026-12-06T15:59:25.787Z",
-  "heartbeat_at": "2026-12-06T15:49:25.787Z",
-  "last_completed_at": "2026-12-06T15:45:48.479Z",
-  "last_summary": "§687 publication stopped",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T15:50:23.023Z",
+  "last_summary": "§688 verified D4/D5 source test map and published clear next step; browser STOP remains",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4/D5 source-only test preparation and plain next step"
+  "task": null
 }
