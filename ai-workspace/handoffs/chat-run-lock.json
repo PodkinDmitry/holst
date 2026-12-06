@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-678-EXACT-NODE-2026-12-06T14:16:51.914Z",
-  "acquired_at": "2026-12-06T14:16:51.914Z",
-  "expires_at": "2026-12-06T14:31:51.914Z",
-  "heartbeat_at": "2026-12-06T14:16:51.914Z",
-  "last_completed_at": "2026-12-06T13:48:51.040Z",
-  "last_summary": "§677 route correction; archive delivery pending; exact source page verified, user browser unknown",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T14:18:26.596Z",
+  "last_summary": "§678 exact delivery and Node delta 135 scoped PASS; SOL disposition READY; browser/resource gates OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "678 exact archive delivery and Node delta evidence"
+  "task": null
 }
