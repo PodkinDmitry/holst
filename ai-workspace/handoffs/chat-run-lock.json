@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-635-2026-12-06T00:03:24.866Z",
+  "acquired_at": "2026-12-06T00:03:24.866Z",
+  "expires_at": "2026-12-06T00:33:24.866Z",
+  "heartbeat_at": "2026-12-06T00:03:24.866Z",
   "last_completed_at": "2026-12-06T00:02:31.379Z",
   "last_summary": "§634 LOCAL-AUTO2 reuse exact existing graph regression, SOL assignment WAIT",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-D4D5-V3-615 §635"
 }
