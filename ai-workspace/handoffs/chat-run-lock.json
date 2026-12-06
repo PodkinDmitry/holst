@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-658-2026-12-06T01:46:01.793Z",
-  "acquired_at": "2026-12-06T01:46:01.793Z",
-  "expires_at": "2026-12-06T02:01:01.793Z",
-  "heartbeat_at": "2026-12-06T01:46:01.793Z",
-  "last_completed_at": "2026-12-06T01:40:11.892Z",
-  "last_summary": "§657 SOL accepted §654 docked table test and assigned §656 quote contrast; MAIN preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T01:46:16.148Z",
+  "last_summary": "§658 LOCAL-AUTO2 quote contrast scratch prep; sampler 6/6; SOL review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§658 assigned quote contrast test prep"
+  "task": null
 }
