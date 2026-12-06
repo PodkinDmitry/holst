@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-XOD-D4D5-boundary-2026-12-06T01:52:33.781Z",
-  "acquired_at": "2026-12-06T01:52:33.781Z",
-  "expires_at": "2026-12-06T02:12:33.781Z",
-  "heartbeat_at": "2026-12-06T01:52:33.781Z",
-  "last_completed_at": "2026-12-06T01:46:16.148Z",
-  "last_summary": "§658 LOCAL-AUTO2 quote contrast scratch prep; sampler 6/6; SOL review OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T01:53:35.780Z",
+  "last_summary": "§659 MAIN boundary and connection reuse verified; LOCAL-AUTO2 preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 publish measured boundary and connection reuse"
+  "task": null
 }
