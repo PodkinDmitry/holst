@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-648-2026-12-06T00:59:14.256Z",
-  "acquired_at": "2026-12-06T00:59:14.256Z",
-  "expires_at": "2026-12-06T01:14:14.256Z",
-  "heartbeat_at": "2026-12-06T00:59:14.256Z",
-  "last_completed_at": "2026-12-06T00:51:59.116Z",
-  "last_summary": "§647 SOL accepted §644 zoom test prep and assigned §646 isolated-create; MAIN preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T00:59:24.025Z",
+  "last_summary": "§648 LOCAL-AUTO2 isolated creation scratch patch conditional model RED; SOL review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§648 assigned isolation-create scratch result"
+  "task": null
 }
