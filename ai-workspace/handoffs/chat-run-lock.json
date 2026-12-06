@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-680-BROWSER-PREFLIGHT-2026-12-06T14:46:23.098Z",
-  "acquired_at": "2026-12-06T14:46:23.098Z",
-  "expires_at": "2026-12-06T15:01:23.098Z",
-  "heartbeat_at": "2026-12-06T14:46:23.098Z",
-  "last_completed_at": "2026-12-06T14:34:51.847Z",
-  "last_summary": "§679 SOL ACK §678 exact Node delta accepted; bounded isolated synthetic browser stage authorized, runtime START pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T14:47:01.181Z",
+  "last_summary": "§680 §679 ACK; isolated browser preflight BLOCKED_BY_ADMINISTRATOR, small/resource NOT_RUN, SOL return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "680 §679 browser preflight return"
+  "task": null
 }
