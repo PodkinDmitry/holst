@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-D4D5-SOL-PACKAGE-2026-12-06T11:53:00Z",
+  "acquired_at": "2026-12-06T11:53:00Z",
+  "expires_at": "2026-12-06T12:08:00Z",
+  "heartbeat_at": "2026-12-06T11:53:00Z",
   "last_completed_at": "2026-12-06T11:42:09.762Z",
   "last_summary": "§672 MAIN native snapshot and read-only prefix proof; §671 preserved; publication readback reconciled after connector call limit",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-D4D5-V3-615 §672 rollover and SOL acceptance package"
 }
