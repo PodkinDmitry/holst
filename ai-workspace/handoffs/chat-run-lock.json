@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-D4D5-674-ACK-2026-12-06T12:19:42.296Z",
-  "acquired_at": "2026-12-06T12:19:42.296Z",
-  "expires_at": "2026-12-06T12:34:42.296Z",
-  "heartbeat_at": "2026-12-06T12:19:42.296Z",
-  "last_completed_at": "2026-12-06T12:16:04.230Z",
-  "last_summary": "§674 SOL ACK §673, scoped evidence accepted, safeguarded receipt semantics and delta route published; runtime and integration OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T12:21:17.875Z",
+  "last_summary": "§675 MAIN ACK §674; exact Node runtime available, input delivery unverified; WAIT_EXACT_INPUT_DELIVERY; checkpoint readback PASS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 §674 ACK and exact-input delivery gate"
+  "task": null
 }
