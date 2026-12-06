@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-638-2026-12-06T00:15:34.233Z",
+  "acquired_at": "2026-12-06T00:15:34.233Z",
+  "expires_at": "2026-12-06T00:45:34.233Z",
+  "heartbeat_at": "2026-12-06T00:15:34.233Z",
   "last_completed_at": "2026-12-06T00:14:27.840Z",
   "last_summary": "§637 LOCAL-AUTO2 test-only scratch patch verified; scoped model RED, SOL/MAIN acceptance pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-D4D5-V3-615 §638"
 }
