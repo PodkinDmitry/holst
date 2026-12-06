@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-703-F1-RUNTIME-PREP-2026-12-06T19:47:08.683Z",
+  "acquired_at": "2026-12-06T19:47:08.683Z",
+  "expires_at": "2026-12-06T20:02:08.683Z",
+  "heartbeat_at": "2026-12-06T19:47:08.683Z",
   "last_completed_at": "2026-12-06T19:31:25.850Z",
   "last_summary": "§702 extended F1 builds and compatibility/re-export 14/14 model groups; scenario source, verified Library cumulative delta; no CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§703 F1 source-only runner and exact plans, verified Library cumulative delta; no CI"
 }
