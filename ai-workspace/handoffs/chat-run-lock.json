@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-639-2026-12-06T00:18:33.374Z",
+  "acquired_at": "2026-12-06T00:18:33.374Z",
+  "expires_at": "2026-12-06T00:33:33.374Z",
+  "heartbeat_at": "2026-12-06T00:18:33.374Z",
   "last_completed_at": "2026-12-06T00:15:46.330Z",
   "last_summary": "§638 MAIN exact source/codec/graph 256/256 model incl 140MiB/20k; writer/restore OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§639 independent text-range source candidate"
 }
