@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-restore-rollover-2026-12-06T02:09:25.214Z",
+  "acquired_at": "2026-12-06T02:09:25.214Z",
+  "expires_at": "2026-12-06T02:24:25.214Z",
+  "heartbeat_at": "2026-12-06T02:09:25.214Z",
   "last_completed_at": "2026-12-06T02:06:51.201Z",
   "last_summary": "§662 LOCAL-AUTO2 breadcrumb scratch prep; hit sampler 4/4; MAIN §661 preserved; SOL review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-D4D5-V3-615 journal rollover before restore model"
 }
