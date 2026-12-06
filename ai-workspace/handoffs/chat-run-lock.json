@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-XOD-D4D5-reader-2026-12-06T11:20:01.704Z",
-  "acquired_at": "2026-12-06T11:20:01.704Z",
-  "expires_at": "2026-12-06T11:35:01.704Z",
-  "heartbeat_at": "2026-12-06T11:20:01.704Z",
-  "last_completed_at": "2026-12-06T11:10:58.514Z",
-  "last_summary": "§668 mandatory rollover complete; iterator preflight",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T11:20:18.769Z",
+  "last_summary": "MAIN reader publication incomplete; candidate bc8e0a9b5d8141f5bb63a850d98cdbf32f303cc4, reconcile exact HEAD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 publish bounded authenticated reread"
+  "task": null
 }
