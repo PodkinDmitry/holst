@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-prefix-publication-2026-12-06T11:41:19.974Z",
-  "acquired_at": "2026-12-06T11:41:19.974Z",
-  "expires_at": "2026-12-06T11:56:19.974Z",
-  "heartbeat_at": "2026-12-06T11:41:19.974Z",
-  "last_completed_at": "2026-12-06T11:31:00.375Z",
-  "last_summary": "§671 retrospective audit summary and SOL proposal published; ACK/row provenance OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T11:42:09.762Z",
+  "last_summary": "§672 MAIN native snapshot and read-only prefix proof; §671 preserved; publication readback reconciled after connector call limit",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 snapshot and prefix proof publication"
+  "task": null
 }
