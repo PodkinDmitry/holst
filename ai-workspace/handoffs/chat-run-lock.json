@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-637-2026-12-06T00:14:16.024Z",
-  "acquired_at": "2026-12-06T00:14:16.024Z",
-  "expires_at": "2026-12-06T00:29:16.024Z",
-  "heartbeat_at": "2026-12-06T00:14:16.024Z",
-  "last_completed_at": "2026-12-06T00:06:06.614Z",
-  "last_summary": "§636 SOL ACK/assignment verified; LOCAL-AUTO2 3.0b.1 test-only scope; ACK/START pending; MAIN §635 preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T00:14:27.840Z",
+  "last_summary": "§637 LOCAL-AUTO2 test-only scratch patch verified; scoped model RED, SOL/MAIN acceptance pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§637 LA-3.0b.1-PIN-OWNERSHIP test-only scratch result"
+  "task": null
 }
