@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-bridge-rollover-2026-12-06T10:52:36.116Z",
-  "acquired_at": "2026-12-06T10:52:36.116Z",
-  "expires_at": "2026-12-06T11:07:36.116Z",
-  "heartbeat_at": "2026-12-06T10:52:36.116Z",
-  "last_completed_at": "2026-12-06T02:15:36.967Z",
-  "last_summary": "§664 MAIN verified synthetic restore model; LOCAL-AUTO2 preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T10:52:46.760Z",
+  "last_summary": "§665 MAIN exact rollover; bridge preflight; LOCAL-AUTO2 preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-D4D5-V3-615 journal rollover before authenticated bridge"
+  "task": null
 }
