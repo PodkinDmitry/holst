@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-654-2026-12-06T01:28:42.051Z",
-  "acquired_at": "2026-12-06T01:28:42.051Z",
-  "expires_at": "2026-12-06T01:43:42.051Z",
-  "heartbeat_at": "2026-12-06T01:28:42.051Z",
-  "last_completed_at": "2026-12-06T01:22:53.890Z",
-  "last_summary": "§653 SOL accepts §650 coverage, five-patch composition verified, next empty-table scope assigned; MAIN preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T01:28:51.485Z",
+  "last_summary": "§654 LOCAL-AUTO2 populated canvas table side panel scratch prep; source-model RED; SOL review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§654 assigned empty-table coverage"
+  "task": null
 }
