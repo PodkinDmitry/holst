@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-686-2026-12-06T15:41:27.616Z",
-  "acquired_at": "2026-12-06T15:41:27.616Z",
-  "expires_at": "2026-12-06T15:51:27.616Z",
-  "heartbeat_at": "2026-12-06T15:41:27.616Z",
-  "last_completed_at": "2026-12-06T15:36:13.095Z",
-  "last_summary": "§685 verified D5 copy correction and selected one owner-PC readiness opt-in; no runs or MAIN handoff",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-06T15:43:25.258Z",
+  "last_summary": "§686 one owner-authorized Chrome probe ended before page; temp cleaned; route STOP; verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "One owner-authorized Chrome loopback eligibility probe under §685"
+  "task": null
 }
