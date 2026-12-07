@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-732-2026-12-07T11:04:33.408Z",
+  "acquired_at": "2026-12-07T11:04:33.408Z",
+  "expires_at": "2026-12-07T11:19:33.408Z",
+  "heartbeat_at": "2026-12-07T11:04:33.408Z",
   "last_completed_at": "2026-12-07T11:00:15.174Z",
   "last_summary": "§731 isolated empty-page readiness verified; recovery and memory open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§732 owner-approved governance transition"
 }
