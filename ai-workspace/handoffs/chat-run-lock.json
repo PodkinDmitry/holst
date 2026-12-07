@@ -3,10 +3,10 @@
   "state": "running",
   "owner": "MAIN-705-F1-SOURCE-2026-12-06T23:55:24.059Z",
   "acquired_at": "2026-12-06T23:55:24.059Z",
-  "expires_at": "2026-12-07T00:10:24.059Z",
-  "heartbeat_at": "2026-12-06T23:55:24.059Z",
+  "expires_at": "2026-12-07T00:22:56.603Z",
+  "heartbeat_at": "2026-12-07T00:07:56.603Z",
   "last_completed_at": "2026-12-06T23:49:37.056Z",
   "last_summary": "§704 HTTP F1 grant unconsumed, exact Library 19/19, current cost gate unavailable; no CI, owner read-only billing evidence needed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§705 exact source-only transfer proof, isolated private publication, no CI until allowance gate"
+  "task": "§705 HTTP F1 single bounded preflight/run; exact grant and budget confirmed"
 }
