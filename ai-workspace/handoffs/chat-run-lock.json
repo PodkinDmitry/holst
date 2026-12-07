@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-749-2026-12-07T23:19:03.245Z",
-  "acquired_at": "2026-12-07T23:19:03.245Z",
-  "expires_at": "2026-12-07T23:34:03.245Z",
-  "heartbeat_at": "2026-12-07T23:19:03.245Z",
-  "last_completed_at": "2026-12-07T21:20:17.183Z",
-  "last_summary": "§748 verified MAIN ACK §747 HOLD; partial readonly Watch correction 781b0a0d2e1d194ce65c71ba45f323cf1c91af8e; backup durability design next; no CI/trials",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T23:28:53.236Z",
+  "last_summary": "§749 durable browser-only manual backup increment verified source readback; external and producer HOLD; no trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§749 source-only durable backup increment, no trials"
+  "task": null
 }
