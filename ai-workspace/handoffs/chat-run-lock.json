@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-725-2026-12-07T10:16:07.599Z",
-  "acquired_at": "2026-12-07T10:16:07.599Z",
-  "expires_at": "2026-12-07T10:36:07.599Z",
-  "heartbeat_at": "2026-12-07T10:16:07.599Z",
-  "last_completed_at": "2026-12-07T10:15:05.971Z",
-  "last_summary": "§724 corrected detached workflow verified; awaits new owner grant",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T10:17:49.031Z",
+  "last_summary": "§725 one HTTP attempt consumed; online prerequisite failed before restore; SOL owns route review",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "One granted HTTP run §724"
+  "task": null
 }
