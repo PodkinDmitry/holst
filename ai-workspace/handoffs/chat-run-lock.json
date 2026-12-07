@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-726-2026-12-07T10:26:48.804Z",
-  "acquired_at": "2026-12-07T10:26:48.804Z",
-  "expires_at": "2026-12-07T10:41:48.804Z",
-  "heartbeat_at": "2026-12-07T10:26:48.804Z",
-  "last_completed_at": "2026-12-07T10:17:49.031Z",
-  "last_summary": "§725 one HTTP attempt consumed; online prerequisite failed before restore; SOL owns route review",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T10:26:54.268Z",
+  "last_summary": "§726 source-verified loopback conflict; SOL owns offline isolation candidate prep",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish §726 source-verified isolation route design"
+  "task": null
 }
