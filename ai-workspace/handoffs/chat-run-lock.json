@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-714-F1-INTEGRATE-2026-12-07T00:53:39.122Z",
+  "acquired_at": "2026-12-07T00:53:39.122Z",
+  "expires_at": "2026-12-07T01:08:39.122Z",
+  "heartbeat_at": "2026-12-07T00:53:39.122Z",
   "last_completed_at": "2026-12-07T00:45:59.138Z",
   "last_summary": "§713 source integration decision verified, MAIN task published; no browser/CI launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5-F1-BOOT-INTEGRATE-713"
 }
