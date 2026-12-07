@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-744-2026-12-07T17:47:02.594Z",
-  "acquired_at": "2026-12-07T17:47:02.594Z",
-  "expires_at": "2026-12-07T18:02:02.594Z",
-  "heartbeat_at": "2026-12-07T17:47:02.594Z",
-  "last_completed_at": "2026-12-07T17:42:43.813Z",
-  "last_summary": "§743 owner-approved roadmap format published; HAO integration queued; §739 unchanged",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T17:49:33.137Z",
+  "last_summary": "§744 source diagnostic prepared and readback checked; probable source writer identified; no CI; safe correction next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§744 source-only F1 failure discrimination, detached candidate only; NO CI"
+  "task": null
 }
