@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-713-2026-12-07T00:44:56.121Z",
+  "acquired_at": "2026-12-07T00:44:56.121Z",
+  "expires_at": "2026-12-07T00:52:56.121Z",
+  "heartbeat_at": "2026-12-07T00:44:56.121Z",
   "last_completed_at": "2026-12-07T00:40:19.377Z",
   "last_summary": "§712 source-only two boot candidates and scoped checks published detached; SOL review required, frozen old and browser acceptance open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Decide §712 candidate fixes, frozen old delivery and MAIN F1 integration gate"
 }
