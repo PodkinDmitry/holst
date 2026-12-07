@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-717-F1-HTTP-READY-2026-12-07T01:37:00.070Z",
-  "acquired_at": "2026-12-07T01:37:00.070Z",
-  "expires_at": "2026-12-07T01:52:00.070Z",
-  "heartbeat_at": "2026-12-07T01:37:00.070Z",
-  "last_completed_at": "2026-12-07T01:24:24.517Z",
-  "last_summary": "§716 source evidence accepted and HTTP readiness correction sent to canon, no runtime launch",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T01:37:09.700Z",
+  "last_summary": "§717 exact plan bytes and passive capture gate observer verified source-only; SOL review pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5-F1-HTTP-READY-716"
+  "task": null
 }
