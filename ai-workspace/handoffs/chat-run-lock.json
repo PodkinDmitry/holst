@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "state": "running",
-  "owner": "MAIN-745-2026-12-07T19:50:53.086Z",
-  "acquired_at": "2026-12-07T19:50:53.086Z",
-  "expires_at": "2026-12-07T20:21:12.278Z",
-  "heartbeat_at": "2026-12-07T20:06:12.278Z",
+  "owner": "MAIN-745-RECOVERY-2026-12-07T20:50:59.877Z",
+  "acquired_at": "2026-12-07T20:50:59.877Z",
+  "expires_at": "2026-12-07T21:05:59.877Z",
+  "heartbeat_at": "2026-12-07T20:50:59.877Z",
   "last_completed_at": "2026-12-07T17:49:33.137Z",
-  "last_summary": "§745 lease renewed by owner; refining restored-boot consent to memory-only; no tests/build/CI/runtime",
+  "last_summary": "§745 reclaim: USER explicitly confirmed prior run stopped and authorized expired CAS recovery; previous owner MAIN-745-2026-12-07T19:50:53.086Z; retain §744; source-only, no CI/new trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§745 source-only restored-profile YouTube auto-backup guard + regression; preserve §744 diagnostics; no CI/runtime"
+  "task": "§745 recovery: source-only isolated candidate, preserve backup/diagnostics/acceptance"
 }
