@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-732-2026-12-07T11:04:33.408Z",
-  "acquired_at": "2026-12-07T11:04:33.408Z",
-  "expires_at": "2026-12-07T11:19:33.408Z",
-  "heartbeat_at": "2026-12-07T11:04:33.408Z",
-  "last_completed_at": "2026-12-07T11:00:15.174Z",
-  "last_summary": "§731 isolated empty-page readiness verified; recovery and memory open",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T11:06:22.311Z",
+  "last_summary": "§732 MAIN lead / SOL audit+specialist published; exact readback; no launches",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§732 owner-approved governance transition"
+  "task": null
 }
