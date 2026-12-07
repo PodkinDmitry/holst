@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-729-2026-12-07T10:38:10.238Z",
-  "acquired_at": "2026-12-07T10:38:10.238Z",
-  "expires_at": "2026-12-07T10:58:10.238Z",
-  "heartbeat_at": "2026-12-07T10:38:10.238Z",
-  "last_completed_at": "2026-12-07T10:35:24.978Z",
-  "last_summary": "§728 empty-page launcher verified; owner grant pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T10:40:02.016Z",
+  "last_summary": "§729 isolated guard passed; browser not started; detached venv correction prepared",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Single granted §728 empty-page admission"
+  "task": null
 }
