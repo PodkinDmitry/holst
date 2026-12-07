@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-745-2026-12-07T18:20:13.901Z",
+  "acquired_at": "2026-12-07T18:20:13.901Z",
+  "expires_at": "2026-12-07T18:35:13.901Z",
+  "heartbeat_at": "2026-12-07T18:20:13.901Z",
   "last_completed_at": "2026-12-07T17:49:33.137Z",
   "last_summary": "§744 source diagnostic prepared and readback checked; probable source writer identified; no CI; safe correction next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§745 source-only restored-boot Life OS sync guard and regression; no CI/runtime"
 }
