@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-711-2026-12-07T00:24:13.071Z",
-  "acquired_at": "2026-12-07T00:24:13.071Z",
-  "expires_at": "2026-12-07T00:32:13.071Z",
-  "heartbeat_at": "2026-12-07T00:24:13.071Z",
-  "last_completed_at": "2026-12-07T00:19:50.002Z",
-  "last_summary": "§710 corrected HTTP F1 real restore/10 negatives observed; boot delta requires SOL disposition; grant consumed, no rerun",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T00:25:17.671Z",
+  "last_summary": "§711 F1 boot disposition verified and MAIN source-only task published; no runtime grant or launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish XOD D4D5 §710 boot-effects disposition and MAIN source-only assignment"
+  "task": null
 }
