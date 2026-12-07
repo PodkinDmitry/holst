@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-718-2026-12-07T01:44:47.099Z",
-  "acquired_at": "2026-12-07T01:44:47.099Z",
-  "expires_at": "2026-12-07T01:52:47.099Z",
-  "heartbeat_at": "2026-12-07T01:44:47.099Z",
-  "last_completed_at": "2026-12-07T01:37:09.700Z",
-  "last_summary": "§717 exact plan bytes and passive capture gate observer verified source-only; SOL review pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T01:45:50.759Z",
+  "last_summary": "§718 exact HTTP plan independently verified, approved scope awaits one separate owner grant; no launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish approved §717 scope and exact separate-owner-grant gate for affected HTTP"
+  "task": null
 }
