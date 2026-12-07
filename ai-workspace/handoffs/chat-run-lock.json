@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-745-RECOVERY-2026-12-07T20:50:59.877Z",
-  "acquired_at": "2026-12-07T20:50:59.877Z",
-  "expires_at": "2026-12-07T21:05:59.877Z",
-  "heartbeat_at": "2026-12-07T20:50:59.877Z",
-  "last_completed_at": "2026-12-07T17:49:33.137Z",
-  "last_summary": "§745 reclaim: USER explicitly confirmed prior run stopped and authorized expired CAS recovery; previous owner MAIN-745-2026-12-07T19:50:53.086Z; retain §744; source-only, no CI/new trials",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T20:55:32.836Z",
+  "last_summary": "§745 recovery checkpoint published/readback; detached source-only candidate d4e9b3fa23e2c7cd3f224127d49bd9215b192120; F1/F2 open; no CI/new trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§745 recovery: source-only isolated candidate, preserve backup/diagnostics/acceptance"
+  "task": null
 }
