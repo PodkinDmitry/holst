@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-737-2026-12-07T14:00:18.955Z",
-  "acquired_at": "2026-12-07T14:00:18.955Z",
-  "expires_at": "2026-12-07T14:15:18.955Z",
-  "heartbeat_at": "2026-12-07T14:00:18.955Z",
-  "last_completed_at": "2026-12-07T13:55:46.361Z",
-  "last_summary": "§736 MAIN ACK audit; exact preflight; current billing evidence and separate grant pending; no launch",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T14:01:45.044Z",
+  "last_summary": "§737 ten-turn resource evidence reuse active; no launch; waiting separate one-run grant",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§737 owner-approved 10-turn resource evidence reuse"
+  "task": null
 }
