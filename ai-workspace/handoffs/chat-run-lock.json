@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-707-F1-TERMINAL-2026-12-07T00:11:38.149Z",
+  "acquired_at": "2026-12-07T00:11:38.149Z",
+  "expires_at": "2026-12-07T00:26:38.149Z",
+  "heartbeat_at": "2026-12-07T00:11:38.149Z",
   "last_completed_at": "2026-12-07T00:09:49.838Z",
   "last_summary": "§706 one HTTP F1 CI grant consumed, run47720414143/job146306537464 in progress; read same run terminal result only",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§707 terminal evidence and minimal CSP-compatible test-only repair, no CI"
 }
