@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-739-2026-12-07T16:19:44.817Z",
-  "acquired_at": "2026-12-07T16:19:44.817Z",
-  "expires_at": "2026-12-07T16:34:44.817Z",
-  "heartbeat_at": "2026-12-07T16:19:44.817Z",
-  "last_completed_at": "2026-12-07T14:01:45.044Z",
-  "last_summary": "§737 ten-turn resource evidence reuse active; no launch; waiting separate one-run grant",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T16:20:50.548Z",
+  "last_summary": "§739 reconcile terminal §738 unique attempt; restore/boot observed, combined postboot gate FAIL; no retry; source-only diagnosis next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§739 reconcile completed §738 run; source-only diagnosis"
+  "task": null
 }
