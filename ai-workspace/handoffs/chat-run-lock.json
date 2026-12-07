@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-708-F1-CORRECTED-2026-12-07T00:15:55.911Z",
-  "acquired_at": "2026-12-07T00:15:55.911Z",
-  "expires_at": "2026-12-07T00:30:55.911Z",
-  "heartbeat_at": "2026-12-07T00:15:55.911Z",
-  "last_completed_at": "2026-12-07T00:13:42.271Z",
-  "last_summary": "§707 F1 harness CSP failure, exact 2-test-file correction published; no further CI without new grant",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T00:19:50.002Z",
+  "last_summary": "§710 corrected HTTP F1 real restore/10 negatives observed; boot delta requires SOL disposition; grant consumed, no rerun",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§708 exact one corrected HTTP F1 grant, preflight and terminal evidence"
+  "task": null
 }
