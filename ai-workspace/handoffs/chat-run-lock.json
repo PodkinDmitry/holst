@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-742-2026-12-07T16:45:34.340Z",
-  "acquired_at": "2026-12-07T16:45:34.340Z",
-  "expires_at": "2026-12-07T17:00:34.340Z",
-  "heartbeat_at": "2026-12-07T16:45:34.340Z",
-  "last_completed_at": "2026-12-07T16:43:00.804Z",
-  "last_summary": "§741 restore inline roadmap forecast; §740 balance count unchanged; §739 next",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T16:45:52.415Z",
+  "last_summary": "§742 roadmap cause repair; F742 local conditional forecast; global delta queued; no trial",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§742 roadmap application root-cause repair"
+  "task": null
 }
