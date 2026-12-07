@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-747-2026-12-07T21:14:00.983Z",
+  "acquired_at": "2026-12-07T21:14:00.983Z",
+  "expires_at": "2026-12-07T21:29:00.983Z",
+  "heartbeat_at": "2026-12-07T21:14:00.983Z",
   "last_completed_at": "2026-12-07T21:04:19.653Z",
   "last_summary": "§746 verified source checkpoint; candidate b61ae16cf5c984f17230867c67b7081be08f4853; independent audit required; no CI or trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish independent D4D5-F1-SAFETY-746 audit"
 }
