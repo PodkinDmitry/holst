@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-727-2026-12-07T10:32:06.728Z",
+  "acquired_at": "2026-12-07T10:32:06.728Z",
+  "expires_at": "2026-12-07T10:47:06.728Z",
+  "heartbeat_at": "2026-12-07T10:32:06.728Z",
   "last_completed_at": "2026-12-07T10:26:54.268Z",
   "last_summary": "§726 source-verified loopback conflict; SOL owns offline isolation candidate prep",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish §727 offline admission harness"
 }
