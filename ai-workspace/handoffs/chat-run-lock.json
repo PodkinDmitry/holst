@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-716-2026-12-07T01:23:24.031Z",
+  "acquired_at": "2026-12-07T01:23:24.031Z",
+  "expires_at": "2026-12-07T01:31:24.031Z",
+  "heartbeat_at": "2026-12-07T01:23:24.031Z",
   "last_completed_at": "2026-12-07T01:16:38.304Z",
   "last_summary": "§715 exact source build/plan verified; SOL review pending; no browser/CI/Work",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Confirm §715 exact source evidence and record affected HTTP readiness disposition"
 }
