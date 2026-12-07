@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-743-2026-12-07T17:42:21.565Z",
+  "acquired_at": "2026-12-07T17:42:21.565Z",
+  "expires_at": "2026-12-07T17:57:21.565Z",
+  "heartbeat_at": "2026-12-07T17:42:21.565Z",
   "last_completed_at": "2026-12-07T16:45:52.415Z",
   "last_summary": "§742 roadmap cause repair; F742 local conditional forecast; global delta queued; no trial",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§743 owner-approved compact cascading roadmap standard; no product action"
 }
