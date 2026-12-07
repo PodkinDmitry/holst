@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "state": "running",
-  "owner": "MAIN-738-2026-12-07T14:05:55.384Z",
-  "acquired_at": "2026-12-07T14:05:55.384Z",
-  "expires_at": "2026-12-07T14:25:55.384Z",
-  "heartbeat_at": "2026-12-07T14:05:55.384Z",
+  "owner": "MAIN-739-2026-12-07T16:19:44.817Z",
+  "acquired_at": "2026-12-07T16:19:44.817Z",
+  "expires_at": "2026-12-07T16:34:44.817Z",
+  "heartbeat_at": "2026-12-07T16:19:44.817Z",
   "last_completed_at": "2026-12-07T14:01:45.044Z",
   "last_summary": "§737 ten-turn resource evidence reuse active; no launch; waiting separate one-run grant",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§738 one authorized F1 synthetic HTTP recovery run max12m"
+  "task": "§739 reconcile completed §738 run; source-only diagnosis"
 }
