@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-750-2026-12-07T23:47:59.302Z",
-  "acquired_at": "2026-12-07T23:47:59.302Z",
-  "expires_at": "2026-12-08T00:02:59.302Z",
-  "heartbeat_at": "2026-12-07T23:47:59.302Z",
-  "last_completed_at": "2026-12-07T23:28:53.236Z",
-  "last_summary": "§749 durable browser-only manual backup increment verified source readback; external and producer HOLD; no trials",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T23:50:11.606Z",
+  "last_summary": "§750 architecture HOLD, §749 rejected for integration; SOL audit D4D5-BACKUP-ARCH-750 published, ACK unknown; no trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§750 architecture disposition and independent SOL assignment, no trials"
+  "task": null
 }
