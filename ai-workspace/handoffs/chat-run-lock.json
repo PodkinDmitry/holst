@@ -3,10 +3,10 @@
   "state": "running",
   "owner": "MAIN-745-2026-12-07T19:50:53.086Z",
   "acquired_at": "2026-12-07T19:50:53.086Z",
-  "expires_at": "2026-12-07T20:05:53.086Z",
-  "heartbeat_at": "2026-12-07T19:50:53.086Z",
+  "expires_at": "2026-12-07T20:21:12.278Z",
+  "heartbeat_at": "2026-12-07T20:06:12.278Z",
   "last_completed_at": "2026-12-07T17:49:33.137Z",
-  "last_summary": "Reclaimed expired §745 lease by CAS; previous execution completion UNKNOWN; no §745 ref/commit published; continuing source-only fix, no CI/runtime",
+  "last_summary": "§745 lease renewed by owner; refining restored-boot consent to memory-only; no tests/build/CI/runtime",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
   "task": "§745 source-only restored-profile YouTube auto-backup guard + regression; preserve §744 diagnostics; no CI/runtime"
 }
