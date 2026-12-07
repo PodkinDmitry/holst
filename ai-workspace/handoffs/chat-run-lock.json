@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-748-2026-12-07T21:17:14.056Z",
+  "acquired_at": "2026-12-07T21:17:14.056Z",
+  "expires_at": "2026-12-07T21:32:14.056Z",
+  "heartbeat_at": "2026-12-07T21:17:14.056Z",
   "last_completed_at": "2026-12-07T21:14:55.862Z",
-  "last_summary": "§747 independent safety HOLD; MAIN source-only correction; no trial",
+  "last_summary": "§748 source-only correction; independent audit HOLD retained",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§748 ACK §747, read-only Watch bootstrap source correction, backup continuity design; no CI/runtime"
 }
