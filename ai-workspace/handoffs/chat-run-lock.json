@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-751-2026-12-07T23:57:47.870Z",
-  "acquired_at": "2026-12-07T23:57:47.870Z",
-  "expires_at": "2026-12-08T00:12:47.870Z",
-  "heartbeat_at": "2026-12-07T23:57:47.870Z",
-  "last_completed_at": "2026-12-07T23:50:11.606Z",
-  "last_summary": "§750 architecture HOLD, §749 rejected for integration; SOL audit D4D5-BACKUP-ARCH-750 published, ACK unknown; no trials",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T23:59:08.772Z",
+  "last_summary": "§751 independent architecture recommendation published; MAIN design/compatibility HOLD; no trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish D4D5-BACKUP-ARCH-750 independent architecture audit"
+  "task": null
 }
