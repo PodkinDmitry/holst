@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-734-2026-12-07T11:43:09.684Z",
-  "acquired_at": "2026-12-07T11:43:09.684Z",
-  "expires_at": "2026-12-07T11:58:09.684Z",
-  "heartbeat_at": "2026-12-07T11:43:09.684Z",
-  "last_completed_at": "2026-12-07T11:39:09.331Z",
-  "last_summary": "§733 independently reviewed §731; detached F1 integration prepared/readback; F2 plan reviewed; no executions",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T11:48:51.834Z",
+  "last_summary": "§734 detached exact launcher static review; independent safety audit assigned; no executions",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§734 source-only integrated F1 launcher and admission review"
+  "task": null
 }
