@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-746-2026-12-07T20:59:17.275Z",
-  "acquired_at": "2026-12-07T20:59:17.275Z",
-  "expires_at": "2026-12-07T21:14:17.275Z",
-  "heartbeat_at": "2026-12-07T20:59:17.275Z",
-  "last_completed_at": "2026-12-07T20:55:32.836Z",
-  "last_summary": "§746 source-only review; preserve §744/745 evidence",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T21:04:19.653Z",
+  "last_summary": "§746 verified source checkpoint; candidate b61ae16cf5c984f17230867c67b7081be08f4853; independent audit required; no CI or trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§746 restored auto-vault safety review and isolated correction; no runtime/CI"
+  "task": null
 }
