@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-712-BOOT-NOMUT-2026-12-07T00:32:47.084Z",
-  "acquired_at": "2026-12-07T00:32:47.084Z",
-  "expires_at": "2026-12-07T00:47:47.084Z",
-  "heartbeat_at": "2026-12-07T00:32:47.084Z",
-  "last_completed_at": "2026-12-07T00:25:17.671Z",
-  "last_summary": "§711 F1 boot disposition verified and MAIN source-only task published; no runtime grant or launch",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-07T00:40:19.377Z",
+  "last_summary": "§712 source-only two boot candidates and scoped checks published detached; SOL review required, frozen old and browser acceptance open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5-F1-BOOT-NOMUT-711 source-only preparation; no branch/runtime"
+  "task": null
 }
