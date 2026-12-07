@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-741-2026-12-07T16:42:38.525Z",
+  "acquired_at": "2026-12-07T16:42:38.525Z",
+  "expires_at": "2026-12-07T16:57:38.525Z",
+  "heartbeat_at": "2026-12-07T16:42:38.525Z",
   "last_completed_at": "2026-12-07T16:39:20.107Z",
   "last_summary": "§740 corrected §737 GitHub balance cadence 1/10 relevant cycles; no new trial; §739 next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§741 restore inline launch forecast in existing roadmap standard"
 }
