@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-027-RESULT-793-2026-12-08T21:46:38.691Z",
+  "acquired_at": "2026-12-08T21:46:38.691Z",
+  "expires_at": "2026-12-08T22:01:38.691Z",
+  "heartbeat_at": "2026-12-08T21:46:38.691Z",
   "last_completed_at": "2026-12-08T21:45:22.414Z",
   "last_summary": "MAIN §792 detached coordinated v3 source, exact observer commitments, scoped Drive factory and original unstarted resume; actual runtime/controller integration OPEN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LOCAL-AI-2 0.2.7 gate and native receipt"
 }
