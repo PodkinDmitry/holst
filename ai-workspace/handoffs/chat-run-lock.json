@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "MAIN-764-2026-12-08T14:14:52.824Z",
+  "acquired_at": "2026-12-08T14:14:52.824Z",
+  "expires_at": "2026-12-08T14:29:52.824Z",
+  "heartbeat_at": "2026-12-08T14:14:52.824Z",
   "last_completed_at": "2026-12-08T14:12:49.552Z",
   "last_summary": "§763 detached source recovery, KB chunk path and full-profile cut coverage evidence; compaction/live fence/delivery/v3 HOLD; no trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§764 producer coverage / durable release source-only; no trials"
 }
