@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-026-RESULT-785-2026-12-08T20:00:38.210Z",
+  "acquired_at": "2026-12-08T20:00:38.210Z",
+  "expires_at": "2026-12-08T20:15:38.210Z",
+  "heartbeat_at": "2026-12-08T20:00:38.210Z",
   "last_completed_at": "2026-12-08T19:46:38.388Z",
   "last_summary": "§784 LOCAL-AI-2 exact 0.2.6 one-shot admission READY_CONDITIONAL; native NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LOCAL-AI-2 0.2.6 native receipt"
 }
