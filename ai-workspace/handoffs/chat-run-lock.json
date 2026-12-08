@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-777-2026-12-08T18:42:25.000Z",
+  "acquired_at": "2026-12-08T18:42:25.000Z",
+  "expires_at": "2026-12-08T18:57:25.000Z",
+  "heartbeat_at": "2026-12-08T18:42:25.000Z",
   "last_completed_at": "2026-12-08T18:41:40.000Z",
   "last_summary": "§776 LOCAL-AI-2 exact 0.2.5 review reproduced; one-shot owner grant pending; native NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 §762 controller-only prestart proof and exact F1 source reconciliation"
 }
