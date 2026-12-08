@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "LOCAL-AI-2-PRACTICAL-798-2026-12-08T22:29:15.501Z",
-  "acquired_at": "2026-12-08T22:29:15.501Z",
-  "expires_at": "2026-12-08T22:44:15.501Z",
-  "heartbeat_at": "2026-12-08T22:29:15.501Z",
-  "last_completed_at": "2026-12-08T22:25:52.978Z",
-  "last_summary": "§797 MAIN source partial: scoped Drive controller path, group restart and strict primary settings; all admission HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T22:29:29.976Z",
+  "last_summary": "§798 LOCAL-AI-2 practical class selected, transport STOP / goal OPEN; no native admission",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LOCAL-AI-2 practical class and transport disposition"
+  "task": null
 }
