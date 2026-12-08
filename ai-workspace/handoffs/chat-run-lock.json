@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-780-2026-12-08T19:15:10.000Z",
-  "acquired_at": "2026-12-08T19:15:10.000Z",
-  "expires_at": "2026-12-08T19:30:10.000Z",
-  "heartbeat_at": "2026-12-08T19:15:10.000Z",
-  "last_completed_at": "2026-12-08T19:12:01.000Z",
-  "last_summary": "§779 LOCAL-AI-2 exact 0.2.5 one-shot owner admission READY_CONDITIONAL; readback PASS, native NOT_RUN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T19:21:26.342Z",
+  "last_summary": "MAIN §780 observer/queue source-only readback PASS; HOLD; next remaining source coverage/durable queue/full cut.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5 §762 independent observer final cut and durable queue source"
+  "task": null
 }
