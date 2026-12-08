@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-797-2026-12-08T22:11:48.878Z",
+  "acquired_at": "2026-12-08T22:11:48.878Z",
+  "expires_at": "2026-12-08T22:31:48.878Z",
+  "heartbeat_at": "2026-12-08T22:11:48.878Z",
   "last_completed_at": "2026-12-08T22:11:09.898Z",
   "last_summary": "§796 LOCAL-AI-2 0.2.8 PASS_REAL_SYNTHETIC_ONLY receipt; independent replay partial; grant consumed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§762 after §794: original group reconciliation, durable settings, scoped destination integration"
 }
