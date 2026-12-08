@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "OPT-QUOTA-20261208T003532809Z",
+  "acquired_at": "2026-12-08T00:35:32.809Z",
+  "expires_at": "2026-12-08T00:39:32.809Z",
+  "heartbeat_at": "2026-12-08T00:35:32.809Z",
   "last_completed_at": "2026-12-08T00:13:25.545Z",
   "last_summary": "§753 immutable generation design and provider recovery route; pristine exception awaits USER; source-only next; no trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish scoped quota research only, §754 / unchanged product scope"
 }
