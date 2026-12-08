@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-759-2026-12-08T11:11:23.181Z",
-  "acquired_at": "2026-12-08T11:11:23.181Z",
-  "expires_at": "2026-12-08T11:26:23.181Z",
-  "heartbeat_at": "2026-12-08T11:11:23.181Z",
-  "last_completed_at": "2026-12-08T11:09:47.735Z",
-  "last_summary": "§758 Watch source atomic transaction and local reservation candidate; exact readback; actual extension provenance/fence/adapters OPEN; no activation/trials",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T11:25:13.381Z",
+  "last_summary": "§759 dormant Watch source and target-bound exact generation ACK; source readback; real admission/fence/capture/capacity OPEN; no activation/trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§759 Watch producer provenance and target-bound delivery source-only"
+  "task": null
 }
