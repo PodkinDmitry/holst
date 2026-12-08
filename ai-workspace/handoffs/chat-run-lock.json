@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-771-2026-12-08T15:35:46.000Z",
+  "acquired_at": "2026-12-08T15:35:46.000Z",
+  "expires_at": "2026-12-08T15:50:46.000Z",
+  "heartbeat_at": "2026-12-08T15:35:46.000Z",
   "last_completed_at": "2026-12-08T15:35:38.000Z",
   "last_summary": "§770 LOCAL-AI 0.2.4 owner-reported CPU_RESOURCE_GATE BLOCKED; inference NOT_RUN; grant consumed; journal exact readback PASS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 §766–767 audit integration §771"
 }
