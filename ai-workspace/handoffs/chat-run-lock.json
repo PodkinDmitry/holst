@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-753-2026-12-08T00:09:48.814Z",
+  "acquired_at": "2026-12-08T00:09:48.814Z",
+  "expires_at": "2026-12-08T00:24:48.814Z",
+  "heartbeat_at": "2026-12-08T00:09:48.814Z",
   "last_completed_at": "2026-12-08T00:05:22.183Z",
   "last_summary": "§752 MAIN ACK §751, compatibility/provenance/sink contract partial, immutable generation and fence HOLD; no trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§753 immutable generation and destination recovery design; no trials"
 }
