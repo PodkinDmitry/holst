@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-800-2026-12-08T22:51:24.123Z",
-  "acquired_at": "2026-12-08T22:51:24.123Z",
-  "expires_at": "2026-12-08T23:11:24.123Z",
-  "heartbeat_at": "2026-12-08T22:51:24.123Z",
-  "last_completed_at": "2026-12-08T22:49:59.382Z",
-  "last_summary": "§799 MAIN source partial/HOLD: scoped generation dispatch, group-start recovery, explicit data-only restore",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T23:03:11.674Z",
+  "last_summary": "§800 MAIN source partial/HOLD: strict preference intent, original receiver recovery, KB observation and Drive locator",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§762 after §799 durable LS, original operations and integration corrections"
+  "task": null
 }
