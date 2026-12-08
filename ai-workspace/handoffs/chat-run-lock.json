@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-761-2026-12-08T13:28:31.766Z",
-  "acquired_at": "2026-12-08T13:28:31.766Z",
-  "expires_at": "2026-12-08T13:43:31.766Z",
-  "heartbeat_at": "2026-12-08T13:28:31.766Z",
-  "last_completed_at": "2026-12-08T12:31:51.057Z",
-  "last_summary": "§760 nine-family read-only source cut, direct target evidence, deny untrusted privileged relay; full-profile admission/fence/session capacity OPEN; no activation/trials",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T13:42:51.668Z",
+  "last_summary": "§761 shared isolated quiescent source writer, local installation source pin, last-good protection; active-app fence/session capacity/v3 admission OPEN; no trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§761 local-only installation admission and real writer boundary"
+  "task": null
 }
