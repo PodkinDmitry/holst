@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-806-2026-12-08T23:59:09.907Z",
+  "acquired_at": "2026-12-08T23:59:09.907Z",
+  "expires_at": "2026-12-09T00:29:09.907Z",
+  "heartbeat_at": "2026-12-08T23:59:09.907Z",
   "last_completed_at": "2026-12-08T23:57:33.874Z",
   "last_summary": "§805 LOCAL-AUTO2 cumulative review evidence; §625 exact compatibility; MAIN adoption OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§762 after §803; source only candidate 11e6430; preserve LOCAL-AI-2 and §805"
 }
