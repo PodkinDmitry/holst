@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "MAIN-763-2026-12-08T14:07:21.957Z",
+  "acquired_at": "2026-12-08T14:07:21.957Z",
+  "expires_at": "2026-12-08T14:22:21.957Z",
+  "heartbeat_at": "2026-12-08T14:07:21.957Z",
   "last_completed_at": "2026-12-08T14:02:12.631Z",
   "last_summary": "§762 source operation journal, actual gated KB/LO/settings paths and Watch data-only retention; live cut/recovery/v3 OPEN; no trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§763 bounded source-only recovery / KB chunk writer; §762 continuation; no trials"
 }
