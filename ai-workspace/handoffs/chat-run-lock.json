@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-791-2026-12-08T20:59:13.067Z",
-  "acquired_at": "2026-12-08T20:59:13.067Z",
-  "expires_at": "2026-12-08T21:14:13.067Z",
-  "heartbeat_at": "2026-12-08T20:59:13.067Z",
-  "last_completed_at": "2026-12-08T20:54:28.918Z",
-  "last_summary": "MAIN §790 strict receiver evidence and actual outbox cut; source-only HOLD; full outbox capture/restore and publication adapters open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T21:10:32.683Z",
+  "last_summary": "MAIN §791 portable outbox records and strict data-only restore; browser/folder stage source; actual coordinated controller/Drive OPEN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§762 portable outbox data and coordinated backup restore"
+  "task": null
 }
