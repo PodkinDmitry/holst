@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-778-2026-12-08T19:02:33.000Z",
+  "acquired_at": "2026-12-08T19:02:33.000Z",
+  "expires_at": "2026-12-08T19:17:33.000Z",
+  "heartbeat_at": "2026-12-08T19:02:33.000Z",
   "last_completed_at": "2026-12-08T18:48:17.000Z",
   "last_summary": "§777 source-only controller proof delivery, F1 anchor reconciliation and primary preference guard; HOLD, readback PASS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 §762 actual independent managed observer and producer recovery"
 }
