@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-803-2026-12-08T23:46:45.574Z",
-  "acquired_at": "2026-12-08T23:46:45.574Z",
-  "expires_at": "2026-12-09T00:16:45.574Z",
-  "heartbeat_at": "2026-12-08T23:46:45.574Z",
-  "last_completed_at": "2026-12-08T23:42:11.457Z",
-  "last_summary": "§802 MAIN source partial/HOLD: production v3 target and managed restore, archive readback, durable local settings",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T23:54:41.603Z",
+  "last_summary": "§803 MAIN source partial/HOLD: LS prefix repair and exact server receipt query binding",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§762 after §802; source only; immutable candidate 7edec9d; no runtime"
+  "task": null
 }
