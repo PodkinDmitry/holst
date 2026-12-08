@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-773-2026-12-08T15:45:36.000Z",
+  "acquired_at": "2026-12-08T15:45:36.000Z",
+  "expires_at": "2026-12-08T16:00:36.000Z",
+  "heartbeat_at": "2026-12-08T15:45:36.000Z",
   "last_completed_at": "2026-12-08T15:42:40.000Z",
   "last_summary": "§772 exact renewed one-shot LOCAL-AI 0.2.4 READY_CONDITIONAL; journal readback PASS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 §762 exact paired runtime/profile evidence and pending remote boundaries §773"
 }
