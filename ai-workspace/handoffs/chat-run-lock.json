@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AI-2-024-RETRY-772-20261208T1542Z",
-  "acquired_at": "2026-12-08T15:42:00.000Z",
-  "expires_at": "2026-12-08T15:57:00.000Z",
-  "heartbeat_at": "2026-12-08T15:42:00.000Z",
-  "last_completed_at": "2026-12-08T15:38:13.000Z",
-  "last_summary": "§771 both static Watch audit findings integrated in detached candidate; HOLD unchanged",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T15:42:40.000Z",
+  "last_summary": "§772 exact renewed one-shot LOCAL-AI 0.2.4 READY_CONDITIONAL; journal readback PASS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LOCAL-AI-2 exact 0.2.4 renewed one-shot native admission; journal only"
+  "task": null
 }
