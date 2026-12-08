@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-758-2026-12-08T11:03:35.553Z",
+  "acquired_at": "2026-12-08T11:03:35.553Z",
+  "expires_at": "2026-12-08T11:18:35.553Z",
+  "heartbeat_at": "2026-12-08T11:03:35.553Z",
   "last_completed_at": "2026-12-08T11:00:46.059Z",
   "last_summary": "§757 staged immutable bytes before intent; queue pins and full-profile inventory checks exact source readback; producer provenance/fence and destination adapters OPEN; no activation/trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§758 actual producer transaction and exact cut recovery source-only"
 }
