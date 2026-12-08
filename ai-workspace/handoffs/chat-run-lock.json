@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-799-2026-12-08T22:32:51.925Z",
+  "acquired_at": "2026-12-08T22:32:51.925Z",
+  "expires_at": "2026-12-08T22:52:51.925Z",
+  "heartbeat_at": "2026-12-08T22:32:51.925Z",
   "last_completed_at": "2026-12-08T22:29:29.976Z",
   "last_summary": "§798 LOCAL-AI-2 practical class selected, transport STOP / goal OPEN; no native admission",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§762 after §797: external generation dispatcher and concrete integration defects"
 }
