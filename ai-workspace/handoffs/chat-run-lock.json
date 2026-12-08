@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-765-2026-12-08T14:26:21.281Z",
-  "acquired_at": "2026-12-08T14:26:21.281Z",
-  "expires_at": "2026-12-08T14:41:21.281Z",
-  "heartbeat_at": "2026-12-08T14:26:21.281Z",
-  "last_completed_at": "2026-12-08T14:22:41.708Z",
-  "last_summary": "§764 durable release intent, monotone marks/boot guard and atomic KB table path; live fence/delivery/v3 HOLD; no trials",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T14:33:42.443Z",
+  "last_summary": "§765 actual KB/LO source paths, compound recovery, document lock; live/delivery/v3 HOLD; no trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§765 remaining writer routes and source recovery; no trials"
+  "task": null
 }
