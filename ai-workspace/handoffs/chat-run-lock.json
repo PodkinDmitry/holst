@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-801-2026-12-08T23:05:38.634Z",
+  "acquired_at": "2026-12-08T23:05:38.634Z",
+  "expires_at": "2026-12-08T23:25:38.634Z",
+  "heartbeat_at": "2026-12-08T23:05:38.634Z",
   "last_completed_at": "2026-12-08T23:03:11.674Z",
   "last_summary": "§800 MAIN source partial/HOLD: strict preference intent, original receiver recovery, KB observation and Drive locator",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§762 after §800 durable preferences and original recovery"
 }
