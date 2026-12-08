@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-755-2026-12-08T00:43:01.809Z",
+  "acquired_at": "2026-12-08T00:43:01.809Z",
+  "expires_at": "2026-12-08T00:58:01.809Z",
+  "heartbeat_at": "2026-12-08T00:43:01.809Z",
   "last_completed_at": "2026-12-08T00:35:54.791Z",
   "last_summary": "§754 December shared quota plan published, ordinary CHAT receipt pending. §753 product scope preserved.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§755 approved pristine exception; isolated generation/control codec source only"
 }
