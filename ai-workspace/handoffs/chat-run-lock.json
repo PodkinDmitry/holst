@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-782-2026-12-08T19:35:31.120Z",
+  "acquired_at": "2026-12-08T19:35:31.120Z",
+  "expires_at": "2026-12-08T19:50:31.120Z",
+  "heartbeat_at": "2026-12-08T19:35:31.120Z",
   "last_completed_at": "2026-12-08T19:31:02.856Z",
   "last_summary": "MAIN §781 target publication/queue/document source-only readback PASS; HOLD; next generic durable queue and all-source actual adapters.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 §762 generic outbox and exact original-operation recovery"
 }
