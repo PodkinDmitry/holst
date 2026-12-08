@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-788-2026-12-08T20:22:03.079Z",
+  "acquired_at": "2026-12-08T20:22:03.079Z",
+  "expires_at": "2026-12-08T20:37:03.079Z",
+  "heartbeat_at": "2026-12-08T20:22:03.079Z",
   "last_completed_at": "2026-12-08T20:16:11.658Z",
   "last_summary": "MAIN §787 strict original primary board and Life OS intent recovery; source-only HOLD; UI retry, extension outbox, receipt retention and full destinations open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 §762 original UI attempt and queue durability"
 }
