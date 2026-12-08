@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-760-2026-12-08T12:17:59.753Z",
+  "acquired_at": "2026-12-08T12:17:59.753Z",
+  "expires_at": "2026-12-08T12:32:59.753Z",
+  "heartbeat_at": "2026-12-08T12:17:59.753Z",
   "last_completed_at": "2026-12-08T11:25:13.381Z",
   "last_summary": "§759 dormant Watch source and target-bound exact generation ACK; source readback; real admission/fence/capture/capacity OPEN; no activation/trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§760 actual trust boundary and read-only YV source coverage"
 }
