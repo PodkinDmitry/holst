@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-775-2026-12-08T18:31:13.000Z",
-  "acquired_at": "2026-12-08T18:31:13.000Z",
-  "expires_at": "2026-12-08T18:46:13.000Z",
-  "heartbeat_at": "2026-12-08T18:31:13.000Z",
-  "last_completed_at": "2026-12-08T18:25:00.000Z",
-  "last_summary": "§774 LOCAL-AI-2 native 0.2.4 INVALID_JSON result received; CPU gate resolved, acceptance OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T18:37:29.000Z",
+  "last_summary": "§775 same-document v3 seam and durable KB queue/table settings, source-only HOLD; journal readback PASS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5 §762 same-document evidence seam and durable producer settings/queue recovery"
+  "task": null
 }
