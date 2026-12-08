@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-769-2026-12-08T15:30:18.000Z",
-  "acquired_at": "2026-12-08T15:30:18.000Z",
-  "expires_at": "2026-12-08T15:45:18.000Z",
-  "heartbeat_at": "2026-12-08T15:30:18.000Z",
-  "last_completed_at": "2026-12-08T15:26:43.000Z",
-  "last_summary": "§768 NO_CTA recurrence published; natural unprompted check OPEN; §762 product focus unchanged",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T15:33:29.000Z",
+  "last_summary": "§769 staged host identity refusal and unresolved preference fence candidate; v3/live HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§762 source-only host admission/fence; §769"
+  "task": null
 }
