@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-786-2026-12-08T20:02:53.353Z",
+  "acquired_at": "2026-12-08T20:02:53.353Z",
+  "expires_at": "2026-12-08T20:17:53.353Z",
+  "heartbeat_at": "2026-12-08T20:02:53.353Z",
   "last_completed_at": "2026-12-08T20:00:45.823Z",
   "last_summary": "§785 LOCAL-AI-2 grant consumed; memory and JSON pass; ORACLE_FAILED",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 §762 exact preference delivery receiver and recovery"
 }
