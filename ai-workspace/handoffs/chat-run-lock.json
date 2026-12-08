@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AI-2-027-ADMIT-789-2026-12-08T20:32:22.770Z",
-  "acquired_at": "2026-12-08T20:32:22.770Z",
-  "expires_at": "2026-12-08T20:47:22.770Z",
-  "heartbeat_at": "2026-12-08T20:32:22.770Z",
-  "last_completed_at": "2026-12-08T20:29:21.813Z",
-  "last_summary": "MAIN §788 original live caller retry and strict staged extension outbox; source-only HOLD; receiver receipt lifetime and full backup/observer open.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T20:32:30.633Z",
+  "last_summary": "§789 LOCAL-AI-2 exact 0.2.7 review and one-shot admission READY_CONDITIONAL; native NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LOCAL-AI-2 exact 0.2.7 causal review and one-shot admission"
+  "task": null
 }
