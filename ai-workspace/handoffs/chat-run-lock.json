@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-026-ADMIT-784-2026-12-08T19:46:29.253Z",
+  "acquired_at": "2026-12-08T19:46:29.253Z",
+  "expires_at": "2026-12-08T20:01:29.253Z",
+  "heartbeat_at": "2026-12-08T19:46:29.253Z",
   "last_completed_at": "2026-12-08T19:44:45.893Z",
   "last_summary": "§783 LOCAL-AI-2 0.2.5 grant consumed LOW_MEMORY_STOP; exact 0.2.6 review PASS, grant pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LOCAL-AI-2 exact 0.2.6 one-shot admission"
 }
