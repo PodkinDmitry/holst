@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-781-2026-12-08T19:24:26.718Z",
+  "acquired_at": "2026-12-08T19:24:26.718Z",
+  "expires_at": "2026-12-08T19:39:26.718Z",
+  "heartbeat_at": "2026-12-08T19:24:26.718Z",
   "last_completed_at": "2026-12-08T19:21:26.342Z",
   "last_summary": "MAIN §780 observer/queue source-only readback PASS; HOLD; next remaining source coverage/durable queue/full cut.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 §762 exact queue recovery and all-destination publication proof"
 }
