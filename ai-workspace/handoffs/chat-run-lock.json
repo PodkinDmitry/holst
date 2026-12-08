@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "LOCAL-AI-2-028-ADMIT-795-2026-12-08T22:01:44.656Z",
+  "acquired_at": "2026-12-08T22:01:44.656Z",
+  "expires_at": "2026-12-08T22:16:44.656Z",
+  "heartbeat_at": "2026-12-08T22:01:44.656Z",
   "last_completed_at": "2026-12-08T21:59:38.655Z",
   "last_summary": "§794 managed browser full-v3 source composition and original ready discovery; scoped external provider and restore/receiver paths OPEN; no activation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LOCAL-AI-2 exact 0.2.8 causal review and final one-shot admission"
 }
