@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-763-2026-12-08T14:07:21.957Z",
-  "acquired_at": "2026-12-08T14:07:21.957Z",
-  "expires_at": "2026-12-08T14:22:21.957Z",
-  "heartbeat_at": "2026-12-08T14:07:21.957Z",
-  "last_completed_at": "2026-12-08T14:02:12.631Z",
-  "last_summary": "§762 source operation journal, actual gated KB/LO/settings paths and Watch data-only retention; live cut/recovery/v3 OPEN; no trials",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T14:12:49.552Z",
+  "last_summary": "§763 detached source recovery, KB chunk path and full-profile cut coverage evidence; compaction/live fence/delivery/v3 HOLD; no trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§763 bounded source-only recovery / KB chunk writer; §762 continuation; no trials"
+  "task": null
 }
