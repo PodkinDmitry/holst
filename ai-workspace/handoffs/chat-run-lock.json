@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-797-2026-12-08T22:11:48.878Z",
-  "acquired_at": "2026-12-08T22:11:48.878Z",
-  "expires_at": "2026-12-08T22:31:48.878Z",
-  "heartbeat_at": "2026-12-08T22:11:48.878Z",
-  "last_completed_at": "2026-12-08T22:11:09.898Z",
-  "last_summary": "§796 LOCAL-AI-2 0.2.8 PASS_REAL_SYNTHETIC_ONLY receipt; independent replay partial; grant consumed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T22:25:52.978Z",
+  "last_summary": "§797 MAIN source partial: scoped Drive controller path, group restart and strict primary settings; all admission HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§762 after §794: original group reconciliation, durable settings, scoped destination integration"
+  "task": null
 }
