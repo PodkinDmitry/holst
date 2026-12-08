@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "LOCAL-AI-2-FIXED-CALLER-804-2026-12-08T23:56:57.207Z",
+  "acquired_at": "2026-12-08T23:56:57.207Z",
+  "expires_at": "2026-12-09T00:11:57.207Z",
+  "heartbeat_at": "2026-12-08T23:56:57.207Z",
   "last_completed_at": "2026-12-08T23:54:41.603Z",
   "last_summary": "§803 MAIN source partial/HOLD: LS prefix repair and exact server receipt query binding",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LOCAL-AI-2 fixed caller review / scope proposal"
 }
