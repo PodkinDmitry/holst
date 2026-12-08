@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-802-2026-12-08T23:26:02.760Z",
-  "acquired_at": "2026-12-08T23:26:02.760Z",
-  "expires_at": "2026-12-08T23:46:02.760Z",
-  "heartbeat_at": "2026-12-08T23:26:02.760Z",
-  "last_completed_at": "2026-12-08T23:19:54.881Z",
-  "last_summary": "§801 MAIN source partial/HOLD: durable preference values, exact journal recovery, production v3 reader and managed archive pin",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T23:42:11.457Z",
+  "last_summary": "§802 MAIN source partial/HOLD: production v3 target and managed restore, archive readback, durable local settings",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§762 after §801 production v3 isolated target"
+  "task": null
 }
