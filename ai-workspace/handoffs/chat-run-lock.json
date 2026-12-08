@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-766-2026-12-08T14:43:32.539Z",
-  "acquired_at": "2026-12-08T14:43:32.539Z",
-  "expires_at": "2026-12-08T14:58:32.539Z",
-  "heartbeat_at": "2026-12-08T14:43:32.539Z",
-  "last_completed_at": "2026-12-08T14:33:42.443Z",
-  "last_summary": "§765 actual KB/LO source paths, compound recovery, document lock; live/delivery/v3 HOLD; no trials",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T14:52:20.595Z",
+  "last_summary": "§766 original-target data-only Watch delivery, durable session receipts, KB/vault pristine read-only; live/v3 HOLD; no trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§766 bound data-only Watch delivery and session restoration, no trials"
+  "task": null
 }
