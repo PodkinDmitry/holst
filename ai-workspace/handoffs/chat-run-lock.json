@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "AUTOPILOT-MAIN-LOCAL-AI-770-20261208T153444Z",
+  "acquired_at": "2026-12-08T15:34:44.000Z",
+  "expires_at": "2026-12-08T15:49:44.000Z",
+  "heartbeat_at": "2026-12-08T15:34:44.000Z",
   "last_completed_at": "2026-12-08T15:33:29.000Z",
   "last_summary": "§769 staged host identity refusal and unresolved preference fence candidate; v3/live HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§770 XOD-LOCAL-AI-2 0.2.4 owner-reported receipt only"
 }
