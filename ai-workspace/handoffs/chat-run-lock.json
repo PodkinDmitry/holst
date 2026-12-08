@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-786-2026-12-08T20:02:53.353Z",
-  "acquired_at": "2026-12-08T20:02:53.353Z",
-  "expires_at": "2026-12-08T20:17:53.353Z",
-  "heartbeat_at": "2026-12-08T20:02:53.353Z",
-  "last_completed_at": "2026-12-08T20:00:45.823Z",
-  "last_summary": "§785 LOCAL-AI-2 grant consumed; memory and JSON pass; ORACLE_FAILED",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T20:07:10.951Z",
+  "last_summary": "MAIN §786 exact feed/channel receiver and restart recovery source-only; HOLD; remaining general receivers, strict outbox and all-destination backup.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5 §762 exact preference delivery receiver and recovery"
+  "task": null
 }
