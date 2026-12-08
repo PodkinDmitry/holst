@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-762-2026-12-08T13:48:03.634Z",
+  "acquired_at": "2026-12-08T13:48:03.634Z",
+  "expires_at": "2026-12-08T14:03:03.634Z",
+  "heartbeat_at": "2026-12-08T13:48:03.634Z",
   "last_completed_at": "2026-12-08T13:42:51.668Z",
   "last_summary": "§761 shared isolated quiescent source writer, local installation source pin, last-good protection; active-app fence/session capacity/v3 admission OPEN; no trials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§762 source-only completed operation fence"
 }
