@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "LOCAL-AUTO2-805-2026-12-08T23:57:33.874Z",
-  "acquired_at": "2026-12-08T23:57:33.874Z",
-  "expires_at": "2026-12-09T00:07:33.874Z",
-  "heartbeat_at": "2026-12-08T23:57:33.874Z",
-  "last_completed_at": "2026-12-08T23:57:11.745Z",
-  "last_summary": "§804 LOCAL-AI-2 fixed caller review and scope proposal PUBLISHED; ACK/admission OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T23:57:33.874Z",
+  "last_summary": "§805 LOCAL-AUTO2 cumulative review evidence; §625 exact compatibility; MAIN adoption OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§671/693 bounded cumulative evidence publication only"
+  "task": null
 }
