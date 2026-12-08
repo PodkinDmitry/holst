@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-794-2026-12-08T21:48:12.407Z",
+  "acquired_at": "2026-12-08T21:48:12.407Z",
+  "expires_at": "2026-12-08T22:08:12.407Z",
+  "heartbeat_at": "2026-12-08T21:48:12.407Z",
   "last_completed_at": "2026-12-08T21:46:46.754Z",
   "last_summary": "§793 LOCAL-AI-2 0.2.7 CPU gate and distinct native report; A 5/9 twice ORACLE_FAILED; no new native admission",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§762 after §792: v3 original group discovery and managed composition"
 }
