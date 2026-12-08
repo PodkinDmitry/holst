@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-757-2026-12-08T10:55:21.968Z",
+  "acquired_at": "2026-12-08T10:55:21.968Z",
+  "expires_at": "2026-12-08T11:10:21.968Z",
+  "heartbeat_at": "2026-12-08T10:55:21.968Z",
   "last_completed_at": "2026-12-08T10:52:11.007Z",
   "last_summary": "§756 isolated strict generation transaction + primary intent CAS source candidate readback; no activation/trials; precommit exact snapshot survival OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§757 exact durable cut, pending queue and recovery source-only"
 }
