@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-787-2026-12-08T20:10:18.334Z",
-  "acquired_at": "2026-12-08T20:10:18.334Z",
-  "expires_at": "2026-12-08T20:25:18.334Z",
-  "heartbeat_at": "2026-12-08T20:10:18.334Z",
-  "last_completed_at": "2026-12-08T20:07:10.951Z",
-  "last_summary": "MAIN §786 exact feed/channel receiver and restart recovery source-only; HOLD; remaining general receivers, strict outbox and all-destination backup.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-08T20:16:11.658Z",
+  "last_summary": "MAIN §787 strict original primary board and Life OS intent recovery; source-only HOLD; UI retry, extension outbox, receipt retention and full destinations open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5 §762 strict primary board/LO original intent recovery"
+  "task": null
 }
