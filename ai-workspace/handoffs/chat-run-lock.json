@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-025-REVIEW-776-20261208T1841Z",
+  "acquired_at": "2026-12-08T18:41:00.000Z",
+  "expires_at": "2026-12-08T18:56:00.000Z",
+  "heartbeat_at": "2026-12-08T18:41:00.000Z",
   "last_completed_at": "2026-12-08T18:37:29.000Z",
   "last_summary": "§775 same-document v3 seam and durable KB queue/table settings, source-only HOLD; journal readback PASS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LOCAL-AI-2 exact 0.2.5 review receipt and conditional one-shot admission readiness"
 }
