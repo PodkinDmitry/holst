@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-825-kb-video-list-2026-12-09T02:06:16.956Z",
+  "acquired_at": "2026-12-09T02:06:16.956Z",
+  "expires_at": "2026-12-09T02:46:16.956Z",
+  "heartbeat_at": "2026-12-09T02:06:16.956Z",
   "last_completed_at": "2026-12-09T02:02:02.550Z",
   "last_summary": "§824 MAIN Life OS daily source consumer/write fence; detached candidate/readback verified; §822/823 publication ACK, audit/integration OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 §824 exact retained local KB video list bulk insert, source only"
 }
