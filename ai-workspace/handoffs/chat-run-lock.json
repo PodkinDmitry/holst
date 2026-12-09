@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-858-KB-20261209T164423Z",
-  "acquired_at": "2026-12-09T16:44:23Z",
-  "expires_at": "2026-12-09T17:34:23Z",
-  "heartbeat_at": "2026-12-09T16:44:23Z",
-  "last_completed_at": "2026-12-09T16:33:28.454Z",
-  "last_summary": "§857 LA2-WIN-853 ACK/source return PUBLISHED; native HOLD; MAIN/AUDIT next",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T16:44:23Z",
+  "last_summary": "§858 KB retained deletion candidate 14 synthetic PASS; full tests and review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §858 exact KB deletion and specialist journal ACK"
+  "task": null
 }
