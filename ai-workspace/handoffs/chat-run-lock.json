@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-818-2026-12-09T01:35:04.555Z",
+  "acquired_at": "2026-12-09T01:35:04.555Z",
+  "expires_at": "2026-12-09T02:05:04.555Z",
+  "heartbeat_at": "2026-12-09T01:35:04.555Z",
   "last_completed_at": "2026-12-09T01:33:17.516Z",
   "last_summary": "§817 actual host observation accepted; ACL blocker; bounded alternative proposed, native HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§547 reserve independent local autonomy packages, resume §810 product source"
 }
