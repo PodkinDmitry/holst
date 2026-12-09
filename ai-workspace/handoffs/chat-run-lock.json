@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-871-2026-12-09T20:25:55.827Z",
-  "acquired_at": "2026-12-09T20:25:55.827Z",
-  "expires_at": "2026-12-09T20:40:55.827Z",
-  "heartbeat_at": "2026-12-09T20:25:55.827Z",
-  "last_completed_at": "2026-12-09T20:22:12.991Z",
-  "last_summary": "§870 8/8 targeted checks characterize staged history integration gaps; minimal design, product frozen, physical gates OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T20:27:07.424Z",
+  "last_summary": "§871 independent frozen recovery bounded PASS, exact board-trash census FAIL; returned to MAIN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "AUDIT-D4D5-853 frozen source return"
+  "task": null
 }
