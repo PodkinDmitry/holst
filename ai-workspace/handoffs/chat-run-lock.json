@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-864-2026-12-09T19:32:05.684Z",
-  "acquired_at": "2026-12-09T19:32:05.684Z",
-  "expires_at": "2026-12-09T19:47:05.684Z",
-  "heartbeat_at": "2026-12-09T19:32:05.684Z",
-  "last_completed_at": "2026-12-09T19:03:33.277Z",
-  "last_summary": "§863 exact 604 files, original build PASS, 238 Node cases + separate bridge, product patch checks PASS; independent/physical gates OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T19:32:17.165Z",
+  "last_summary": "§864 585 further scenarios incl 118 model-only; five exact test harness fixes, audit input published, independent and physical gates OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§864 extended regression evidence and test-only candidate"
+  "task": null
 }
