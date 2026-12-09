@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-868-2026-12-09T20:08:40.085Z",
-  "acquired_at": "2026-12-09T20:08:40.085Z",
-  "expires_at": "2026-12-09T20:23:40.085Z",
-  "heartbeat_at": "2026-12-09T20:08:40.085Z",
-  "last_completed_at": "2026-12-09T20:01:42.474Z",
-  "last_summary": "§867 29/29 remaining KB/ordering/census checks PASS; exact test-only child; §866 product frozen for independent audit, physical gates OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T20:08:53.000Z",
+  "last_summary": "§868 6/6 new history writer/ordinary restore checks; rehash limits observed; product frozen; legacy/physical gates OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§868 exact history interoperability, rehash boundary and legacy evidence reconciliation"
+  "task": null
 }
