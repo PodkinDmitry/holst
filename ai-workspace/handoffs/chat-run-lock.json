@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-863-2026-12-09T19:03:21.570Z",
+  "acquired_at": "2026-12-09T19:03:21.570Z",
+  "expires_at": "2026-12-09T19:18:21.570Z",
+  "heartbeat_at": "2026-12-09T19:03:21.570Z",
   "last_completed_at": "2026-12-09T18:09:56.890Z",
   "last_summary": "§862 283/363 exact paths, tested ZIP intake verifier; full assembly still OPEN, recommend owner attach exact candidate ZIP",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§863 exact archive / original build / regression / product patch checks"
 }
