@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-883-2026-12-09T22:20:12.157Z",
+  "acquired_at": "2026-12-09T22:20:12.157Z",
+  "expires_at": "2026-12-09T22:35:12.157Z",
+  "heartbeat_at": "2026-12-09T22:20:12.157Z",
   "last_completed_at": "2026-12-09T22:16:48.753Z",
   "last_summary": "§882 image original staged caller correction RED3/9 GREEN9/9 exact 971903b, independent/physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "AUDIT-D4D5-853 §882 narrow image-original return"
 }
