@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-810-2026-12-09T00:30:41.948Z",
+  "acquired_at": "2026-12-09T00:30:41.948Z",
+  "expires_at": "2026-12-09T01:00:41.948Z",
+  "heartbeat_at": "2026-12-09T00:30:41.948Z",
   "last_completed_at": "2026-12-09T00:27:57.021Z",
   "last_summary": "§809 LOCAL-AUTO2 full browser/transitive pins/caller seam review PUBLISHED; integration OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§762 after §807, exact video effect observation; source-only; preserve §§808–809"
 }
