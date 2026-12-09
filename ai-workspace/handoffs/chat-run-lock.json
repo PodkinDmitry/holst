@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "LOCAL-AI-2-PARENT-BINDING-811-2026-12-09T00:43:12.775Z",
-  "acquired_at": "2026-12-09T00:43:12.775Z",
-  "expires_at": "2026-12-09T00:58:12.775Z",
-  "heartbeat_at": "2026-12-09T00:43:12.775Z",
-  "last_completed_at": "2026-12-09T00:38:23.995Z",
-  "last_summary": "§810 MAIN source partial: independent actual video effects, original KB retained intents, detached 1c4c6eea211a5ba1a7f1b09e2c9166de3a64325a; HOLD; journal exact",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T00:43:24.823Z",
+  "last_summary": "§811 LOCAL-AI-2 parent binding and merge review PUBLISHED; MAIN integration/acceptance OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LOCAL-AI-2 parent binding publication and merge review"
+  "task": null
 }
