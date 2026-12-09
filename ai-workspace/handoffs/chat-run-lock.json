@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-812-2026-12-09T00:49:59.255Z",
+  "acquired_at": "2026-12-09T00:49:59.255Z",
+  "expires_at": "2026-12-09T01:19:59.255Z",
+  "heartbeat_at": "2026-12-09T00:49:59.255Z",
   "last_completed_at": "2026-12-09T00:43:24.823Z",
   "last_summary": "§811 LOCAL-AI-2 parent binding and merge review PUBLISHED; MAIN integration/acceptance OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "USER priority local autonomy, integrate §§809–811 exact review inputs, preserve §810 D4D5"
 }
