@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "LOCAL-AUTO2-822-2026-12-09T01:55:40.838Z",
-  "acquired_at": "2026-12-09T01:55:40.838Z",
-  "expires_at": "2026-12-09T02:05:40.838Z",
-  "heartbeat_at": "2026-12-09T01:55:40.838Z",
-  "last_completed_at": "2026-12-09T01:51:00.394Z",
-  "last_summary": "§821 MAIN retained exact KB table compound operation source-only; detached candidate/readback verified; gates HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T01:55:53.205Z",
+  "last_summary": "§822 LA2-WIN-818 ACK/source return PUBLISHED; native HOLD; MAIN/AUDIT next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2-WIN-818 ACK and exact off-PC preparation return; no native"
+  "task": null
 }
