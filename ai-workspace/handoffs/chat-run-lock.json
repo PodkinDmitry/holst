@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-888-INTEGRATED-PREFLIGHT",
+  "acquired_at": "2026-12-09T23:02:01.148Z",
+  "expires_at": "2026-12-09T23:12:01.148Z",
+  "heartbeat_at": "2026-12-09T23:02:01.148Z",
   "last_completed_at": "2026-12-09T22:47:10.243Z",
   "last_summary": "§887 release path reset; exact F1 preflight pin FAIL; staged integration OPEN; roadmap inventory corrected",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§888 exact test-only integrated preflight + startup model HOLD"
 }
