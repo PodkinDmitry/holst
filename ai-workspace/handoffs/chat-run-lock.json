@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-833-external-refs-2026-12-09T10:07:23.405Z",
-  "acquired_at": "2026-12-09T10:07:23.405Z",
-  "expires_at": "2026-12-09T11:17:23.405Z",
-  "heartbeat_at": "2026-12-09T10:07:23.405Z",
-  "last_completed_at": "2026-12-09T09:32:48.483Z",
-  "last_summary": "§832 bounded parent delete, transaction-local board/org dependency fence; 44 synthetic cases, syntax 3/3, source PARTIAL/HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T10:09:03.518Z",
+  "last_summary": "§833 stale board/object/video link fence; 49 synthetic checks, syntax PASS, source PARTIAL/HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§833 stale board/video link fence"
+  "task": null
 }
