@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-869-2026-12-09T20:15:10.136Z",
-  "acquired_at": "2026-12-09T20:15:10.136Z",
-  "expires_at": "2026-12-09T20:30:10.136Z",
-  "heartbeat_at": "2026-12-09T20:15:10.136Z",
-  "last_completed_at": "2026-12-09T20:08:53.000Z",
-  "last_summary": "§868 6/6 new history writer/ordinary restore checks; rehash limits observed; product frozen; legacy/physical gates OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T20:15:21.311Z",
+  "last_summary": "§869 32/32 new legacy recovery checks PASS; exact LO index exception; product frozen; staged history/independent/physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§869 legacy hash-only recovery and LO snapshot exception"
+  "task": null
 }
