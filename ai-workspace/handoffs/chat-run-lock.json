@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-842-reference-transport-2026-12-09T12:30:55.695Z",
+  "acquired_at": "2026-12-09T12:30:55.695Z",
+  "expires_at": "2026-12-09T13:00:55.695Z",
+  "heartbeat_at": "2026-12-09T12:30:55.695Z",
   "last_completed_at": "2026-12-09T12:08:49.145Z",
   "last_summary": "§841 exact preconfirmation predecessor and synchronous settings fence; 14 checks PASS; admission FALSE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 §842 bounded compound reference scan and source transport"
 }
