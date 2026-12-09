@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-827-playlist-2026-12-09T02:17:17.138Z",
-  "acquired_at": "2026-12-09T02:17:17.138Z",
-  "expires_at": "2026-12-09T02:57:17.138Z",
-  "heartbeat_at": "2026-12-09T02:17:17.138Z",
-  "last_completed_at": "2026-12-09T02:15:24.714Z",
-  "last_summary": "§826 MAIN retained channel + local video list; detached candidate byte readback verified, full gate HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T02:20:02.657Z",
+  "last_summary": "§827 MAIN retained local playlist and selected video list; exact source readback, full gate HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5 §826 retained local playlist and children source only"
+  "task": null
 }
