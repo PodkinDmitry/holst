@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-884-IMAGE-COPY-COLLISION",
-  "acquired_at": "2026-12-09T22:22:33.124Z",
-  "expires_at": "2026-12-09T22:32:33.124Z",
-  "heartbeat_at": "2026-12-09T22:22:33.124Z",
-  "last_completed_at": "2026-12-09T22:21:12.965Z",
-  "last_summary": "§883 image original refusal PASS, separate-copy collision HOLD; returned to MAIN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T22:25:09.727Z",
+  "last_summary": "§884 MAIN ACK §883; copy allocation RED0/1 GREEN1/1 both modes; exact d24f331; independent/physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§884 bounded collision fix exact §882"
+  "task": null
 }
