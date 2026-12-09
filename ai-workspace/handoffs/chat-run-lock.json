@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-861-2026-12-09T17:33:22.676Z",
-  "acquired_at": "2026-12-09T17:33:22.676Z",
-  "expires_at": "2026-12-09T17:48:22.676Z",
-  "heartbeat_at": "2026-12-09T17:33:22.676Z",
-  "last_completed_at": "2026-12-09T17:18:16.723Z",
-  "last_summary": "§860 exact Node source 29/29 PASS; §859 Git apply check PASS; full assembly OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T17:33:33.990Z",
+  "last_summary": "§861 274/363 exact build paths; original restore snapshot Node9/9; four assembly-dependent suites OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§861 exact dependency reuse and original snapshot Node regression"
+  "task": null
 }
