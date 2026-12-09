@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-842-compact-2026-12-09T12:34:01.184Z",
-  "acquired_at": "2026-12-09T12:34:01.184Z",
-  "expires_at": "2026-12-09T12:54:01.184Z",
-  "heartbeat_at": "2026-12-09T12:34:01.184Z",
-  "last_completed_at": "2026-12-09T12:32:53.014Z",
-  "last_summary": "§842 detached candidate 4d831a893a6abf2863dcce05f713cc84449e0e73; journal publication unverified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T12:34:07.851Z",
+  "last_summary": "§842 compound reference fence 25/25 PASS; exact archive attachment needed; admission FALSE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§842 compact checkpoint publication"
+  "task": null
 }
