@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "XOD-DRIVE-PARITY-890",
-  "acquired_at": "2026-12-09T23:29:35.064Z",
-  "expires_at": "2026-12-09T23:39:35.064Z",
-  "heartbeat_at": "2026-12-09T23:29:35.064Z",
-  "last_completed_at": "2026-12-09T23:23:26.871Z",
-  "last_summary": "§890 dynamic allocation4 incl MAIN, other ACK/start unknown; test-only c32d4f6 adapter 6/6; physical OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T23:30:50.419Z",
+  "last_summary": "§891 DRIVE-PARITY-890 12/12 model, detached b73ccefb, MAIN receipt OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DRIVE-PARITY-890 publish checked detached return"
+  "task": null
 }
