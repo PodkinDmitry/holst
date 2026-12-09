@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-831-life-links-2026-12-09T09:21:58.273Z",
+  "acquired_at": "2026-12-09T09:21:58.273Z",
+  "expires_at": "2026-12-09T10:31:58.273Z",
+  "heartbeat_at": "2026-12-09T09:21:58.273Z",
   "last_completed_at": "2026-12-09T02:38:22.946Z",
   "last_summary": "§830 MAIN confirmed personal leaf deletion and reverse links; 22 pure cases, source readback, full gate HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§831 bounded Life OS internal links"
 }
