@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "LOCAL-AI-2-GUARD-CUSTODY-808-2026-12-09T00:26:47.964Z",
+  "acquired_at": "2026-12-09T00:26:47.964Z",
+  "expires_at": "2026-12-09T00:41:47.964Z",
+  "heartbeat_at": "2026-12-09T00:26:47.964Z",
   "last_completed_at": "2026-12-09T00:25:35.795Z",
   "last_summary": "§807 MAIN: §806 recovered; source-only detached 1e6b440295d09c458e6828ddc8a55489c13f15c4; HOLD; no admission; journal readback exact",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LOCAL-AI-2 guard custody cumulative review publication"
 }
