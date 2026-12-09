@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-878-2026-12-09T21:45:04.373Z",
+  "acquired_at": "2026-12-09T21:45:04.373Z",
+  "expires_at": "2026-12-09T22:00:04.373Z",
+  "heartbeat_at": "2026-12-09T21:45:04.373Z",
   "last_completed_at": "2026-12-09T21:39:12Z",
   "last_summary": "§877 MAIN ACK §876; both boundary fixes exact f323e4a RED0/2 GREEN2/2, build/patch PASS, independent/physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "AUDIT-D4D5-853 §877 narrow independent return"
 }
