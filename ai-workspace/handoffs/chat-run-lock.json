@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-843-full-assembly-2026-12-09T12:41:17.804Z",
+  "acquired_at": "2026-12-09T12:41:17.804Z",
+  "expires_at": "2026-12-09T13:06:17.804Z",
+  "heartbeat_at": "2026-12-09T12:41:17.804Z",
   "last_completed_at": "2026-12-09T12:34:07.851Z",
   "last_summary": "§842 compound reference fence 25/25 PASS; exact archive attachment needed; admission FALSE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§843 full exact assembly repair and checkpoint"
 }
