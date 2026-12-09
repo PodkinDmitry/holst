@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-873-2026-12-09T20:51:56.713Z",
+  "acquired_at": "2026-12-09T20:51:56.713Z",
+  "expires_at": "2026-12-09T21:06:56.713Z",
+  "heartbeat_at": "2026-12-09T20:51:56.713Z",
   "last_completed_at": "2026-12-09T20:35:39.385Z",
   "last_summary": "§872 19/19 history caller +170 impacted PASS; SOL §871 ACK board-trash census FAIL, frozen baseline; restore/physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§873 whole-board UUID census correction and exact evidence"
 }
