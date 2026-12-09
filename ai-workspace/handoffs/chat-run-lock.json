@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-826-kb-channel-list-2026-12-09T02:12:14.914Z",
+  "acquired_at": "2026-12-09T02:12:14.914Z",
+  "expires_at": "2026-12-09T02:52:14.914Z",
+  "heartbeat_at": "2026-12-09T02:12:14.914Z",
   "last_completed_at": "2026-12-09T02:09:42.745Z",
   "last_summary": "§825 MAIN exact retained local video-list child batch; detached candidate byte readback verified, full gate HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 §825 atomic new channel + local video list, source only"
 }
