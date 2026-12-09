@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-857-2026-12-09T16:33:14.693Z",
-  "acquired_at": "2026-12-09T16:33:14.693Z",
-  "expires_at": "2026-12-09T16:43:14.693Z",
-  "heartbeat_at": "2026-12-09T16:33:14.693Z",
-  "last_completed_at": "2026-12-09T16:32:02.882Z",
-  "last_summary": "§856 LI2-BIND-853 exact blocker evidence published; MAIN receipt/integration open",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T16:33:28.454Z",
+  "last_summary": "§857 LA2-WIN-853 ACK/source return PUBLISHED; native HOLD; MAIN/AUDIT next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2-WIN-853 ACK and source-only RETURN MAIN"
+  "task": null
 }
