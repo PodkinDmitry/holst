@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-886-PRIVATE-RECEIPT-ADMISSION",
-  "acquired_at": "2026-12-09T22:34:37.140Z",
-  "expires_at": "2026-12-09T22:44:37.140Z",
-  "heartbeat_at": "2026-12-09T22:34:37.140Z",
-  "last_completed_at": "2026-12-09T22:30:11.010Z",
-  "last_summary": "§885 context upload RED2/4 GREEN4/4 exact 4de16a7; independent/physical OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T22:39:02.496Z",
+  "last_summary": "§886 private receipt boundary model6/6 exact6586341; recovered publication; independent/physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§886 bounded private receipt admission model and exact test-only witness"
+  "task": null
 }
