@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-815-2026-12-09T01:16:29.503Z",
-  "acquired_at": "2026-12-09T01:16:29.503Z",
-  "expires_at": "2026-12-09T01:46:29.503Z",
-  "heartbeat_at": "2026-12-09T01:16:29.503Z",
-  "last_completed_at": "2026-12-09T01:12:02.687Z",
-  "last_summary": "§814 MAIN ACK §813; exact correction source/mocks verified; native HOLD pending delta acceptance and host admission",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T01:21:24.439Z",
+  "last_summary": "§815 MAIN recovered host evidence; exact stage and read-only precheck ready; native HOLD pending actual host and independent delta acceptance",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§814 host evidence recovery and minimal read-only admission route; no native launch"
+  "task": null
 }
