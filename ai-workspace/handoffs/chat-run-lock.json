@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "LOCAL-AUTO2-809-2026-12-09T00:27:50.637Z",
-  "acquired_at": "2026-12-09T00:27:50.637Z",
-  "expires_at": "2026-12-09T00:37:50.637Z",
-  "heartbeat_at": "2026-12-09T00:27:50.637Z",
-  "last_completed_at": "2026-12-09T00:26:59.770Z",
-  "last_summary": "§808 LOCAL-AI-2 bounded session/custody review PUBLISHED; ACK/admission OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T00:27:57.021Z",
+  "last_summary": "§809 LOCAL-AUTO2 full browser/transitive pins/caller seam review PUBLISHED; integration OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§671/693 review evidence publication only; no source integration"
+  "task": null
 }
