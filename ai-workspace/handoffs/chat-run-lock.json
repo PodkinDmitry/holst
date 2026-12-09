@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-830-life-delete-2026-12-09T02:32:22.984Z",
-  "acquired_at": "2026-12-09T02:32:22.984Z",
-  "expires_at": "2026-12-09T03:12:22.984Z",
-  "heartbeat_at": "2026-12-09T02:32:22.984Z",
-  "last_completed_at": "2026-12-09T02:28:59.400Z",
-  "last_summary": "§829 MAIN durable Life OS targets and exact KB no-op; 14 pure cases, source readback, full gate HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T02:38:22.946Z",
+  "last_summary": "§830 MAIN confirmed personal leaf deletion and reverse links; 22 pure cases, source readback, full gate HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5 §829 durable Life OS deletion / reverse relation protection"
+  "task": null
 }
