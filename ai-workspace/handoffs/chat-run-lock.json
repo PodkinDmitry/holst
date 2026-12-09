@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-806-2026-12-08T23:59:09.907Z",
-  "acquired_at": "2026-12-08T23:59:09.907Z",
-  "expires_at": "2026-12-09T00:47:29.211Z",
-  "heartbeat_at": "2026-12-09T00:17:29.211Z",
-  "last_completed_at": "2026-12-08T23:57:33.874Z",
-  "last_summary": "§805 LOCAL-AUTO2 cumulative review evidence; §625 exact compatibility; MAIN adoption OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T00:25:35.795Z",
+  "last_summary": "§807 MAIN: §806 recovered; source-only detached 1e6b440295d09c458e6828ddc8a55489c13f15c4; HOLD; no admission; journal readback exact",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§762 after recovered §806; source-only §807 e82476d; preserve all gates and adjacent work"
+  "task": null
 }
