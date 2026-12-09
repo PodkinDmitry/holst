@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-845-writer-sink-2026-12-09T13:29:39.510Z",
-  "acquired_at": "2026-12-09T13:29:39.510Z",
-  "expires_at": "2026-12-09T13:54:39.510Z",
-  "heartbeat_at": "2026-12-09T13:29:39.510Z",
-  "last_completed_at": "2026-12-09T13:12:21.719Z",
-  "last_summary": "§844 14 assembled regressions PASS; fixture fixed; browser policy STOP; admission FALSE",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T13:31:11.429Z",
+  "last_summary": "§845 staged writer sinks held; 13 modeled checks and full ordinary build PASS; admission FALSE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§845 writer sink fence and modeled recovery publication"
+  "task": null
 }
