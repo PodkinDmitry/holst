@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-860-2026-12-09T17:18:05.251Z",
-  "acquired_at": "2026-12-09T17:18:05.251Z",
-  "expires_at": "2026-12-09T17:33:05.251Z",
-  "heartbeat_at": "2026-12-09T17:18:05.251Z",
-  "last_completed_at": "2026-12-09T17:04:46.544Z",
-  "last_summary": "§859 test-only detached regression 29/29 adapted V8, exact L1/L2 ACK; full assembly and admission OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T17:18:16.723Z",
+  "last_summary": "§860 exact Node source 29/29 PASS; §859 Git apply check PASS; full assembly OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§860 exact source transport + real Node regression and Git patch acceptance"
+  "task": null
 }
