@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-865-2026-12-09T19:40:27.906Z",
-  "acquired_at": "2026-12-09T19:40:27.906Z",
-  "expires_at": "2026-12-09T19:55:27.906Z",
-  "heartbeat_at": "2026-12-09T19:40:27.906Z",
-  "last_completed_at": "2026-12-09T19:32:17.165Z",
-  "last_summary": "§864 585 further scenarios incl 118 model-only; five exact test harness fixes, audit input published, independent and physical gates OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T19:40:39.091Z",
+  "last_summary": "§865 3 historical replay counterexamples held by verified detached patch; 17 new +136 affected regressions PASS; independent/physical gates OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§865 retained preference replay fence and targeted regression evidence"
+  "task": null
 }
