@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-850-connected-trash-2026-12-09T15:15:39.758Z",
-  "acquired_at": "2026-12-09T15:15:39.758Z",
-  "expires_at": "2026-12-09T15:40:39.758Z",
-  "heartbeat_at": "2026-12-09T15:15:39.758Z",
-  "last_completed_at": "2026-12-09T15:03:42.953Z",
-  "last_summary": "§849 exact read + full copy size + bounded merge/ID hold; 15 new modeled +130 prior PASS; admission FALSE",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T15:19:26.991Z",
+  "last_summary": "§850 closed connector trash + portable exact copy validation; 26 new +145 prior PASS; UI admission FALSE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§850 closed connector copy and portable profile integrity publication"
+  "task": null
 }
