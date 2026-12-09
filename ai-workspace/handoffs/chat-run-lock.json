@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-875-HISTORY-RESTORE",
-  "acquired_at": "2026-12-09T21:15:41Z",
-  "expires_at": "2026-12-09T21:25:41Z",
-  "heartbeat_at": "2026-12-09T21:15:41Z",
-  "last_completed_at": "2026-12-09T20:57:54Z",
-  "last_summary": "§874 exact candidate source transport blocked; guard map and owner ACTION recorded",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T21:16:20Z",
+  "last_summary": "§875 exact guarded history restore candidate 389f08d; 371 model/source checks + build/patch PASS; independent/physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§875 exact staged history restore, source-only PASS, publish evidence"
+  "task": null
 }
