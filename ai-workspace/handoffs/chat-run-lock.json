@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-887-RELEASE-CRITICAL-PATH",
+  "acquired_at": "2026-12-09T22:46:59.585Z",
+  "expires_at": "2026-12-09T22:56:59.585Z",
+  "heartbeat_at": "2026-12-09T22:46:59.585Z",
   "last_completed_at": "2026-12-09T22:39:02.496Z",
   "last_summary": "§886 private receipt boundary model6/6 exact6586341; recovered publication; independent/physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§887 owner-requested release critical path and exact integrated preflight"
 }
