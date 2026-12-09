@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-816-2026-12-09T01:24:24.842Z",
+  "acquired_at": "2026-12-09T01:24:24.842Z",
+  "expires_at": "2026-12-09T01:39:24.842Z",
+  "heartbeat_at": "2026-12-09T01:24:24.842Z",
   "last_completed_at": "2026-12-09T01:21:24.439Z",
   "last_summary": "§815 MAIN recovered host evidence; exact stage and read-only precheck ready; native HOLD pending actual host and independent delta acceptance",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§815 owner approved isolated stage preparation and one metadata observation, no native trial"
 }
