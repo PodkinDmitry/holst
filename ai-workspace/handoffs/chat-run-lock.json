@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-889-STAGED-BOOT",
+  "acquired_at": "2026-12-09T23:14:40.436Z",
+  "expires_at": "2026-12-09T23:24:40.436Z",
+  "heartbeat_at": "2026-12-09T23:14:40.436Z",
   "last_completed_at": "2026-12-09T23:02:14.056Z",
   "last_summary": "§888 exact derived pair source preflight PASS, staged startup witness HOLD, test-only84b9c45; integrated physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§889 grouped staged startup correction and integration preflight"
 }
