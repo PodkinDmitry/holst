@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-849-object-restore-2026-12-09T15:02:15.433Z",
-  "acquired_at": "2026-12-09T15:02:15.433Z",
-  "expires_at": "2026-12-09T15:27:15.433Z",
-  "heartbeat_at": "2026-12-09T15:02:15.433Z",
-  "last_completed_at": "2026-12-09T14:24:39.109Z",
-  "last_summary": "§848 exact reversible object trash + association hold; 17 new modeled +113 prior PASS; admission FALSE",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T15:03:42.953Z",
+  "last_summary": "§849 exact read + full copy size + bounded merge/ID hold; 15 new modeled +130 prior PASS; admission FALSE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§849 exact read, full object copy accounting, guarded merge and ID reservation"
+  "task": null
 }
