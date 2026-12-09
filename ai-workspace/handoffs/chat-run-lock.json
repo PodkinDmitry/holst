@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-882-IMAGE-ORIGINAL-CALLERS",
-  "acquired_at": "2026-12-09T22:16:36.479Z",
-  "expires_at": "2026-12-09T22:26:36.479Z",
-  "heartbeat_at": "2026-12-09T22:16:36.479Z",
-  "last_completed_at": "2026-12-09T22:10:09.943Z",
-  "last_summary": "§881 MAIN ACK §880; dual KB/yt216 historical ordering model 5/5; linked HOLD; product unchanged",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T22:16:48.753Z",
+  "last_summary": "§882 image original staged caller correction RED3/9 GREEN9/9 exact 971903b, independent/physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§882 exact staged image original caller correction and evidence"
+  "task": null
 }
