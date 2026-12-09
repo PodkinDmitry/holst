@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-867-2026-12-09T20:01:32.378Z",
+  "acquired_at": "2026-12-09T20:01:32.378Z",
+  "expires_at": "2026-12-09T20:16:32.378Z",
+  "heartbeat_at": "2026-12-09T20:01:32.378Z",
   "last_completed_at": "2026-12-09T19:52:34.944Z",
   "last_summary": "§866 primary/KB replay fence; RED13/25 to GREEN25/25; 153 impacted checks PASS; independent/physical gates OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§867 remaining KB replay tests, census evidence and audit freeze"
 }
