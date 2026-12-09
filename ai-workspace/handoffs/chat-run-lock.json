@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "XOD-SOL-AUDIT-D4D5-853-893",
-  "acquired_at": "2026-12-09T23:33:17.547Z",
-  "expires_at": "2026-12-09T23:48:17.547Z",
-  "heartbeat_at": "2026-12-09T23:33:17.547Z",
-  "last_completed_at": "2026-12-09T23:33:01.697Z",
-  "last_summary": "§892 staged timer test-only 43f954a 4/4; DRIVE §891 receipt ACK, integration pending; physical OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T23:34:12.679Z",
+  "last_summary": "§893 SOL audit b97eddf: two startup source blockers; MAIN return published; F1/F2 physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish cumulative independent AUDIT-D4D5-853 §893"
+  "task": null
 }
