@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-896-PROTECTED-STARTUP",
-  "acquired_at": "2026-12-09T23:56:19.987Z",
-  "expires_at": "2026-12-10T00:06:19.987Z",
-  "heartbeat_at": "2026-12-09T23:56:19.987Z",
-  "last_completed_at": "2026-12-09T23:42:19.556Z",
-  "last_summary": "§895 MAIN observation9/9 ded1845; all 3 returns ACK, exact merged f4f55a5 not built; SOL two P1 next; physical OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T23:56:32.342Z",
+  "last_summary": "§896 MAIN dabba1c grouped startup7/7, DRIVE12/12 UI6/6 combined pairs verified; SOL successor audit assigned; physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN grouped SOL startup corrections, integrated build and affected checks; successor audit reservation"
+  "task": null
 }
