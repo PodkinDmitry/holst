@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-856-2026-12-09T16:31:52.891Z",
+  "acquired_at": "2026-12-09T16:31:52.891Z",
+  "expires_at": "2026-12-09T16:46:52.891Z",
+  "heartbeat_at": "2026-12-09T16:31:52.891Z",
   "last_completed_at": "2026-12-09T16:31:00Z",
   "last_summary": "§855 preference/census detached candidate verified; SOL §854 acknowledged; full regressions OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-BIND-853 verified evidence return only"
 }
