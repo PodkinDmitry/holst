@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-852-writer-graph-2026-12-09T15:56:52.120Z",
+  "acquired_at": "2026-12-09T15:56:52.120Z",
+  "expires_at": "2026-12-09T16:21:52.120Z",
+  "heartbeat_at": "2026-12-09T15:56:52.120Z",
   "last_completed_at": "2026-12-09T15:43:36.929Z",
   "last_summary": "§851 shared exact-copy graph + grouped connector + current profile regressions; 9 new /171 prior/275 broad groups PASS; UI admission FALSE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§852 cooperating writer graph and disjoint exact-copy restoration publication"
 }
