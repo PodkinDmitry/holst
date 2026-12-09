@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-851-profile-copy-2026-12-09T15:36:03.914Z",
-  "acquired_at": "2026-12-09T15:36:03.914Z",
-  "expires_at": "2026-12-09T16:01:03.914Z",
-  "heartbeat_at": "2026-12-09T15:36:03.914Z",
-  "last_completed_at": "2026-12-09T15:19:26.991Z",
-  "last_summary": "§850 closed connector trash + portable exact copy validation; 26 new +145 prior PASS; UI admission FALSE",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T15:43:36.929Z",
+  "last_summary": "§851 shared exact-copy graph + grouped connector + current profile regressions; 9 new /171 prior/275 broad groups PASS; UI admission FALSE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§851 shared exact copy, grouped connector and current assembled profile regression publication"
+  "task": null
 }
