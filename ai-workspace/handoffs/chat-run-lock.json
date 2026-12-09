@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-862-2026-12-09T18:09:44.950Z",
-  "acquired_at": "2026-12-09T18:09:44.950Z",
-  "expires_at": "2026-12-09T18:24:44.950Z",
-  "heartbeat_at": "2026-12-09T18:09:44.950Z",
-  "last_completed_at": "2026-12-09T17:33:33.990Z",
-  "last_summary": "§861 274/363 exact build paths; original restore snapshot Node9/9; four assembly-dependent suites OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T18:09:56.890Z",
+  "last_summary": "§862 283/363 exact paths, tested ZIP intake verifier; full assembly still OPEN, recommend owner attach exact candidate ZIP",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§862 exact source deltas / intake verification / transfer blocker"
+  "task": null
 }
