@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-829-kb-life-ref-2026-12-09T02:26:25.410Z",
-  "acquired_at": "2026-12-09T02:26:25.410Z",
-  "expires_at": "2026-12-09T03:06:25.410Z",
-  "heartbeat_at": "2026-12-09T02:26:25.410Z",
-  "last_completed_at": "2026-12-09T02:24:17.339Z",
-  "last_summary": "§828 MAIN exact existing KB metadata and paired trust edits; exact source readback, full gate HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T02:28:59.400Z",
+  "last_summary": "§829 MAIN durable Life OS targets and exact KB no-op; 14 pure cases, source readback, full gate HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5 §828 durable KB Life OS relation admission and exact no-op"
+  "task": null
 }
