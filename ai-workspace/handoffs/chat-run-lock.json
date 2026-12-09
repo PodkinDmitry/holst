@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-874-HISTORY-RESTORE",
-  "acquired_at": "2026-12-09T20:57:13Z",
-  "expires_at": "2026-12-09T21:07:13Z",
-  "heartbeat_at": "2026-12-09T20:57:13Z",
-  "last_completed_at": "2026-12-09T20:52:10.413Z",
-  "last_summary": "§873 actual UUID whole-board census fix 17/17 +225 impacted PASS; history restore/independent/physical OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T20:57:54Z",
+  "last_summary": "§874 exact candidate source transport blocked; guard map and owner ACTION recorded",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§874 exact source transport blocker and restore guard mapping"
+  "task": null
 }
