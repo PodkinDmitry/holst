@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "LOCAL-AI-2-LI2-MODEL-823-2026-12-09T01:57:03.318Z",
+  "acquired_at": "2026-12-09T01:57:03.318Z",
+  "expires_at": "2026-12-09T02:12:03.318Z",
+  "heartbeat_at": "2026-12-09T01:57:03.318Z",
   "last_completed_at": "2026-12-09T01:55:53.205Z",
   "last_summary": "§822 LA2-WIN-818 ACK/source return PUBLISHED; native HOLD; MAIN/AUDIT next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-MODEL-818 exact source-only RETURN publication"
 }
