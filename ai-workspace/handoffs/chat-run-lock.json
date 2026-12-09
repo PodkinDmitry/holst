@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-855-PREF-20261209T162722Z",
+  "acquired_at": "2026-12-09T16:27:22Z",
+  "expires_at": "2026-12-09T17:17:22Z",
+  "heartbeat_at": "2026-12-09T16:27:22Z",
   "last_completed_at": "2026-12-09T16:26:19.524Z",
   "last_summary": "§854 SOL exact §852: scoped source PASS; KB deletion recovery FAIL; returned to MAIN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §855 staged settings and exact-copy census; consume SOL §854"
 }
