@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-859-2026-12-09T17:04:34.674Z",
-  "acquired_at": "2026-12-09T17:04:34.674Z",
-  "expires_at": "2026-12-09T17:19:34.674Z",
-  "heartbeat_at": "2026-12-09T17:04:34.674Z",
-  "last_completed_at": "2026-12-09T16:44:23Z",
-  "last_summary": "§858 KB retained deletion candidate 14 synthetic PASS; full tests and review OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T17:04:46.544Z",
+  "last_summary": "§859 test-only detached regression 29/29 adapted V8, exact L1/L2 ACK; full assembly and admission OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§859 source regression candidate + L1/L2 exact receipt ACK"
+  "task": null
 }
