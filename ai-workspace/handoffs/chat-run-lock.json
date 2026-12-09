@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "SOL-820-2026-12-09T01:44:49.420Z",
+  "acquired_at": "2026-12-09T01:44:49.420Z",
+  "expires_at": "2026-12-09T01:59:49.420Z",
+  "heartbeat_at": "2026-12-09T01:44:49.420Z",
   "last_completed_at": "2026-12-09T01:39:08.714Z",
   "last_summary": "§819 MAIN product resumed, daily archive export source delta, three §547 specialist reservations preserved; native HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "AUDIT-LA-818 evidence-limited disposition"
 }
