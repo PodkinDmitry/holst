@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-870-2026-12-09T20:22:00.593Z",
-  "acquired_at": "2026-12-09T20:22:00.593Z",
-  "expires_at": "2026-12-09T20:37:00.593Z",
-  "heartbeat_at": "2026-12-09T20:22:00.593Z",
-  "last_completed_at": "2026-12-09T20:15:21.311Z",
-  "last_summary": "§869 32/32 new legacy recovery checks PASS; exact LO index exception; product frozen; staged history/independent/physical OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T20:22:12.991Z",
+  "last_summary": "§870 8/8 targeted checks characterize staged history integration gaps; minimal design, product frozen, physical gates OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§870 staged history caller and authority counterexamples"
+  "task": null
 }
