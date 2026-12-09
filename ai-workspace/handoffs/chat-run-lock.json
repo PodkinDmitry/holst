@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-848-object-trash-2026-12-09T14:23:05.400Z",
-  "acquired_at": "2026-12-09T14:23:05.400Z",
-  "expires_at": "2026-12-09T14:48:05.400Z",
-  "heartbeat_at": "2026-12-09T14:23:05.400Z",
-  "last_completed_at": "2026-12-09T14:12:49.037Z",
-  "last_summary": "§847 batch membership + new identity removal hold; 11 new modeled +102 prior PASS; admission FALSE",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T14:24:39.109Z",
+  "last_summary": "§848 exact reversible object trash + association hold; 17 new modeled +113 prior PASS; admission FALSE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§848 object trash and association hold publication"
+  "task": null
 }
