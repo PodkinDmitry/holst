@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "MAIN-835-compound-group-2026-12-09T10:46:06.118Z",
+  "acquired_at": "2026-12-09T10:46:06.118Z",
+  "expires_at": "2026-12-09T11:56:06.118Z",
+  "heartbeat_at": "2026-12-09T10:46:06.118Z",
   "last_completed_at": "2026-12-09T10:39:59.225Z",
   "last_summary": "§834 original-only source reads and organizer split fence; 54 helper mock checks, SOURCE PARTIAL/HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 compound group rename and board membership, staged source only"
 }
