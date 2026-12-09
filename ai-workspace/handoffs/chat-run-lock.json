@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-813-2026-12-09T01:03:33.379Z",
-  "acquired_at": "2026-12-09T01:03:33.379Z",
-  "expires_at": "2026-12-09T01:18:33.379Z",
-  "heartbeat_at": "2026-12-09T01:03:33.379Z",
-  "last_completed_at": "2026-12-09T00:57:40.791Z",
-  "last_summary": "§812 MAIN priority local autonomy: exact merged review package and bounded benign entry; audit assigned PUBLISHED, native HOLD; §810 paused",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T01:04:36.426Z",
+  "last_summary": "§813 independent audit HOLD; MAIN lock/deadline delta and actual admission pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish §812-AUDIT independent disposition"
+  "task": null
 }
