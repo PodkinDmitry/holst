@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-839-2026-12-09T11:46:00.141Z",
-  "acquired_at": "2026-12-09T11:46:00.141Z",
-  "expires_at": "2026-12-09T12:01:00.141Z",
-  "heartbeat_at": "2026-12-09T11:46:00.141Z",
-  "last_completed_at": "2026-12-09T11:44:21.712Z",
-  "last_summary": "§838 classified reverse-source inventory and encoded capacity envelope; 36 bounded checks PASS, exact detached source published; UI HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T11:46:53.068Z",
+  "last_summary": "§839 AUDIT-LA-818 exact deltas verified; stage/caller admission HOLD; MAIN next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "AUDIT-LA-818 §822/823 independent delta disposition"
+  "task": null
 }
