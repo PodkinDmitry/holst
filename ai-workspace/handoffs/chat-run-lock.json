@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-846-append-history-2026-12-09T13:45:51.341Z",
-  "acquired_at": "2026-12-09T13:45:51.341Z",
-  "expires_at": "2026-12-09T14:10:51.341Z",
-  "heartbeat_at": "2026-12-09T13:45:51.341Z",
-  "last_completed_at": "2026-12-09T13:31:11.429Z",
-  "last_summary": "§845 staged writer sinks held; 13 modeled checks and full ordinary build PASS; admission FALSE",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T13:47:41.067Z",
+  "last_summary": "§846 append-only history source; 10 new modeled +92 regression PASS; admission FALSE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§846 exact history append candidate publication"
+  "task": null
 }
