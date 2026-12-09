@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "SOL-876-2026-12-09T21:26:20.914Z",
-  "acquired_at": "2026-12-09T21:26:20.914Z",
-  "expires_at": "2026-12-09T21:41:20.914Z",
-  "heartbeat_at": "2026-12-09T21:26:20.914Z",
-  "last_completed_at": "2026-12-09T21:16:20Z",
-  "last_summary": "§875 exact guarded history restore candidate 389f08d; 371 model/source checks + build/patch PASS; independent/physical OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T21:27:38.323Z",
+  "last_summary": "§876 §873 independent source PASS; §875 profile capacity and post-cleanup cold recovery HOLD; MAIN next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "AUDIT-D4D5-853 cumulative §875 independent return"
+  "task": null
 }
