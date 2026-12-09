@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-855-RESUME-20261209T162942Z",
+  "acquired_at": "2026-12-09T16:29:42Z",
+  "expires_at": "2026-12-09T17:19:42Z",
+  "heartbeat_at": "2026-12-09T16:29:42Z",
   "last_completed_at": "2026-12-09T16:27:22Z",
   "last_summary": "§855 attempted; detached/journal outcome see return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §855 persist verified detached candidate and acknowledge SOL §854"
 }
