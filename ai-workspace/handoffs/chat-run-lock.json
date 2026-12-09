@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-844-storage-proof-2026-12-09T13:10:46.378Z",
-  "acquired_at": "2026-12-09T13:10:46.378Z",
-  "expires_at": "2026-12-09T13:35:46.378Z",
-  "heartbeat_at": "2026-12-09T13:10:46.378Z",
-  "last_completed_at": "2026-12-09T12:43:02.984Z",
-  "last_summary": "§843 exact archive and repeat full ordinary build PASS; scoped checks; UI admission FALSE",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T13:12:21.719Z",
+  "last_summary": "§844 14 assembled regressions PASS; fixture fixed; browser policy STOP; admission FALSE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§844 bounded assembled storage regressions and environment blocker"
+  "task": null
 }
