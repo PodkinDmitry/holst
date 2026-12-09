@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-UI-TERMINOLOGY-890-92ebfce",
+  "acquired_at": "2026-12-09T23:36:10.754Z",
+  "expires_at": "2026-12-09T23:46:10.754Z",
+  "heartbeat_at": "2026-12-09T23:36:10.754Z",
   "last_completed_at": "2026-12-09T23:34:12.679Z",
   "last_summary": "§893 SOL audit b97eddf: two startup source blockers; MAIN return published; F1/F2 physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "TERMINOLOGY-890 scoped return only"
 }
