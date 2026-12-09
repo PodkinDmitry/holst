@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-821-kb-table-2026-12-09T01:48:42.849Z",
+  "acquired_at": "2026-12-09T01:48:42.849Z",
+  "expires_at": "2026-12-09T02:28:42.849Z",
+  "heartbeat_at": "2026-12-09T01:48:42.849Z",
   "last_completed_at": "2026-12-09T01:45:28.298Z",
   "last_summary": "§820 AUDIT-LA-818 evidence reviewed; Windows HOLD pending exact specialist returns",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D4D5 §819 exact retained KB table operation; source only"
 }
