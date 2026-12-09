@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-840-trash-ui-2026-12-09T11:52:32.007Z",
-  "acquired_at": "2026-12-09T11:52:32.007Z",
-  "expires_at": "2026-12-09T12:22:32.007Z",
-  "heartbeat_at": "2026-12-09T11:52:32.007Z",
-  "last_completed_at": "2026-12-09T11:46:53.068Z",
-  "last_summary": "§839 AUDIT-LA-818 exact deltas verified; stage/caller admission HOLD; MAIN next",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T11:54:14.082Z",
+  "last_summary": "§840 staged exact UI request and six-row readback; 23 bounded checks PASS; admission FALSE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5 §840 exact staged UI request/readback; no admission"
+  "task": null
 }
