@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-885-CONTEXT-UPLOAD",
-  "acquired_at": "2026-12-09T22:27:34.044Z",
-  "expires_at": "2026-12-09T22:37:34.044Z",
-  "heartbeat_at": "2026-12-09T22:27:34.044Z",
-  "last_completed_at": "2026-12-09T22:25:09.727Z",
-  "last_summary": "§884 MAIN ACK §883; copy allocation RED0/1 GREEN1/1 both modes; exact d24f331; independent/physical OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T22:30:11.010Z",
+  "last_summary": "§885 context upload RED2/4 GREEN4/4 exact 4de16a7; independent/physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§885 context upload early refusal exact §884"
+  "task": null
 }
