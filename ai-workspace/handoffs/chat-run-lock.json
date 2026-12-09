@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-817-2026-12-09T01:32:06.490Z",
-  "acquired_at": "2026-12-09T01:32:06.490Z",
-  "expires_at": "2026-12-09T01:47:06.490Z",
-  "heartbeat_at": "2026-12-09T01:32:06.490Z",
-  "last_completed_at": "2026-12-09T01:25:34.844Z",
-  "last_summary": "§816 owner approved staging and one Windows observation; exact instructions prepared; native HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T01:33:17.516Z",
+  "last_summary": "§817 actual host observation accepted; ACL blocker; bounded alternative proposed, native HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§816 receive one host observation, reconcile pins and ACL blocker, record safe next route"
+  "task": null
 }
