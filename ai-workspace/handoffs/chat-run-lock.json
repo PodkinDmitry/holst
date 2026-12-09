@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-832-parent-delete-2026-12-09T09:30:13.093Z",
-  "acquired_at": "2026-12-09T09:30:13.093Z",
-  "expires_at": "2026-12-09T10:40:13.093Z",
-  "heartbeat_at": "2026-12-09T09:30:13.093Z",
-  "last_completed_at": "2026-12-09T09:23:43.408Z",
-  "last_summary": "§831 internal Life OS link guard/atomic unlink; 35 pure tests and syntax 3/3, source PARTIAL/HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T09:32:48.483Z",
+  "last_summary": "§832 bounded parent delete, transaction-local board/org dependency fence; 44 synthetic cases, syntax 3/3, source PARTIAL/HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§832 bounded parent delete and durable dependency fence"
+  "task": null
 }
