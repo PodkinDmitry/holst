@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-834-original-cut-2026-12-09T10:36:52.112Z",
-  "acquired_at": "2026-12-09T10:36:52.112Z",
-  "expires_at": "2026-12-09T11:46:52.112Z",
-  "heartbeat_at": "2026-12-09T10:36:52.112Z",
-  "last_completed_at": "2026-12-09T10:09:03.518Z",
-  "last_summary": "§833 stale board/object/video link fence; 49 synthetic checks, syntax PASS, source PARTIAL/HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T10:39:59.225Z",
+  "last_summary": "§834 original-only source reads and organizer split fence; 54 helper mock checks, SOURCE PARTIAL/HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5 original-only reads and split group fence"
+  "task": null
 }
