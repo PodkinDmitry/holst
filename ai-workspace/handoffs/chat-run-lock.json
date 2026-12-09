@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-837-trash-2026-12-09T11:12:55.955Z",
-  "acquired_at": "2026-12-09T11:12:55.955Z",
-  "expires_at": "2026-12-09T12:22:55.955Z",
-  "heartbeat_at": "2026-12-09T11:12:55.955Z",
-  "last_completed_at": "2026-12-09T11:09:25.528Z",
-  "last_summary": "§836 exact individual board membership and destructive split route holds; 64 bounded checks PASS; SOURCE PARTIAL/HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T11:25:37.884Z",
+  "last_summary": "§837 retained exact board trash core, 89 bounded checks PASS, UI dispatch held; SOURCE PARTIAL/HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D4D5 exact retained board trash projection and recovery; source-only"
+  "task": null
 }
