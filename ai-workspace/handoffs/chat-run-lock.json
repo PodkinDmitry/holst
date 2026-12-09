@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-872-2026-12-09T20:35:28.420Z",
-  "acquired_at": "2026-12-09T20:35:28.420Z",
-  "expires_at": "2026-12-09T20:50:28.420Z",
-  "heartbeat_at": "2026-12-09T20:35:28.420Z",
-  "last_completed_at": "2026-12-09T20:27:07.424Z",
-  "last_summary": "§871 independent frozen recovery bounded PASS, exact board-trash census FAIL; returned to MAIN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-09T20:35:39.385Z",
+  "last_summary": "§872 19/19 history caller +170 impacted PASS; SOL §871 ACK board-trash census FAIL, frozen baseline; restore/physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§872 staged history read/capture and independent SOL return reconciliation"
+  "task": null
 }
