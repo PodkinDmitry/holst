@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-A-ASYNC-RECONCILE-2026-12-10T19:24:19.616Z",
-  "acquired_at": "2026-12-10T19:24:19.616Z",
-  "expires_at": "2026-12-10T19:34:19.616Z",
-  "heartbeat_at": "2026-12-10T19:24:19.616Z",
-  "last_completed_at": "2026-12-10T19:23:53.815Z",
-  "last_summary": "§1003 LI2 advisor signals published; portfolio OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:24:29.994Z",
+  "last_summary": "MAIN-A §1004 CI failure reconciled 8/10",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "reconcile CI 48627415463"
+  "task": null
 }
