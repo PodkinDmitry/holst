@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-B-1015-producer-2026-12-10T19:35:54.719Z",
-  "acquired_at": "2026-12-10T19:35:54.719Z",
-  "expires_at": "2026-12-10T19:50:54.719Z",
-  "heartbeat_at": "2026-12-10T19:35:54.719Z",
-  "last_completed_at": "2026-12-10T19:34:23Z",
-  "last_summary": "§1014 FIX1 custody accepted; actual A/LI2 evidence received",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:36:08.073Z",
+  "last_summary": "§1015 MAIN-B original producer and consumer PASS; MAIN review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "BUILD-PRODUCER-995 publication"
+  "task": null
 }
