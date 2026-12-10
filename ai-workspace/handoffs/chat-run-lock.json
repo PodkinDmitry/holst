@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN",
+  "acquired_at": "2026-12-10T22:56:06.382Z",
+  "expires_at": "2026-12-10T23:06:06.382Z",
+  "heartbeat_at": "2026-12-10T22:56:06.382Z",
   "last_completed_at": "2026-12-10T22:49:04.876Z",
-  "last_summary": "MAIN-A §1043 G1 assessment published and read back; NO_ADMISSIBLE_ROUTE; own CAS lease released.",
+  "last_summary": "MAIN §1044 candidate selection for isolated XOD 3.0 integration test; no product/runtime action.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-XOD-3.0-CANDIDATE-1044"
 }
