@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-B-1038-publish-2026-12-10T20:40:18.880Z",
-  "acquired_at": "2026-12-10T20:40:18.880Z",
-  "expires_at": "2026-12-10T20:55:18.880Z",
-  "heartbeat_at": "2026-12-10T20:40:18.880Z",
-  "last_completed_at": "2026-12-10T20:38:41.841Z",
-  "last_summary": "§1037 B G2 offline storage census contract; continue IDB race analysis",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T20:40:30.014Z",
+  "last_summary": "§1038 B IDB read-only CDP route; next validate source constraints offline",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "B IDB CDP census design checkpoint"
+  "task": null
 }
