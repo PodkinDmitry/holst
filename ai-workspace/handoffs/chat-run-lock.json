@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ATR-4.9-20261210T221904Z",
+  "acquired_at": "2026-12-10T22:19:28.196Z",
+  "expires_at": "2026-12-10T22:54:28.196Z",
+  "heartbeat_at": "2026-12-10T22:19:28.196Z",
   "last_completed_at": "2026-12-10T22:12:32.636Z",
-  "last_summary": "MAIN-A §1036 STOPPED_NOT_DONE; §1039 published; own stale lease released. Resume only by fresh assignment.",
+  "last_summary": "MAIN ATR §4.9 points 1 and 3 only; response-format update + readback + checkpoint.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ATR-4.9-POINTS-1-3-20261211"
 }
