@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "XOD-MAIN-SOURCE-NETWORK-905",
-  "acquired_at": "2026-12-10T11:18:54.449Z",
-  "expires_at": "2026-12-10T11:28:54.449Z",
-  "heartbeat_at": "2026-12-10T11:18:54.449Z",
-  "last_completed_at": "2026-12-10T11:02:01.725Z",
-  "last_summary": "§904 MAIN exact recovery reuse 17/17 isolated controls; no SOL; assembly HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T11:19:04.596Z",
+  "last_summary": "§905 MAIN source and network gate 99/99 bounded controls; no SOL; source delivery HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§905 source/network preflight evidence and next MAIN"
+  "task": null
 }
