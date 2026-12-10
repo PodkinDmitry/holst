@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-1033-999-natural-intake-2026-12-10T20-06-08-280Z",
-  "acquired_at": "2026-12-10T20:06:08.280Z",
-  "expires_at": "2026-12-10T20:16:08.280Z",
-  "heartbeat_at": "2026-12-10T20:06:08.280Z",
-  "last_completed_at": "2026-12-10T20:02:11.283Z",
-  "last_summary": "§1032 B G2 offline evidence published; standing scope continues",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T20:08:26.729Z",
+  "last_summary": "§1033 actual §999 PASS_PACKAGE_ONLY intake of §1029 package published and readback verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1033 one new §999 package-only intake of §1029 artifact; journal publication only"
+  "task": null
 }
