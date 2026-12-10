@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "MAIN-A-IPC-REBASE-2026-12-10T19:54:22.356Z",
+  "acquired_at": "2026-12-10T19:54:22.356Z",
+  "expires_at": "2026-12-10T20:04:22.356Z",
+  "heartbeat_at": "2026-12-10T19:54:22.356Z",
   "last_completed_at": "2026-12-10T19:53:39.129Z",
   "last_summary": "publication incomplete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "publish verified IPC correlation after §1027 mandate refresh"
 }
