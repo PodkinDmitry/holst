@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-991-2026-12-10T18:48:51.349Z",
+  "acquired_at": "2026-12-10T18:48:51.349Z",
+  "expires_at": "2026-12-10T18:53:51.349Z",
+  "heartbeat_at": "2026-12-10T18:48:51.349Z",
   "last_completed_at": "2026-12-10T18:43:18.138Z",
   "last_summary": "MAIN-A §990 cgroup collector scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-FEEDBACK-991 deferred publication"
 }
