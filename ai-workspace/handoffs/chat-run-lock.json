@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "MAIN-A-ABI2-DISPATCH-2026-12-10T19:40:28.756Z",
+  "acquired_at": "2026-12-10T19:40:28.756Z",
+  "expires_at": "2026-12-10T19:50:28.756Z",
+  "heartbeat_at": "2026-12-10T19:40:28.756Z",
   "last_completed_at": "2026-12-10T19:38:29.061Z",
   "last_summary": "§1017 LI2 measurement attribution published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "one bounded ABI2 CI after §1016"
 }
