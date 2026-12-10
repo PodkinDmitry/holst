@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-1026-2026-12-10T19:52:08.853Z",
+  "acquired_at": "2026-12-10T19:52:08.853Z",
+  "expires_at": "2026-12-10T19:57:08.853Z",
+  "heartbeat_at": "2026-12-10T19:52:08.853Z",
   "last_completed_at": "2026-12-10T19:51:51.431Z",
   "last_summary": "MAIN-A §1025 IPC correlation reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-SCOPE-BOUND-APPLICABILITY"
 }
