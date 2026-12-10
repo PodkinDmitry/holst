@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-920-2026-12-10T13:19:50.174Z",
+  "acquired_at": "2026-12-10T13:19:50.174Z",
+  "expires_at": "2026-12-10T13:34:50.174Z",
+  "heartbeat_at": "2026-12-10T13:19:50.174Z",
   "last_completed_at": "2026-12-10T13:15:08.164Z",
   "last_summary": "§919 archive metadata located, raw access denied; owner batch attachment required; SW/observer source findings, no product changes",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-COMPOSITION publication only; exact §919 archive rollover, preserve MAIN and LOCAL-AUTO2; no rerun"
 }
