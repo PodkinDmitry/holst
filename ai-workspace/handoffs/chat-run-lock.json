@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-B",
+  "acquired_at": "2026-12-10T22:38:27.000Z",
+  "expires_at": "2026-12-10T23:08:27.000Z",
+  "heartbeat_at": "2026-12-10T22:38:27.000Z",
   "last_completed_at": "2026-12-10T22:30:10.258Z",
-  "last_summary": "CHAT-PLAN §1041 published XOD 3.0 release route and model-sized assignments. Exact plan and journal read back. MAIN receipt/decision OPEN; release OPEN.",
+  "last_summary": "MAIN-B short CAS lease for §1042 independent source-only reservation; no product/runtime action.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-B-STORAGEBUCKET-FENCE-1042"
 }
