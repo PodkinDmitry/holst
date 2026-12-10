@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-925-2026-12-10T14:13:24.791Z",
-  "acquired_at": "2026-12-10T14:13:24.791Z",
-  "expires_at": "2026-12-10T14:28:24.791Z",
-  "heartbeat_at": "2026-12-10T14:13:24.791Z",
-  "last_completed_at": "2026-12-10T14:12:04.527Z",
-  "last_summary": "§924 LOCAL-AI-2 revision-bound citations 20/20 PUBLISHED; next integration seams and workflow routing",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T14:13:24.791Z",
+  "last_summary": "§925 LOCAL-AUTO2 case654 exact source renderer diagnostic 4/4 PUBLISHED; next non-paused case662 preparation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LOCAL-AUTO2 CASE-EVIDENCE-06 case654 review-only evidence publication; no product mutation"
+  "task": null
 }
