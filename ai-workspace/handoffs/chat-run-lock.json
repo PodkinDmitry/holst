@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN",
+  "acquired_at": "2026-12-10T23:37:18.045Z",
+  "expires_at": "2026-12-10T23:47:18.045Z",
+  "heartbeat_at": "2026-12-10T23:37:18.045Z",
   "last_completed_at": "2026-12-10T23:35:14.897Z",
   "last_summary": "MAIN §1047 corrected to SOURCE_GAP_CONFIRMED/HOLD; experimental patch branch reset to unpatched candidate tree; canonical readback verified; own CAS released.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-RESTORE-DUPLICATE-JSON-1046"
 }
