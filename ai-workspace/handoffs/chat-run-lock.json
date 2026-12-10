@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "XOD-SOL-AUDIT-D4D5-853-897",
+  "acquired_at": "2026-12-10T00:02:15.545Z",
+  "expires_at": "2026-12-10T00:17:15.545Z",
+  "heartbeat_at": "2026-12-10T00:02:15.545Z",
   "last_completed_at": "2026-12-09T23:56:32.342Z",
   "last_summary": "§896 MAIN dabba1c grouped startup7/7, DRIVE12/12 UI6/6 combined pairs verified; SOL successor audit assigned; physical OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish focused independent §896 review, checkpoint §897"
 }
