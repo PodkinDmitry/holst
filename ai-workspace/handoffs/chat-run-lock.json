@@ -3,10 +3,10 @@
   "state": "active",
   "owner": "MAIN-A",
   "acquired_at": "2026-12-10T20:44:54.657Z",
-  "expires_at": "2026-12-10T21:14:54.657Z",
-  "heartbeat_at": "2026-12-10T20:44:54.657Z",
+  "expires_at": "2026-12-10T21:40:35.108Z",
+  "heartbeat_at": "2026-12-10T21:10:35.108Z",
   "last_completed_at": "2026-12-10T20:40:30.014Z",
-  "last_summary": "§1038 B IDB read-only CDP route; next validate source constraints offline",
+  "last_summary": "Continuing existing §1036 reservation; §1039 is result checkpoint, not a new task",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-A-IPC-LIFETIME-1039"
+  "task": "MAIN-A-IPC-SOURCE-ADAPTER-1036"
 }
