@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-932-maintenance-sw-2026-12-10T14:59:55.014Z",
-  "acquired_at": "2026-12-10T14:59:55.014Z",
-  "expires_at": "2026-12-10T15:14:55.014Z",
-  "heartbeat_at": "2026-12-10T14:59:55.014Z",
-  "last_completed_at": "2026-12-10T14:56:38Z",
-  "last_summary": "§931 LOCAL-AUTO2 case658 prior evidence + case650 15/15 diagnostic PUBLISHED; next case637 ownership review",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T15:07:18.138Z",
+  "last_summary": "§932 MAIN preseal/activated SW source integration, 27 synthetic controls, exact draft plan PUBLISHED; activation caller and independent gate OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Test-only exact preseal maintenance seed and activated SW registration, no launch"
+  "task": null
 }
