@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-921-2026-12-10T13:28:05.828Z",
+  "acquired_at": "2026-12-10T13:28:05.828Z",
+  "expires_at": "2026-12-10T13:38:05.828Z",
+  "heartbeat_at": "2026-12-10T13:28:05.828Z",
   "last_completed_at": "2026-12-10T13:21:27.487Z",
   "last_summary": "§920 LI2-COMPOSITION prior 13/13 evidence published/readback; off-PC route STOP, portfolio OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "CASE-EVIDENCE-06 case644 publication and app exact preimage proof"
 }
