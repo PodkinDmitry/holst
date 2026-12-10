@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AI-2-992-2026-12-10T18:53:56.438Z",
-  "acquired_at": "2026-12-10T18:53:56.438Z",
-  "expires_at": "2026-12-10T18:58:56.438Z",
-  "heartbeat_at": "2026-12-10T18:53:56.438Z",
-  "last_completed_at": "2026-12-10T18:49:02.083Z",
-  "last_summary": "§991 feedback evidence published; portfolio OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T18:54:08.727Z",
+  "last_summary": "§992 CORE relation evidence published; portfolio OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LI2-CORE-REL-992 publication"
+  "task": null
 }
