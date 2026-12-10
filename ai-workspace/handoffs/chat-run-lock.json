@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-A",
+  "acquired_at": "2026-12-10T20:44:54.657Z",
+  "expires_at": "2026-12-10T21:14:54.657Z",
+  "heartbeat_at": "2026-12-10T20:44:54.657Z",
   "last_completed_at": "2026-12-10T20:40:30.014Z",
   "last_summary": "§1038 B IDB read-only CDP route; next validate source constraints offline",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-A-IPC-LIFETIME-1039"
 }
