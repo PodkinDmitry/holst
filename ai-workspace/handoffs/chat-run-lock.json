@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-972-WAIT-ENV-2026-12-10T17:56:26Z",
-  "acquired_at": "2026-12-10T17:56:26Z",
-  "expires_at": "2026-12-10T18:06:26Z",
-  "heartbeat_at": "2026-12-10T17:56:26Z",
-  "last_completed_at": "2026-12-10T17:55:31.591Z",
-  "last_summary": "CASE-EVIDENCE-06 mixed-error reservation",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:56:26Z",
+  "last_summary": "§972 CI48610422873 status completed conclusion success; jobs [{\"id\":149380971799,\"status\":\"completed\",\"conclusion\":\"success\"}]. journal exact=true",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "WAIT_ENV exact endpoint sterile prelaunch"
+  "task": null
 }
