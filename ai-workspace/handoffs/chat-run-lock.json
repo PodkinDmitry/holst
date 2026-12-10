@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-1029-restore-preflight-2026-12-10T19:54:50Z",
-  "acquired_at": "2026-12-10T19:54:50Z",
-  "expires_at": "2026-12-10T20:04:50Z",
-  "heartbeat_at": "2026-12-10T19:54:50Z",
-  "last_completed_at": "2026-12-10T19:54:33.679Z",
-  "last_summary": "MAIN-A §1028 IPC correlation verified; §1027 ACK; ABI3/budget HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:55:30Z",
+  "last_summary": "§1029 LA2 consolidated restore review published and readback verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2-RESTORE-PREFLIGHT-553 publication only"
+  "task": null
 }
