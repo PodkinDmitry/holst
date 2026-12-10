@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-B-995-checkout-2026-12-10T19:03:29.860Z",
+  "acquired_at": "2026-12-10T19:03:29.861Z",
+  "expires_at": "2026-12-10T19:18:29.861Z",
+  "heartbeat_at": "2026-12-10T19:03:29.861Z",
   "last_completed_at": "2026-12-10T19:02:40.198Z",
   "last_summary": "MAIN-A §994 integrated harness reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-B-BUILD-977 §995 exact checkout result publication"
 }
