@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AI-2-1017-2026-12-10T19:38:16.373Z",
-  "acquired_at": "2026-12-10T19:38:16.373Z",
-  "expires_at": "2026-12-10T19:43:16.373Z",
-  "heartbeat_at": "2026-12-10T19:38:16.373Z",
-  "last_completed_at": "2026-12-10T19:37:12.815Z",
-  "last_summary": "MAIN-A §1016 ABI diagnostic reserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:38:29.061Z",
+  "last_summary": "§1017 LI2 measurement attribution published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LI2-MEASUREMENT-ATTRIBUTION"
+  "task": null
 }
