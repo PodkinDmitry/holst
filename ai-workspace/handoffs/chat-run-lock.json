@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-B-978-offline-pair",
-  "acquired_at": "2026-12-10T18:14:20.684Z",
-  "expires_at": "2026-12-10T18:24:20.684Z",
-  "heartbeat_at": "2026-12-10T18:14:20.684Z",
-  "last_completed_at": "2026-12-10T18:11:54.386Z",
-  "last_summary": "MAIN-B §977 ACK/custody reservation; no CI/runtime",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T18:14:31.178Z",
+  "last_summary": "MAIN-B §978 ordinary pair byte identity; isolation HOLD; no CI/runtime",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-B §978 ordinary pair result"
+  "task": null
 }
