@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-996-2026-12-10T19:04:47.479Z",
+  "acquired_at": "2026-12-10T19:04:47.479Z",
+  "expires_at": "2026-12-10T19:09:47.479Z",
+  "heartbeat_at": "2026-12-10T19:04:47.479Z",
   "last_completed_at": "2026-12-10T19:03:43.774Z",
   "last_summary": "MAIN-B §995 exact 642/642 Git checkout; activation exact_inputs PASS, MAIN review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-ADOPTION-996 reconciled publication"
 }
