@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "XOD-MAIN-EXACT-SOURCE-906",
-  "acquired_at": "2026-12-10T11:27:16.197Z",
-  "expires_at": "2026-12-10T11:37:16.197Z",
-  "heartbeat_at": "2026-12-10T11:27:16.197Z",
-  "last_completed_at": "2026-12-10T11:19:04.596Z",
-  "last_summary": "§905 MAIN source and network gate 99/99 bounded controls; no SOL; source delivery HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T11:27:33.743Z",
+  "last_summary": "§906 exact prior plan, exact commit object, tested ZIP intake; owner ZIP required",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§906 exact source archive admission and owner delivery"
+  "task": null
 }
