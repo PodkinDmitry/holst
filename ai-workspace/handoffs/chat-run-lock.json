@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-942-2026-12-10T16:05:48.675Z",
+  "acquired_at": "2026-12-10T16:05:48.675Z",
+  "expires_at": "2026-12-10T16:20:48.675Z",
+  "heartbeat_at": "2026-12-10T16:05:48.675Z",
   "last_completed_at": "2026-12-10T15:59:55.153Z",
   "last_summary": "§941 +91 exact nonbuild paths; 372/642 total known; MAIN source bridge remains open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-CAPTURE stage2 exact review delta publication"
 }
