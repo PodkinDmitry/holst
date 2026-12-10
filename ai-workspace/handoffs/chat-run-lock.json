@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-938-archive-delivery-2026-12-10T15:52:07.684Z",
+  "acquired_at": "2026-12-10T15:52:07.684Z",
+  "expires_at": "2026-12-10T16:07:07.684Z",
+  "heartbeat_at": "2026-12-10T15:52:07.684Z",
   "last_completed_at": "2026-12-10T15:41:33.538Z",
   "last_summary": "§937 MAIN offline cut source integration and 35 bounded controls PUBLISHED; WAIT exact source archive, independent physical/attempt gate OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Record failed browser archive delivery and corrected connector binary capability"
 }
