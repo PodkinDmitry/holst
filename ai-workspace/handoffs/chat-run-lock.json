@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AI-2-1013-2026-12-10T19:33:24.790Z",
-  "acquired_at": "2026-12-10T19:33:24.790Z",
-  "expires_at": "2026-12-10T19:38:24.790Z",
-  "heartbeat_at": "2026-12-10T19:33:24.790Z",
-  "last_completed_at": "2026-12-10T19:33:02.387Z",
-  "last_summary": "MAIN-A §1012 FIX1 ABI HOLD reconciled 9/10",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:33:37.376Z",
+  "last_summary": "§1013 LI2 method outcome published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LI2-METHOD-OUTCOME"
+  "task": null
 }
