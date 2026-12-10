@@ -1,5 +1,7 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1039 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Current hot. Exact previous hot snapshot preserved in [§1033 archive](archive/work-resume-1033-through-1033.md); complete archive index follows. Use only named sections; archives retain full evidence.
+**CHECKPOINT_SECTION=1040 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Current hot. Exact previous hot snapshot preserved in [§1033 archive](archive/work-resume-1033-through-1033.md); complete archive index follows. Use only named sections; archives retain full evidence.
+
+**ATR correction.** §1040 updates only response §4.9 points 1 and 3 (v3.5); independent same-chat continuation is permitted within the standing mandate after scope/pins/targets/dependencies are checked. MAIN-B behavioral validation remains OPEN until its next natural continuation.
 
 **Authority and execution.** USER owns. §732 MAIN is sole lead/integrator; §903 SOL is strategic-only (one broad reusable intervention, not routine patch review; independent gate remains OPEN when unmet). §1027 A/B portfolios remain independent (A: G1 environment/independent observation; B: G0/G2–G5 offline readiness); MAIN accepts/integrates. §910 LOCAL-AI-2 ACTIVE (ACK/START §912); LOCAL-AUTO2 §§610/613/617/693 and LI2 §484 are separate. §547 CAS, §577 resource router, §605 owner-effort apply. No automatic cross-chat trigger. Historical WORK_EXECUTION BLOCKED §242; MAIN_TRIGGER unavailable §462; mailbox disabled §479; §666 PAUSED. No Work, native-PC, real data, production, release, new rights or extra payment. CI §949 is sterile scoped admission only; XOD/browser execution remains WAIT_ENV until its technical gate. Browser-admin refusal STOP; staged flags FALSE.
 
@@ -128,3 +130,10 @@ Retrieve only named section/bounded lines by filter before emitting to model; no
 - Actual work was source research only: upstream Linux v6.8 commit e8f897f4afef0031fe618a8e94127a0934896aba and post-v6.8 commit 4bcb982cce74e18155fba0d97394ca9634e0d8f0; syscall tracepoints/perf_event, FD/pipe/SCM paths, io_uring flag-width split, and existing IPC/perf sources reviewed. No adapter, Python test entrypoint, fixtures or synthetic checks were produced/run; no target-kernel/Azure runtime or exact Azure source/build pin. Azure profile remains fail-closed.
 - §1036 acceptance (2 positive lifetimes plus ≥40 negative refusals across source/format/identity/loss/order/FD/oracle failures, with exact readback) was NOT TESTED; no PASS claimed. G1 remains OPEN. No xod-private source/product/workflow/runtime/kernel/CI/Work/browser/native/PC/real-data changes, new rights or expense. CI remains prohibited; shared budget 10/10, meter UNKNOWN; run ID and owner minutes UNKNOWN.
 - Next: MAIN retains portfolio lead. Resume only on a fresh MAIN-A assignment and new lease; first implement the offline verifier at the exact reserved path, then execute the bounded synthetic acceptance. No automatic continuation.
+
+
+## 1040. MAIN — ATR §4.9 independent continuation correction (11.12.2026)
+- USER confirmed MAIN-A and MAIN-B stopped because their context windows ended; no background continuation. §1039 independently records MAIN-A STOPPED_NOT_DONE and its old lease release; lock was idle before this run.
+- MAIN acquired own CAS lease. Published only §4.9 points 1/3 (v3.5); response blob 0c69e8392640774723b20e1fc8d21920dea7265c; readback SHA matched. §4.21 is byte-identical; no other §4.9 criteria or §547 changed.
+- Journal readback precedes release of this exact lease. No product/CI/browser/Work/native/PC/real-data/rights/expense actions.
+- Next: at MAIN-B's next natural continuation verify the actual same-chat CTA and independent work with separate scope/pins/targets. Behavioral adoption remains OPEN; publication is not PASS.
