@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "dot-audit-handoff-20261211-01",
+  "acquired_at": "2026-12-10T23:50:02.875Z",
+  "expires_at": "2026-12-11T00:05:02.875Z",
+  "heartbeat_at": "2026-12-10T23:50:02.875Z",
   "last_completed_at": "2026-12-10T23:37:23.773Z",
-  "last_summary": "MAIN §1047 confirms no admissible Node/test path: candidate tree has no runner/workflow/package setup; standalone Node harness requires node built-ins; CI counter 10/10. HOLD retained; branch unpatched; journal readback verified.",
+  "last_summary": "User-requested cross-system team-audit handoff only; no product changes. HAO-LINK published; XOD journal §1048 pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "HANDOFF-TEAM-AUDIT-20261211"
 }
