@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1027-standing-streams-2026-12-10T19:52:27Z",
-  "acquired_at": "2026-12-10T19:52:27Z",
-  "expires_at": "2026-12-10T20:02:27Z",
-  "heartbeat_at": "2026-12-10T19:52:27Z",
-  "last_completed_at": "2026-12-10T19:53:05.012Z",
-  "last_summary": "§1026 LI2 scope-bound applicability published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:52:27Z",
+  "last_summary": "§1027 standing A/B mandates published, B ACK/resume pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Correct A/B persistent engineering mandate per USER"
+  "task": null
 }
