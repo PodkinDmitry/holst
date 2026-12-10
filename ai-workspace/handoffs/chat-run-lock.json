@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN",
-  "acquired_at": "2026-12-10T23:05:02.663Z",
-  "expires_at": "2026-12-10T23:15:02.663Z",
-  "heartbeat_at": "2026-12-10T23:05:02.663Z",
-  "last_completed_at": "2026-12-10T23:00:13.565Z",
-  "last_summary": "MAIN §1046 source-only manual restore review on selected candidate; no product patch or test execution.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T23:06:54.691Z",
+  "last_summary": "MAIN §1046 confirmed manual JSON/HTML duplicate-key source gap on selected candidate; patch not applied; tests not run; journal readback verified.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-RESTORE-SOURCE-REVIEW-1046"
+  "task": null
 }
