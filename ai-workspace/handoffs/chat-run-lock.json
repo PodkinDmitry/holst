@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AI-2-927-2026-12-10T14:38:41.329Z",
-  "acquired_at": "2026-12-10T14:38:41.329Z",
-  "expires_at": "2026-12-10T14:53:41.329Z",
-  "heartbeat_at": "2026-12-10T14:38:41.329Z",
-  "last_completed_at": "2026-12-10T14:37:17.735Z",
-  "last_summary": "§926 MAIN exact historical pairs recovered 12/12; durable packet and §918 draft PUBLISHED; next source consumer/activation integration",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T14:40:05.598Z",
+  "last_summary": "§927 LOCAL-AI-2 consolidated knowledge integration evidence 7/7 PUBLISHED; next bounded scheduler/proposal source audit if useful",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LI2-INTEGRATION review-only publication; preserve MAIN/LA2; no product edits"
+  "task": null
 }
