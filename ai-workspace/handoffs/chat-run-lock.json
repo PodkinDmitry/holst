@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-B-986-PLAN-CUSTODY",
+  "acquired_at": "2026-12-10T18:30:40.551Z",
+  "expires_at": "2026-12-10T18:40:40.551Z",
+  "heartbeat_at": "2026-12-10T18:30:40.551Z",
   "last_completed_at": "2026-12-10T18:29:19.936Z",
   "last_summary": "§985 glossary evidence published; independent horizon OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-B plan custody and compiled evidence reconciliation"
 }
