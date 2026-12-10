@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "XOD-MAIN-NETWORK-GUARDS-909",
+  "acquired_at": "2026-12-10T12:14:23.169Z",
+  "expires_at": "2026-12-10T12:24:23.169Z",
+  "heartbeat_at": "2026-12-10T12:14:23.169Z",
   "last_completed_at": "2026-12-10T11:57:15.343Z",
   "last_summary": "§908 remote source verified, network inventory tested, two startup routes HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§909 actual compiled network guard acceptance and exact remote pin"
 }
