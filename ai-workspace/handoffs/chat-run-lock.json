@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "CHAT-PLAN",
+  "acquired_at": "2026-12-10T23:23:37.197Z",
+  "expires_at": "2026-12-10T23:38:37.197Z",
+  "heartbeat_at": "2026-12-10T23:23:37.197Z",
   "last_completed_at": "2026-12-10T23:06:54.691Z",
-  "last_summary": "MAIN §1046 confirmed manual JSON/HTML duplicate-key source gap on selected candidate; patch not applied; tests not run; journal readback verified.",
+  "last_summary": "CHAT-PLAN temporary lease: refresh existing XOD 3.0 route proposal from MAIN §1046; no product/runtime/test/MAIN journal mutation.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Refresh ai-workspace/handoffs/xod-3.0-release-route.md as PROPOSED_TO_MAIN only."
 }
