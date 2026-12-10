@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-970-2026-12-10T17:53:34.393Z",
+  "acquired_at": "2026-12-10T17:53:34.393Z",
+  "expires_at": "2026-12-10T17:58:34.393Z",
+  "heartbeat_at": "2026-12-10T17:53:34.393Z",
   "last_completed_at": "2026-12-10T17:38:51Z",
   "last_summary": "§969 exact bounded prefilter PASS; G1 remains open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-SUMMARY-970 canonical delta publication"
 }
