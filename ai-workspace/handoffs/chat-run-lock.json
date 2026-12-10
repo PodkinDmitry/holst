@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "XOD-MAIN-REMOTE-NETWORK-908",
+  "acquired_at": "2026-12-10T11:57:03.838Z",
+  "expires_at": "2026-12-10T12:07:03.838Z",
+  "heartbeat_at": "2026-12-10T11:57:03.838Z",
   "last_completed_at": "2026-12-10T11:49:59.832Z",
   "last_summary": "§907 exact source admitted, local real source preflight PASS; remote pin HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§908 remote publication and network inventory"
 }
