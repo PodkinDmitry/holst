@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-EDN-949-20261210",
+  "acquired_at": "2026-12-10T16:57:14.407Z",
+  "expires_at": "2026-12-10T17:12:14.407Z",
+  "heartbeat_at": "2026-12-10T16:57:14.407Z",
   "last_completed_at": "2026-12-10T16:52:30Z",
   "last_summary": "§949 standing CI scope active; WAIT_ENV technical preflight; no run",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LA2-EDN-553 isolated Whimsical structural import checks reservation"
 }
