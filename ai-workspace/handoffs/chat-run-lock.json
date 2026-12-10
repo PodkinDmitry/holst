@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-B-1035-storage-2026-12-10T20:31:01.208Z",
+  "acquired_at": "2026-12-10T20:31:01.208Z",
+  "expires_at": "2026-12-10T20:46:01.208Z",
+  "heartbeat_at": "2026-12-10T20:31:01.208Z",
   "last_completed_at": "2026-12-10T20:25:31.469Z",
   "last_summary": "§1034 KB metadata index finding published; hot rollover verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1035 MAIN-B full extension-storage pre-HTTP source audit publication"
 }
