@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-B-1037-publish-2026-12-10T20:38:31.158Z",
-  "acquired_at": "2026-12-10T20:38:31.158Z",
-  "expires_at": "2026-12-10T20:53:31.158Z",
-  "heartbeat_at": "2026-12-10T20:38:31.158Z",
-  "last_completed_at": "2026-12-10T20:35:21.316Z",
-  "last_summary": "MAIN-A §1036 source-bound IPC/lifetime adapter reserved; offline only",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T20:38:41.841Z",
+  "last_summary": "§1037 B G2 offline storage census contract; continue IDB race analysis",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "B G2 storage census checkpoint"
+  "task": null
 }
