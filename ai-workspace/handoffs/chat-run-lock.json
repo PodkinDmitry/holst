@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AI-2-924-2026-12-10T14:10:58.780Z",
-  "acquired_at": "2026-12-10T14:10:58.780Z",
-  "expires_at": "2026-12-10T14:25:58.780Z",
-  "heartbeat_at": "2026-12-10T14:10:58.780Z",
-  "last_completed_at": "2026-12-10T14:00:54.343Z",
-  "last_summary": "§923 LOCAL-AI-2 scoped BM25 review evidence 19/19 PUBLISHED; next LI2-PROVENANCE",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T14:12:04.527Z",
+  "last_summary": "§924 LOCAL-AI-2 revision-bound citations 20/20 PUBLISHED; next integration seams and workflow routing",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LI2-PROVENANCE review-only evidence publication, no product mutation"
+  "task": null
 }
