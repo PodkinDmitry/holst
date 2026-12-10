@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN",
+  "acquired_at": "2026-12-10T23:35:08.470Z",
+  "expires_at": "2026-12-10T23:45:08.470Z",
+  "heartbeat_at": "2026-12-10T23:35:08.470Z",
   "last_completed_at": "2026-12-10T23:25:22.246Z",
   "last_summary": "MAIN §1047 reserved isolated duplicate-key fix on exact candidate; canonical checkpoint readback verified; own CAS released before independent branch work.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-RESTORE-DUPLICATE-JSON-1046"
 }
