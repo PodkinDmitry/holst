@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-B-1030-g2-reserve-2026-12-10T19:56:42.312Z",
+  "acquired_at": "2026-12-10T19:56:42.312Z",
+  "expires_at": "2026-12-10T20:11:42.312Z",
+  "heartbeat_at": "2026-12-10T19:56:42.312Z",
   "last_completed_at": "2026-12-10T19:55:30Z",
   "last_summary": "§1029 LA2 consolidated restore review published and readback verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "B-G2-ID-1027 reservation"
 }
