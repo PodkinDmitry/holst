@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1007-join-compact-2026-12-10T19:26:20Z",
+  "acquired_at": "2026-12-10T19:26:20Z",
+  "expires_at": "2026-12-10T19:36:20Z",
+  "heartbeat_at": "2026-12-10T19:26:20Z",
   "last_completed_at": "2026-12-10T19:26:39.875Z",
   "last_summary": "LA2 restore ambiguity bounded result published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN compact verified index and G0/G1 join"
 }
