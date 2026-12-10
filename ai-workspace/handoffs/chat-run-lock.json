@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "LOCAL-AI-2-962-2026-12-10T17:23:10.047Z",
-  "acquired_at": "2026-12-10T17:23:10.047Z",
-  "expires_at": "2026-12-10T17:28:10.047Z",
-  "heartbeat_at": "2026-12-10T17:23:10.047Z",
-  "last_completed_at": "2026-12-10T17:23:03.752Z",
-  "last_summary": "LA2-JUMP-553 reservation",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:23:20.666Z",
+  "last_summary": "§962 publication stopped; inspect canonical state",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LI2-CONTEXT-962 canonical result"
+  "task": null
 }
