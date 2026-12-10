@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1008-restore-receipt-2026-12-10T19:27:54Z",
+  "acquired_at": "2026-12-10T19:27:54Z",
+  "expires_at": "2026-12-10T19:37:54Z",
+  "heartbeat_at": "2026-12-10T19:27:54Z",
   "last_completed_at": "2026-12-10T19:26:20Z",
   "last_summary": "§1007 join clarified, A/LI2 receipt, archive compacted",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN receive §1006 and disposition manual restore gap"
 }
