@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN",
-  "acquired_at": "2026-12-10T23:37:18.045Z",
-  "expires_at": "2026-12-10T23:47:18.045Z",
-  "heartbeat_at": "2026-12-10T23:37:18.045Z",
-  "last_completed_at": "2026-12-10T23:35:14.897Z",
-  "last_summary": "MAIN §1047 corrected to SOURCE_GAP_CONFIRMED/HOLD; experimental patch branch reset to unpatched candidate tree; canonical readback verified; own CAS released.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T23:37:23.773Z",
+  "last_summary": "MAIN §1047 confirms no admissible Node/test path: candidate tree has no runner/workflow/package setup; standalone Node harness requires node built-ins; CI counter 10/10. HOLD retained; branch unpatched; journal readback verified.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-RESTORE-DUPLICATE-JSON-1046"
+  "task": null
 }
