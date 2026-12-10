@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AI-2-1000-2026-12-10T19:17:30.530Z",
-  "acquired_at": "2026-12-10T19:17:30.530Z",
-  "expires_at": "2026-12-10T19:22:30.530Z",
-  "heartbeat_at": "2026-12-10T19:17:30.530Z",
-  "last_completed_at": "2026-12-10T19:15:43.173Z",
-  "last_summary": "LA2 cumulative review intake result published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:17:41.508Z",
+  "last_summary": "§1000 LI2 standards reuse published; portfolio OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LI2-STANDARDS-1000 publication"
+  "task": null
 }
