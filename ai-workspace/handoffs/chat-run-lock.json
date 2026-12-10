@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "XOD-MAIN-RECOVERY-900",
+  "acquired_at": "2026-12-10T00:31:59.379Z",
+  "expires_at": "2026-12-10T00:46:59.379Z",
+  "heartbeat_at": "2026-12-10T00:31:59.379Z",
   "last_completed_at": "2026-12-10T00:18:55.871Z",
   "last_summary": "§899 MAIN sidebar source model 8/8, fixture transform8/8, six blobs readback, assembly/physical HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§900 exact recovery evidence and independent intake"
 }
