@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-914-2026-12-10T12:37:00.518Z",
+  "acquired_at": "2026-12-10T12:37:00.518Z",
+  "expires_at": "2026-12-10T12:52:00.518Z",
+  "heartbeat_at": "2026-12-10T12:37:00.518Z",
   "last_completed_at": "2026-12-10T12:34:40.559Z",
   "last_summary": "§913 exact staged extension binding and source-only acceptance PASS; physical HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-VALUE-913 isolated review result journal publication §914; preserve MAIN §913"
 }
