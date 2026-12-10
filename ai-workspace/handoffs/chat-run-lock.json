@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AI-2-933-2026-12-10T15:08:14.599Z",
-  "acquired_at": "2026-12-10T15:08:14.599Z",
-  "expires_at": "2026-12-10T15:23:14.599Z",
-  "heartbeat_at": "2026-12-10T15:08:14.599Z",
-  "last_completed_at": "2026-12-10T15:07:18.138Z",
-  "last_summary": "§932 MAIN preseal/activated SW source integration, 27 synthetic controls, exact draft plan PUBLISHED; activation caller and independent gate OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T15:10:20.535Z",
+  "last_summary": "§933 LOCAL-AI-2 ANNOTATION/CAPITAL and consolidated MAIN intake PUBLISHED; integration/host evidence or acceptance request pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish pending LI2-ANNOTATION/CAPITAL and minimal integration sequence only"
+  "task": null
 }
