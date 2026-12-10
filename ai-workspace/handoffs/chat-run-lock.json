@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-929-2026-12-10T14:44:53.800Z",
+  "acquired_at": "2026-12-10T14:44:53.800Z",
+  "expires_at": "2026-12-10T14:59:53.800Z",
+  "heartbeat_at": "2026-12-10T14:44:53.800Z",
   "last_completed_at": "2026-12-10T14:40:33Z",
   "last_summary": "§928 LOCAL-AUTO2 case662 diagnostic 12/12 + recovered assembly nine fragments PUBLISHED; next case658 paint review",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-PLAN review-only evidence publication; preserve MAIN/LA2"
 }
