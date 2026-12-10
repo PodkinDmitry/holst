@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-945-complete-source-2026-12-10T16:22:48.355Z",
+  "acquired_at": "2026-12-10T16:22:48.355Z",
+  "expires_at": "2026-12-10T16:37:48.355Z",
+  "heartbeat_at": "2026-12-10T16:22:48.355Z",
   "last_completed_at": "2026-12-10T16:20:11.100Z",
   "last_summary": "§944 MAIN source bridge PROVEN, 422 exact files in Library, actual 37-pin/8-case consumer PASS; 60 required raw paths remain",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Recover remaining 60 exact source paths; run existing raw checkout gate only; preserve verified custody"
 }
