@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-A-IPC-RESULT-2026-12-10T19:53:35.756Z",
-  "acquired_at": "2026-12-10T19:53:35.756Z",
-  "expires_at": "2026-12-10T20:03:35.756Z",
-  "heartbeat_at": "2026-12-10T19:53:35.756Z",
-  "last_completed_at": "2026-12-10T19:52:27Z",
-  "last_summary": "§1027 standing A/B mandates published, B ACK/resume pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:53:39.129Z",
+  "last_summary": "publication incomplete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "publish verified IPC correlation offline result"
+  "task": null
 }
