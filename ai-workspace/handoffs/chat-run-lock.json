@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-926-recovered-pairs-2026-12-10T14:34:16.260Z",
-  "acquired_at": "2026-12-10T14:34:16.260Z",
-  "expires_at": "2026-12-10T14:49:16.260Z",
-  "heartbeat_at": "2026-12-10T14:34:16.260Z",
-  "last_completed_at": "2026-12-10T14:13:24.791Z",
-  "last_summary": "§925 LOCAL-AUTO2 case654 exact source renderer diagnostic 4/4 PUBLISHED; next non-paused case662 preparation",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T14:37:17.735Z",
+  "last_summary": "§926 MAIN exact historical pairs recovered 12/12; durable packet and §918 draft PUBLISHED; next source consumer/activation integration",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Recover exact §909/913 pairs; verified packet; §918 draft; no physical run"
+  "task": null
 }
