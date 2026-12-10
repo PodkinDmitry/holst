@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-EDN-RESULT-951-20261210",
-  "acquired_at": "2026-12-10T17:00:52.935Z",
-  "expires_at": "2026-12-10T17:15:52.935Z",
-  "heartbeat_at": "2026-12-10T17:00:52.935Z",
-  "last_completed_at": "2026-12-10T16:59:00Z",
-  "last_summary": "Branch creation returned; branch file exact=true; exact commit push runs=[]. Run not uniquely established; inspect exact ref/commit once after natural event, do not re-dispatch. Actual paid extra $0 authorized only; actual billing UNKNOWN, no new rights. No full G1/release change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:01:09.138Z",
+  "last_summary": "LA2-EDN-553 verified 63/63; review published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2-EDN-553 verified review publication"
+  "task": null
 }
