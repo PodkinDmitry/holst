@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-955-OBSERVER-2026-12-10T17:06:37Z",
-  "acquired_at": "2026-12-10T17:06:37Z",
-  "expires_at": "2026-12-10T17:21:37Z",
-  "heartbeat_at": "2026-12-10T17:06:37Z",
-  "last_completed_at": "2026-12-10T17:05:02.335Z",
-  "last_summary": "LA2-STYLE-553 reservation",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:06:37Z",
+  "last_summary": "§955 corrected CI run48600979851 receipt recorded; no duplicate launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "WAIT_ENV exact pipe-gate sterile CI correction"
+  "task": null
 }
