@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "CHAT-PLAN",
-  "acquired_at": "2026-12-10T22:29:16.913Z",
-  "expires_at": "2026-12-10T22:44:16.913Z",
-  "heartbeat_at": "2026-12-10T22:29:16.913Z",
-  "last_completed_at": "2026-12-10T22:23:49.324Z",
-  "last_summary": "MAIN ATR §4.9.1/.3 published and read back; §4.21 unchanged; journal §1040 read back. MAIN-B behavior validation OPEN.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T22:30:10.258Z",
+  "last_summary": "CHAT-PLAN §1041 published XOD 3.0 release route and model-sized assignments. Exact plan and journal read back. MAIN receipt/decision OPEN; release OPEN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-3.0-RELEASE-ROUTE-1041"
+  "task": null
 }
