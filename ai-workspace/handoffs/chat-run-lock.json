@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-941-source-custody-2026-12-10T15:59:43.314Z",
-  "acquired_at": "2026-12-10T15:59:43.314Z",
-  "expires_at": "2026-12-10T16:14:43.314Z",
-  "heartbeat_at": "2026-12-10T15:59:43.314Z",
-  "last_completed_at": "2026-12-10T15:58:21.874Z",
-  "last_summary": "§940 MAIN Git SHA fetch and isolated ref creation failed; source custody 281/363 §939 available; exact checkout OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T15:59:55.153Z",
+  "last_summary": "§941 +91 exact nonbuild paths; 372/642 total known; MAIN source bridge remains open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish exact nonbuild custody subset without overlapping MAIN bridge"
+  "task": null
 }
