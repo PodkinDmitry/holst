@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-974-WAIT-ENV-2026-12-10T17:58:26Z",
-  "acquired_at": "2026-12-10T17:58:26Z",
-  "expires_at": "2026-12-10T18:08:26Z",
-  "heartbeat_at": "2026-12-10T17:58:26Z",
-  "last_completed_at": "2026-12-10T17:58:40.276Z",
-  "last_summary": "CASE-EVIDENCE-06 cumulative mixed-error 18/18 published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:58:26Z",
+  "last_summary": "§974 bounded endpoint PASS 8/8; full G1 open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Record exact endpoint capability PASS and next coverage gate"
+  "task": null
 }
