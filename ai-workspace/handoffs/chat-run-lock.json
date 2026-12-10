@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-951-WAIT-ENV-2026-12-10T16:59Z",
-  "acquired_at": "2026-12-10T16:59:00Z",
-  "expires_at": "2026-12-10T17:09:00Z",
-  "heartbeat_at": "2026-12-10T16:59:00Z",
-  "last_completed_at": "2026-12-10T16:57:26.992Z",
-  "last_summary": "LA2-EDN-553 scope reservation; no product mutation",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T16:59:00Z",
+  "last_summary": "Branch creation returned; branch file exact=true; exact commit push runs=[]. Run not uniquely established; inspect exact ref/commit once after natural event, do not re-dispatch. Actual paid extra $0 authorized only; actual billing UNKNOWN, no new rights. No full G1/release change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "WAIT_ENV sterile hosted observer capability; one scoped push"
+  "task": null
 }
