@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-944-source-bridge-2026-12-10T16:18:56.497Z",
+  "acquired_at": "2026-12-10T16:18:56.497Z",
+  "expires_at": "2026-12-10T16:33:56.497Z",
+  "heartbeat_at": "2026-12-10T16:18:56.497Z",
   "last_completed_at": "2026-12-10T16:15:04.135Z",
   "last_summary": "§943 LOCAL-AI-2 stage1 4 RED/21 GREEN review patch PUBLISHED; next pre-storage loss and callers",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Record proved owner-only source byte bridge, exact source custody and actual read-only consumer; no physical run"
 }
