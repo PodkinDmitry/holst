@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-1031-2026-12-10T19:57:00.599Z",
+  "acquired_at": "2026-12-10T19:57:00.599Z",
+  "expires_at": "2026-12-10T20:02:00.599Z",
+  "heartbeat_at": "2026-12-10T19:57:00.599Z",
   "last_completed_at": "2026-12-10T19:56:57.430Z",
   "last_summary": "§1030 B standing ACK and G2 reservation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-BOUNDED-RETRIEVAL-REUSE"
 }
