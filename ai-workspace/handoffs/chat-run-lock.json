@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "XOD-MAIN-LOCAL-AI-PORTFOLIO-910",
-  "acquired_at": "2026-12-10T12:17:21.836Z",
-  "expires_at": "2026-12-10T12:27:21.836Z",
-  "heartbeat_at": "2026-12-10T12:17:21.836Z",
-  "last_completed_at": "2026-12-10T12:14:33.921Z",
-  "last_summary": "§909 published exact network guards and source-only acceptance PASS; extension/physical HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T12:17:36.429Z",
+  "last_summary": "§910 LOCAL-AI-2 standing portfolio mandate published and readback; no recipient ACK/start",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§910 USER standing LOCAL-AI-2 portfolio mandate"
+  "task": null
 }
