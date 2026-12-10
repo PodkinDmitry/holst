@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-937-offline-cut-2026-12-10T15:36:52.087Z",
-  "acquired_at": "2026-12-10T15:36:52.087Z",
-  "expires_at": "2026-12-10T15:51:52.087Z",
-  "heartbeat_at": "2026-12-10T15:36:52.087Z",
-  "last_completed_at": "2026-12-10T15:18:46.981Z",
-  "last_summary": "§936 LOCAL-AUTO2 joint 648/641 11/11 diagnostic PUBLISHED; 8/8 source coverage, actual gates OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T15:41:33.538Z",
+  "last_summary": "§937 MAIN offline cut source integration and 35 bounded controls PUBLISHED; WAIT exact source archive, independent physical/attempt gate OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish bounded kernel-owned offline transition and exact registration retention; source/attempt gates remain open"
+  "task": null
 }
