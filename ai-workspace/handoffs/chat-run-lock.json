@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "MAIN-A-ASYNC-HARNESS-993-FIX1-result-2026-12-10T19:29:37.341Z",
+  "acquired_at": "2026-12-10T19:29:37.341Z",
+  "expires_at": "2026-12-10T19:39:37.341Z",
+  "heartbeat_at": "2026-12-10T19:29:37.341Z",
   "last_completed_at": "2026-12-10T19:27:54Z",
   "last_summary": "§1008 restore source finding received; release disposition OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-A detached correction result"
 }
