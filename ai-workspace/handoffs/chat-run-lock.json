@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "XOD-MAIN-PHYSICAL-PREPARATION-916",
+  "acquired_at": "2026-12-10T12:49:17.231Z",
+  "expires_at": "2026-12-10T12:59:17.231Z",
+  "heartbeat_at": "2026-12-10T12:49:17.231Z",
   "last_completed_at": "2026-12-10T12:41:19.281Z",
   "last_summary": "§915 LOCAL-AUTO2 classification/custody evidence PUBLISHED; actual UI HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§916 exact physical preparation delta"
 }
