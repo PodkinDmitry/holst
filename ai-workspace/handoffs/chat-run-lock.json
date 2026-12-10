@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "MAIN-A-ASYNC-CGROUP-988-reserve-2026-12-10T18:43:06.947Z",
+  "acquired_at": "2026-12-10T18:43:06.947Z",
+  "expires_at": "2026-12-10T18:53:06.947Z",
+  "heartbeat_at": "2026-12-10T18:43:06.947Z",
   "last_completed_at": "2026-12-10T18:42:35.398Z",
   "last_summary": "MAIN-B §989 authentic commit and source494/642 restored, published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-A async cgroup collector reservation"
 }
