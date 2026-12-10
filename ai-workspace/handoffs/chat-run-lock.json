@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-1034-2026-12-10T20-25-15-885Z",
+  "acquired_at": "2026-12-10T20:25:15.885Z",
+  "expires_at": "2026-12-10T20:30:15.885Z",
+  "heartbeat_at": "2026-12-10T20:25:15.885Z",
   "last_completed_at": "2026-12-10T20:08:26.729Z",
   "last_summary": "§1033 actual §999 PASS_PACKAGE_ONLY intake of §1029 package published and readback verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§910 rollover + KB metadata index finding"
 }
