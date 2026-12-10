@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-JUMP-RESULT-962-20261210",
-  "acquired_at": "2026-12-10T17:25:32.354Z",
-  "expires_at": "2026-12-10T17:40:32.354Z",
-  "heartbeat_at": "2026-12-10T17:25:32.354Z",
-  "last_completed_at": "2026-12-10T17:23:20.666Z",
-  "last_summary": "§962 publication stopped; inspect canonical state",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:25:43.993Z",
+  "last_summary": "LA2-JUMP-553 22/22 review published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2-JUMP-553 result publication"
+  "task": null
 }
