@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-934-2026-12-10T15:14:13.879Z",
+  "acquired_at": "2026-12-10T15:14:13.879Z",
+  "expires_at": "2026-12-10T15:29:13.879Z",
+  "heartbeat_at": "2026-12-10T15:14:13.879Z",
   "last_completed_at": "2026-12-10T15:10:20.535Z",
   "last_summary": "§933 LOCAL-AI-2 ANNOTATION/CAPITAL and consolidated MAIN intake PUBLISHED; integration/host evidence or acceptance request pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LOCAL-AUTO2 prior 637 diagnostic and consolidated matrix publication; no product mutation"
 }
