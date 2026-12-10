@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-A-IPC-CORRELATION-2026-12-10T19:51:39.753Z",
-  "acquired_at": "2026-12-10T19:51:39.753Z",
-  "expires_at": "2026-12-10T20:01:39.753Z",
-  "heartbeat_at": "2026-12-10T19:51:39.753Z",
-  "last_completed_at": "2026-12-10T19:49:04.442Z",
-  "last_summary": "MAIN-A §1024 ABI3 offline and IPC oracle verified; budget HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:51:51.431Z",
+  "last_summary": "MAIN-A §1025 IPC correlation reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "reserve IPC lifetime correlation offline"
+  "task": null
 }
