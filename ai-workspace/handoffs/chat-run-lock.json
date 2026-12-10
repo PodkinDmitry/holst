@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "MAIN-A-ASYNC-HARNESS-993-dispatch-reconcile-2026-12-10T19:22:38.447Z",
+  "acquired_at": "2026-12-10T19:22:38.447Z",
+  "expires_at": "2026-12-10T19:32:38.447Z",
+  "heartbeat_at": "2026-12-10T19:22:38.447Z",
   "last_completed_at": "2026-12-10T19:21:46.375Z",
   "last_summary": "MAIN-A dispatch blocked; reconcile",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-A exact bounded CI dispatch"
 }
