@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-946-preflight-2026-12-10T16:37:51.725Z",
-  "acquired_at": "2026-12-10T16:37:51.725Z",
-  "expires_at": "2026-12-10T16:52:51.725Z",
-  "heartbeat_at": "2026-12-10T16:37:51.725Z",
-  "last_completed_at": "2026-12-10T16:29:33.444Z",
-  "last_summary": "§945 MAIN original exact raw source gate PASS394/394, 363/363 build, 482 total, verified Library custody; physical/network remain OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T16:39:50.381Z",
+  "last_summary": "§946 MAIN consolidated exact registration/network preflight; WAIT_ENV, no physical grant, prior gates retained",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Consolidate exact initial registration and independent attempt preflight; no launch"
+  "task": null
 }
