@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-931-2026-12-10T14:56:38Z",
-  "acquired_at": "2026-12-10T14:56:38Z",
-  "expires_at": "2026-12-10T15:11:38Z",
-  "heartbeat_at": "2026-12-10T14:56:38Z",
-  "last_completed_at": "2026-12-10T14:55:41.452Z",
-  "last_summary": "§930 MAIN 35/35 source pins and split consumer; test-only offline profile and cache expectation integration PUBLISHED; next preseal and SW registration",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T14:56:38Z",
+  "last_summary": "§931 LOCAL-AUTO2 case658 prior evidence + case650 15/15 diagnostic PUBLISHED; next case637 ownership review",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LOCAL-AUTO2 658/650 diagnostic publication; no product mutation"
+  "task": null
 }
