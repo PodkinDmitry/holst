@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-B",
-  "acquired_at": "2026-12-10T22:58:21.123Z",
-  "expires_at": "2026-12-10T23:13:21.123Z",
-  "heartbeat_at": "2026-12-10T22:58:21.123Z",
-  "last_completed_at": "2026-12-10T22:57:35.562Z",
-  "last_summary": "MAIN-B §1045 rollover and result publication; exact hot snapshot archive + new live checkpoint under own CAS.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T23:00:13.565Z",
+  "last_summary": "MAIN-B §1045 source-only analysis published and read back; exact hot snapshot archived; artifact verified; own CAS released.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-B-STORAGEBUCKET-FENCE-1042-ROLLOVER"
+  "task": null
 }
