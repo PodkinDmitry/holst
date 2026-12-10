@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-965-WAIT-ENV-2026-12-10T17:32:56Z",
+  "acquired_at": "2026-12-10T17:32:56Z",
+  "expires_at": "2026-12-10T17:42:56Z",
+  "heartbeat_at": "2026-12-10T17:32:56Z",
   "last_completed_at": "2026-12-10T17:30:26Z",
   "last_summary": "§964 branch created once; exact run receipt pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "WAIT_ENV reconcile actual prefilter CI and exact iofix"
 }
