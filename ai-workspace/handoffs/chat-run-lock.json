@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-947-2026-12-10T16:42:22.982Z",
+  "acquired_at": "2026-12-10T16:42:22.982Z",
+  "expires_at": "2026-12-10T16:57:22.982Z",
+  "heartbeat_at": "2026-12-10T16:42:22.982Z",
   "last_completed_at": "2026-12-10T16:39:50.381Z",
   "last_summary": "§946 MAIN consolidated exact registration/network preflight; WAIT_ENV, no physical grant, prior gates retained",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2 capture intake and existing workflow review delta publication only"
 }
