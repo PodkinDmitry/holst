@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-919-archive-recovery",
-  "acquired_at": "2026-12-10T13:13:16.624Z",
-  "expires_at": "2026-12-10T13:28:16.624Z",
-  "heartbeat_at": "2026-12-10T13:13:16.624Z",
-  "last_completed_at": "2026-12-10T13:03:52.000Z",
-  "last_summary": "§918 MAIN sole-document transition 19/19 mock cases; profile and independent observer HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T13:15:08.164Z",
+  "last_summary": "§919 archive metadata located, raw access denied; owner batch attachment required; SW/observer source findings, no product changes",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§918 archive recovery; record actual source/observer blockers and minimal owner action, no product mutation"
+  "task": null
 }
