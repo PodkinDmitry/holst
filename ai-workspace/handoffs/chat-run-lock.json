@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-951-WAIT-ENV-2026-12-10T16:59Z",
+  "acquired_at": "2026-12-10T16:59:00Z",
+  "expires_at": "2026-12-10T17:09:00Z",
+  "heartbeat_at": "2026-12-10T16:59:00Z",
   "last_completed_at": "2026-12-10T16:57:26.992Z",
   "last_summary": "LA2-EDN-553 scope reservation; no product mutation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "WAIT_ENV sterile hosted observer capability; one scoped push"
 }
