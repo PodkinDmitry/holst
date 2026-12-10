@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LA2-REVIEW-INTAKE-997",
-  "acquired_at": "2026-12-10T19:11:29.681Z",
-  "expires_at": "2026-12-10T19:26:29.681Z",
-  "heartbeat_at": "2026-12-10T19:11:29.681Z",
-  "last_completed_at": "2026-12-10T19:04:58.403Z",
-  "last_summary": "§996 LI2 adoption reconciliation published; portfolio OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:11:40.746Z",
+  "last_summary": "LA2 review intake reservation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2 §556/968 reviewed JSON intake compatibility"
+  "task": null
 }
