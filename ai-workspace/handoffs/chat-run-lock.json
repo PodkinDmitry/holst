@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN",
-  "acquired_at": "2026-12-10T22:56:06.382Z",
-  "expires_at": "2026-12-10T23:06:06.382Z",
-  "heartbeat_at": "2026-12-10T22:56:06.382Z",
-  "last_completed_at": "2026-12-10T22:49:04.876Z",
-  "last_summary": "MAIN §1044 candidate selection for isolated XOD 3.0 integration test; no product/runtime action.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T22:57:35.562Z",
+  "last_summary": "MAIN §1044 selected exact candidate 5c37dc32/tree 2ebcfad9 for isolated integration test; journal readback verified; no product/runtime action.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-XOD-3.0-CANDIDATE-1044"
+  "task": null
 }
