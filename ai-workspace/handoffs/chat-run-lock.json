@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LA2-RESTORE-AMBIGUITY-RESULT-1006",
-  "acquired_at": "2026-12-10T19:26:27.335Z",
-  "expires_at": "2026-12-10T19:41:27.335Z",
-  "heartbeat_at": "2026-12-10T19:26:27.335Z",
-  "last_completed_at": "2026-12-10T19:26:02.646Z",
-  "last_summary": "MAIN-A §1005 narrow detached correction reserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:26:39.875Z",
+  "last_summary": "LA2 restore ambiguity bounded result published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2 restore ambiguity source review publication"
+  "task": null
 }
