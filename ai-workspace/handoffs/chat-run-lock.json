@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-960-WAIT-ENV-2026-12-10T17:14:53Z",
+  "acquired_at": "2026-12-10T17:14:53Z",
+  "expires_at": "2026-12-10T17:24:53Z",
+  "heartbeat_at": "2026-12-10T17:14:53Z",
   "last_completed_at": "2026-12-10T17:14:19.442Z",
   "last_summary": "§959 telemetry source defect; 26/26 isolated; no model run",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "WAIT_ENV actual CI result"
 }
