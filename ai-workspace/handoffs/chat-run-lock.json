@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LA2-REVIEW-INTAKE-RESULT-999",
+  "acquired_at": "2026-12-10T19:15:29.995Z",
+  "expires_at": "2026-12-10T19:30:29.995Z",
+  "heartbeat_at": "2026-12-10T19:15:29.995Z",
   "last_completed_at": "2026-12-10T19:12:16Z",
   "last_summary": "§998 verified MAIN receipt A/B; independent acceptance remains OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LA2-REVIEW-INTAKE-553 result"
 }
