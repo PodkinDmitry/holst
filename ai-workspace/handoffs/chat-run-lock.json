@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-917-2026-12-10T12:55:25.374Z",
+  "acquired_at": "2026-12-10T12:55:25.374Z",
+  "expires_at": "2026-12-10T13:10:25.374Z",
+  "heartbeat_at": "2026-12-10T12:55:25.374Z",
   "last_completed_at": "2026-12-10T12:49:29.970Z",
   "last_summary": "§916 exact physical prep 33/33 offline/mock controls; integration and physical HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-CONTINUATION isolated two-file review delta; publication §917; preserve MAIN and LOCAL-AUTO2"
 }
