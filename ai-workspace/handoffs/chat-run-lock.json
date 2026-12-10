@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-1003-2026-12-10T19:23:42.235Z",
+  "acquired_at": "2026-12-10T19:23:42.235Z",
+  "expires_at": "2026-12-10T19:28:42.235Z",
+  "heartbeat_at": "2026-12-10T19:23:42.235Z",
   "last_completed_at": "2026-12-10T19:22:49.939Z",
   "last_summary": "MAIN-A §1002 pending CI; branch receipt true",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-ADVISOR-SIGNALS-1003"
 }
