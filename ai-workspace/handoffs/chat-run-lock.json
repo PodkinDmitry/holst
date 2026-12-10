@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-A-IPC-SOURCE-ADAPTER-1036",
-  "acquired_at": "2026-12-10T20:35:13.362Z",
-  "expires_at": "2026-12-10T20:45:13.362Z",
-  "heartbeat_at": "2026-12-10T20:35:13.362Z",
-  "last_completed_at": "2026-12-10T20:31:09.769Z",
-  "last_summary": "§1035 MAIN-B storage pre-HTTP oracle RED; 15/15 source assertions; no runtime",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T20:35:21.316Z",
+  "last_summary": "MAIN-A §1036 source-bound IPC/lifetime adapter reserved; offline only",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "reserve MAIN-A source-bound IPC/lifetime verifier; detached base 69cea; target infra/xod-main-a-ipc-source-adapter-1036.py"
+  "task": null
 }
