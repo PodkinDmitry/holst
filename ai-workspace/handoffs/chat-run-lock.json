@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-EXACT-ADOPT-RESULT-979-20261210",
-  "acquired_at": "2026-12-10T18:18:23.063Z",
-  "expires_at": "2026-12-10T18:33:23.063Z",
-  "heartbeat_at": "2026-12-10T18:18:23.063Z",
-  "last_completed_at": "2026-12-10T18:16:15.540Z",
-  "last_summary": "LA2 exact-source review reservation",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T18:18:34.938Z",
+  "last_summary": "LA2-ADOPT-553 exact source compatibility published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2-ADOPT-553 exact source compatibility result"
+  "task": null
 }
