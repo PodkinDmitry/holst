@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-939-source-custody-2026-12-10T15:56:25.481Z",
-  "acquired_at": "2026-12-10T15:56:25.481Z",
-  "expires_at": "2026-12-10T16:11:25.481Z",
-  "heartbeat_at": "2026-12-10T15:56:25.481Z",
-  "last_completed_at": "2026-12-10T15:52:46.142Z",
-  "last_summary": "§938 archive URL timeout/404; connector individual base64 reads confirmed, full raw transfer OPEN; WAIT exact ZIP",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T15:56:36.346Z",
+  "last_summary": "LOCAL-AUTO2 §939 source custody delta; 281/363 exact paths, §937 three subtree pins unchanged; full checkout OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish exact existing source custody delta and §937 tree rebase"
+  "task": null
 }
