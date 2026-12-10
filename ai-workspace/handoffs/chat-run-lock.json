@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-940-archive-ref-2026-12-10T15:57:12.202Z",
+  "acquired_at": "2026-12-10T15:57:12.202Z",
+  "expires_at": "2026-12-10T16:12:12.202Z",
+  "heartbeat_at": "2026-12-10T15:57:12.202Z",
   "last_completed_at": "2026-12-10T15:56:36.346Z",
   "last_summary": "LOCAL-AUTO2 §939 source custody delta; 281/363 exact paths, §937 three subtree pins unchanged; full checkout OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Anchor detached exact candidate in isolated private source delivery branch; no release/CI/launch"
 }
