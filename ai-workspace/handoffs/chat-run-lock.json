@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-ADOPT-RESULT-967-20261210",
-  "acquired_at": "2026-12-10T17:38:27.383Z",
-  "expires_at": "2026-12-10T17:53:27.383Z",
-  "heartbeat_at": "2026-12-10T17:38:27.383Z",
-  "last_completed_at": "2026-12-10T17:36:06Z",
-  "last_summary": "§967 CI48606352869 status completed conclusion success; job149366246982 completed. journal exact=true semantic=true",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:38:37.996Z",
+  "last_summary": "LA2-ADOPT-553 29/29 cumulative review published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2-ADOPT-553 result publication"
+  "task": null
 }
