@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "XOD-MAIN-INTEGRATION-898",
-  "acquired_at": "2026-12-10T00:07:41.322Z",
-  "expires_at": "2026-12-10T00:22:41.322Z",
-  "heartbeat_at": "2026-12-10T00:07:41.322Z",
-  "last_completed_at": "2026-12-10T00:02:55.370Z",
-  "last_summary": "§897 SOL focused audit dabba1c; split PASS, sidebar startup HOLD; MAIN return published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T00:07:51.586Z",
+  "last_summary": "§898 MAIN fixture plan preparation + SOL897 receipt; current candidate physical HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§898 MAIN integration fixture/plan preparation and §897 receipt"
+  "task": null
 }
