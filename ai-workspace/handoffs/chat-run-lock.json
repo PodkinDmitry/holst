@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-1000-2026-12-10T19:17:30.530Z",
+  "acquired_at": "2026-12-10T19:17:30.530Z",
+  "expires_at": "2026-12-10T19:22:30.530Z",
+  "heartbeat_at": "2026-12-10T19:17:30.530Z",
   "last_completed_at": "2026-12-10T19:15:43.173Z",
   "last_summary": "LA2 cumulative review intake result published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-STANDARDS-1000 publication"
 }
