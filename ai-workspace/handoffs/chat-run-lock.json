@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "XOD-MAIN-RECOVERY-REUSE-904",
+  "acquired_at": "2026-12-10T11:01:49.566Z",
+  "expires_at": "2026-12-10T11:11:49.566Z",
+  "heartbeat_at": "2026-12-10T11:01:49.566Z",
   "last_completed_at": "2026-12-10T10:54:19.544Z",
   "last_summary": "§903 owner strategic-only SOL; immediate narrow review superseded, MAIN continues",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§904 preflight reuse evidence and next MAIN"
 }
