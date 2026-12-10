@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "MAIN-A-PEER-ID-976-result-2026-12-10T18:27:21.415Z",
+  "acquired_at": "2026-12-10T18:27:21.415Z",
+  "expires_at": "2026-12-10T18:37:21.415Z",
+  "heartbeat_at": "2026-12-10T18:27:21.415Z",
   "last_completed_at": "2026-12-10T18:26:41.293Z",
   "last_summary": "LA2 portfolio OPEN WAIT on material event",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-A-PEER-ID-976 actual CI result reconciliation"
 }
