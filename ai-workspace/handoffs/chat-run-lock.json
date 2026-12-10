@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "XOD-MAIN-SIDEBAR-899",
+  "acquired_at": "2026-12-10T00:18:45.148Z",
+  "expires_at": "2026-12-10T00:33:45.148Z",
+  "heartbeat_at": "2026-12-10T00:18:45.148Z",
   "last_completed_at": "2026-12-10T00:07:51.586Z",
   "last_summary": "§898 MAIN fixture plan preparation + SOL897 receipt; current candidate physical HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§899 MAIN sidebar correction and exact integration preparation"
 }
