@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-985-2026-12-10T18:29:08.613Z",
+  "acquired_at": "2026-12-10T18:29:08.613Z",
+  "expires_at": "2026-12-10T18:34:08.613Z",
+  "heartbeat_at": "2026-12-10T18:29:08.613Z",
   "last_completed_at": "2026-12-10T18:27:31.277Z",
   "last_summary": "MAIN-A §984 CI48616017269 peer identity capability PASS; G1 OPEN, count7/10",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-GLOSSARY-985 source evidence publication"
 }
