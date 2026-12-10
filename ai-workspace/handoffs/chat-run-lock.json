@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-969-WAIT-ENV-2026-12-10T17:38:51Z",
+  "acquired_at": "2026-12-10T17:38:51Z",
+  "expires_at": "2026-12-10T17:48:51Z",
+  "heartbeat_at": "2026-12-10T17:38:51Z",
   "last_completed_at": "2026-12-10T17:38:37.996Z",
   "last_summary": "LA2-ADOPT-553 29/29 cumulative review published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Record exact prefilter capability PASS, retain G1 gaps"
 }
