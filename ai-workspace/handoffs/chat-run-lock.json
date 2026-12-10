@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "MAIN-A-PEER-ID-976-dispatch-2026-12-10T18:25:12.912Z",
+  "acquired_at": "2026-12-10T18:25:12.912Z",
+  "expires_at": "2026-12-10T18:35:12.912Z",
+  "heartbeat_at": "2026-12-10T18:25:12.912Z",
   "last_completed_at": "2026-12-10T18:23:39.345Z",
   "last_summary": "MAIN-B §981 guarded pair evidence; integrated admission OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-A-PEER-ID-976 exact CI dispatch reservation"
 }
