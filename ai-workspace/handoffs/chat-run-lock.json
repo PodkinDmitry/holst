@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-CASE-PRIORITY-970-20261210",
-  "acquired_at": "2026-12-10T17:55:19.116Z",
-  "expires_at": "2026-12-10T18:10:19.116Z",
-  "heartbeat_at": "2026-12-10T17:55:19.116Z",
-  "last_completed_at": "2026-12-10T17:53:45.756Z",
-  "last_summary": "§970 restored KB delta published; adoption dependency",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:55:31.591Z",
+  "last_summary": "CASE-EVIDENCE-06 mixed-error reservation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "CASE-EVIDENCE-06 mixed error classification"
+  "task": null
 }
