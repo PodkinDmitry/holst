@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-948-WAIT-ENV-2026-12-10T16:44Z",
+  "acquired_at": "2026-12-10T16:44:00Z",
+  "expires_at": "2026-12-10T16:54:00Z",
+  "heartbeat_at": "2026-12-10T16:44:00Z",
   "last_completed_at": "2026-12-10T16:43:14.498Z",
   "last_summary": "§947 LOCAL-AI-2 intake and workflow review PUBLISHED; next deterministic workflow reuse/context cost",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "WAIT_ENV only, canonical environment decision and rollover"
 }
