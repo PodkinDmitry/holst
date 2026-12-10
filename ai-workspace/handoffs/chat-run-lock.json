@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-MIXED-RESULT-972-20261210",
+  "acquired_at": "2026-12-10T17:58:27.344Z",
+  "expires_at": "2026-12-10T18:13:27.344Z",
+  "heartbeat_at": "2026-12-10T17:58:27.344Z",
   "last_completed_at": "2026-12-10T17:56:26Z",
   "last_summary": "§972 CI48610422873 status completed conclusion success; jobs [{\"id\":149380971799,\"status\":\"completed\",\"conclusion\":\"success\"}]. journal exact=true",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "CASE-EVIDENCE-06 mixed-error result publication"
 }
