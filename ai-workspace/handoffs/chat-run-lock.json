@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "XOD-MAIN-EXTENSION-BINDING-913",
+  "acquired_at": "2026-12-10T12:34:28.953Z",
+  "expires_at": "2026-12-10T12:44:28.953Z",
+  "heartbeat_at": "2026-12-10T12:34:28.953Z",
   "last_completed_at": "2026-12-10T12:30:17.892Z",
   "last_summary": "§912 LOCAL-AI-2 §910 ACK+START and fixed-fixture semantic replay PUBLISHED; physical HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§913 exact extension binding acceptance"
 }
