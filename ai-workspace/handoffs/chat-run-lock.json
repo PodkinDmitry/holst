@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-A-ABI3-2026-12-10T19:46:28.729Z",
-  "acquired_at": "2026-12-10T19:46:28.729Z",
-  "expires_at": "2026-12-10T19:56:28.729Z",
-  "heartbeat_at": "2026-12-10T19:46:28.729Z",
-  "last_completed_at": "2026-12-10T19:46:00Z",
-  "last_summary": "§1021 LA2 graph preservation review published and readback verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:46:41.601Z",
+  "last_summary": "MAIN-A §1022 ABI3 and IPC reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "reserve ABI3 and synthetic IPC oracle"
+  "task": null
 }
