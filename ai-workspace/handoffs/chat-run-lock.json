@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-A-ASYNC-CGROUP-988-result-2026-12-10T18:58:15.027Z",
-  "acquired_at": "2026-12-10T18:58:15.027Z",
-  "expires_at": "2026-12-10T19:08:15.027Z",
-  "heartbeat_at": "2026-12-10T18:58:15.027Z",
-  "last_completed_at": "2026-12-10T18:54:08.727Z",
-  "last_summary": "§992 CORE relation evidence published; portfolio OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T18:58:23.602Z",
+  "last_summary": "MAIN-A §993 cgroup perf capture offline 33/33; runtime harness OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-A async cgroup collector result"
+  "task": null
 }
