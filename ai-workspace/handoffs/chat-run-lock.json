@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-A-IPC-REBASE-2026-12-10T19:54:22.356Z",
-  "acquired_at": "2026-12-10T19:54:22.356Z",
-  "expires_at": "2026-12-10T20:04:22.356Z",
-  "heartbeat_at": "2026-12-10T19:54:22.356Z",
-  "last_completed_at": "2026-12-10T19:53:39.129Z",
-  "last_summary": "publication incomplete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:54:33.679Z",
+  "last_summary": "MAIN-A §1028 IPC correlation verified; §1027 ACK; ABI3/budget HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "publish verified IPC correlation after §1027 mandate refresh"
+  "task": null
 }
