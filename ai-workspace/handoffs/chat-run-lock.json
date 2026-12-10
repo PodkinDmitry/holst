@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-918-2026-12-10T12:59:15Z",
+  "acquired_at": "2026-12-10T12:59:15.000Z",
+  "expires_at": "2026-12-10T13:14:15.000Z",
+  "heartbeat_at": "2026-12-10T12:59:15.000Z",
   "last_completed_at": "2026-12-10T12:56:37.560Z",
   "last_summary": "§917 LOCAL-AI-2 receipt-only continuation source delta 24/24 PUBLISHED; operational integration HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§916 MAIN exact §913 isolated source-only sole-document transition; §917 preserved; no physical launch/ref promotion; journal publication"
 }
