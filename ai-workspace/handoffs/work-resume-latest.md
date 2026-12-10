@@ -1,5 +1,5 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1047 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Current hot. Exact pre-rollover hot snapshot preserved in [archive §§1034–1035, 1038–1044](archive/work-resume-1034-1035-and-1038-through-1044.md), blob `90a83a2ebe7173a2c35e04b8ba6fc7aa0925f3bb`; §§1036–1037 remain separately archived. Previous §1033 archive pointer retained; full index follows. Use only named sections; archives retain full evidence.
+**CHECKPOINT_SECTION=1048 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Current hot. Exact pre-rollover hot snapshot preserved in [archive §§1034–1035, 1038–1044](archive/work-resume-1034-1035-and-1038-through-1044.md), blob `90a83a2ebe7173a2c35e04b8ba6fc7aa0925f3bb`; §§1036–1037 remain separately archived. Previous §1033 archive pointer retained; full index follows. Use only named sections; archives retain full evidence.
 
 **ATR correction.** §1040 updates only response §4.9 points 1 and 3 (v3.5). §1042 same-chat CTA was invoked: its complete continuation payload arrived as a new same-chat turn and the reserved independent work completed in §1045. Positive same-chat CTA/continuation scenario PASS for this idle-lock case. The foreign-lease nonblocking scenario and broader §4.9 behavioral adoption remain OPEN; no natural foreign active lease occurred and none was fabricated.
 
