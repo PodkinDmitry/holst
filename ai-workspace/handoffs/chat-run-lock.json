@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-JUMP-960-20261210",
+  "acquired_at": "2026-12-10T17:22:51.667Z",
+  "expires_at": "2026-12-10T17:37:51.667Z",
+  "heartbeat_at": "2026-12-10T17:22:51.667Z",
   "last_completed_at": "2026-12-10T17:14:53Z",
   "last_summary": "§960 verified; CI failed; actual seccomp gap; next observer route",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LA2-JUMP-553 narrow 3.5 reservation"
 }
