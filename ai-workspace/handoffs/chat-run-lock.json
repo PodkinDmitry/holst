@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-930-profile-preparation-2026-12-10T14:51:19.905Z",
+  "acquired_at": "2026-12-10T14:51:19.905Z",
+  "expires_at": "2026-12-10T15:06:19.905Z",
+  "heartbeat_at": "2026-12-10T14:51:19.905Z",
   "last_completed_at": "2026-12-10T14:45:46.246Z",
   "last_summary": "§929 LOCAL-AI-2 planner boundary 19/19 PUBLISHED; next source-advisor/annotation only if material new gap",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Exact split consumer; test-only offline profile preparation and SW expectations; no physical run"
 }
