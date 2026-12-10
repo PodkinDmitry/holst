@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-A",
-  "acquired_at": "2026-12-10T22:45:55.171Z",
-  "expires_at": "2026-12-10T22:55:55.171Z",
-  "heartbeat_at": "2026-12-10T22:45:55.171Z",
-  "last_completed_at": "2026-12-10T22:41:12.000Z",
-  "last_summary": "MAIN-A G1 existing sterile-observer stand comparison; canonical journal write in progress.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T22:49:04.876Z",
+  "last_summary": "MAIN-A §1043 G1 assessment published and read back; NO_ADMISSIBLE_ROUTE; own CAS lease released.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-A-G1-ENVIRONMENT-2026-12-11"
+  "task": null
 }
