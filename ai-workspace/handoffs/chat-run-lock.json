@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-925-2026-12-10T14:13:24.791Z",
+  "acquired_at": "2026-12-10T14:13:24.791Z",
+  "expires_at": "2026-12-10T14:28:24.791Z",
+  "heartbeat_at": "2026-12-10T14:13:24.791Z",
   "last_completed_at": "2026-12-10T14:12:04.527Z",
   "last_summary": "§924 LOCAL-AI-2 revision-bound citations 20/20 PUBLISHED; next integration seams and workflow routing",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LOCAL-AUTO2 CASE-EVIDENCE-06 case654 review-only evidence publication; no product mutation"
 }
