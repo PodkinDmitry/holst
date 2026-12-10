@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AI-2-912-2026-12-10T12:29:11.188Z",
-  "acquired_at": "2026-12-10T12:29:11.188Z",
-  "expires_at": "2026-12-10T12:44:11.188Z",
-  "heartbeat_at": "2026-12-10T12:29:11.188Z",
-  "last_completed_at": "2026-12-10T12:20:07.015Z",
-  "last_summary": "§911 LOCAL-AUTO2 exact browser source reuse and bounded delivery PUBLISHED; physical HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T12:30:17.892Z",
+  "last_summary": "§912 LOCAL-AI-2 §910 ACK+START and fixed-fixture semantic replay PUBLISHED; physical HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§910 ACK + LI2-SEMANTIC-912 evidence-only publication; journal CAS; preserve all others"
+  "task": null
 }
