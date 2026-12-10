@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-STYLE-RESULT-955-20261210",
-  "acquired_at": "2026-12-10T17:08:39.568Z",
-  "expires_at": "2026-12-10T17:23:39.568Z",
-  "heartbeat_at": "2026-12-10T17:08:39.568Z",
-  "last_completed_at": "2026-12-10T17:06:37Z",
-  "last_summary": "§955 corrected CI run48600979851 receipt recorded; no duplicate launch",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:08:58.343Z",
+  "last_summary": "LA2-STYLE-553 32/32 review published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2-STYLE-553 result publication"
+  "task": null
 }
