@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-949-CI-STANDING-2026-12-10T16:52:30Z",
+  "acquired_at": "2026-12-10T16:52:30Z",
+  "expires_at": "2026-12-10T17:02:30Z",
+  "heartbeat_at": "2026-12-10T16:52:30Z",
   "last_completed_at": "2026-12-10T16:44:00Z",
   "last_summary": "§948 MAIN WAIT_ENV-only route decision; STOP unchanged route; no physical grant",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "standing CI permission, WAIT_ENV return and journal rollover"
 }
