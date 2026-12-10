@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "MAIN-A-ASYNC-985-reserve-2026-12-10T18:32:18.729Z",
+  "acquired_at": "2026-12-10T18:32:18.729Z",
+  "expires_at": "2026-12-10T18:42:18.729Z",
+  "heartbeat_at": "2026-12-10T18:32:18.729Z",
   "last_completed_at": "2026-12-10T18:30:52.290Z",
   "last_summary": "MAIN-B §986 prior plan restored; scoped compiled evidence reconciled",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-A-ASYNC-985 scope reservation"
 }
