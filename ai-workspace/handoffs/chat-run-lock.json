@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "LOCAL-AI-2-959-2026-12-10T17:14:02.427Z",
-  "acquired_at": "2026-12-10T17:14:02.427Z",
-  "expires_at": "2026-12-10T17:19:02.427Z",
-  "heartbeat_at": "2026-12-10T17:14:02.427Z",
-  "last_completed_at": "2026-12-10T17:12:07Z",
-  "last_summary": "§958 verified; CI queued; audit alone incomplete; no new run",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:14:19.442Z",
+  "last_summary": "§959 telemetry source defect; 26/26 isolated; no model run",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LI2-TELEMETRY-959 canonical result"
+  "task": null
 }
