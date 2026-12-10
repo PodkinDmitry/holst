@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-STYLE-953-20261210",
-  "acquired_at": "2026-12-10T17:04:45.087Z",
-  "expires_at": "2026-12-10T17:19:45.087Z",
-  "heartbeat_at": "2026-12-10T17:04:45.087Z",
-  "last_completed_at": "2026-12-10T17:03:22.762Z",
-  "last_summary": "§953 LOCAL-AI-2 deterministic workflow reuse/cost PUBLISHED; next existing phase telemetry, no model run",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:05:02.335Z",
+  "last_summary": "LA2-STYLE-553 reservation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2-STYLE-553 scope reservation"
+  "task": null
 }
