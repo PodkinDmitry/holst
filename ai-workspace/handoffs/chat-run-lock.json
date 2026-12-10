@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-1019-table-shape-2026-12-10T19:39:40Z",
-  "acquired_at": "2026-12-10T19:39:40Z",
-  "expires_at": "2026-12-10T19:49:40Z",
-  "heartbeat_at": "2026-12-10T19:39:40Z",
-  "last_completed_at": "2026-12-10T19:40:45.619Z",
-  "last_summary": "MAIN-A §1018 ABI2 pending; branch receipt true",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:40:20Z",
+  "last_summary": "§1019 LA2 table shape review published and readback verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2-TABLE-SHAPE-553 publication only"
+  "task": null
 }
