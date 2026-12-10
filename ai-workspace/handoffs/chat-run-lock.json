@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AUTO2-ADOPT-965-20261210",
-  "acquired_at": "2026-12-10T17:34:53.829Z",
-  "expires_at": "2026-12-10T17:49:53.829Z",
-  "heartbeat_at": "2026-12-10T17:34:53.829Z",
-  "last_completed_at": "2026-12-10T17:32:56Z",
-  "last_summary": "§965 verified actual CI failure, prepared exact IO correction",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:35:05.073Z",
+  "last_summary": "LA2-ADOPT-553 reservation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LA2-ADOPT-553 scope reservation"
+  "task": null
 }
