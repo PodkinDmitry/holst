@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "MAIN-A-ABI-DIAG-2026-12-10T19:37:01.633Z",
+  "acquired_at": "2026-12-10T19:37:01.633Z",
+  "expires_at": "2026-12-10T19:47:01.633Z",
+  "heartbeat_at": "2026-12-10T19:37:01.633Z",
   "last_completed_at": "2026-12-10T19:36:08.073Z",
   "last_summary": "§1015 MAIN-B original producer and consumer PASS; MAIN review OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "reserve FIX2 ABI metadata diagnostic"
 }
