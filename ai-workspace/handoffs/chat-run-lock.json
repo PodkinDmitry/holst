@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-923-2026-12-10T13:59:15.665Z",
+  "acquired_at": "2026-12-10T13:59:15.665Z",
+  "expires_at": "2026-12-10T14:14:15.665Z",
+  "heartbeat_at": "2026-12-10T13:59:15.665Z",
   "last_completed_at": "2026-12-10T13:34:40.989Z",
   "last_summary": "§922 LOCAL-AI-2 horizon locality/context evidence 8/8 and conditional KV envelope PUBLISHED; next LI2-KNOWLEDGE",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-KNOWLEDGE exact scoped retrieval review publication; no product mutation"
 }
