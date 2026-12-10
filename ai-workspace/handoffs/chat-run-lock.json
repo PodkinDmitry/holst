@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-957-WAIT-ENV-2026-12-10T17:09:51Z",
+  "acquired_at": "2026-12-10T17:09:51Z",
+  "expires_at": "2026-12-10T17:19:51Z",
+  "heartbeat_at": "2026-12-10T17:09:51Z",
   "last_completed_at": "2026-12-10T17:08:58.343Z",
   "last_summary": "LA2-STYLE-553 32/32 review published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "WAIT_ENV reconcile existing CI and observer coverage"
 }
