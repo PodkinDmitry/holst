@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-PORTFOLIO-WAIT-983",
+  "acquired_at": "2026-12-10T18:26:28.544Z",
+  "expires_at": "2026-12-10T18:41:28.544Z",
+  "heartbeat_at": "2026-12-10T18:26:28.544Z",
   "last_completed_at": "2026-12-10T18:25:26.258Z",
   "last_summary": "MAIN-A §982 pending checkpoint verified; CREATED_VERIFIED; runs not observed; reconcile before repeat",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§553 portfolio readiness disposition"
 }
