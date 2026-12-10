@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1001-ACCEPT-2026-12-10T19:17:56Z",
-  "acquired_at": "2026-12-10T19:17:56Z",
-  "expires_at": "2026-12-10T19:27:56Z",
-  "heartbeat_at": "2026-12-10T19:17:56Z",
-  "last_completed_at": "2026-12-10T19:17:41.508Z",
-  "last_summary": "§1000 LI2 standards reuse published; portfolio OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T19:17:56Z",
+  "last_summary": "§1001 B bounded evidence accepted; producer assigned; LA2 intake accepted, LI2 deferred",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN independent B custody acceptance and team adoption triage"
+  "task": null
 }
