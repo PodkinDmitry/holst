@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "MAIN-A-976-peer-id-2026-12-10T18:10:53.509Z",
-  "acquired_at": "2026-12-10T18:10:53.509Z",
-  "expires_at": "2026-12-10T18:20:53.509Z",
-  "heartbeat_at": "2026-12-10T18:10:53.509Z",
-  "last_completed_at": "2026-12-10T18:03:53Z",
-  "last_summary": "§975 MAIN-A/B assignments published; ACK and START unknown",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T18:11:05.337Z",
+  "last_summary": "§976 MAIN-A ACK+START source delta, independent peer-ID reservation; no CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-A-PEER-ID-976: ACK, source delta and isolated workflow reservation"
+  "task": null
 }
