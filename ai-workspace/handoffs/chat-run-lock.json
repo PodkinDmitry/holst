@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "LOCAL-AI-2-953-2026-12-10T17:02:10.700Z",
-  "acquired_at": "2026-12-10T17:02:10.700Z",
-  "expires_at": "2026-12-10T17:17:10.700Z",
-  "heartbeat_at": "2026-12-10T17:02:10.700Z",
-  "last_completed_at": "2026-12-10T17:01:09.138Z",
-  "last_summary": "LA2-EDN-553 verified 63/63; review published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T17:03:22.762Z",
+  "last_summary": "§953 LOCAL-AI-2 deterministic workflow reuse/cost PUBLISHED; next existing phase telemetry, no model run",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish LI2 exact workflow cost/reuse and model measurement boundary"
+  "task": null
 }
