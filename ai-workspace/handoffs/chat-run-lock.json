@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-B-981-GUARDED-PAIR",
-  "acquired_at": "2026-12-10T18:23:31.590Z",
-  "expires_at": "2026-12-10T18:33:31.590Z",
-  "heartbeat_at": "2026-12-10T18:23:31.590Z",
-  "last_completed_at": "2026-12-10T18:22:59.358Z",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T18:23:39.345Z",
   "last_summary": "MAIN-B §981 guarded pair evidence; integrated admission OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-B guarded pair evidence publication"
+  "task": null
 }
