@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-B-989-SOURCE-CUSTODY",
-  "acquired_at": "2026-12-10T18:41:41.245Z",
-  "expires_at": "2026-12-10T18:51:41.245Z",
-  "heartbeat_at": "2026-12-10T18:41:41.245Z",
-  "last_completed_at": "2026-12-10T18:34:51.249Z",
-  "last_summary": "MAIN-A §988 offline async attribution 43/43; actual collector OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-10T18:41:48.124Z",
+  "last_summary": "MAIN-B §989 authentic commit and source494/642 restored",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-B exact commit and source custody delta publication"
+  "task": null
 }
