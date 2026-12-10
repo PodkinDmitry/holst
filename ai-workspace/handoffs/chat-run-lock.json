@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-1010-2026-12-10T19:30:54.420Z",
+  "acquired_at": "2026-12-10T19:30:54.420Z",
+  "expires_at": "2026-12-10T19:35:54.420Z",
+  "heartbeat_at": "2026-12-10T19:30:54.420Z",
   "last_completed_at": "2026-12-10T19:29:49.146Z",
   "last_summary": "MAIN-A §1009 detached alias fix verified; next fresh admission",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-ACTION-PROVENANCE"
 }
