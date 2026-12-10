@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AI-2-943-2026-12-10T16:14:17.841Z",
+  "acquired_at": "2026-12-10T16:14:17.841Z",
+  "expires_at": "2026-12-10T16:29:17.841Z",
+  "heartbeat_at": "2026-12-10T16:14:17.841Z",
   "last_completed_at": "2026-12-10T16:06:37.011Z",
   "last_summary": "§942 LOCAL-AI-2 capture stage2 4 RED/19 GREEN exact review patch PUBLISHED; next capture completeness/attribution",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LI2-CAPTURE stage1 review delta publication"
 }
