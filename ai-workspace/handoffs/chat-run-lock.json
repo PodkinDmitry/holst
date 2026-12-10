@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-935-activation-lifecycle-2026-12-10T15:14:28.919Z",
+  "acquired_at": "2026-12-10T15:14:28.919Z",
+  "expires_at": "2026-12-10T15:29:28.919Z",
+  "heartbeat_at": "2026-12-10T15:14:28.919Z",
   "last_completed_at": "2026-12-10T15:14:26.307Z",
   "last_summary": "§934 LOCAL-AUTO2 case637 prior evidence and six-case consolidated intake PUBLISHED; 648/641 material delta only",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish source-only joint seal and two-party activation/lifecycle delta; retain offline/physical gates"
 }
