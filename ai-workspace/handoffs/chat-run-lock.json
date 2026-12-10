@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-967-WAIT-ENV-2026-12-10T17:36:06Z",
+  "acquired_at": "2026-12-10T17:36:06Z",
+  "expires_at": "2026-12-10T17:46:06Z",
+  "heartbeat_at": "2026-12-10T17:36:06Z",
   "last_completed_at": "2026-12-10T17:35:05.073Z",
   "last_summary": "LA2-ADOPT-553 reservation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "WAIT_ENV exact static shadow fix and one sterile CI"
 }
