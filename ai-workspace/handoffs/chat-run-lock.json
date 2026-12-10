@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "LOCAL-AUTO2-936-2026-12-10T15:18:36.334Z",
+  "acquired_at": "2026-12-10T15:18:36.334Z",
+  "expires_at": "2026-12-10T15:33:36.334Z",
+  "heartbeat_at": "2026-12-10T15:18:36.334Z",
   "last_completed_at": "2026-12-10T15:17:35.152Z",
   "last_summary": "§935 MAIN joint seal/activation source sequence, 30 synthetic controls, rebound plan PUBLISHED; offline lifecycle and full consumer OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LOCAL-AUTO2 joint case648/641 review publication; no product mutation"
 }
