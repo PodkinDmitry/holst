@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "XOD-MAIN-STRICT-GATE-902",
+  "acquired_at": "2026-12-10T00:52:54.975Z",
+  "expires_at": "2026-12-10T01:07:54.975Z",
+  "heartbeat_at": "2026-12-10T00:52:54.975Z",
   "last_completed_at": "2026-12-10T00:39:20.491Z",
   "last_summary": "§901 SOL: sidebar source PASS, strict reader gate/assembly HOLD; exact plan and binary read verified; MAIN return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§902 MAIN receipt of §901 and strict fixture gate"
 }
