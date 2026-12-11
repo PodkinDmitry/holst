@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-G-1080-2026-12-11T12:05:07.862Z",
+  "acquired_at": "2026-12-11T12:05:07.862Z",
+  "expires_at": "2026-12-11T12:10:07.862Z",
+  "heartbeat_at": "2026-12-11T12:05:07.862Z",
   "last_completed_at": "2026-12-11T12:03:00.634Z",
   "last_summary": "§1079 MAIN-D D-FIX-1068 exact staged scope source/test proposal verified; NOT_APPLIED/NOT_RUN; retry HOLD.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "G-FIXTURE-1068"
 }
