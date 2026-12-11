@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-G5-1128-2026-12-11T18:59:42.019Z",
-  "acquired_at": "2026-12-11T18:59:42.019Z",
-  "expires_at": "2026-12-11T19:09:42.019Z",
-  "heartbeat_at": "2026-12-11T18:59:42.019Z",
-  "last_completed_at": "2026-12-11T18:51:37.038Z",
-  "last_summary": "§1127 C/D/F exact scoped proof, F3 synthetic accepted, M4 gates retained; no CI",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T18:59:55.291Z",
+  "last_summary": "§1128 G5 bounded synthetic compatibility accepted; exact fixture preserved; no CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1128 G5 synthetic cross-format evidence and portable exact fixture"
+  "task": null
 }
