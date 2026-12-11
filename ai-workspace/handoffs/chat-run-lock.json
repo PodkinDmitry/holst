@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-G-1080-2026-12-11T12:05:07.862Z",
-  "acquired_at": "2026-12-11T12:05:07.862Z",
-  "expires_at": "2026-12-11T12:10:07.862Z",
-  "heartbeat_at": "2026-12-11T12:05:07.862Z",
-  "last_completed_at": "2026-12-11T12:03:00.634Z",
-  "last_summary": "§1079 MAIN-D D-FIX-1068 exact staged scope source/test proposal verified; NOT_APPLIED/NOT_RUN; retry HOLD.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T12:05:19.249Z",
+  "last_summary": "§1080 MAIN-G G-FIXTURE-1068 fixture/oracle published, verified; integration OPEN, NOT_RUN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "G-FIXTURE-1068"
+  "task": null
 }
