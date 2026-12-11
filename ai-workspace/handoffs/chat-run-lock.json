@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-ATR-1132-PAL",
-  "acquired_at": "2026-12-11T19:25:31.729Z",
-  "expires_at": "2026-12-11T19:30:31.729Z",
-  "heartbeat_at": "2026-12-11T19:25:31.729Z",
-  "last_completed_at": "2026-12-11T19:18:24.285Z",
-  "last_summary": "§1131 D received, scoped feed correction verified and preserved, E assigned; no CI",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T19:25:43.226Z",
+  "last_summary": "§1132 historical groups/palettes restored, staged palette race corrected; E pending; no CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "3.0.2 groups/palettes evidence and exact staged correction §1132"
+  "task": null
 }
