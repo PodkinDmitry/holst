@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-D-INTENT-IMPL-1104",
-  "acquired_at": "2026-12-11T14:34:57.455Z",
-  "expires_at": "2026-12-11T14:44:57.455Z",
-  "heartbeat_at": "2026-12-11T14:34:57.455Z",
-  "last_completed_at": "2026-12-11T14:29:59.798Z",
-  "last_summary": "§1103 G negative delta integrated and grouped shell hardened; full run NOT_RUN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T14:35:06.131Z",
+  "last_summary": "§1104 MAIN-D strict ledger and 13/13 synthetic tests published verified; actual gates HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D-INTENT-IMPL-1101"
+  "task": null
 }
