@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-MANAGED-OUTER-1094",
-  "acquired_at": "2026-12-11T13:01:52.990Z",
-  "expires_at": "2026-12-11T13:13:52.990Z",
-  "heartbeat_at": "2026-12-11T13:01:52.990Z",
-  "last_completed_at": "2026-12-11T12:59:30.716Z",
-  "last_summary": "§1093 MAIN-B synthetic-only offline reader source 49/49 verified/published; actual G2 HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T13:06:11.221Z",
+  "last_summary": "§1094 MAIN managed v3 adapter source integrated, F 29/29 synthetic filesystem; full run and release gates open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1094 MAIN integrate modeled managed v3 adapter and outer rollback witness"
+  "task": null
 }
