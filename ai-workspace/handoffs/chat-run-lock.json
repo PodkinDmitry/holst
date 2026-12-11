@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-E-ASSEMBLY-1101-PUBLISH-1108",
+  "acquired_at": "2026-12-11T16:40:25.197Z",
+  "expires_at": "2026-12-11T16:46:25.197Z",
+  "heartbeat_at": "2026-12-11T16:40:25.197Z",
   "last_completed_at": "2026-12-11T16:37:40.239Z",
   "last_summary": "§1107 C/D/F exact source batch integrated and N2-04/05 updated; grouped run NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-ASSEMBLY-1101 publish exact saved packet"
 }
