@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-RETRY-R-1151-20261212",
+  "acquired_at": "2026-12-11T23:30:53.106Z",
+  "expires_at": "2026-12-11T23:40:53.106Z",
+  "heartbeat_at": "2026-12-11T23:30:53.106Z",
   "last_completed_at": "2026-12-11T23:20:17.097Z",
   "last_summary": "§1150 XOD MAIN ASTRA rules, plan v2.1 and MAIN-E-RETRY-1150/r1 published and verified. Ordinary MAIN receipt unknown.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1151 ordinary MAIN E retry reproduction/R exact tree route"
 }
