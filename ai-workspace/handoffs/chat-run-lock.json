@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-F",
-  "acquired_at": "2026-12-11T12:32:13.419Z",
-  "expires_at": "2026-12-11T12:37:13.419Z",
-  "heartbeat_at": "2026-12-11T12:32:13.419Z",
-  "last_completed_at": "2026-12-11T12:31:37.429Z",
-  "last_summary": "§1084 MAIN verified journal and protocol; own prior lease released after exact readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T12:33:01.869Z",
+  "last_summary": "§1085 MAIN-F F-OUTER-RECOVERY-1075 source-only oracle published/readback, MAIN receipt pending; no runtime.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "F-OUTER-RECOVERY-1075"
+  "task": null
 }
