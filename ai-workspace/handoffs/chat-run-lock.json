@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-GRANT-1067-20261211",
-  "acquired_at": "2026-12-11T01:24:07.718Z",
-  "expires_at": "2026-12-11T01:39:07.718Z",
-  "heartbeat_at": "2026-12-11T01:24:07.718Z",
-  "last_completed_at": "2026-12-11T01:21:28.254Z",
-  "last_summary": "§1066 conditional grant proposed, not approved; F pending; no runtime/product changes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T01:24:17.186Z",
+  "last_summary": "§1067 grant approved, 0/3 attempts; cost evidence HOLD; B exact hunk prepared not applied; F pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD30-GRANT-PREFLIGHT-1067"
+  "task": null
 }
