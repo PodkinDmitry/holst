@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-UI-FIXTURE-1118-RETURN-1120-B",
-  "acquired_at": "2026-12-11T17:55:32.408Z",
-  "expires_at": "2026-12-11T18:01:32.408Z",
-  "heartbeat_at": "2026-12-11T17:55:32.408Z",
-  "last_completed_at": "2026-12-11T17:54:58.281Z",
-  "last_summary": "MAIN-D unverified publication; own lease released",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T17:56:53.741Z",
+  "last_summary": "§1120 MAIN-E E-UI-FIXTURE-1118 exact staged driver published/readback; browser NOT_RUN; MAIN receipt pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-UI-FIXTURE-1118 compact exact packet publication"
+  "task": null
 }
