@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-REPAIR-REF-1069-20261211",
+  "acquired_at": "2026-12-11T01:35:33.179Z",
+  "expires_at": "2026-12-11T01:50:33.179Z",
+  "heartbeat_at": "2026-12-11T01:35:33.179Z",
   "last_completed_at": "2026-12-11T01:32:06.970Z",
   "last_summary": "§1068 cost accepted; two isolated repairs REF_BLOCKED, tests NOT_RUN; next source scopes published.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD30-ISOLATED-REPAIR-1068"
 }
