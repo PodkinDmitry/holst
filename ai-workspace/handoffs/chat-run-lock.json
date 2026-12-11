@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-G-1058-2026-12-11T00:54:29.979Z",
-  "acquired_at": "2026-12-11T00:54:29.979Z",
-  "expires_at": "2026-12-11T00:59:29.979Z",
-  "heartbeat_at": "2026-12-11T00:54:29.979Z",
-  "last_completed_at": "2026-12-11T00:53:19.647Z",
-  "last_summary": "§1057 B-G3-1054 evidence and journal exact readback; G3 HOLD, source slice complete; MAIN disposition pending; no patch or run.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T00:54:39.853Z",
+  "last_summary": "§1058 MAIN-G G-PRESERVE-1055 source-only capacity specification and journal readback verified; D4/D5 OPEN; no run.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "G-PRESERVE-1055"
+  "task": null
 }
