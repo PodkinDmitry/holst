@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ROLLBACK-CHECKPOINT-1075",
-  "acquired_at": "2026-12-11T02:05:16.878Z",
-  "expires_at": "2026-12-11T02:20:16.878Z",
-  "heartbeat_at": "2026-12-11T02:05:16.878Z",
-  "last_completed_at": "2026-12-11T02:02:00.147Z",
-  "last_summary": "§1074 exact predecessor rollback admission gap; bound negative test augmented/readback NOT_RUN; 1/3 attempts, no new runtime.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T02:07:55.982Z",
+  "last_summary": "§1075 conditional prior activated checkpoint recovery design; exact test-only feasibility oracle saved, NOT_RUN; 1/3 attempts consumed.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD30-ROLLBACK-CHECKPOINT-1075"
+  "task": null
 }
