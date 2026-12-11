@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-G-1087-2026-12-11T12:38:13.160Z",
-  "acquired_at": "2026-12-11T12:38:13.160Z",
-  "expires_at": "2026-12-11T12:43:13.160Z",
-  "heartbeat_at": "2026-12-11T12:38:13.160Z",
-  "last_completed_at": "2026-12-11T12:36:58.049Z",
-  "last_summary": "§1086 MAIN G guard + synthetic file sink integrated, F source criteria accepted; runtime OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T12:38:22.985Z",
+  "last_summary": "§1087 MAIN-G G-C01–G-C10 criteria and false-PASS risks published/readback; integration OPEN, NOT_RUN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "G-FIXTURE-1068/adapter-criteria"
+  "task": null
 }
