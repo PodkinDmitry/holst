@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-ATR-1135-STARTUP",
+  "acquired_at": "2026-12-11T19:45:40.509Z",
+  "expires_at": "2026-12-11T19:50:40.509Z",
+  "heartbeat_at": "2026-12-11T19:45:40.509Z",
   "last_completed_at": "2026-12-11T19:36:34.317Z",
   "last_summary": "§1134 local-cloud/status scoped proof and exact E receipt, both prior stages preserved, no CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1135 staged cloud startup, IDB ambiguity and terminology evidence"
 }
