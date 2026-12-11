@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-D-ROW4-INTENT-1091",
-  "acquired_at": "2026-12-11T12:55:16.832Z",
-  "expires_at": "2026-12-11T13:05:16.832Z",
-  "heartbeat_at": "2026-12-11T12:55:16.832Z",
-  "last_completed_at": "2026-12-11T12:54:06.037Z",
-  "last_summary": "§1090 MAIN-A independent ledger contract published/readback, synthetic reconciliation 9/9; real source coverage and collector unproved; G1 STOP.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T12:55:27.233Z",
+  "last_summary": "§1091 MAIN-D row4 durable intent contract source-only published/readback; NOT_RUN; retry liveness HOLD.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D-ROW4-INTENT-1088"
+  "task": null
 }
