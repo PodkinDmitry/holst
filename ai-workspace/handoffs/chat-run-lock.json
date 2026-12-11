@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-G-BINDING-1121-20261211T180606804Z",
-  "acquired_at": "2026-12-11T18:06:06.804Z",
-  "expires_at": "2026-12-11T18:16:06.804Z",
-  "heartbeat_at": "2026-12-11T18:06:06.804Z",
-  "last_completed_at": "2026-12-11T17:56:53.741Z",
-  "last_summary": "§1120 MAIN-E E-UI-FIXTURE-1118 exact staged driver published/readback; browser NOT_RUN; MAIN receipt pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T18:08:15.059Z",
+  "last_summary": "§1121 strict parser source-backed repair and E receipt staged; first provisional 3.0 baseline; no CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1121 G strict parser fix, E return, common milestone basis"
+  "task": null
 }
