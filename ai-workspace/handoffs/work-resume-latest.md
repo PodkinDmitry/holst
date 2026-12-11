@@ -1,12 +1,12 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1122 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Exact prior hot [§1121](archive/work-resume-1121-through-1121.md) blob `40c0524d8635e647d60b648c5441c3c6dc688573` retains MAIN parser repair, E receipt, full common 1121-3.0-v1 baseline and prior obligations. [§1120](archive/work-resume-1120-through-1120.md) exact E portable payload; [§1119](archive/work-resume-1119-through-1119.md) unified v0.8; [§1118](archive/work-resume-1118-through-1118.md) mandates and G outcome. Complete archive index below. C-ORACLE-1118 returned §1122; MAIN receipt pending. All gates retained.
+**CHECKPOINT_SECTION=1123 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Exact prior hot [§1122](archive/work-resume-1122-through-1122.md) blob `e685c12297b666008cae4d88c3437e2f391645b6` retains C exact return and prior obligations; §1121 retains MAIN parser repair, E receipt and common 1121-3.0-v1 baseline. [§1120](archive/work-resume-1120-through-1120.md) exact E portable payload; [§1119](archive/work-resume-1119-through-1119.md) unified v0.8; [§1118](archive/work-resume-1118-through-1118.md) mandates and G outcome. Complete archive index below. C-ORACLE-1118 returned §1122; MAIN receipt pending. All gates retained.
 **Authority / execution.** USER owner, §1109 mandate current MAIN; MAIN sole lead/integrator §732, SOL strategic-only §903; SOL_STATE/WORK_EXECUTION unknown, MAIN_TRIGGER unavailable, mailbox disabled. §1066/1067 CI 3/3 triggered, 0 reserve; no fourth CI/replay. §1068 included $11.86/0.5GB, $0 Actions blocked historical. HAO §737/740 3/10 budget-relevant cycles. No native/PC/Work/DR/production/real data/release/new rights. No refs/new expense.
 **Release.** 0/8 releases (37 substeps); selected isolated 5c37dc32d5d433006e265482befd01a13275b340/tree 2ebcfad9f9937584f51f55b53935dd44f78d8add, release/xod-3.0 a9c4d5bea28cc05a34947905962774fe9981baeb unchanged. G0 source-only accepted, G1 WAIT_ENV/no route, G2 CDP/JS rejected/HOLD; G3–G5/F1/F2/backup/restore/compatibility/Drive parity/cutover/independent acceptance OPEN/HOLD. §1073 77 restore+35 pair/replay/archive+3 controls deterministic Linux synthetic only.
 **G1/G2 storage.** A §§1076/1083/1090 L0–L5/W/C ledger 9/9 synthetic; collector/kernel ABI/birth/operation/terminal coverage unproved, STOP route. B §§1053/1054/1078 source hazards; §1099 artifact §§12–14 14/14+49/49 synthetic g2:false; real manifest/decoder/containment/reader/fence/quiescence NOT_PREPARED, STOP route. A1/A3 PARTIAL, A2/A4/A5 OPEN, D1–D5 temporary D6 unapproved; see exact §1119 for full detail. New admitted evidence/distinct task only.
 **Current next / §1075.** §1115 grouped run 48833700457 FAILURE exit127; 11 C/D/E/F suite exits0+markers exact §§1115–1116, G NOT_RUN then, missing common source postflight. §1118 G-only run 48836864839/job 150165892280 FAILURE exit1; harness 123981562f0fc225955743c111d12136d0a62d35/tree b56d5600f3dd0abc2e6f1fa4e4852c194616f02c, candidate ad485976afba6ed56e08ee3abcb4a41cfabd68e6/tree eaa832d87e04e223ac21b21675b3e474f4267f94 (662 blobs). Resource/isolation/model boundaries PASS; actualNegatives L119 ReferenceError restoreJSONText304 in zipJSONText305; G suite exit1, no PASS_SOURCE_UNCHANGED or large roundtrip. §1121 MAIN proved missing strict parser extraction in shared build_profile384.py; one-line correction and targeted regression source-backed fixture locally PASS in recovery+Watch modes. Exact detached staged candidate 7f575b5c28daa3c96668bf81408ded59d92a5a5f/tree 3e21092d34ac03c9eabc97357c16e8384c2875e0 on ad485976afba6ed56e08ee3abcb4a41cfabd68e6, builder f07b50275547d947a387298aa89c8de24e503371, regression c10852b916d62347416c2961a2dac7163bc23c81, E driver f49e3c5f797d70579c13a1772ac5242cdc27ff6b. No ref update or CI. Full exact corrected build, dependency census, G actual negatives/large roundtrip and common acceptance remain OPEN; next MAIN find admitted local exact source path and verify only affected G and shared recovery/Watch assembly, not repeat C–F. No fourth CI; repair head 7e63a1bf91a8e64ceba80d41ffabd085b2b6349e/tree 1c9b665a53d7d3ed8bd82021320fde3c6c427793, only shell/workflow changed vs candidate. No suite/release acceptance promoted; prior observed passes remain bounded. E §1120 exact source-only fixture received, restored and hash-verified by MAIN §1121, accepted as staged test source in detached candidate; no branch integration, browser NOT_RUN, E4 OPEN. Original E COMMIT/TREE pin retained ad485...; re-pin explicitly only after future target/admission established.
-**Parallel allocation §1055.** A/B permanent STOP routes (not portfolios); C–G bounded, 7/7 original source accepted for planning not runtime. Prior C-PERF-HARNESS-1101 §1106/D-INTENT-IMPL-1101 §1104/F-COMPOSE-1101 §1105 accepted source-only §1107; G-NEGATIVE-1101 accepted §1103; E-ASSEMBLY-1101 §1108 integrated §1111, all 5 WIP cleared. D §1082 13/13 synthetic; N1–N4 §1088 accepted §1089; §1091 I1–I5 §1100 12/12 model, §1104 isolated ledger unwired. E §1077 static/§1092 dynamic/§1097 KB; G §§1087/1098/1100/1102; F §§1085–1086/1094 29/29 external ledger synthetic/1100/1105 test. §1118 four exact READY mandates C-ORACLE-1118, D-BINDING-1118, E-UI-FIXTURE-1118, F-EXCLUSION-1118 (scope in §1118); E activated and 3 substeps completed §1120, exact package received/processed/accepted source-only §1121 (staged detached, no branch integration), unprocessed WIP cleared; no duplicate E activation or new independent E scope established. C-ORACLE-1118 receipt/START and three substeps confirmed in own §1122 return, exact staged package awaiting MAIN receipt/integration; no duplicate C activation. F actual receipt/START UNKNOWN; D unverified publication attempt observed in lock metadata, no exact published result in live, not proof of successful return. F conditional existing start only if unsent/not executing; D conditional recovery of existing return only if no effect and no active executor, not duplicate launch. G repair MAIN, no separate G mandate or common batch barrier.
+**Parallel allocation §1055.** A/B permanent STOP routes (not portfolios); C–G bounded, 7/7 original source accepted for planning not runtime. Prior C-PERF-HARNESS-1101 §1106/D-INTENT-IMPL-1101 §1104/F-COMPOSE-1101 §1105 accepted source-only §1107; G-NEGATIVE-1101 accepted §1103; E-ASSEMBLY-1101 §1108 integrated §1111, all 5 WIP cleared. D §1082 13/13 synthetic; N1–N4 §1088 accepted §1089; §1091 I1–I5 §1100 12/12 model, §1104 isolated ledger unwired. E §1077 static/§1092 dynamic/§1097 KB; G §§1087/1098/1100/1102; F §§1085–1086/1094 29/29 external ledger synthetic/1100/1105 test. §1118 four exact READY mandates C-ORACLE-1118, D-BINDING-1118, E-UI-FIXTURE-1118, F-EXCLUSION-1118 (scope in §1118); E activated and 3 substeps completed §1120, exact package received/processed/accepted source-only §1121 (staged detached, no branch integration), unprocessed WIP cleared; no duplicate E activation or new independent E scope established. C-ORACLE-1118 receipt/START and three substeps confirmed in own §1122 return, exact staged package awaiting MAIN receipt/integration; no duplicate C activation. F-EXCLUSION-1118 §1123 ACK/START/return exact packet published, MAIN receipt pending; D unverified publication attempt observed in lock metadata, no exact published result in live, not proof of successful return. No duplicate F activation; D conditional recovery of existing return only if no effect and no active executor, not duplicate launch. G repair MAIN, no separate G mandate or common batch barrier.
 **Coordination §1065/1081/1089/1095/1101.** §1101-B1 provisional role P MAIN3/10 A2/6 B2/7 C1/5 D2/8 E2/5 F2/7 G2/7. MAIN 1113-M4-v1 32→34% (+2pp) §1118 preflight evidence then 34→34% §1119 governance only; M4.3/M4.4 open. E own engineering 40→40% (0pp accepted criterion), useful verified staged source, not publication-only or external suite; prior E publication-only Δ0% distinct. C own last engineering 20→20% (new 13 negatives+positive source-only, criterion not closed); two later publication-only deferrals and current §1122 return, Δ0pp engineering not a new comparable run; D/F own comparable unknown; G last known 0%, not MAIN G trial; S/time/quotas unknown. No acceptance closure C2/D3/F3/E4. WIP 1 per lane, no routine ACK, short own CAS. Prior 9 publication-only F1/G2/D2/E4, 4 D/F deferrals not activations; C §1106 separate activation; E prior foreign CAS plus draft-size rejection corrected, not new engineering run; savings unknown. Pilot expires 18.12.2026 12:10 UTC, MAIN/A/B/D/E/F/G=7/8 C eligibility not newly adjudicated; §1097 conditional four-ref admission UNKNOWN, 0 refs, no repeat probe/grant. Preserve prior N2-01–12 and both §1117/§1118 deltas.
-**Handoff №2 unified §1119 (ACTIVE).** v0.8-merged.1: N2-13.UI–15.UI (§1117) and N2-13.ORG–15.ORG (§1118), N2-16.UI milestone/N2-16.ORG dispatch. AGENTS 601edf2b06f3553653dacd6da04dc7aa5d3d79d1, worker 086ea124aa7a41a113115feb68ac8b0d0202f898, response 020fa7117c42ed2698dce1fc2ab3e998d35ed235 exact. Scope-qualified ID/hash/base; MAIN canonical integrator. 3.0 first provisional comparable evidence baseline 1121-3.0-v1: 20.05–55.05% (≈20–55%) of documented working criteria, 65% weight classified, 35% UNKNOWN; NOT actual release acceptance or strict bound on any undiscovered criteria. Five top-level substeps equal 20% by §4.11 fallback; full exact current evidence denominator not proven. Basis/unique assignment and weights below; no average roles. First measurement, Δ UNKNOWN (not 0%); A–G read common snapshot §1121. MAIN own 34→34% 0% on 1113-M4-v1, positive source repair not acceptance. Conditional dispatch R=F existing activation and D existing return recovery only if actually necessary; C §1122 return pending MAIN receipt, not activation; E §1120 received/processed, A/B route STOP/G owned MAIN. No new launch/ACK/permissions; client rendering/actual adoption/effect OPEN; natural output and two different opportunities required. Full prior evidence/protocol history exact §1119.
+**Handoff №2 unified §1119 (ACTIVE).** v0.8-merged.1: N2-13.UI–15.UI (§1117) and N2-13.ORG–15.ORG (§1118), N2-16.UI milestone/N2-16.ORG dispatch. AGENTS 601edf2b06f3553653dacd6da04dc7aa5d3d79d1, worker 086ea124aa7a41a113115feb68ac8b0d0202f898, response 020fa7117c42ed2698dce1fc2ab3e998d35ed235 exact. Scope-qualified ID/hash/base; MAIN canonical integrator. 3.0 first provisional comparable evidence baseline 1121-3.0-v1: 20.05–55.05% (≈20–55%) of documented working criteria, 65% weight classified, 35% UNKNOWN; NOT actual release acceptance or strict bound on any undiscovered criteria. Five top-level substeps equal 20% by §4.11 fallback; full exact current evidence denominator not proven. Basis/unique assignment and weights below; no average roles. First measurement, Δ UNKNOWN (not 0%); A–G read common snapshot §1121. MAIN own 34→34% 0% on 1113-M4-v1, positive source repair not acceptance. Conditional dispatch R=D existing return recovery (F returned §1123) only if actually necessary; C §1122 return pending MAIN receipt, not activation; E §1120 received/processed, A/B route STOP/G owned MAIN. No new launch/ACK/permissions; client rendering/actual adoption/effect OPEN; natural output and two different opportunities required. Full prior evidence/protocol history exact §1119.
 **Other obligations.** §1048 DOT A01–A09 verification/receipt OPEN, no routine SOL; LOCAL-AUTO2 separate Windows scope, LOCAL-AI-2 §910 off-PC scope, no cross-rights. Effort/quotas/calendar/engineering hours unknown. Exact historical detail and all gates in §1119 archive. E next only MAIN receipt/integration and separately admitted environment.
 <!-- XOD_LIVE_END -->
 
@@ -136,106 +136,120 @@ Each listed A-B is the exact archive range `archive/work-resume-A-through-B.md`;
 1119-1119 7e93abdd30799418e6d5266ee37df7ee5213a15a
 1120-1120 51f9ee83bdfbf973f68193c6445530a8f557a003
 1121-1121 40c0524d8635e647d60b648c5441c3c6dc688573
+1122-1122 e685c12297b666008cae4d88c3437e2f391645b6
 ```
 Retrieve only named section/bounded lines by filter before emitting to model; no full archived journal/log/JSON/source dumps. If connector range unavailable use safe authorized extraction or report blocker.
 
-## 1122. MAIN-C — C-ORACLE-1118 exact staged return (11.12.2026)
-- Existing mandate §1118 received/started in earlier own turn; all three bounded substeps done then, no duplicate assignment or engineering/tests this turn. Prior two publication attempts deferred by MAIN-MERGE and MAIN-E foreign lease; no takeover. Current §1121 contains E accepted source-only and MAIN staged parser repair; exact prior hot preserved by rollover. HAO live 2.24.29 raw 1310326 B SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f parsed locally; AGENTS 601edf2b06f3553653dacd6da04dc7aa5d3d79d1 worker 086ea124aa7a41a113115feb68ac8b0d0202f898 response 020fa7117c42ed2698dce1fc2ab3e998d35ed235, v0.8-merged.1. Exact §1118 mandate archive db3d896eae688703754f735ce47f3485973e9273; assigned ad485976afba6ed56e08ee3abcb4a41cfabd68e6/tree eaa832d87e04e223ac21b21675b3e474f4267f94; source tests/board_perf1101.py blob 224d8ba567184d59888906433ad20189aa942f9f unchanged at documented repair head 7e63a1bf91a8e64ceba80d41ffabd085b2b6349e. No rebase, target repin, product writes, CI, Work, native/browser, real measurements/data, new refs/rights/expenses. SOL_STATE/WORK_EXECUTION UNKNOWN.
-- Exact package original 10942 B SHA256 1c30ca01d44aba53295a359f56e18fbb18ddfe5d943e29dce9bb5fd3ad7cb727; patch 8404 B SHA256 0fe8ab5a82004d28c49345537cb292b44fb642b219d5881fa93c16dce41ee691 verified from mounted file and Files independently. Target 27587 B SHA256 ab687698da1239452098a4fbf9fa9061d647a9aa9dfb6e0ae58d9f03f9604b7a from prior exact patch replay; no repeated tests. Extract exact patch between standalone PATCH_BEGIN and PATCH_END, retain final LF, no trim. Packet historical status line superseded only regarding publication. Current attached packet file_00000000dd2881f4b5bf3b13a80c6c45. Prior local proof 13 negatives refused after 13 original false accepts, 1 positive PASS, syntax/AST/exact replay PASS; not real runtime or independent acceptance. MAIN reviews receipt authenticity, stable artifact requirement and filesystem identity portability before integration. WIP1 pending MAIN receipt; no new C task or routine ACK turn.
-- Common snapshot 1121-3.0-v1 preserved unchanged: 20.05–55.05% approximate documented criteria, 65% classified, 35% unknown, first Δ UNKNOWN, 0/5 substep final acceptance. C B1 1/5 20→20%, publication-only Δ0pp, no new comparable engineering run, C2–C5 OPEN. User active time/savings unknown. E/D/F/G/A/B obligations unchanged except C returned; MAIN next integration, no duplicate C dispatch. 
-- Exact original packet follows. Extract bytes after PACKET_BEGIN LF and before PACKET_END, preserve final LF, verify SHA256. Do not execute from journal.
-````text
-PACKET_BEGIN
-# C-ORACLE-1118 — exact staged return
+## 1123. MAIN-F — F-EXCLUSION-1118 exact staged repair return (11.12.2026)
+- Existing mandate §1118 archived db3d896eae688703754f735ce47f3485973e9273; prior three authorized substeps completed without routine MAIN ACK. Publication only now after foreign lease deferrals. HAO fresh raw parsed 2.24.29 1310326 B SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f; AGENTS 601edf2b06f3553653dacd6da04dc7aa5d3d79d1, worker 086ea124aa7a41a113115feb68ac8b0d0202f898, response 020fa7117c42ed2698dce1fc2ab3e998d35ed235 v0.8. Base ad485976afba6ed56e08ee3abcb4a41cfabd68e6/tree eaa832d87e04e223ac21b21675b3e474f4267f94 (tree journal pin), original tests/pair_outer_recovery1093.py blob 2934889fe2d6d30060c21b35b45ae27a739df56d. New path absent at base previously 404. Fresh §1122, §1121, §1120 archive and earlier checks no duplicate. WIP=1, MAIN sole integrator.
+- Prior own reported Linux x86_64 Python 3.13.5 synthetic TemporaryDirectory execution baseline 0/6, corrected 6/6, py_compile PASS. Boolean exclusion revoked by normally returning hook, actual rename/replace and simulated permit recorded. Baseline unauthorized operation cases: before-rename-failed rename; after-temp-flush-failed-moved replace; before-rename-prior rename; after-temp-flush-switched replace; after-temp-flush-consumed replace; before-delivery delivery. Corrected oracle: HOLD, exact phase/tuple/ledger/callback preservation, temp cleanup, continued HOLD while revoked, fresh grant resumes once or consumed observe-only, replay no effect. Raw runtime logs not available in publication turn, results preserved as reported, not fresh independent PASS_OBSERVED. No rerun per USER. Current exact source proof: 3 insertions following original hooks at L87/102/142, reconstruction byte-for-byte equals fetched replacement. Physical exclusion, atomicity of check-to-syscall, native admission/first-cut, integrated suite OPEN. No transfer of prior suite proofs without equivalence.
+- New tests/pair_outer_exclusion1118.py blob 6167f573159f8c8d82a40f94cb23d7df5724a433, 3919 ASCII B, prior reported SHA256 601dc93239ca9e3d952330bbc4c4b108dc17815ebf5e638b2f22b2facc6ee3f3. Replacement tests/pair_outer_recovery1093.py blob eb445574a1f84c559ce99711b52da60e51b4e0c3, 9751 ASCII B, prior reported SHA256 81d112c9ad567c9e6982b8cfdbd43acaebc3d2c0361f54fccf7bc9338a66a208. Both exact blobs fetched; byte lengths and exact patch checked, SHA256 inherited from previous report, not freshly recomputed. Exact new test below; replacement reconstructible from pinned original and exact insertions below. MAIN checks compatibility with §1121 detached candidate before integration; only admitted checks. No new refs/CI/Work/native/browser/real data/rights/expense/product writes. External 3/3 CI consumed. Shared milestone §1121 1121-3.0-v1 20.05–55.05% (≈20–55%), 65% classified, 35% UNKNOWN, first baseline Δ unknown, not release acceptance. Own F 1101-B1 2/7≈29%, publication-only 0pp, prior engineering positive, comparable S unknown. STOP bounded route, MAIN receipt/integration pending; no duplicate F launch, resume only on new distinct authorized evidence/assignment. Prior other roles/gates unchanged.
+- Exact controller delta: after each unique hook line insert require(self.exclusive() is True) at same indentation; preserve all other bytes.
+```python
+            self.cut('after-temp-flush-' + phase)
+            require(self.exclusive() is True)
+        self.cut('before-rename-' + label)
+        require(self.exclusive() is True)
+        self.cut('before-delivery')
+        require(self.exclusive() is True)
+```
+- Exact new test file:
+```python
+"""Dynamic exclusion loss at mutation boundaries; disposable POSIX roots only.
+Not a physical exclusion, native admission, or power-loss test.
+"""
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
+import pair_outer_recovery1093 as outer
 
-Status: local verified, publication blocked by foreign CAS at §1118, journal db3d896eae688703754f735ce47f3485973e9273. Owner MAIN-MERGE-1119-20261211T174751Z, acquired 2026-12-11T17:47:51Z, expires 17:57:51Z; no takeover attempted.
-Base PodkinDmitry/xod-private ad485976afba6ed56e08ee3abcb4a41cfabd68e6, tree eaa832d87e04e223ac21b21675b3e474f4267f94. Path tests/board_perf1101.py, source blob 224d8ba567184d59888906433ad20189aa942f9f, 23201 bytes SHA256 a749bc18e9d40a24fb1d2775ad2b44bb6057626c9abd3108d790d468e89df40e. Latest journal MAIN pin 7e63a1bf91a8e64ceba80d41ffabd085b2b6349e file same blob. Corrected file 27587 bytes SHA256 ab687698da1239452098a4fbf9fa9061d647a9aa9dfb6e0ae58d9f03f9604b7a. Patch 8404 bytes SHA256 0fe8ab5a82004d28c49345537cb292b44fb642b219d5881fa93c16dce41ee691. Extract bytes between PATCH_BEGIN LF and PATCH_END (retain final LF), git apply --check then apply in authorized staging, verify final hash/size.
-Evidence: original actual validator accepted 13 synthetic negatives; corrected validator rejected all 13 with exact reasons (six aliases and seven receipt binding defects), distinct physical roots and archives with identical extension bytes PASS both. Synthetic temp filesystem only; old module __file__ redirected to new module for runner hash consistency. Python compile PASS, AST changed validate_manifest/self_test, added manifest_self_test, other functions and top-level AST unchanged. Git apply check and exact replay PASS. Prior 15 checks not rerun. No --run, browser, measurement, CI, Work, native or real data, product writes, refs or additional expenses. Receipt binding is not authenticity; external MAIN verification, stable artifacts after admission and platform identity portability remain open; old truthy receipt no longer sufficient; no target repin. All three assigned substeps done without routine ACK, WIP1. Canonical C B1 1/5 unchanged; engineering correction useful, acceptance pending; no invented weights or measured savings. HAO 2.24.29 raw hash c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f, AGENTS 62d8113c1c6b03508982621cf663ad079f54af2e, worker 5dfaff60a631a66768103a118ec03ffb38fa0ae0, response a85e352c4f3578d17c6b99c17d1010c6a1c41a84, both v0.7 deltas applied. SOL_STATE/WORK_EXECUTION unknown. Next publication only under fresh free CAS, verify mandate and source unchanged, preserve sibling results, verify readback/release. MAIN integration/receipt follows; no separate ACK launch.
 
-PATCH_BEGIN
---- a/tests/board_perf1101.py
-+++ b/tests/board_perf1101.py
-@@ -80,12 +80,20 @@
-     need(m['fixture_sha256']==[F0,F1],'fixture pins')
-     need(m['environment']=={'os':platform.platform(),'machine':platform.machine(),'cpu':platform.processor(),'viewport':[1440,900],'dpr':1,'browser_version':m['environment']['browser_version'],'refresh_hz':m['environment']['refresh_hz']},'environment mismatch')
-     need(m['environment']['refresh_hz']>0 and m['settings_sha256'] and m['browser_executable_sha256']==fsha(m['browser_executable']),'runtime pins')
-+    evidence={}
-     for label,pin in [('R',BASE),('T',TARGET)]:
--        v=m[label];need((v['commit'],v['tree'])==pin and bool(v['build_receipt']),'source/build pin')
--        root=Path(v['app']).resolve();paths=list(root.rglob('*'));need(root.is_dir() and not any(p.is_symlink() for p in paths),'app path/symlink')
-+        v=m[label];need((v['commit'],v['tree'])==pin,'source/build pin')
-+        app=Path(v['app']);root=app.resolve();paths=list(root.rglob('*'));need(root.is_dir() and not app.is_symlink() and not any(p.is_symlink() for p in paths),'app path/symlink')
-         files={p.relative_to(root).as_posix():fsha(p) for p in paths if p.is_file()}
-         need(files==v['app_files'] and 'index.html' in files,'app manifest mismatch')
--        need(fsha(v['extension_archive'])==v['extension_sha256'],'extension artifact pin (not executed)')
-+        ext=Path(v['extension_archive']);need(ext.is_file() and not ext.is_symlink() and fsha(ext)==v['extension_sha256'],'extension artifact pin (not executed)')
-+        # A receipt is a pin-bound record, not proof of authenticity. MAIN verifies its ref externally.
-+        receipt=v['build_receipt'];need(isinstance(receipt,dict) and isinstance(receipt.get('ref'),str) and bool(receipt['ref'].strip()) and receipt.get('commit')==pin[0] and receipt.get('tree')==pin[1] and receipt.get('app_files_sha256')==sha(enc(files)) and receipt.get('extension_sha256')==v['extension_sha256'],'build receipt binding')
-+        def identity(p):
-+            st=p.stat();need(st.st_ino!=0,'file identity unavailable');return st.st_dev,st.st_ino
-+        evidence[label]=(root,identity(root),{identity(p) for p in paths if p.is_file()}|{identity(ext)})
-+    r,ri,rf=evidence['R'];t,ti,tf=evidence['T']
-+    need(ri!=ti and r not in t.parents and t not in r.parents and not rf&tf,'R/T artifact alias')
-     need(m['R']['settings_sha256']==m['T']['settings_sha256']==m['settings_sha256'],'settings pin')
- 
- # Page code uses the same debug bridge as board_benchmark.py. Only observations
-@@ -222,6 +230,45 @@
-     except Exception as e:report['failure']=type(e).__name__+': '+str(e)[:250];raise
-     finally:output.write_bytes(enc(report))
- 
-+def manifest_self_test(validator=validate_manifest):
-+    # Synthetic filesystem only; no application, browser, timer, or benchmark.
-+    from tempfile import TemporaryDirectory
-+    with TemporaryDirectory() as temp:
-+        d=Path(temp);browser=d/'browser.stub';browser.write_bytes(b'not executable')
-+        def record(label,pin,root,ext):
-+            files={p.relative_to(root).as_posix():fsha(p) for p in root.rglob('*') if p.is_file()}
-+            v=dict(commit=pin[0],tree=pin[1],app=str(root),app_files=files,extension_archive=str(ext),extension_sha256=fsha(ext),settings_sha256='synthetic-settings')
-+            v['build_receipt']=dict(ref='synthetic-'+label,commit=pin[0],tree=pin[1],app_files_sha256=sha(enc(files)),extension_sha256=v['extension_sha256']);return v
-+        for label in ('R','T'):
-+            root=d/label;root.mkdir();(root/'index.html').write_bytes(label.encode());(d/(label+'.zip')).write_bytes(b'identical extension bytes')
-+        m=dict(task='C-PERF-HARNESS-1101',admitted=True,admission_ref='synthetic-only',runner_sha256=fsha(__file__),fixture_sha256=[F0,F1],environment=dict(os=platform.platform(),machine=platform.machine(),cpu=platform.processor(),viewport=[1440,900],dpr=1,browser_version='stub',refresh_hz=60),settings_sha256='synthetic-settings',browser_executable=str(browser),browser_executable_sha256=fsha(browser))
-+        m.update(R=record('R',BASE,d/'R',d/'R.zip'),T=record('T',TARGET,d/'T',d/'T.zip'))
-+        cases=[]
-+        def case(name,mutate,reason):
-+            x=copy.deepcopy(m);mutate(x);cases.append((name,x,reason))
-+        nested=d/'R'/'nested';nested.mkdir();(nested/'index.html').write_bytes(b'nested')
-+        m['R']=record('R',BASE,d/'R',d/'R.zip')
-+        case('same-root',lambda x:x.update(T=record('T',TARGET,d/'R',d/'T.zip')),'R/T artifact alias')
-+        case('dot-path-alias',lambda x:x.update(T=record('T',TARGET,d/'R'/'..'/'R',d/'T.zip')),'R/T artifact alias')
-+        case('nested-root',lambda x:x.update(T=record('T',TARGET,nested,d/'T.zip')),'R/T artifact alias')
-+        case('shared-extension',lambda x:x.update(T=record('T',TARGET,d/'T',d/'R.zip')),'R/T artifact alias')
-+        alias=d/'alias';alias.mkdir();os.link(d/'R'/'index.html',alias/'index.html')
-+        case('hardlinked-app-file',lambda x:x.update(T=record('T',TARGET,alias,d/'T.zip')),'R/T artifact alias')
-+        os.link(d/'R.zip',d/'alias.zip')
-+        case('hardlinked-extension',lambda x:x.update(T=record('T',TARGET,d/'T',d/'alias.zip')),'R/T artifact alias')
-+        case('cross-pin-receipt',lambda x:x['T'].update(build_receipt=x['R']['build_receipt']),'build receipt binding')
-+        for k in ('commit','tree','app_files_sha256','extension_sha256'):
-+            case('wrong-receipt-'+k,lambda x,k=k:x['T']['build_receipt'].update({k:'wrong'}),'build receipt binding')
-+        case('truthy-receipt',lambda x:x['T'].update(build_receipt='unbound'),'build receipt binding')
-+        case('empty-receipt-ref',lambda x:x['T']['build_receipt'].update(ref=' '),'build receipt binding')
-+        validator(m);results={'distinct-positive':'PASS'}
-+        for name,x,reason in cases:
-+            try:validator(x)
-+            except ValueError as e:
-+                need(str(e)==reason,'wrong refusal: '+name+' '+str(e));results[name]='REFUSED'
-+            else:results[name]='FALSE_ACCEPT'
-+        return results
-+
- def self_test():
-     n=0
-     def check(f):
-@@ -232,7 +279,8 @@
-         except ValueError:n+=1;return
-         raise AssertionError('negative unexpectedly accepted')
-     h,s=fixtures();check(lambda:census(h,0)==census(s,14)==1407);fixture_oracle(s,s);n+=1;bad=copy.deepcopy(s);bad['assets']['casset00']=bad['assets']['casset01'];reject(lambda:fixture_oracle(s,bad));check(lambda:stats([1]*98+[60,250])['p99']==60);check(lambda:stats([1]*98+[60,250])['gt200']==1);reject(lambda:stats([float('nan')]));reject(lambda:frame_stats([0,10],0,20));check(lambda:frame_stats([0,10,20,250],0,250)['gt200']==1)
--    b=copy.deepcopy(h);b['items'][0]['type']='text';reject(lambda:census(b,0));b=copy.deepcopy(h);b['revision300']='new';idx=[{'id':b['id'],'revision300':'new'}];check(lambda:bool(saved_oracle(b,b,b,idx,'old')));bad=copy.deepcopy(b);bad['name']='stale';reject(lambda:saved_oracle(b,bad,b,idx,'old'));reject(lambda:saved_oracle(b,b,b,[{'id':b['id'],'revision300':'old'}],'old'));snap={'view':{'x':528,'y':322,'z':.8},'mounted':[i['id'] for i in h['items']]};check(lambda:visibility(h,snap)>0);snap['mounted'].remove('f0000');reject(lambda:visibility(h,snap));reject(lambda:compare([]));print(f'PASS oracle-only {n}; app/browser/measurements NOT_RUN')
-+    b=copy.deepcopy(h);b['items'][0]['type']='text';reject(lambda:census(b,0));b=copy.deepcopy(h);b['revision300']='new';idx=[{'id':b['id'],'revision300':'new'}];check(lambda:bool(saved_oracle(b,b,b,idx,'old')));bad=copy.deepcopy(b);bad['name']='stale';reject(lambda:saved_oracle(b,bad,b,idx,'old'));reject(lambda:saved_oracle(b,b,b,[{'id':b['id'],'revision300':'old'}],'old'));snap={'view':{'x':528,'y':322,'z':.8},'mounted':[i['id'] for i in h['items']]};check(lambda:visibility(h,snap)>0);snap['mounted'].remove('f0000');reject(lambda:visibility(h,snap));reject(lambda:compare([]))
-+    extra=manifest_self_test();need(all(v!='FALSE_ACCEPT' for v in extra.values()),'manifest negative unexpectedly accepted');n+=len(extra);print(f'PASS oracle-only {n}; app/browser/measurements NOT_RUN')
- 
- if __name__=='__main__':
-     p=argparse.ArgumentParser();g=p.add_mutually_exclusive_group(required=True);g.add_argument('--self-test',action='store_true');g.add_argument('--run',nargs=2,metavar=('ADMISSION','OUTPUT'));a=p.parse_args()
-PATCH_END
-PACKET_END
-````
-- End C-ORACLE-1118. Source packet published on verified readback; MAIN receipt/integration pending. Actual runtime NOT_RUN. 
+CASES = (
+    ('before-rename-failed', 'prepared', 0),
+    ('after-temp-flush-failed-moved', 'prepared', 1),
+    ('before-rename-prior', 'failed-moved', 1),
+    ('after-temp-flush-switched', 'failed-moved', 2),
+    ('after-temp-flush-consumed', 'switched', 2),
+    ('before-delivery', 'consumed', 2),
+)
+
+
+def run_case(point, phase, tuple_index):
+    with TemporaryDirectory(prefix='xod-exclusion1118-') as tmp:
+        root = Path(tmp).resolve()
+        spec = outer.fixture(root)
+        f, p = spec['failed'], spec['prior']
+        tuples = ((f, p, None), (None, p, f), (p, None, f))
+        allowed = True
+        revoked = []
+        mutations, observations, deliveries = [], [], []
+        rename, replace = outer.os.rename, outer.os.replace
+
+        def record(kind, operation):
+            def wrapped(src, dst, *args, **kwargs):
+                mutations.append((kind, allowed))
+                return operation(src, dst, *args, **kwargs)
+            return wrapped
+
+        def prior(a, c):
+            observations.append((a, c, allowed))
+            return (a, c) == (spec['attempt'], spec['challenge']) and allowed
+
+        def deliver(a, c):
+            deliveries.append((a, c, allowed))
+
+        def make(cut=lambda _: None):
+            return outer.Outer(root, spec, lambda: allowed, prior, deliver, cut)
+
+        def snapshot():
+            return (make().read(), make().observed(), (root/'outer.json').read_bytes(),
+                    tuple(mutations), tuple(observations), tuple(deliveries))
+
+        def revoke(label):
+            nonlocal allowed
+            if label == point:
+                assert not revoked
+                revoked.append(snapshot())
+                assert revoked[0][:2] == (phase, tuples[tuple_index])
+                allowed = False  # returns normally, not a Cut
+
+        def hold(e):
+            try:
+                e.resume()
+            except outer.Hold:
+                return True
+            return False
+
+        with patch.object(outer.os, 'rename', record('rename', rename)), \
+             patch.object(outer.os, 'replace', record('replace', replace)):
+            held = hold(make(revoke))
+            assert len(revoked) == 1, 'revocation hook not reached'
+            unauthorized = [kind for kind, ok in mutations if not ok]
+            unauthorized += ['delivery' for _, _, ok in deliveries if not ok]
+            assert not unauthorized, f'{point}: unauthorized {unauthorized}'
+            assert held, f'{point}: returned instead of HOLD'
+            assert snapshot() == revoked[0], 'state or effect changed after revocation'
+            assert not list(root.glob('ledger-*')), 'temporary ledger not cleaned'
+            assert hold(make()) and snapshot() == revoked[0]
+            allowed = True  # explicit fresh fixture grant; not real lifetime proof
+            expected = 'observe-only' if phase == 'consumed' else 'delivered'
+            assert make().resume() == expected
+            assert make().read() == 'consumed' and make().observed() == tuples[2]
+            assert deliveries == ([] if phase == 'consumed' else
+                                  [(spec['attempt'], spec['challenge'], True)])
+            if phase == 'consumed':
+                assert snapshot() == revoked[0], 'consumed attempt was replayed'
+            final = snapshot()
+            assert make().resume() == 'observe-only' and snapshot() == final
+    print('PASS_DYNAMIC_EXCLUSION', point, flush=True)
+
+
+def main():
+    for case in CASES:
+        run_case(*case)
+    print(f'PASS_F_EXCLUSION_1118 {len(CASES)}/{len(CASES)} synthetic only')
+
+
+if __name__ == '__main__':
+    main()
+```
