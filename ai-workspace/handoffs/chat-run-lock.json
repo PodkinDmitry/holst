@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-ATR-1138-E-COMPAT",
-  "acquired_at": "2026-12-11T20:17:00.315Z",
-  "expires_at": "2026-12-11T20:22:00.315Z",
-  "heartbeat_at": "2026-12-11T20:17:00.315Z",
-  "last_completed_at": "2026-12-11T20:00:29.021Z",
-  "last_summary": "§1137 exact staged delivery projection and unified acceptance matrix",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T20:17:11.343Z",
+  "last_summary": "§1138 exact E compatibility compiled, six-file manifest, WAIT verified archive",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1138 exact E compatibility and source manifest, WAIT archive"
+  "task": null
 }
