@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-C-ORACLE-1122",
+  "acquired_at": "2026-12-11T18:11:29.635Z",
+  "expires_at": "2026-12-11T18:16:29.635Z",
+  "heartbeat_at": "2026-12-11T18:11:29.635Z",
   "last_completed_at": "2026-12-11T18:08:15.059Z",
   "last_summary": "§1121 strict parser source-backed repair and E receipt staged; first provisional 3.0 baseline; no CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-ORACLE-1118 exact staged return"
 }
