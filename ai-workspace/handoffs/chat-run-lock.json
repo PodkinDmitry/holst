@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-CDF-1127-2026-12-11T18:51:24.098Z",
+  "acquired_at": "2026-12-11T18:51:24.098Z",
+  "expires_at": "2026-12-11T19:01:24.098Z",
+  "heartbeat_at": "2026-12-11T18:51:24.098Z",
   "last_completed_at": "2026-12-11T18:43:37.949Z",
   "last_summary": "§1126 exact build, G3/G4 modeled proof, source unchanged; prior gates retained; no CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1127 C/D/F exact local evidence and scoped M4 reconciliation"
 }
