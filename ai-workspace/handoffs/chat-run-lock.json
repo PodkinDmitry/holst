@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-TEST-CLASS-1145-20261212",
-  "acquired_at": "2026-12-11T22:09:17.071Z",
-  "expires_at": "2026-12-11T22:21:17.071Z",
-  "heartbeat_at": "2026-12-11T22:09:17.071Z",
-  "last_completed_at": "2026-12-11T21:57:52.979Z",
-  "last_summary": "§1144 planning audit recorded and verified. MAIN review pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T22:10:32.226Z",
+  "last_summary": "§1145 owner approval and MAIN role receipt published and readback verified; prior archive exact",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "GOVERNANCE-146 §1145 approval and role receipt"
+  "task": null
 }
