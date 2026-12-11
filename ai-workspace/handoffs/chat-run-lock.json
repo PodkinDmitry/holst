@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ARCHIVE-1125-2026-12-11T18:37:08.729Z",
-  "acquired_at": "2026-12-11T18:37:08.729Z",
-  "expires_at": "2026-12-11T18:47:08.729Z",
-  "heartbeat_at": "2026-12-11T18:37:08.729Z",
-  "last_completed_at": "2026-12-11T18:17:55.046Z",
-  "last_summary": "§1124 v0.9 canonical readback, C/D/F exact staged receipts, D direct pull, 3.0 baseline reconciled; no CI",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T18:37:15.735Z",
+  "last_summary": "§1125 archive admission verified ce30442d33c078d4490033a9880cb547bc2ccb65",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1125 exact archive admission; synthetic local G only"
+  "task": null
 }
