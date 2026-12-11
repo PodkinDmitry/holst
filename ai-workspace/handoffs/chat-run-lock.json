@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-HARNESS-G-1103",
-  "acquired_at": "2026-12-11T14:24:38.166Z",
-  "expires_at": "2026-12-11T14:30:38.166Z",
-  "heartbeat_at": "2026-12-11T14:24:38.166Z",
-  "last_completed_at": "2026-12-11T14:23:06.071Z",
-  "last_summary": "§1102 MAIN-G G-NEGATIVE-1101 staged exact test delta readback; NOT_RUN.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T14:29:59.798Z",
+  "last_summary": "§1103 G negative delta integrated and grouped shell hardened; full run NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "grouped harness fail-closed source patch / G receipt"
+  "task": null
 }
