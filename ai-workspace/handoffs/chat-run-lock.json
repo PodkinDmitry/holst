@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-1140-BUILD",
+  "acquired_at": "2026-12-11T20:26:34.774Z",
+  "expires_at": "2026-12-11T20:31:34.774Z",
+  "heartbeat_at": "2026-12-11T20:26:34.774Z",
   "last_completed_at": "2026-12-11T20:24:25.561Z",
   "last_summary": "§1139 archive receipt and build admission",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1140 exact build and postflight"
 }
