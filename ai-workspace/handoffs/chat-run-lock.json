@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-1143-ORG13",
+  "acquired_at": "2026-12-11T20:49:35.815Z",
+  "expires_at": "2026-12-11T20:54:35.815Z",
+  "heartbeat_at": "2026-12-11T20:49:35.815Z",
   "last_completed_at": "2026-12-11T20:42:37.119Z",
   "last_summary": "§1142 approved preflight NOT_RUN, exact technical blocker and return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1143 free-first rule and v0.13 proposed scope"
 }
