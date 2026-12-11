@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ACCEPT-DETERMINISTIC-1073-20261211",
+  "acquired_at": "2026-12-11T01:54:03.411Z",
+  "expires_at": "2026-12-11T02:09:03.411Z",
+  "heartbeat_at": "2026-12-11T01:54:03.411Z",
   "last_completed_at": "2026-12-11T01:51:30.311Z",
   "last_summary": "§1072 MAIN-F F-CUTOVER-1055 source-only rollback oracle published/readback; MAIN receipt pending; no runtime.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD30-ACCEPT-DETERMINISTIC-1073"
 }
