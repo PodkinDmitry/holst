@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-ATR-1050",
+  "acquired_at": "2026-12-11T00:23:52.307Z",
+  "expires_at": "2026-12-11T00:53:52.307Z",
+  "heartbeat_at": "2026-12-11T00:23:52.307Z",
   "last_completed_at": "2026-12-11T00:13:20.000Z",
   "last_summary": "Published and read back §1049 MAIN-A G1 route re-audit: NO_ADMISSIBLE_ROUTE. Exact hot snapshot §§1045–1048 archived and verified; live compacted to 14,722 bytes. No CI/browser/native/PC/Work run or product change. G1 remains WAIT_ENV; MAIN-A owns missing evidence.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ATR-TERMINAL-REGRESSION-1050"
 }
