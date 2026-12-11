@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-B-G2-REPINS-1053",
-  "acquired_at": "2026-12-11T00:36:40.756Z",
-  "expires_at": "2026-12-11T00:51:40.756Z",
-  "heartbeat_at": "2026-12-11T00:36:40.756Z",
-  "last_completed_at": "2026-12-11T00:32:54Z",
-  "last_summary": "§1052 verified: exact §734 excluded, ATR §1051 payload received/processed, G1 OPEN / no admissible route, terminal STOP; no runtime launches.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T00:39:02.056Z",
+  "last_summary": "§1053 MAIN-B exact candidate consumer re-pin and §1050 ACK verified; G2 HOLD, new exact Chromium source lead; no runtime or product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-B-G2-CANDIDATE-REPINS-20261211"
+  "task": null
 }
