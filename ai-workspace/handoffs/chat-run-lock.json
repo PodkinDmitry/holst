@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-A-ATR-G1-1050",
-  "acquired_at": "2026-12-11T00:24:12Z",
-  "expires_at": "2026-12-11T00:39:12Z",
-  "heartbeat_at": "2026-12-11T00:24:12Z",
-  "last_completed_at": "2026-12-11T00:23:59.932Z",
-  "last_summary": "§1050 published/read back; A/B receipt and behavioral acceptance OPEN; no Deep Research/CI/Work/product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T00:26:44Z",
+  "last_summary": "§1051 MAIN-A ACK §1050, ATR output regression recorded, G1 source-only delta verified; next exact §734 read-only check, runtime HOLD; no Deep Research/launch.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-A-G1-EXISTING-ROUTE-20261211"
+  "task": null
 }
