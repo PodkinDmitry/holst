@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "CHAT-MAIN-ATR-1137-DELIVERY",
-  "acquired_at": "2026-12-11T20:00:16.500Z",
-  "expires_at": "2026-12-11T20:05:16.500Z",
-  "heartbeat_at": "2026-12-11T20:00:16.500Z",
-  "last_completed_at": "2026-12-11T19:54:14.254Z",
-  "last_summary": "§1136 pending UX, post-open probe refusal, exact four-file staged composition",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T20:00:29.021Z",
+  "last_summary": "§1137 exact staged delivery projection and unified acceptance matrix",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1137 staged ACK projection and extension matrix"
+  "task": null
 }
