@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-1142-PREFLIGHT",
+  "acquired_at": "2026-12-11T20:41:33.313Z",
+  "expires_at": "2026-12-11T20:46:33.313Z",
+  "heartbeat_at": "2026-12-11T20:41:33.313Z",
   "last_completed_at": "2026-12-11T20:38:18.325Z",
   "last_summary": "§1141 v0.12 ORG verified, explicit USER preflight ACTION",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1142 admission result NOT_RUN and target route"
 }
