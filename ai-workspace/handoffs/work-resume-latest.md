@@ -1,5 +1,5 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1078 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Current hot. Exact pre-rollover snapshot §1077 preserved byte-for-byte in [archive/work-resume-1077-through-1077.md](archive/work-resume-1077-through-1077.md), blob `c09b88ff2221ac09133ecc7db44c18afdb785627`. Exact pre-rollover snapshot §§1075–1076 preserved byte-for-byte in [archive/work-resume-1075-through-1076.md](archive/work-resume-1075-through-1076.md), blob `14349306d5a99adde5335190c3f1e162d0dd2359`. Exact pre-rollover snapshot §§1073–1074 preserved byte-for-byte in [archive/work-resume-1073-through-1074.md](archive/work-resume-1073-through-1074.md), blob `3b8ac9d9ab4c076fe37597588089a87c45d0b50c`. Exact pre-rollover snapshot §§1070–1072 preserved byte-for-byte in [archive/work-resume-1070-through-1072.md](archive/work-resume-1070-through-1072.md), blob `2f70af354feb5d9674f3b969a312787fd80d5f6b`. Exact pre-rollover snapshot §§1067–1069 preserved byte-for-byte in [archive/work-resume-1067-through-1069.md](archive/work-resume-1067-through-1069.md), blob `a4509d891cbe1b7d19ab27a913e7edf360a80e55`. Exact pre-rollover snapshot §§1065–1066 preserved byte-for-byte in [archive/work-resume-1065-through-1066.md](archive/work-resume-1065-through-1066.md), blob `09f05a0d26fa0688dea5f4c0a905f02d53dd1c72`. Exact pre-rollover snapshot §§1063–1064 preserved byte-for-byte in [archive/work-resume-1063-through-1064.md](archive/work-resume-1063-through-1064.md), blob `e1673c36e5ca87ba7acc357731fc6de8b40ce296`. Exact pre-rollover snapshot §§1061–1062 preserved byte-for-byte in [archive/work-resume-1061-through-1062.md](archive/work-resume-1061-through-1062.md), blob `db558a9157d33a65dce36adb2484af99a60a7cba`. Exact pre-rollover snapshot §§1058–1060 preserved byte-for-byte in [archive/work-resume-1058-through-1060.md](archive/work-resume-1058-through-1060.md), blob `b4edb74ab7792f10e000e91c1e96c5a226f17241`. Exact pre-rollover snapshot §§1054–1057 preserved byte-for-byte in [archive/work-resume-1054-through-1057.md](archive/work-resume-1054-through-1057.md), blob `bbc7eff1b5417097e49334047cc9516f5ceb3ebf`. Exact pre-rollover snapshot §§1049–1053 is preserved byte-for-byte in [archive/work-resume-1049-through-1053.md](archive/work-resume-1049-through-1053.md), blob `2e3a019321f6d69ad39bbb782a66cb40ce950fac`. Prior exact snapshot §§1045–1048 is preserved byte-for-byte in [archive/work-resume-1045-through-1048.md](archive/work-resume-1045-through-1048.md), blob `959a34c0f5664bcc287781046059fe70d4247ecc`. The previous exact snapshot §§1034–1035 and 1038–1044 remains in [archive](archive/work-resume-1034-1035-and-1038-through-1044.md), blob `90a83a2ebe7173a2c35e04b8ba6fc7aa0925f3bb`; §§1036–1037 remain separately archived. Use the range map and named sections for historical detail; this block is current state.
+**CHECKPOINT_SECTION=1079 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Current hot. Exact pre-rollover snapshot §1078 preserved byte-for-byte in [archive/work-resume-1078-through-1078.md](archive/work-resume-1078-through-1078.md), blob `c9c40138a582d68ecd6728e3fca35ff6a6fc0bd2`. Exact pre-rollover snapshot §1077 preserved byte-for-byte in [archive/work-resume-1077-through-1077.md](archive/work-resume-1077-through-1077.md), blob `c09b88ff2221ac09133ecc7db44c18afdb785627`. Exact pre-rollover snapshot §§1075–1076 preserved byte-for-byte in [archive/work-resume-1075-through-1076.md](archive/work-resume-1075-through-1076.md), blob `14349306d5a99adde5335190c3f1e162d0dd2359`. Exact pre-rollover snapshot §§1073–1074 preserved byte-for-byte in [archive/work-resume-1073-through-1074.md](archive/work-resume-1073-through-1074.md), blob `3b8ac9d9ab4c076fe37597588089a87c45d0b50c`. Exact pre-rollover snapshot §§1070–1072 preserved byte-for-byte in [archive/work-resume-1070-through-1072.md](archive/work-resume-1070-through-1072.md), blob `2f70af354feb5d9674f3b969a312787fd80d5f6b`. Exact pre-rollover snapshot §§1067–1069 preserved byte-for-byte in [archive/work-resume-1067-through-1069.md](archive/work-resume-1067-through-1069.md), blob `a4509d891cbe1b7d19ab27a913e7edf360a80e55`. Exact pre-rollover snapshot §§1065–1066 preserved byte-for-byte in [archive/work-resume-1065-through-1066.md](archive/work-resume-1065-through-1066.md), blob `09f05a0d26fa0688dea5f4c0a905f02d53dd1c72`. Exact pre-rollover snapshot §§1063–1064 preserved byte-for-byte in [archive/work-resume-1063-through-1064.md](archive/work-resume-1063-through-1064.md), blob `e1673c36e5ca87ba7acc357731fc6de8b40ce296`. Exact pre-rollover snapshot §§1061–1062 preserved byte-for-byte in [archive/work-resume-1061-through-1062.md](archive/work-resume-1061-through-1062.md), blob `db558a9157d33a65dce36adb2484af99a60a7cba`. Exact pre-rollover snapshot §§1058–1060 preserved byte-for-byte in [archive/work-resume-1058-through-1060.md](archive/work-resume-1058-through-1060.md), blob `b4edb74ab7792f10e000e91c1e96c5a226f17241`. Exact pre-rollover snapshot §§1054–1057 preserved byte-for-byte in [archive/work-resume-1054-through-1057.md](archive/work-resume-1054-through-1057.md), blob `bbc7eff1b5417097e49334047cc9516f5ceb3ebf`. Exact pre-rollover snapshot §§1049–1053 is preserved byte-for-byte in [archive/work-resume-1049-through-1053.md](archive/work-resume-1049-through-1053.md), blob `2e3a019321f6d69ad39bbb782a66cb40ce950fac`. Prior exact snapshot §§1045–1048 is preserved byte-for-byte in [archive/work-resume-1045-through-1048.md](archive/work-resume-1045-through-1048.md), blob `959a34c0f5664bcc287781046059fe70d4247ecc`. The previous exact snapshot §§1034–1035 and 1038–1044 remains in [archive](archive/work-resume-1034-1035-and-1038-through-1044.md), blob `90a83a2ebe7173a2c35e04b8ba6fc7aa0925f3bb`; §§1036–1037 remain separately archived. Use the range map and named sections for historical detail; this block is current state.
 **Authority / execution.** USER is owner. MAIN is sole operational lead and integrator under §732; MAIN-A owns G1; MAIN-B owns its separate storage/acceptance portfolio. SOL is strategic-only under §903; publication is not cross-chat receipt or START. Current `SOL_STATE` and `WORK_EXECUTION` are not separately exposed as live fields; do not infer from historical §242. `MAIN_TRIGGER=UNAVAILABLE` §462; mailbox disabled §479. USER explicitly approved bounded §1066 grant in §1067: isolated private GitHub CI synthetic repair/test scope, 1/3 single-job attempts consumed, <=45 min each, conditional on verified $0 extra cost and technical admission. Old 10/10 project CI counter superseded only within this grant; USER-supplied cost evidence accepted §1068: $11.86 included compute, 0.5 GB storage, $0 Actions blocked budget. Runtime only after technical admission; no PC/native Windows/Work/real data/production/release/new external rights/Deep Research. HAO §737/740 budget-relevant cycle count 1/10; $0 extra spend.
 **XOD 3.0 / release state.** Goal remains an accepted XOD 3.0 release. Full roadmap: 8 releases / 37 substeps; 0/8 releases accepted; readiness percentage not computed. Selected isolated candidate: `xod-private` commit `5c37dc32d5d433006e265482befd01a13275b340`, tree `2ebcfad9f9937584f51f55b53935dd44f78d8add`; selection is for isolated integration only. `release/xod-3.0` remains `a9c4d5bea28cc05a34947905962774fe9981baeb`; no merge, promotion or release. G0 SOURCE-ONLY ACCEPTED. G1 `WAIT_ENV / NO_ADMISSIBLE_ROUTE` (§1043, §1049). G2 `CDP_JS_STRICT_CENSUS_ROUTE_REJECTED / HOLD` (§1054 exact Chromium159 source lead; actual browser UNKNOWN). G3–G5, F1/F2, backup/restore, compatibility, Drive parity, rollback/cutover and independent final acceptance remain OPEN/HOLD.
 **G1 current.** §§1043/1049/1051 excluded existing partial observer/browser routes; §1052 excludes the exact §734 recovery run: repeated isolation snapshots and browser closure passed, but Playwright routing and ps polling begin after process creation; no complete independent attempt/lifetime observation. Historical F1 run failed a combined state/request assertion. G1 has no admitted route, no current runtime proof. No fresh launch or new environment. §1076 A-G1-1068 ACK / PARTIAL: corrected executable collector NOT_PREPARED; exact ABI semantics, first-birth and complete coverage unproved; bounded metadata collection proposed only with otherwise admitted grouped job.
@@ -7,9 +7,9 @@
 **Storage / preservation.** §1053 MAIN-B: on exact 5c37 consumer, pre-HTTP check is limited to selected extension local keys; host cache check follows HTTP, paired snapshot can lazy-create Watch IDB and filters unrelated storage. Same hazard independently read on exact old predecessor feada9d. Named buckets, complete inventory, strict read-only and quiescence HOLD; runtime G2 OPEN/NOT_RUN. §1054 exact Chromium159 source: worker IndexedDB registered but CacheStorage CDP not registered in inspected worker path; IDB names can create default bucket metadata and mutate backing-store files; cache Keys can mask errors as empty and trigger cleanup; bucket observer has no completion and may reset quota. Evidence in [existing B artifact §§8–9](https://github.com/PodkinDmitry/xod-private/blob/93310d78ecf4a800c3d0b180e260683b0d1270f0/infra/xod-main-b-storagebucket-fence-1042/analysis.md); actual browser revision UNKNOWN. §1078 B-G2-1068 offline source map: QuotaManager v11 plus legacy/numeric storage paths, native discovery can create/drop entries; concrete volatile Watch registration in gated candidate and Chromium unload clearing. [B artifact §11](https://github.com/PodkinDmitry/xod-private/blob/72fb93b554bb0b02db9a435612ae1e9fb4414194/infra/xod-main-b-storagebucket-fence-1042/analysis.md). Complete read-only parser and pre-shutdown terminal quiescence proof NOT_PREPARED; actual browser UNKNOWN, G2 HOLD. No G2 runtime acceptance. A1/A3 PARTIAL; A2/A4/A5 OPEN; D1–D5 temporary; D6 not approved. Backup/restore, provider/MIME/bytes/UI/auth/freshness/replay/revocation, full-profile capacity, compatibility, single-writer/cutover and independent acceptance remain open. Production and real data remain unchanged.
 **Cross-system audit handoff.** §1048 published `20261211-DOT-TEAM-AUDIT-HANDOFF-01`; recipient ACK remains OPEN. Its A01–A09 are verification targets, not established findings; MAIN must reconcile them against current evidence. No routine SOL activation or automatic receipt is implied.
 **Other portfolios / forecast.** LOCAL-AUTO2 retains its separate Windows technical-executor scope; LOCAL-AI-2 §910 retains its separate off-PC model/inference portfolio. These roles do not imply cross-scope rights, transport, native execution or product integration. Remaining engineering hours, CHAT/Work tokens/quotas, active owner minutes and calendar time are UNKNOWN; §743/F742 r4 and §887 r5 are conditional partial estimates only. Do not infer progress or effort from checkpoint numbers.
-**Current next / §1075.** §1073 run 48692738223 remains accepted deterministic synthetic Linux only (77 restore, 35 pair, replay, 3 baseline controls); 1/3 attempts consumed. MAIN branch chat/main-restore-duplicate-json-1046-20261211 head `857d41d199c22cb767b3a981090826d7baa32fdb`, tree `c963c10792c5e9e7cb98e6822c0e3613a10716e5`. F test includes §1074 target refusal plus §1075 feasibility oracle for restoration of an entire prior activated deployment checkpoint, both NOT_RUN. Existing post-activation fresh reverse cut supported (archive 6/6 already accepted); incomplete same-epoch reversal stays sealed; copying post-seal profile does not restore active admission. Selected conditional simpler candidate: preserve exact already-activated predecessor before archive/seal, protect whole checkpoint and no lost data/external effects, restore complete deployment at same path under fresh independent offline exclusion and durable outer crash-recovery controller, then use existing real admission; no app fence/receipt protocol change. Not yet implemented/admitted as product, no first-install claim. See §1075 conditions; G1/G2 HOLD, actual dedicated-root/physical portability OPEN. A §1076 PARTIAL; E §1077 exact source delta published; B §1078 source analysis PARTIAL/BLOCKED (offline reader/fence NOT_PREPARED), D/G follow-up results pending; original C complete. Next establish whether exact controlled deployment root can support durable outer switch without altering prior native protocol; prepare scoped crash/replay/negative controls and integrate compatible published D/E/G when available. No launch for F alone, no duplicate accepted tests or A/B work. 2 attempts reserve, no owner decision now. 
+**Current next / §1075.** §1073 run 48692738223 remains accepted deterministic synthetic Linux only (77 restore, 35 pair, replay, 3 baseline controls); 1/3 attempts consumed. MAIN branch chat/main-restore-duplicate-json-1046-20261211 head `857d41d199c22cb767b3a981090826d7baa32fdb`, tree `c963c10792c5e9e7cb98e6822c0e3613a10716e5`. F test includes §1074 target refusal plus §1075 feasibility oracle for restoration of an entire prior activated deployment checkpoint, both NOT_RUN. Existing post-activation fresh reverse cut supported (archive 6/6 already accepted); incomplete same-epoch reversal stays sealed; copying post-seal profile does not restore active admission. Selected conditional simpler candidate: preserve exact already-activated predecessor before archive/seal, protect whole checkpoint and no lost data/external effects, restore complete deployment at same path under fresh independent offline exclusion and durable outer crash-recovery controller, then use existing real admission; no app fence/receipt protocol change. Not yet implemented/admitted as product, no first-install claim. See §1075 conditions; G1/G2 HOLD, actual dedicated-root/physical portability OPEN. A §1076 PARTIAL; E §1077 exact source delta published; B §1078 source analysis PARTIAL/BLOCKED (offline reader/fence NOT_PREPARED), G follow-up result pending; original C complete. Next establish whether exact controlled deployment root can support durable outer switch without altering prior native protocol; prepare scoped crash/replay/negative controls and integrate compatible published D/E/G when available. No launch for F alone, no duplicate accepted tests or A/B work. 2 attempts reserve, no owner decision now. D §1079 D-FIX-1068 scope repair/test proposal COMPLETE (NOT_APPLIED/NOT_RUN; row4 HOLD; MAIN receipt pending).
 **Click-only coordination §1065.** USER goal: zero routine decisions/relay, only same-chat continuation clicks. Apply existing §4.21/§732/§547 as operational refinement for all eight XOD 3.0 lanes: read fresh live, pick highest-value unclaimed useful authorized work in own reserved scope, execute/verify/fix as far as possible per click, publish meaningful result under short own CAS, then actual same-chat CTA for next useful work; no routine copy or approval. MAIN allocates/rebalances via existing journal; agents pull assignments on activation. No scope expansion, product edit, new execution right, expense, real data or release permission implied. One-task C–G retain boundaries and may pull explicitly published follow-up; no permanent portfolios created. If no useful permitted work, STOP rather than fake progress; WAIT only real expected event, no polling. Genuine blockers consolidate into one necessary owner decision when concrete safe route exists. Cross-chat auto-start unavailable; receipt and behavioral compliance not yet proven. See §1065. 
-**Parallel allocation §1055.** Eight reserved lanes; 7/7 original executor source deliverables accepted for integration planning (F §1073); not product/runtime acceptance. A §1076 ACK / PARTIAL; E §1077 ACK / exact 12-row patch delta and regression source COMPLETE, NOT_RUN, MAIN receipt pending; B §1078 ACK / source analysis COMPLETE, authoritative offline reader/fence NOT_PREPARED, G2 HOLD; D/G §1068 follow-up pending unless separately recorded. A/B permanent, C–G bounded roles. B physical copy, F orchestration, G logical package, D Drive, C performance, E labels, A F1 diagnostics, MAIN integration. No overlapping writes. 
+**Parallel allocation §1055.** Eight reserved lanes; 7/7 original executor source deliverables accepted for integration planning (F §1073); not product/runtime acceptance. A §1076 ACK / PARTIAL; E §1077 ACK / exact 12-row patch delta and regression source COMPLETE, NOT_RUN, MAIN receipt pending; B §1078 ACK / source analysis COMPLETE, authoritative offline reader/fence NOT_PREPARED, G2 HOLD; G §1068 follow-up pending unless separately recorded. A/B permanent, C–G bounded roles. B physical copy, F orchestration, G logical package, D Drive, C performance, E labels, A F1 diagnostics, MAIN integration. No overlapping writes. D §1079 follow-up source published; MAIN receipt pending.
 **ATR terminal-output regression / §1050.** §1051 same-chat continuation payload received verbatim in §1052 and acted on; bounded receipt/execution evidence, physical click/rendering and independent adoption not observed. MAIN-A final transition STOP under §4.21 because no remaining useful distinct authorized increment or scheduled event is evidenced; no hollow CTA. MAIN-B §1053 ACK of §1050; §1054 received full previous same-chat continuation payload and performed bounded source result. Physical click/rendering and independent adoption not observed. §1057 continuation payload received; G3 source slice complete, STOP pending MAIN/new evidence; STOP G2 CDP/JS census route. §1078 exact continuation received; independent offline/volatile source slice complete, STOP pending actual version, complete observation and admitted reader/fence development. B scope remains separate. No Deep Research without explicit USER permission.
 <!-- XOD_LIVE_END -->
 
@@ -105,11 +105,143 @@ Each listed A-B is the exact archive range `archive/work-resume-A-through-B.md`;
 1073-1074 3b8ac9d9ab4c076fe37597588089a87c45d0b50c
 1075-1076 14349306d5a99adde5335190c3f1e162d0dd2359
 1077 c09b88ff2221ac09133ecc7db44c18afdb785627
+1078-1078 c9c40138a582d68ecd6728e3fca35ff6a6fc0bd2
 ```
 Retrieve only named section/bounded lines by filter before emitting to model; no full archived journal/log/JSON/source dumps. If connector range unavailable use safe authorized extraction or report blocker.
 
-## 1078. MAIN-B — B-G2-1068 ACK / offline inventory and volatile boundary (11.12.2026)
-- Fresh HAO 2.24.29 raw/local parse 1310326 B SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f; AGENTS 698cdf456aae4f23081f1691ac3d6cad5fff697c, response 0c69e8392640774723b20e1fc8d21920dea7265c, entry §1076 14349306d5a99adde5335190c3f1e162d0dd2359, prewrite §1077 c09b88ff2221ac09133ecc7db44c18afdb785627. §1068 assignment/actual same-chat payload received; physical UI click UNKNOWN. Own lease 71288c12a0c9bd39ea794a86a08ad53fa62e086a after E natural release. SOL_STATE/WORK_EXECUTION separately UNKNOWN.
-- Exact candidate 5c37dc32d5d433006e265482befd01a13275b340/tree 2ebcfad9f9937584f51f55b53935dd44f78d8add, Chromium 159 lead 98a2592026af8d673b9fa83b626ac68bdf4ae78a (actual executable UNKNOWN). [Existing B artifact §11](https://github.com/PodkinDmitry/xod-private/blob/72fb93b554bb0b02db9a435612ae1e9fb4414194/infra/xod-main-b-storagebucket-fence-1042/analysis.md) blob 3afe6660697863e89008417ae80026268a624087 append/readback exact and prior content preserved. New evidence: QuotaManager schema 11 and bootstrap flag, legacy first-party default IDB/CacheStorage paths plus numeric bucket paths; native IDB discovery creates default bucket metadata and ignores failed lookup, native cache discovery skips invalid indexes/path mismatches. Separate extension/DOM/SW stores and version-specific format mapping still incomplete. Chromium chrome.storage.session is memory-only and clears on extension unload; XOD actual target background.js L2442–2465 gated Watch provisional registrations use it; 12 ext JS files scanned for direct references, not exhaustive dynamic/history proof. No observed loss. Actual predecessor drain L2076–2095 only cooperative tracked writers/recordWrites/flushingQueue and recovery journal, requires independent quiescence; marker-only pristine root and postseal shutdown checks not pre-HTTP or pre-unload absence proof.
-- Proposed criterion: immutable independently inventoried stopped copy, exact executable/source/format/partition identity, catalog+legacy/numeric dirs+all payload/sidecars cross-join, reject corrupt/unknown/orphan/hot journal/links/errors rather than repair or empty; no normal DB open or browser. Independently fence live producers and account for all required volatile data, terminal completions and errors BEFORE shutdown, no uncorrelated external effects, retain fence through complete stopped snapshot. Distinct proposed synthetic negative controls in artifact; no implementation/tests. §1073 G3 durability repair accepted only on tested synthetic Linux, not browser/Windows/power-loss or full restoration; §1074–1075 MAIN rollback and §1076 A collector not duplicated; F/G scope unchanged. 
-- B source increment COMPLETE; B-G2-1068 PARTIAL/BLOCKED, authoritative offline reader/fence NOT_PREPARED, G2 HOLD/NOT_RUN. STOP current slice until actual version/executable + complete admissible observation/fence and independently verifiable reader development/verification scope (or equivalent proven non-mutating route). MAIN owns integration/admission, A observation, B physical scope. G3–G5 outstanding, no additional ready distinct authorized increment identified in this scope, not portfolio DONE. No user relay/idle polling. No product/shared contract/release changes, CI/Work/Codex/browser/native-PC/real-data/Deep Research/new rights/extra expense. 1 CHAT this turn plus prior preliminary turn; owner minutes/quota/remaining time UNKNOWN. §4.21 STOP.
+## 1079. MAIN-D — D-FIX-1068 ACK / exact staged scope repair source and synthetic fixture (11.12.2026)
+- Publication-only USER ATR continuation. Staged file D-FIX-1068-source-proposal.md recovered in full (131 lines, 9498 characters from Files text read, raw SHA256 recorded in prior turn 58581ff29ba121ff7d543f47af6cdf6ee85faf0a13565bcf078479e48465653b; raw bytes not independently rehashed in this turn). Entire staging text below preserved verbatim; historical publication-blocked wording is staging history, superseded by this publication. Fresh journal §1078 c9c40138a582d68ecd6728e3fca35ff6a6fc0bd2, idle CAS 883f6d89a50e04cf99e360af0d1f9457afb6b36a, own short lease 55a3c7c5a230fae7d07f5d52aff33f34c324db9d. No duplicate in current live journal, D/G explicitly pending. No repeated analysis or tests. Source proposal only, not integration or acceptance; MAIN owns application/admission.
+ 
+# D-FIX-1068 — staged source proposal, NOT_APPLIED / NOT_RUN
+
+This is a temporary publication payload, not canonical journal state. MAIN-D source-only, §1068 assignment from archive blob a4509d891cbe1b7d19ab27a913e7edf360a80e55; §1073 accepted restore/physical replay only, no Drive acceptance, 1/3 attempts consumed. Current repair pin 857d41d199c22cb767b3a981090826d7baa32fdb; tree c963c10792c5e9e7cb98e6822c0e3613a10716e5 as stated in canon. Candidate source m_drive_beta300.js blob a56db15b1572b2d09c4b662e4783a9f113ca1d95; patch224.py 5ded58bf187aa8c96e63bba3002a9b0d6f057cb8; drive_parity890.test.js a0fa5bb4c6acdfef2021775fc1fff6d74ceb4794 unchanged. HAO raw 2.24.29, 1310326 B, SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f locally parsed. §1059 and §1062 retained. Scope listing only; raw list and other callers unchanged. Same bound and omitted-flag semantics as browse L554–571. Invalidated memory scope, unchanged stored cache. Bounded completeness not atomic concurrent-provider guarantee. No test or product change.
+
+## Exact proposed scope() replacement, m_drive_beta300.js L51–74
+
+```js
+  async function scope() {
+    if (!cacheKey || Drive.mode !== 'rest') throw stop('scope_required');
+    const token = Drive.token, epoch = contextEpoch;
+    const fresh = () => {
+      current(token);
+      if (contextEpoch !== epoch) throw stop('scope_changed');
+    };
+    fresh();
+    try {
+      if (identityToken !== token) {
+        const about = await request(token,'GET','about?fields=user(permissionId)');
+        fresh();
+        if (about?.user?.permissionId !== account) throw stop('account_mismatch');
+        identityToken = token;
+      }
+      await requireFolder(token,root); fresh();
+      const q=encodeURIComponent("name='"+ASSETS_NAME+"' and mimeType='"+folderMime+"' and '"+root+"' in parents and trashed=false");
+      let page='', found=null; const pages=new Set();
+      for (let i=0;i<5;i++) {
+        const r=await request(token,'GET','files?q='+q+'&fields=nextPageToken,incompleteSearch,files(id,name,mimeType,parents,trashed)&pageSize=100&spaces=drive'+(page?'&pageToken='+encodeURIComponent(page):''));
+        fresh();
+        if (!Array.isArray(r?.files)||r.files.length>100||
+            (r.incompleteSearch!==undefined&&r.incompleteSearch!==false)) throw stop('scope_unavailable');
+        for (const f of r.files) {
+          if (found||!idOK(f?.id)||f.id===root||f.name!==ASSETS_NAME||f.mimeType!==folderMime||
+              f.trashed!==false||!Array.isArray(f.parents)||f.parents.length!==1||f.parents[0]!==root)
+            throw stop('assets_ambiguous');
+          found=f.id;
+        }
+        page=r.nextPageToken;
+        if (page===undefined||page==='') break;
+        if (i===4||typeof page!=='string'||page.length>2048||pages.has(page)) throw stop('scope_unavailable');
+        pages.add(page);
+      }
+      if (!found) throw stop('assets_ambiguous');
+      const assets=await info(token,found,true); fresh();
+      if (assets.name!==ASSETS_NAME||assets.mimeType!==folderMime||!Array.isArray(assets.parents)||
+          assets.parents.length!==1||assets.parents[0]!==root||(assetsPin!==null&&assetsPin!==assets.id))
+        throw stop('assets_changed');
+      assetsPin=assets.id;
+      return {token,assets:assets.id};
+    } catch(e) {
+      if (typeof e?.code==='string'&&e.code.startsWith('beta_drive_')) throw e;
+      throw stop('scope_unavailable');
+    }
+  }
+```
+
+## Proposed tests/drive_scope1068.test.js (NOT_RUN)
+
+```js
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const src=fs.readFileSync(process.argv[2]||'v224/m_drive_beta300.js','utf8');
+const base=fs.readFileSync(process.argv[3]||'v224/base29.html','utf8');
+function cut(s,a,b){const i=s.indexOf(a),j=s.indexOf(b,i+1);assert(i>=0&&j>i);return s.slice(i,j)}
+const raw=cut(base,'  async restList(q) {','  /* ---------- transport: Google Drive connector');
+const block=cut(src,'  const params =','  // Context provenance')+
+ cut(src,'  Drive.st = empty();','  Drive.forget =')+
+ cut(src,'  Drive.betaRead =','  // Browser-reported multipart bytes');
+const make=new Function('scenario','oldList',`
+ const ASSETS_NAME='assets',GAPI='https://fake.invalid/',location={search:'?betaDriveRoot=R&betaDriveAccount=A'};
+ let LIST223=null; const S={},syOff=()=>false;
+ const driveErr=(status,code)=>Object.assign(Error(code),{status,code});
+ const folder='application/vnd.google-apps.folder', row=(id,parent='R')=>({id,name:'assets',mimeType:folder,parents:[parent],trashed:false});
+ let warm=true,ix=0,reads=0,writes=0,calls=[],cache={root:'R',assets:'F',meta:{B:{rev:'old'}},assetMap:{a:'oldAsset'}};
+ const Drive={mode:'rest',token:'t1',tokenOk:()=>true,ready:()=>true,restList:oldList,
+ async rest(m,p){calls.push(p);if(m!=='GET')throw Error('unexpected mutation');
+   if(p.startsWith('about?'))return {user:{permissionId:!warm&&scenario.wrong?'B':'A'}};
+   if(p.startsWith('files?q=')){if(warm)return {files:[row('F')]};
+     if(scenario.swap)Drive.token='t3';
+     return scenario.pages[ix++];}
+   const id=p.split('/')[1].split('?')[0];
+   return id==='R'?{id:'R',mimeType:folder,trashed:false}:id==='F'?row('F'):{id:'B',mimeType:'application/json',parents:['R'],trashed:false};
+ }};
+ const safeGet=async()=>structuredClone(cache),Store={async set(k,v){writes++;cache=structuredClone(v)}};
+ const fetch=async()=>{reads++;return {ok:true}};
+ ${block}
+ return {Drive,async run(){await Drive.ensureRoot();await Drive.persist();const before=JSON.stringify(cache);
+ warm=false;Drive.token='t2';calls=[];writes=0;let ok=true;
+ try{await Drive.betaRead('files/B?alt=media')}catch(e){ok=false}
+ await Drive.persist();return {ok,reads,writes,calls,before,after:JSON.stringify(cache),root:Drive.st.root};}};
+`);
+const folder='application/vnd.google-apps.folder',f=(id='F',parent='R')=>({id,name:'assets',mimeType:folder,parents:[parent],trashed:false});
+const cases=[
+ ['complete omitted flag',{pages:[{files:[f()]}]},true],
+ ['complete two pages',{pages:[{files:[],nextPageToken:'p+/='},{files:[f()],incompleteSearch:false}]},true],
+ ['incomplete first',{pages:[{files:[f()],incompleteSearch:true}]},false],
+ ['incomplete final',{pages:[{files:[f()],nextPageToken:'p'},{files:[],incompleteSearch:true}]},false],
+ ['malformed flag',{pages:[{files:[f()],incompleteSearch:'false'}]},false],
+ ['missing files',{pages:[{}]},false],
+ ['invalid token',{pages:[{files:[f()],nextPageToken:null}]},false],
+ ['loop',{pages:[{files:[],nextPageToken:'p'},{files:[f()],nextPageToken:'p'}]},false],
+ ['bound',{pages:Array.from({length:5},(_,i)=>({files:[],nextPageToken:'p'+i}))},false],
+ ['duplicate',{pages:[{files:[f(),f('G')]}]},false],
+ ['foreign parent',{pages:[{files:[f('F','other')]}]},false],
+ ['account change',{wrong:true,pages:[]},false],
+ ['token swap',{swap:true,pages:[{files:[f()]}]},false]
+];
+const oldList=new Function('return ({'+raw+'}).restList')();
+(async()=>{
+ if(process.argv[4]==='baseline'){
+   const r=await make(cases[2][1],oldList).run();
+   assert.equal(r.ok,true);assert.equal(r.reads,1);assert(r.calls.some(q=>q.startsWith('files?q=')&&!q.includes('incompleteSearch')));
+   console.log('BASELINE reproduced unsafe read');return;
+ }
+ for(const [name,scenario,expected] of cases){
+ const r=await make(scenario,oldList).run();
+ assert.equal(r.ok,expected,name);assert.equal(r.reads,expected?1:0,name);
+ if(!expected){assert.equal(r.writes,0,name);assert.equal(r.after,r.before,name);assert.equal(r.root,null,name)}
+ for(const q of r.calls.filter(x=>x.startsWith('files?q=')))assert(q.includes('nextPageToken,incompleteSearch,files'),name);
+ if(name==='complete two pages')assert(r.calls.some(x=>x.includes('pageToken=p%2B%2F%3D')),name);
+ console.log('PASS '+name);
+ }
+})().catch(e=>{console.error(e);process.exitCode=1});
+```
+
+Test extracts actual scope, ensureRoot/persist and betaRead, initial warm cache then reconnect; fake provider only, 13 cases, separate explicit baseline mode against original source. Positive omitted completeness allowed, multipage token encoded; false/unknown completeness and invalid row/page/token/account fail before content and without cache publication. This is not complete full sync/write acceptance; MAIN can add explicit positive recovery and upload-path integration assertions when integrating; do not count these as already executed. No new job; grouped MAIN only.
+
+## Row 4 disposition
+
+§1062 retry HOLD: existing private full-profile publication factory at beta L374–435 has reserved ID + verified package path, L410–433 preallocates durable ID before POST and prohibits fallback/retry, L436–445 inspects remote bytes. Reuse principle only after durable ordinary-operation intent, scoped ID binding, exact readback/reconciliation design; do not expose privileged package bypass to ordinary writes or assume absence after lost response. No bounded proven safe ordinary retry patch without additional provider/intent evidence. Scope patch does not claim row4 fixed. .2 OPEN/HOLD.
+
+Publication not performed: live §1076, foreign MAIN-A lease 4fb2cb6bebaf596fa65ec0a496bc583e97e1845c. On next permitted activation check actual journal and CAS, duplicate/assignment, publish exact source under own short lease with canonical rollover if needed, verify and release. No repeated analysis/tests, no product/MAIN branch/CI/Work/Codex/browser/native-PC/real data/provider/DR/rights/spend. MAIN receipt pending. STOP after publication. This file is staging only; no manual relay necessary.
+
+- Publication status: D-FIX-1068 scope source/test proposal COMPLETE, NOT_APPLIED/NOT_RUN, §1062 row4 HOLD, MAIN receipt pending. No changes to product, MAIN branch, release, tests or execution environment; no CI, Work, Codex, browser, native-PC, real data/provider access, Deep Research, new rights or additional spend. STOP after exact journal readback and release of own CAS.
