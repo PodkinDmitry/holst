@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-HANDOFF06-1095",
-  "acquired_at": "2026-12-11T13:18:27.380Z",
-  "expires_at": "2026-12-11T13:28:27.380Z",
-  "heartbeat_at": "2026-12-11T13:18:27.380Z",
-  "last_completed_at": "2026-12-11T13:06:11.221Z",
-  "last_summary": "§1094 MAIN managed v3 adapter source integrated, F 29/29 synthetic filesystem; full run and release gates open",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T13:20:44.926Z",
+  "last_summary": "§1095 owner handoff 0.6 ACK, response/worker exact readback, independent return route pending conditional grant/admission",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1095 handoff 0.5–0.6 adoption, bounded response corrections and return route preflight"
+  "task": null
 }
