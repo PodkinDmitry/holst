@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-MERGE-1119-20261211T174751Z",
+  "acquired_at": "2026-12-11T17:47:51Z",
+  "expires_at": "2026-12-11T17:57:51Z",
+  "heartbeat_at": "2026-12-11T17:47:51Z",
   "last_completed_at": "2026-12-11T17:42:56.423Z",
   "last_summary": "§1118 four bounded READY portfolios published; G-only failure evidence reconciled; no CI reserve",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Merge two handoff 0.8 deltas; milestone and dispatch output"
 }
