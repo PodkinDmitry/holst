@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-F",
+  "acquired_at": "2026-12-11T12:32:13.419Z",
+  "expires_at": "2026-12-11T12:37:13.419Z",
+  "heartbeat_at": "2026-12-11T12:32:13.419Z",
   "last_completed_at": "2026-12-11T12:31:37.429Z",
   "last_summary": "§1084 MAIN verified journal and protocol; own prior lease released after exact readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "F-OUTER-RECOVERY-1075"
 }
