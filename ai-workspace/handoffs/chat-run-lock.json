@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-F-COMPOSE-1101",
-  "acquired_at": "2026-12-11T16:20:30.763Z",
-  "expires_at": "2026-12-11T16:25:30.763Z",
-  "heartbeat_at": "2026-12-11T16:20:30.763Z",
-  "last_completed_at": "2026-12-11T14:35:06.131Z",
-  "last_summary": "§1104 MAIN-D strict ledger and 13/13 synthetic tests published verified; actual gates HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T16:20:41.589Z",
+  "last_summary": "§1105 F-COMPOSE-1101 exact test-only delta published/readback; actual composition NOT_RUN, MAIN receipt pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "F-COMPOSE-1101"
+  "task": null
 }
