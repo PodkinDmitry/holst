@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-C-IDENTITY-1146",
+  "acquired_at": "2026-12-11T22:13:27.873Z",
+  "expires_at": "2026-12-11T22:19:27.873Z",
+  "heartbeat_at": "2026-12-11T22:13:27.873Z",
   "last_completed_at": "2026-12-11T22:10:32.226Z",
   "last_summary": "§1145 owner approval and MAIN role receipt published and readback verified; prior archive exact",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1146 C/E source identity"
 }
