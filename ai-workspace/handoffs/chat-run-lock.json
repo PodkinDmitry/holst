@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-A",
+  "acquired_at": "2026-12-11T00:31:38Z",
+  "expires_at": "2026-12-11T00:46:38Z",
+  "heartbeat_at": "2026-12-11T00:31:38Z",
   "last_completed_at": "2026-12-11T00:26:44Z",
   "last_summary": "§1051 MAIN-A ACK §1050, ATR output regression recorded, G1 source-only delta verified; next exact §734 read-only check, runtime HOLD; no Deep Research/launch.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-A-G1-EXISTING-ROUTE-20261211"
 }
