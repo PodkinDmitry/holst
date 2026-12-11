@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-UI-FIXTURE-1118-RETURN-1120",
-  "acquired_at": "2026-12-11T17:53:59.265Z",
-  "expires_at": "2026-12-11T17:59:59.265Z",
-  "heartbeat_at": "2026-12-11T17:53:59.265Z",
-  "last_completed_at": "2026-12-11T17:50:41.319Z",
-  "last_summary": "§1119 unified handoff 0.8-merged.1 UI+ORG published and verified; four existing conditional launches; no CI",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T17:54:06.213Z",
+  "last_summary": "MAIN-E E-UI-FIXTURE-1118 publication incomplete; inspect archive/journal",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-UI-FIXTURE-1118 exact saved packet return"
+  "task": null
 }
