@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-CLICK-1065-20261211",
+  "acquired_at": "2026-12-11T01:18:03.003Z",
+  "expires_at": "2026-12-11T01:33:03.003Z",
+  "heartbeat_at": "2026-12-11T01:18:03.003Z",
   "last_completed_at": "2026-12-11T01:16:22.769Z",
   "last_summary": "§1064 MAIN-C C-PERF-1055 ACK/source audit published and exact readback; MAIN receipt pending; runtime NOT_RUN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD30-CLICK-ONLY-1065"
 }
