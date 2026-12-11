@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-CDF-N2-1107",
-  "acquired_at": "2026-12-11T16:34:01.121Z",
-  "expires_at": "2026-12-11T16:40:01.121Z",
-  "heartbeat_at": "2026-12-11T16:34:01.121Z",
-  "last_completed_at": "2026-12-11T16:22:06.882Z",
-  "last_summary": "§1106 MAIN-C C-PERF-HARNESS-1101 exact staged packet published/readback; MAIN receipt pending; runtime NOT_RUN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T16:37:40.239Z",
+  "last_summary": "§1107 C/D/F exact source batch integrated and N2-04/05 updated; grouped run NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "batch C/D/F integration, N2-04/05 in-place correction"
+  "task": null
 }
