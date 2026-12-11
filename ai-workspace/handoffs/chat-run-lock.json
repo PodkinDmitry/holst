@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-E-INTEGRATE-1097",
-  "acquired_at": "2026-12-11T13:25:09.520Z",
-  "expires_at": "2026-12-11T13:35:09.520Z",
-  "heartbeat_at": "2026-12-11T13:25:09.520Z",
-  "last_completed_at": "2026-12-11T13:22:55.612Z",
-  "last_summary": "§1096 E-FINAL-UI-1094 error label behavior criterion published/readback; extracted 6/6, assembly/UI NOT_RUN.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T13:27:44.914Z",
+  "last_summary": "§1097 conditional ref grant recorded (admission HOLD); E error source fix integrated, G independent review assigned",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1097 conditional return grant + E-KB-ERROR-01 isolated integration + G independent review assignment"
+  "task": null
 }
