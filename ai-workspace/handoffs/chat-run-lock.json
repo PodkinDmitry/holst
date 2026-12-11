@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-A",
+  "acquired_at": "2026-12-11T02:08:22.627Z",
+  "expires_at": "2026-12-11T02:23:22.627Z",
+  "heartbeat_at": "2026-12-11T02:08:22.627Z",
   "last_completed_at": "2026-12-11T02:07:55.982Z",
   "last_summary": "§1075 conditional prior activated checkpoint recovery design; exact test-only feasibility oracle saved, NOT_RUN; 1/3 attempts consumed.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "A-G1-1068"
 }
