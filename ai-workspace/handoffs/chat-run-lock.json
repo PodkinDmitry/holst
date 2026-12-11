@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-N2-19-D3-1129-2026-12-11T19:06:21.603Z",
-  "acquired_at": "2026-12-11T19:06:21.603Z",
-  "expires_at": "2026-12-11T19:16:21.603Z",
-  "heartbeat_at": "2026-12-11T19:06:21.603Z",
-  "last_completed_at": "2026-12-11T18:59:55.291Z",
-  "last_summary": "§1128 G5 bounded synthetic compatibility accepted; exact fixture preserved; no CI",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T19:06:46.796Z",
+  "last_summary": "§1129 N2-19.ORG integrated; D-AUTHORITY-1129 reserved, launch pending; no CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1129 handoff v0.10 N2-19.ORG and D3 bounded assignment"
+  "task": null
 }
