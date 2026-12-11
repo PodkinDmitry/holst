@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-C",
+  "acquired_at": "2026-12-11T01:16:15.572Z",
+  "expires_at": "2026-12-11T01:21:15.572Z",
+  "heartbeat_at": "2026-12-11T01:16:15.572Z",
   "last_completed_at": "2026-12-11T01:13:24.024Z",
   "last_summary": "§1063 MAIN D retry received, combined verification plan; C/F pending; runtime HOLD; no patch/run.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-PERF-1055"
 }
