@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "dot-main-a-g1-20261211-01",
+  "acquired_at": "2026-12-11T00:00:15.000Z",
+  "expires_at": "2026-12-11T00:15:15.000Z",
+  "heartbeat_at": "2026-12-11T00:00:15.000Z",
   "last_completed_at": "2026-12-10T23:52:45.468Z",
   "last_summary": "Published and read back §1048 cross-system team-audit handoff; HAO-LINK event 20261211-DOT-TEAM-AUDIT-HANDOFF-01 published/read back. No product changes; recipient ACK remains open.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-A-G1-EXISTING-ROUTE-20261211"
 }
