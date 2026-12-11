@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-A-G1-LIFETIME-1083",
+  "acquired_at": "2026-12-11T12:22:26.964Z",
+  "expires_at": "2026-12-11T12:37:26.964Z",
+  "heartbeat_at": "2026-12-11T12:22:26.964Z",
   "last_completed_at": "2026-12-11T12:20:00Z",
   "last_summary": "§1082 verified D/E/G source batch and F retention; full gates OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "A-G1-1068/lifetime-completeness"
 }
