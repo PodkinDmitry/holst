@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-D-AUTHORITY-1130",
+  "acquired_at": "2026-12-11T19:13:26.644Z",
+  "expires_at": "2026-12-11T19:23:26.644Z",
+  "heartbeat_at": "2026-12-11T19:13:26.644Z",
   "last_completed_at": "2026-12-11T19:06:46.796Z",
   "last_summary": "§1129 N2-19.ORG integrated; D-AUTHORITY-1129 reserved, launch pending; no CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D-AUTHORITY-1129"
 }
