@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-E-INTEGRATION-1111-20261211T165024Z",
+  "acquired_at": "2026-12-11T16:50:24Z",
+  "expires_at": "2026-12-11T17:00:24Z",
+  "heartbeat_at": "2026-12-11T16:50:24Z",
   "last_completed_at": "2026-12-11T16:47:00Z",
   "last_summary": "§1110 N2-06/07 published and verified; E integration next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-ASSEMBLY-1101-INTEGRATE"
 }
