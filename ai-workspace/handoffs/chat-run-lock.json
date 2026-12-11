@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-F",
-  "acquired_at": "2026-12-11T01:51:24.352Z",
-  "expires_at": "2026-12-11T01:56:24.352Z",
-  "heartbeat_at": "2026-12-11T01:51:24.352Z",
-  "last_completed_at": "2026-12-11T01:46:12.593Z",
-  "last_summary": "§1071 first bounded deterministic run 48692738223 IN_PROGRESS, exact source and harness verified, 1/3 attempts; no repeat trigger.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T01:51:30.311Z",
+  "last_summary": "§1072 MAIN-F F-CUTOVER-1055 source-only rollback oracle published/readback; MAIN receipt pending; no runtime.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "F-CUTOVER-1055"
+  "task": null
 }
