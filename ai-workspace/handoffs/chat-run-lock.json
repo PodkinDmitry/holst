@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-N2-DISPATCH-1101",
-  "acquired_at": "2026-12-11T13:54:09.448Z",
-  "expires_at": "2026-12-11T14:01:09.448Z",
-  "heartbeat_at": "2026-12-11T13:54:09.448Z",
-  "last_completed_at": "2026-12-11T13:50:14.402Z",
-  "last_summary": "§1100 F/D/E/G bounded integration; G/B receipts, exact grouped harness prepared NOT_RUN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T13:59:12.472Z",
+  "last_summary": "§1101 N2 owner handoff accepted; provisional basis and five independent packages published, START unknown",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "N2 handoff correction / baseline / ready package allocation"
+  "task": null
 }
