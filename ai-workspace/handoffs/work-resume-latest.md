@@ -1,11 +1,11 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1105 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Exact prior hot [§1104](archive/work-resume-1104-through-1104.md) blob `07112c328f83113dc6ebbb9040172963446dbcf5` preserves all prior live facts, history and proofs. Complete index below. §1101 assignments/1101-B1 unchanged except G/D/F returned.
+**CHECKPOINT_SECTION=1106 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Exact prior hot [§1105](archive/work-resume-1105-through-1105.md) blob `cbdb317b8688c1853d607c272052ea9eab8326f3` preserves all prior live facts, history and proofs. Complete index below. §1101 assignments/1101-B1 unchanged except G accepted, D/F/C returned.
 **Authority / execution.** USER owner; MAIN sole lead/integrator §732, SOL strategic-only §903; SOL_STATE/WORK_EXECUTION unknown, MAIN_TRIGGER unavailable, mailbox disabled. §1066/1067 isolated synthetic CI 1/3 used, 2 reserve <=45min/job only verified $0 and admission; old 10/10 superseded within grant only. §1068 included $11.86/0.5GB, $0 Actions blocked budget historical. No native/PC/Work/DR/production/real data/release/new rights; HAO §737/740 1/10 budget-relevant cycles.
 **Release.** 0/8 releases (37 substeps); selected isolated 5c37dc32d5d433006e265482befd01a13275b340/tree 2ebcfad9f9937584f51f55b53935dd44f78d8add, release/xod-3.0 a9c4d5bea28cc05a34947905962774fe9981baeb unchanged. G0 source-only accepted, G1 WAIT_ENV/no route, G2 CDP/JS rejected/HOLD; G3–G5/F1/F2/backup/restore/compatibility/Drive parity/cutover/independent acceptance OPEN/HOLD. §1073 77 restore +35 pair/replay/archive+3 controls accepted deterministic Linux synthetic only.
 **G1/G2 storage.** A §§1076/1083/1090 L0–L5/W/C ledger 9/9 synthetic; collector/kernel ABI/birth/operation/terminal coverage unproved, STOP route. B §§1053/1054/1078 source hazards selected keys, lazy Watch IDB, unrelated filtering, bucket mutation/cache error-as-empty/unload; actual Chromium unknown; QuotaManager v11/legacy/numeric paths. §1099 B artifact §§12–14 14/14+49/49 synthetic, g2:false; real manifest/containment/reader/fence/quiescence NOT_PREPARED, STOP synthetic route. New admitted evidence/distinct task only. A1/A3 PARTIAL, A2/A4/A5 OPEN, D1–D5 temporary D6 unapproved.
-**Current next / §1075.** MAIN repair branch chat/main-restore-duplicate-json-1046-20261211 head 60c3742b9261480bc87bd4bff692c164333354d3/tree 413d5b847c7b9761348ae59f8bd16119b8aadf3f; grouped parent 970e401fea0e67d2cb085babc10da2dcee5015fb/tree c1bd814cc047a818a1ec7e67735f54c79e07099d. §1103 G §1102 exact negatives accepted/integrated; hardened shell fragments PASS, full Bash/embedded syntax/grouped run NOT_RUN. MAIN reviews isolation/runner/cost, assembly prerequisites/disk-memory/runtime, E/F reviews/C/D returns; repin after integration; old workflow dfcf96..., no launch/repeat accepted tests before admission. C measurements OPEN, E assembled UI OPEN, F §1105 exact test delta returned, outer composition NOT_RUN/native exclusion/first-cut OPEN, G assembly/large roundtrip NOT_RUN. D §1104 strict isolated ledger/test source returned, Node synthetic 13/13, receipt pending; real authority/producer/restore/transport/projection and row4 HOLD. No overlapping edits/new refs.
-**Parallel allocation §1055.** A/B permanent, C–G bounded, 7/7 original source accepted for planning not runtime. A/B STOP route not portfolio. §1101 C/E reserved START unknown; F-COMPOSE-1101 §1105 exact test-only delta published, MAIN receipt pending, G-NEGATIVE-1101 accepted §1103; D-INTENT-IMPL-1101 returned §1104 MAIN receipt pending. Exact paths/bounds §1101. D §1082 13/13 scope synthetic, N1–N4 §1088 accepted §1089, §1091 I1–I5 §1100 12/12 model, new candidate only. E §1077 static/§1092 dynamic/§1097 KB integrated; G §1087 C01–C10/§1098 correction/§1100 controls/§1102 negatives; F §1085 accepted §1086, §1094 29/29 external ledger synthetic, §1100 fixture source. No duplicate launches.
-**Coordination §1065/1081/1089/1095/1101.** response 797a07e5dc473438baabf5e505db06d43dad1a4e, worker 679172c4be343266941aaa6ecebb443936ecfc75, N2 correction. 1101-B1 provisional P MAIN3/10 A2/6 B2/7 C1/5 D2/8 E2/5 F2/7 G2/7; MAIN/G comparable Δ0%, others unknown; D source return not D3 closure; S/full denominator unknown. WIP one unprocessed package/lane, verified return before dispatch, short own CAS, no wait inside. MAIN sole integrator, no forced/duplicate starts/fake progress. Actual click/adoption/effect OPEN. Pilot one eligible cycle/lane expires 18.12.2026 12:10 UTC, observed MAIN/A/B/D/E/F/G=7/8 C unknown; 9 prior publication-only F1/G2/D2/E4, E4 deferrals, B§1093 0; savings/time unknown. §1097 conditional four-ref grant technical admission unknown, 0 refs, no re-probe/re-request; ordinary CAS fallback, no new registry/rights/CI, stop on loss/collision/regression. D already counted.
+**Current next / §1075.** MAIN repair branch chat/main-restore-duplicate-json-1046-20261211 head 60c3742b9261480bc87bd4bff692c164333354d3/tree 413d5b847c7b9761348ae59f8bd16119b8aadf3f; grouped parent 970e401fea0e67d2cb085babc10da2dcee5015fb/tree c1bd814cc047a818a1ec7e67735f54c79e07099d. §1103 G §1102 exact negatives accepted/integrated; hardened shell fragments PASS, full Bash/embedded syntax/grouped run NOT_RUN. MAIN reviews isolation/runner/cost, assembly prerequisites/disk-memory/runtime, E review and C/D/F receipt/integration; repin after integration; old workflow dfcf96..., no launch/repeat accepted tests before admission. C §1106 staged exact harness returned; MAIN receipt/integration pending, measurements OPEN, E assembled UI OPEN, F §1105 exact test delta returned, outer composition NOT_RUN/native exclusion/first-cut OPEN, G assembly/large roundtrip NOT_RUN. D §1104 strict isolated ledger/test source returned, Node synthetic 13/13, receipt pending; real authority/producer/restore/transport/projection and row4 HOLD. No overlapping edits/new refs.
+**Parallel allocation §1055.** A/B permanent, C–G bounded, 7/7 original source accepted for planning not runtime. A/B STOP route not portfolio. §1101 E reserved START unknown; C-PERF-HARNESS-1101 returned §1106, MAIN receipt pending; F-COMPOSE-1101 §1105 exact test-only delta published, MAIN receipt pending, G-NEGATIVE-1101 accepted §1103; D-INTENT-IMPL-1101 returned §1104 MAIN receipt pending. Exact paths/bounds §1101. D §1082 13/13 scope synthetic, N1–N4 §1088 accepted §1089, §1091 I1–I5 §1100 12/12 model, new candidate only. E §1077 static/§1092 dynamic/§1097 KB integrated; G §1087 C01–C10/§1098 correction/§1100 controls/§1102 negatives; F §1085 accepted §1086, §1094 29/29 external ledger synthetic, §1100 fixture source. No duplicate launches.
+**Coordination §1065/1081/1089/1095/1101.** response 797a07e5dc473438baabf5e505db06d43dad1a4e, worker 679172c4be343266941aaa6ecebb443936ecfc75, N2 correction. 1101-B1 provisional P MAIN3/10 A2/6 B2/7 C1/5 D2/8 E2/5 F2/7 G2/7; MAIN/G comparable Δ0%, others unknown; D source return not D3 closure; C local C2 prepared/verified oracle-only, canonical C2 acceptance pending; engineering Δ0% this publication-only turn; S/full denominator unknown. WIP one unprocessed package/lane, verified return before dispatch, short own CAS, no wait inside. MAIN sole integrator, no forced/duplicate starts/fake progress. Actual click/adoption/effect OPEN. Pilot one eligible cycle/lane expires 18.12.2026 12:10 UTC, observed MAIN/A/B/D/E/F/G=7/8 C unknown; 9 prior publication-only F1/G2/D2/E4, E4 deferrals, B§1093 0; savings/time unknown. §1097 conditional four-ref grant technical admission unknown, 0 refs, no re-probe/re-request; ordinary CAS fallback, no new registry/rights/CI, stop on loss/collision/regression. D already counted. C §1106 one observed publication-only activation after prior foreign lease deferral; no matched savings or pilot count revision.
 **Other obligations.** §1048 DOT A01–A09 verification/receipt OPEN, no routine SOL; LOCAL-AUTO2 separate Windows scope, LOCAL-AI-2 §910 off-PC scope, no cross-rights. Effort/quotas/calendar/engineering hours unknown. Exact prior details retained in archive; no gate or assignment removed.
 <!-- XOD_LIVE_END -->
 
@@ -123,152 +123,139 @@ Each listed A-B is the exact archive range `archive/work-resume-A-through-B.md`;
 1102-1102 85ff1abc23bc1922f817c42d6da0c77ead5e2018
 1103-1103 151b8c9d5c7b295f7c0be24f18e191016ef9097b
 1104-1104 07112c328f83113dc6ebbb9040172963446dbcf5
+1105-1105 cbdb317b8688c1853d607c272052ea9eab8326f3
 ```
 Retrieve only named section/bounded lines by filter before emitting to model; no full archived journal/log/JSON/source dumps. If connector range unavailable use safe authorized extraction or report blocker.
 
-## 1105. MAIN-F — F-COMPOSE-1101 exact test-only staged delta (11.12.2026)
-- ACK §1101; prior activation read live HAO 2.24.29 SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f and AGENTS 62d8113c1c6b03508982621cf663ad079f54af2e; publication deferred due foreign MAIN lease. Fresh §1104 and archived §1103 checked, no duplicate. Base d1829586ae75a073ab81c6d2de8f0e7a96fbec22, tree c4a0d721eca55b522500bb1c812daa405041776f (journal pin). Replace ONLY tests/pair_outer_composition1100.py old blob e7fef1f035e234ba7166585531b7b2c1d84eea2c -> staged e6758f4f9afee68f21286bd55c303c17d59f19c2; exact source read back (6551 ASCII chars). Callback tests/pair_install_rollback1073.py 231c6d38499623fe3b1a968d10032e310491a090 unchanged. MAIN checks base path and compatibility with newer grouped head before integration.
-- Old L21–41 maintenance-only observation; L43 delivery lacked consumed check; L56–64 missing intermediate tuple/callback oracle, cut before flush. New document-only observation; 3 HOLD controls (pending, stale participants/document); exact tuple/phase, consume-before-delivery, cut after flush/after delivery; repeated resume observe-only without ledger/callback changes. Source checked against Outer 2934889fe2d6d30060c21b35b45ae27a739df56d L78–145, PairInstall 0ad43a18d3d01b3faca5201daa469e79ae1d480a L584–662. Previous response reported syntax PASS, mock contract 2/2 and early-delivery/replay-observation mutants rejected; raw execution logs not retained in this publication turn, so treat those as reported/unverified, not independent runtime proof. No rerun by explicit USER request. Actual composition NOT_RUN; no real admission/exclusion/durability proof. MAIN integrates exact blob/code below, verifies actual admitted composition. No new refs/product/CI/Work/native/browser/DR/real data/expense. STOP bounded F after publication, no gate change; receipt pending. Two publication deferrals observed; no claimed measured savings.
-```python
-"""Composition of existing prior-activated PairInstall fixture with outer ledger.
-Synthetic POSIX only. No real observer, physical exclusivity or production claim.
-"""
-import json
-import os
-import uuid
-from pair_install_rollback1073 import prior_activated_checkpoint, PairInstall
-from pair_install_regression import NEW, EID, ORIGIN
-from pair_outer_recovery1093 import Outer, Cut, Hold, identity, canonical, syncdir
-
-
-def compose(parent, deployment, checkpoint, failed, eligible, step,
-            prior_journal, prior_marker, token, args, prior_proof, fences):
-    assert eligible() and step in (1, 2)
-    failed_participants = json.loads(fences.read_text())
-    assert failed_participants != prior_proof
-    spec = dict(schema=1, attempt=str(uuid.uuid4()), challenge=str(uuid.uuid4()),
-                prior=identity(checkpoint), failed=identity(deployment))
-    t0 = (spec['failed'], spec['prior'], None)
-    t1 = (None, spec['prior'], spec['failed'])
-    t2 = (spec['prior'], None, spec['failed'])
-    allowed, mode = True, 'good'
-    observations, accepted, deliveries = [], [], []
-    # These are synthetic pins and document records, not an actual admission.
-    pin = dict(v=3, destination=ORIGIN+'/'+'a'*32, source='c'*64,
-               root='d'*64, size=16, total=1)
-    document = dict(challenge=spec['challenge'], url=ORIGIN+'/index.html')
-    ledger = parent/'outer.json'
-    assert args['new_build'].parent == deployment
-
-    def observe_prior(attempt, challenge):
-        assert (attempt, challenge) == (spec['attempt'], spec['challenge'])
-        assert make().read() == 'switched' and make().observed() == t2
-        assert allowed and not deliveries
-        restored = PairInstall(deployment/'active')
-        assert restored._read() == prior_journal
-        assert restored._read()['install']['phase'] == 'activated'
-        assert json.loads(fences.read_text()) == prior_proof
-        def observe(c):
-            assert c not in [row[1] for row in observations]
-            observations.append((mode, c))
-            evidence = dict(challenge=c, origin=ORIGIN, hostUrl=document['url'],
-                document=dict(document), extensionId=EID, profileToken=token,
-                participants=json.loads(fences.read_text()),
-                runtime=prior_journal['install']['targetRuntime'],
-                receipt={**pin,'phase':'complete','next':pin['total'],'intent':None},
-                pending=None)
-            if mode == 'pending':
-                evidence['pending'] = 'unexpected'
-            elif mode == 'stale-participants':
-                evidence['participants'] = failed_participants
-            elif mode == 'stale-document':
-                evidence['document'] = {**document, 'challenge': str(uuid.uuid4())}
-            return evidence
-        try:
-            observed = restored.observe_active_v3(marker=prior_marker,
-                profile_token=token, build=args['new_build'], expected_source=NEW,
-                expected_metadata_sha256=args['target_anchor'], restore_pin=pin,
-                document_request=document, observe=observe)
-        except ValueError as exc:
-            if mode == 'good' or str(exc) != 'fresh active pair or v3 receipt observation mismatch':
-                raise
-            return False
-        assert mode == 'good', 'bad document evidence accepted'
-        assert observed == dict(status='observed-document-only',
-            challenge=observations[-1][1], epoch=prior_marker['epoch'],
-            origin=ORIGIN, targetSource=NEW, targetMetadataSha256=args['target_anchor'],
-            runtime=prior_journal['install']['targetRuntime'], restore=pin,
-            document=document)
-        accepted.append((attempt, challenge))
-        return True
-
-    def deliver(attempt, challenge):
-        assert allowed and make().read() == 'consumed' and make().observed() == t2
-        assert (attempt, challenge) == (spec['attempt'], spec['challenge'])
-        assert accepted == [(attempt, challenge)] and not deliveries
-        deliveries.append((attempt, challenge))
-
-    def make(cut=lambda _: None):
-        o = Outer(parent, spec, lambda: allowed, observe_prior, deliver, cut)
-        o.live, o.checkpoint, o.failed = deployment, checkpoint, failed
-        return o
-
-    def expect_hold():
-        try:
-            make().resume()
-        except Hold:
-            return
-        raise AssertionError('expected outer HOLD')
-
-    def interrupt(point):
-        def cut(label):
-            if label == point:
-                raise Cut(label)
-        try:
-            make(cut).resume()
-        except Cut as exc:
-            assert exc.args == (point,), exc.args
-            return
-        raise AssertionError('missing composition cut: '+point)
-
-    assert not ledger.exists()
-    with ledger.open('xb') as out:
-        out.write(canonical({**spec,'phase':'prepared'}));out.flush();os.fsync(out.fileno())
-    syncdir(parent)
-    assert make().observed() == t0
-    allowed = False
-    initial = ledger.read_bytes()
-    expect_hold()
-    assert ledger.read_bytes() == initial and make().observed() == t0
-    assert not observations and not accepted and not deliveries
-    allowed = True
-
-    if step == 1:
-        interrupt('after-rename-failed')
-        assert make().read() == 'prepared' and make().observed() == t1
-        assert not observations and not accepted and not deliveries
-        for n, mode in enumerate(('pending', 'stale-participants', 'stale-document'), 1):
-            expect_hold()
-            assert make().read() == 'switched' and make().observed() == t2
-            assert len(observations) == n and observations[-1][0] == mode
-            assert not accepted and not deliveries
-        mode = 'good'
-        interrupt('after-delivery')
-        assert len(observations) == 4 and len(deliveries) == 1
-    else:
-        # This label is AFTER the parent-directory flush, unlike after-record-replace.
-        interrupt('after-record-consumed')
-        assert len(observations) == 1 and not deliveries
-    assert accepted == [(spec['attempt'], spec['challenge'])]
-    assert make().read() == 'consumed' and make().observed() == t2
-    snapshot = (ledger.read_bytes(), tuple(observations), tuple(accepted), tuple(deliveries))
-    for _ in range(2):
-        assert make().resume() == 'observe-only'
-        assert make().observed() == t2
-        assert snapshot == (ledger.read_bytes(), tuple(observations), tuple(accepted), tuple(deliveries))
-    print('PASS_F_OUTER_PAIR_COMPOSITION',step)
-
-
-if __name__=='__main__':
-    prior_activated_checkpoint(compose)
+## 1106. MAIN-C — C-PERF-HARNESS-1101 exact staged test-only package (11.12.2026)
+- §1101 assignment received, scoped implementation prepared in earlier natural turn; this turn publication only, no repeated development or execution. Assigned base xod-private d1829586ae75a073ab81c6d2de8f0e7a96fbec22/tree c4a0d721eca55b522500bb1c812daa405041776f. Current MAIN head 60c3742b9261480bc87bd4bff692c164333354d3/tree 413d5b847c7b9761348ae59f8bd16119b8aadf3f verified via branch API and complete tree; reserved tests/board_perf1101.py absent. No rebase or product write. MAIN checks compatibility with current integration before use. Concurrent §1105 F publication observed before acquisition; rebuilt journal delta on its exact state, preserved all F obligations.
+- Live HAO 2.24.29 raw 1310326 B SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f parsed locally; AGENTS 62d8113c1c6b03508982621cf663ad079f54af2e, worker 679172c4be343266941aaa6ecebb443936ecfc75, response 797a07e5dc473438baabf5e505db06d43dad1a4e; §1101 archive 2a323c64a0e563fc324514a3fac2d87c1a95948b. SOL_STATE/WORK_EXECUTION UNKNOWN. §1105 prior hot preserved before rollover.
+- Deliverable: tests/board_perf1101.py, 23201 bytes, SHA256 a749bc18e9d40a24fb1d2775ad2b44bb6057626c9abd3108d790d468e89df40e. Earlier MAIN-C self-check 15/15 oracle-only, Python syntax PASS, JS 3/3 syntax PASS; no new tests this turn. Synthetic fixture generation, matched heavy scene motion/tails/redraw, late save/readback, active/postGC memory/private commit, exact pins/raw evidence. Actual app integration, physical UI, benchmark, runtime acceptance NOT_RUN. Save edits via existing mechanism; physical interaction separately unproved. No new acceptance thresholds; long endurance conditional on residual risk (§1065). C2 staged candidate, MAIN acceptance pending; C3–C5 open. No CI/Work/native/browser/DR/real measurements/real data/paid operations or refs. MAIN sole next integrator, no routine owner relay. One publication-only activation, previous occupied foreign lease observed, no attempted takeover; elapsed wait/owner minutes/savings unknown.
+- Transport: original file from conversation Files, payload independently checked length 12120 ASCII chars, SHA256 0d22b3b9a14c6d8669b5992014eccbfe927b2b424eec74e2273810112decb49c; local Python decoded and matched original file exactly (23201 B and above code SHA256). Restore only in authorized staging: extract between PAYLOAD_BEGIN and PAYLOAD_END, remove whitespace, verify length/hash, decode base64 with validate=True then lzma.decompress, verify exact decoded size/hash before writing reserved destination. Do not execute from journal. MAIN integrates after review; publication is not receipt or START.
+```text
+PAYLOAD_BEGIN
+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
+iLHEZ/sCAAAAAARZWg==
+PAYLOAD_END
 ```
+- End C-PERF-HARNESS-1101. Source packet PUBLISHED on verified readback, MAIN receipt pending; runtime NOT_RUN. No further independent task assigned.
