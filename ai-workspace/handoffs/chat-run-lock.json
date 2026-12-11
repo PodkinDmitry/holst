@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-REPAIR-RECOVER-1068-20261211",
+  "acquired_at": "2026-12-11T01:31:57.825Z",
+  "expires_at": "2026-12-11T01:46:57.825Z",
+  "heartbeat_at": "2026-12-11T01:31:57.825Z",
   "last_completed_at": "2026-12-11T01:30:57.174Z",
   "last_summary": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: GitHub API error 422: {\"message\":\"Reference update failed\",\"documentation_url\":\"https://docs.github.com/rest/git/refs#create-a-reference\",\"status\":\"422\"}",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD30-ISOLATED-REPAIR-1068"
 }
