@@ -1,11 +1,11 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1109 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Exact prior hot [§1107](archive/work-resume-1107-through-1107.md) blob `b5e29acb05049671470c374ba68255d50f50179e` preserves prior live/history/proofs. Complete index below. §1101 B1 criterion basis unchanged. C/D/F returned packages accepted/integrated source-only §1107, G §1103, E §1108 returned; MAIN receipt/integration pending.
+**CHECKPOINT_SECTION=1110 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Exact prior hot [§§1108–1109](archive/work-resume-1108-through-1109.md) blob `56e6f922c7d2a4ed8ccf205bce627ec7668d5a84` preserves prior live/history/proofs and exact E payload. Complete index below. §1101 B1 criterion basis unchanged. C/D/F returned packages accepted/integrated source-only §1107, G §1103, E §1108 returned; MAIN receipt/integration pending.
 **Authority / execution.** USER owner; §1109 explicit USER mandate received by current MAIN chat; prior chat technical activity unknown, no overlapping execution; MAIN sole lead/integrator §732, SOL strategic-only §903; SOL_STATE/WORK_EXECUTION unknown, MAIN_TRIGGER unavailable, mailbox disabled. §1066/1067 isolated synthetic CI 1/3 used, 2 reserve <=45min/job only verified $0 and admission; old 10/10 superseded within grant only. §1068 included $11.86/0.5GB, $0 Actions blocked budget historical. No native/PC/Work/DR/production/real data/release/new rights; HAO §737/740 1/10 budget-relevant cycles.
 **Release.** 0/8 releases (37 substeps); selected isolated 5c37dc32d5d433006e265482befd01a13275b340/tree 2ebcfad9f9937584f51f55b53935dd44f78d8add, release/xod-3.0 a9c4d5bea28cc05a34947905962774fe9981baeb unchanged. G0 source-only accepted, G1 WAIT_ENV/no route, G2 CDP/JS rejected/HOLD; G3–G5/F1/F2/backup/restore/compatibility/Drive parity/cutover/independent acceptance OPEN/HOLD. §1073 77 restore +35 pair/replay/archive+3 controls accepted deterministic Linux synthetic only.
 **G1/G2 storage.** A §§1076/1083/1090 L0–L5/W/C ledger 9/9 synthetic; collector/kernel ABI/birth/operation/terminal coverage unproved, STOP route. B §§1053/1054/1078 source hazards selected keys, lazy Watch IDB, unrelated filtering, bucket mutation/cache error-as-empty/unload; actual Chromium unknown; QuotaManager v11/legacy/numeric paths. §1099 B artifact §§12–14 14/14+49/49 synthetic, g2:false; real manifest/containment/reader/fence/quiescence NOT_PREPARED, STOP synthetic route. New admitted evidence/distinct task only. A1/A3 PARTIAL, A2/A4/A5 OPEN, D1–D5 temporary D6 unapproved.
 **Current next / §1075.** MAIN repair branch chat/main-restore-duplicate-json-1046-20261211 head 2977629a40ab0c70d34c5b51fbd051e38a4f6f0f/tree b097c9ab0001c818c78c22a79c9fb89635318fad; grouped parent 0027fbf86a6920cf65a125772ceea9483ae607bf/tree b52da7b7ec981ee5d76ae0e17720426f1dfe6cbb. §1107 C/D/F exact source batch integrated, harness re-pinned and C self-test/D ledger assertions added; C/D/F runtime NOT_RUN, D candidate unwired, E §1108 exact test-only packet published; assembly NOT_RUN. §1103 G exact negatives integrated; shell fragments PASS, full Bash/embedded syntax/grouped run NOT_RUN. MAIN next full syntax, isolation/runner/cost, assembly prerequisites/disk-memory/runtime and E receipt if published, re-pin only if needed. Existing workflow pins old dfcf96..., no launch before admission. C measurements OPEN, harness pins d182... target/5c37... baseline, separately re-admit/re-pin against final target; C oracle-only independent confirmation pending. F composition NOT_RUN/native exclusion/first-cut OPEN, G assembly/large roundtrip NOT_RUN. D §1104 Node synthetic 13/13 reported, actual independent witness/authority/producer/restore/transport/projection and row4 HOLD. No overlapping edits/new refs.
 **Parallel allocation §1055.** A/B permanent, C–G bounded, 7/7 original source accepted for planning not runtime. A/B STOP route not portfolio; no new admission. C-PERF-HARNESS-1101 §1106, D-INTENT-IMPL-1101 §1104, F-COMPOSE-1101 §1105 all received and accepted/integrated source-only §1107; G-NEGATIVE-1101 accepted §1103. E-ASSEMBLY-1101 §1108 returned exact staged test-only delta and 6/6 classification evidence; MAIN receipt/integration pending, no duplicate E launch. C/D/F/G accepted source-only; all five assigned contributions returned, E WIP pending receipt. D §1082 13/13 scope synthetic, N1–N4 §1088 accepted §1089, §1091 I1–I5 §1100 12/12 model, §1104 isolated ledger/test candidate not wired. E §1077 static/§1092 dynamic/§1097 KB integrated; G §1087 C01–C10/§1098 correction/§1100 controls/§1102 negatives; F §1085 accepted §1086, §1094 29/29 external ledger synthetic, §1100 fixture and §1105 new document-only test. No duplicate launch; narrow next width pending exact grouped result/admitted authority, no artificial extra packets; MAIN sole next integration and admission.
-**Coordination §1065/1081/1089/1095/1101.** §1107 N2-04/05 handoff v0.2 received, response a2777c1fe786c0a96f8bccc79338b78bd84dae0e and worker 33bd48f3151225a69d7d30237b1a614a0c325315 updated in place, readback verified; actual client rendering/effect OPEN. 1101-B1 provisional P MAIN3/10 A2/6 B2/7 C1/5 D2/8 E2/5 F2/7 G2/7; MAIN comparable 0%, G last known 0%, C/D/F own latest stage criterion not closed (publication is not stage closure), own comparable engineering Δ/S unknown except C §1106 publication-only 0% not engineering run; no retroactive invented stage movement. Full denominator unknown. MAIN/CDF source integration not actual full C2/D3/F3; stage criterion stays open pending exact independent oracle/full run/authority. WIP one unprocessed package/lane, verified return before dispatch, short own CAS, no wait inside. C/D/F integration queue cleared in one batch, E returned §1108, receipt pending; verified independent refs unresolved, no safe evidence route established; narrower width not resolution. Prior 9 publication-only F1/G2/D2/E4; 4 D/F deferral observations not four activations; C §1106 separate publication-only activation and earlier foreign lease deferral, no unverified aggregate/savings/time. Pilot one eligible cycle/lane expires 18.12.2026 12:10 UTC, prior MAIN/A/B/D/E/F/G=7/8 C eligibility not newly adjudicated. §1097 conditional four-ref grant technical admission UNKNOWN, 0 refs, no repeated probes/grant; ordinary CAS fallback serializes, no new registry/rights/CI. No idle ACK. Preserve all prior gates.
+**Coordination §1065/1081/1089/1095/1101.** §1107 N2-01–05 retained; §1110 owner handoff #2 v0.3 N2-06/07 received and integrated into existing response 5b4b693555f6aba699cc7c31cd82267be0c8b523 and worker d9795d1521821db4b639528e84d7f4c4a43b6e8e; readback verified; client rendering/actual independent recovery and delegated continuation/effect OPEN. Exact preservation before lengthy checks; bounded portfolio delegation only after explicit scope; WIP=1 unchanged; no new dispatch while E integration tail and dependent admission outstanding. 1101-B1 provisional P MAIN3/10 A2/6 B2/7 C1/5 D2/8 E2/5 F2/7 G2/7; MAIN comparable 0%, G last known 0%, C/D/F own latest stage criterion not closed (publication is not stage closure), own comparable engineering Δ/S unknown except C §1106 publication-only 0% not engineering run; no retroactive invented stage movement. Full denominator unknown. MAIN/CDF source integration not actual full C2/D3/F3; stage criterion stays open pending exact independent oracle/full run/authority. WIP one unprocessed package/lane, verified return before dispatch, short own CAS, no wait inside. C/D/F integration queue cleared in one batch, E returned §1108, receipt pending; verified independent refs unresolved, no safe evidence route established; narrower width not resolution. Prior 9 publication-only F1/G2/D2/E4; 4 D/F deferral observations not four activations; C §1106 separate publication-only activation and earlier foreign lease deferral, no unverified aggregate/savings/time. Pilot one eligible cycle/lane expires 18.12.2026 12:10 UTC, prior MAIN/A/B/D/E/F/G=7/8 C eligibility not newly adjudicated. §1097 conditional four-ref grant technical admission UNKNOWN, 0 refs, no repeated probes/grant; ordinary CAS fallback serializes, no new registry/rights/CI. No idle ACK. Preserve all prior gates.
 **Other obligations.** §1048 DOT A01–A09 verification/receipt OPEN, no routine SOL; LOCAL-AUTO2 separate Windows scope, LOCAL-AI-2 §910 off-PC scope, no cross-rights. Effort/quotas/calendar/engineering hours unknown. Exact prior details retained in archive; no gate or assignment removed.
 <!-- XOD_LIVE_END -->
 
@@ -126,163 +126,10 @@ Each listed A-B is the exact archive range `archive/work-resume-A-through-B.md`;
 1105-1105 cbdb317b8688c1853d607c272052ea9eab8326f3
 1106-1106 ad38f1d1b5147d1a97919c2b1117bad881d34a7e
 1107-1107 b5e29acb05049671470c374ba68255d50f50179e
+1108-1109 56e6f922c7d2a4ed8ccf205bce627ec7668d5a84
 ```
 Retrieve only named section/bounded lines by filter before emitting to model; no full archived journal/log/JSON/source dumps. If connector range unavailable use safe authorized extraction or report blocker.
 
-## 1108. MAIN-E — E-ASSEMBLY-1101 saved exact test-only packet published (11.12.2026)
-- USER requested publication-only continuation; saved E-ASSEMBLY-1101.md reopened in full, exact embedded JS matched separate saved file (7672 B SHA256 130b16a7775232d7334f822a1697a26a50820b10850324be1fa9bdc6915c4d11); previous packet status below is historical, superseded by this publication after verified readback. HAO live metadata SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f matches previously parsed raw 2.24.29; AGENTS 62d8113c1c6b03508982621cf663ad079f54af2e, current worker 33bd48f3151225a69d7d30237b1a614a0c325315. Entry §1107 b5e29acb05049671470c374ba68255d50f50179e idle 5a6793324f4769c2c798cf85172570fa0d690131; own CAS 6bd7b5c5ee0719ca21d704caedf339fd7be290d2; archived §1107 byte-identical b5e29acb05049671470c374ba68255d50f50179e. Current MAIN head 2977629a40ab0c70d34c5b51fbd051e38a4f6f0f reserved test unchanged 15b6236e3f2377b16b924b6ce3c0e5d7c1b9ba85; patch224 and terminology map also unchanged at current head. No repeated engineering analysis, test execution, product writes, explicit ref operations/new refs, CI, Work, native, browser, DR, real data or paid operations. 1101-B1 E 2/5 (40%) Δ0 pp publication-only; S and time/quotas unknown. One further publication-only activation after foreign CAS deferral, no matched savings or invented counts. MAIN owns receipt/integration and exact assembled acceptance; E bounded assignment complete on verified readback/release, STOP. All §1107 C/D/F and §1103 G states preserved, no release/gate change.
-
-# E-ASSEMBLY-1101 — точный пакет для публикации в существующем журнале
-
-Status: VERIFIED_STAGED, NOT_PUBLISHED. MAIN-E reassigned by USER after context exhaustion. Do not repeat engineering analysis; check current journal, assignment, CAS and reserved test blob, then publish under own short lease, read back and release. No product writes, refs, CI, Work, native, browser, DR, real data or paid operations. MAIN receipt and integration pending.
-
-- Live HAO 2.24.29 raw 1310326 B SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f downloaded and parsed locally; AGENTS 62d8113c1c6b03508982621cf663ad079f54af2e; worker 679172c4be343266941aaa6ecebb443936ecfc75; §1100 b2aaf6356875fc06dd9658cdeda1be974a1f61ba; §1101 2a323c64a0e563fc324514a3fac2d87c1a95948b. Entry §1106 ad38f1d1b5147d1a97919c2b1117bad881d34a7e, initially idle 863c731533707a567235434359fb65930e478b18; publication blocked by MAIN-CDF-N2-1107 active CAS d90dc202fb7a4f59a8adaab1e0044cc608df3f99; no own CAS acquired and no journal writes.
-- Exact authorized base xod-private d1829586ae75a073ab81c6d2de8f0e7a96fbec22/tree c4a0d721eca55b522500bb1c812daa405041776f per §1100; tests/terminology1100_dynamic.test.js base blob 15b6236e3f2377b16b924b6ce3c0e5d7c1b9ba85 unchanged at MAIN 60c3742b9261480bc87bd4bff692c164333354d3. Only test replacement staged, no product edits.
-- Trace: base29 6c5da578309e5405a4b6d55c3aafaa2a62b30a9c L2601 esc, L9567–9583 wfixPop, L14778–14899 library source, L14921 flStep ordinary sequential viewer (not group-contained autoplay). Raw svc 'Холст' L14802/14806 retained, raw flibui/flibfav/flibrec L14783–14786, raw filter L14825. patch224 9aecba98522c33c0b3d91f8ada4166d2f847b8b8 L84 prior selected-done change separate from alldone; L174–193 global literal labels not touching relevant fragments; L230–238 imports patch_beta_attachment300 8b7e4aee14db691b7d336c3b728d40ad59839803, navigation 6b900a7bfd37db9f4a06a30e3e0465f88db15e64, trash 47358eac42639af93c1c78cbd0fc5001ff472e68, backup300 2b0f00e9883c35c98c5eee85122acbca6f085983; L311–312 backup377 24e6e2643845fe2a3de55cddbf07a4b23807550e; reviewed relevant transform text, no direct overlap identified. L323–324 map f55244f20165af38f23aaa1c60c63d36dea8b5cf row 68 hdoc label Документы Холста → Документы XOD. Ordered bounded exact extracted source projection applying matching double-quoted literal reps before/after map (not full Python transform execution) yielded L84:1, map68:1, L326:1, L327:1, L328:1, L329:1, L330:1, L331:1, L332:1, L333:1, L334:1, L335:1. L326 label/group/facet, 327 search alias, 328 facet label, 329 raw group key, 330 card service, 331 list service, 332 group header, 333 playback raw key, 334 viewer, 335 neutral prompt; no later matching double-quoted rep. P.write_bytes UTF8. build.py 20c48c335ad9474c20a86a402e84f44bb82f5dd9 L44 direct patch, L64–69 extension digest marker only, L78 package. tests/xod_deterministic1100.sh e41441fec8dd6a579b9c33f4254e38ffe3b53c29 already runs E_DYNAMIC on packaged host after direct/baseline/packaged checks. Full assembly NOT_RUN; not proof of all transformations, real DOM or protected/runtime behavior.
-- Actual CHAT V8 exact extracted projected functions, strict assertion shim for node:assert/strict and synthetic DOM/storage/callbacks. Initial projection omitted end delimiters, corrected before interpreting. Staged test original checks retained except async CLI and stronger helpers; actual 6/6 classifications (positive plus five unique single mutants), old oracle accepted all 6; correct projection 10/10 bulk cases n=0,1,2,3,5 × cancel/confirm (zero synthetic, not UI reachability), unchanged non-target/all other fields, exact prompt and ordered callbacks; escaped title/service/attribute/viewer with existing esc shim (&<>double quote, not full DOM), legacy filter/raw data/search/playback retained. Rebuilt and retested exact staged code before attempted CAS. Local Node 22.16.0 --check PASS. Actual assembled runtime remains NOT_RUN. No product change warranted within bounded evidence. E3 exact assembly and E4 actual UI OPEN, E 2/5 provisional 1101-B1 Δ0% (no new accepted criterion), S and full denominator unknown. One replacement activation after context loss, not a matched saving; exact minutes/quotas unknown. MAIN must review/integrate and test assembled host when admitted.
-
-## Actual classification evidence
-
-```json
-[
-  {
-    "name": "good",
-    "old": null,
-    "replacement": null,
-    "old_oracle": "PASS",
-    "new_oracle": "PASS"
-  },
-  {
-    "name": "card",
-    "old": "const meta = [e.svc && flLabel('svc', e.svc), e.where",
-    "replacement": "const meta = [e.svc, e.where",
-    "old_oracle": "PASS",
-    "new_oracle": "FAIL card identity 0"
-  },
-  {
-    "name": "list",
-    "old": "<span>${esc(e.svc && flLabel('svc', e.svc))}</span><span>${esc(FL_WHERE",
-    "replacement": "<span>${esc(e.svc)}</span><span>${esc(FL_WHERE",
-    "old_oracle": "PASS",
-    "new_oracle": "FAIL list identity/category 0"
-  },
-  {
-    "name": "category",
-    "old": "hdoc: 'Документы XOD'",
-    "replacement": "hdoc: 'Документы Холста'",
-    "old_oracle": "PASS",
-    "new_oracle": "FAIL list identity/category 1"
-  },
-  {
-    "name": "bulk",
-    "old": "for (const x of all) delete x.wfix;",
-    "replacement": "if (all[0]) delete all[0].wfix;",
-    "old_oracle": "PASS",
-    "new_oracle": "FAIL bulk affected set 2/true; m1 retains wfix"
-  },
-  {
-    "name": "empty",
-    "old": "На досках пока нет файлов и ссылок. Перетащите файлы на доску или вставьте ссылки через «Встроить».",
-    "replacement": "BROKEN EMPTY",
-    "old_oracle": "PASS",
-    "new_oracle": "FAIL exact empty body"
-  }
-]
-```
-
-## Exact replacement — tests/terminology1100_dynamic.test.js
-
-Base blob `15b6236e3f2377b16b924b6ce3c0e5d7c1b9ba85`; staged file 7672 bytes; SHA256 `130b16a7775232d7334f822a1697a26a50820b10850324be1fa9bdc6915c4d11`.
-
-```js
-'use strict';
-const assert=require('node:assert/strict'),fs=require('node:fs');
-function cut(s,a,b){const i=s.indexOf(a),j=s.indexOf(b,i);assert(i>=0&&j>i);assert.equal(s.split(a).length,2);return s.slice(i,j);}
-async function run(s){
- const source=cut(s,'const FL_CAT =','const FL_CAT_OF_PROV =')+cut(s,'function flFilter()','function flThumb(')+cut(s,'function flDraw(d)','/* ---------- the viewer ---------- */')+cut(s,'function flOpenView(d, i)','async function flViewBody(');
- const esc=x=>String(x).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
- const saved={q:'',f:{svc:['Холст']},group:'svc',sort:'board',view:'grid',fav:false,rec:false,auto:true},history=[];
- const LS={get:k=>k==='flibui'?JSON.parse(JSON.stringify(saved)):[],set:(k,v)=>history.push([k,JSON.parse(JSON.stringify(v))])};
- const api=new Function('LS','esc','fmtBytes','flThumb','ic','flViewBody',source+'\nreturn {FL,flUi,flSaveUi,flFilter,flLabel,flDraw,flClick,flOpenView};')(LS,esc,String,()=>'',()=>'',()=>{});
- const rows=[{svc:'Холст',title:'Холст — личное название',cat:'image'},{svc:'Холст',title:'Document',cat:'hdoc'},{svc:'XOD',title:'External',cat:'web'},{svc:'Notion',title:'Other',cat:'web'}].map((x,i)=>({...x,key:String(i),ord:i,where:'object',bname:'B',frame:'—',store:'board'}));
- api.FL.list=rows;const raw=JSON.stringify(rows);
- const e={innerHTML:'',textContent:'',hidden:true,classList:{add(){},toggle(){}},querySelector(){return e;}};
- const nodes=new Map(),d={querySelector:k=>{if(!nodes.has(k))nodes.set(k,{...e});return nodes.get(k);},querySelectorAll:()=>[]};
- assert.deepEqual(api.flFilter().map(x=>x.key),['0','1']);
- api.flSaveUi();assert.deepEqual(history.at(-1)[1].f.svc,['Холст']);
- api.flUi().f={};api.flDraw(d);
- const body=()=>nodes.get('.fl-body').innerHTML,side=()=>nodes.get('.fl-side').innerHTML;
- assert(body().includes('data-flplay="Холст"')&&body().includes('data-flplay="XOD"'));
- assert(body().includes('XOD (локальные)')&&body().includes('XOD (сервис)'));
- assert(side().includes('data-flf="svc|Холст"')&&side().includes('data-flf="svc|XOD"'));
- assert(body().includes('Холст — личное название'));
- for(const view of ['list','cards','grid']){api.flUi().view=view;api.flDraw(d);assert(body().includes(view==='list'?'<span>XOD</span>':'<small>XOD</small>'));}
- const click=g=>api.flClick(d,{target:{closest:k=>k==='[data-flplay]'?{dataset:{flplay:g}}:null}});
- click('XOD');assert.equal(api.FL.cur,2);click('Холст');assert.equal(api.FL.cur,0);
- assert(nodes.get('.fl-view').innerHTML.includes(' · XOD · '));
- api.flUi().q='xod';assert.deepEqual(api.flFilter().map(x=>x.key),['0','1','2']);
- api.flUi().q='холст';assert.deepEqual(api.flFilter().map(x=>x.key),['0','1']);
- assert.equal(api.flLabel('bname','Холст'),'Холст');assert.equal(JSON.stringify(rows),raw);
- api.flUi().q='';api.flUi().group='none';api.flDraw(d);assert(!body().includes('data-flplay='));
- api.flUi().group='cat';api.flDraw(d);assert(body().includes('data-flplay="Картинки"'));
- const prompt=s.match(/uiConfirm\(\x60Снять красную отметку\? Объектов: \$\{all.length\}\.\x60\)/g);assert.equal(prompt?.length,1);
- exactLibrary(api,d,nodes,rows,raw);
- await exactBulk(s);
- console.log('PASS E-DYNAMIC exact rows/facets/viewer/escape/empty/bulk 10 cases');
-}
-
-function rowMarkup(body,i){
- const rows=[...body.matchAll(/<button class="fl-[rc](?: [^"]*)?" data-fli="(\d+)">[\s\S]*?<\/button>/g)].filter(m=>Number(m[1])===i);
- assert.equal(rows.length,1,'unique row '+i);return rows[0][0];
-}
-function exactLibrary(api,d,nodes,rows,raw){
- const body=()=>nodes.get('.fl-body').innerHTML,side=()=>nodes.get('.fl-side').innerHTML,count=()=>nodes.get('.fl-n').textContent,U=api.flUi();
- U.q='';U.f={};U.group='svc';U.sort='board';U.fav=U.rec=false;
- const cats=['Картинки','Документы XOD','Сайты и страницы','Сайты и страницы'],svcs=['XOD','XOD','XOD','Notion'];
- for(const view of ['list','cards','grid']){
-  U.view=view;api.flDraw(d);assert.equal(count(),'4 из 4');assert.equal([...body().matchAll(/data-fli="/g)].length,4);
-  rows.forEach((e,i)=>{
-   const r=rowMarkup(body(),i);assert(r.includes('<b>'+e.title+'</b>'),'title '+i);
-   if(view==='list')assert(r.includes('</b><span>'+cats[i]+'</span><span>'+svcs[i]+'</span>'),'list identity/category '+i);
-   else assert(r.includes('</b><small>'+svcs[i]+'</small>'),'card identity '+i);
-  });
-  assert(side().includes('data-flf="cat|hdoc"><span>Документы XOD</span><i>1</i>'),'document facet');
-  assert(side().includes('data-flf="svc|Холст"><span>XOD (локальные)</span><i>2</i>'),'local facet identity/count');
-  assert(side().includes('data-flf="svc|XOD"><span>XOD (сервис)</span><i>1</i>'),'external facet identity/count');
- }
- api.flOpenView(d,1);assert(nodes.get('.fl-view').innerHTML.includes('<small>Документы XOD · XOD · B</small>'),'document viewer');
- const special={...rows[0],key:'escape',ord:4,title:'T<&">',svc:'S<&">'};
- api.FL.list=[...rows,special];U.view='list';api.flDraw(d);
- assert(rowMarkup(body(),4).includes('<b>T&lt;&amp;&quot;&gt;</b><span>Картинки</span><span>S&lt;&amp;&quot;&gt;</span>'),'escaped list');
- assert(side().includes('data-flf="svc|S&lt;&amp;&quot;&gt;"'),'escaped raw facet');
- assert(body().includes('data-flplay="S&lt;&amp;&quot;&gt;"'),'escaped raw playback key');
- api.flOpenView(d,4);assert(nodes.get('.fl-view').innerHTML.includes('S&lt;&amp;&quot;&gt;'),'escaped viewer');
- U.q='nonexistent-1101';api.FL.list=rows;api.flDraw(d);
- assert.equal(count(),'0 из 4');assert.equal(body(),'<p class="g25empty">Ничего не подходит под фильтры.</p>');assert.equal(api.FL.shown.length,0);
- U.q='';api.FL.list=[];api.flDraw(d);
- assert.equal(count(),'0 из 0');assert.equal(body(),'<p class="g25empty">На досках пока нет файлов и ссылок. Перетащите файлы на доску или вставьте ссылки через «Встроить».</p>');assert.equal(api.FL.shown.length,0);
- assert.equal(JSON.stringify(rows),raw);api.FL.list=rows;
-}
-async function exactBulk(s){
- const source=cut(s,'function wfixPop(anchor, it)','/* =========================================================\n   v2.2: Life OS');
- for(const n of [0,1,2,3,5])for(const accept of [false,true]){
-  const marked=Array.from({length:n},(_,i)=>({id:'m'+i,wfix:{cat:'obj',why:'reason'+i},keep:i})),other={id:'other',keep:99},all=[...marked,other],before=JSON.parse(JSON.stringify(all));
-  let callback,html,calls=[];
-  const fn=new Function('LS','S','wfixList','esc','openPop','uiConfirm','pushHist','changed',source+'\nreturn wfixPop;')({get:()=>({})},{board:{id:'B'}},()=>all.filter(x=>x.wfix),x=>String(x),(a,h,cb)=>{html=h;callback=cb;},async msg=>{calls.push(['confirm',msg]);return accept},()=>calls.push(['hist']),()=>calls.push(['changed']));
-  fn(null,marked[0]||other);assert(html.includes('data-v="alldone"')&&html.includes('('+n+')'));
-  await callback('alldone');
-  const expected=JSON.parse(JSON.stringify(before));if(accept)for(const x of expected)delete x.wfix;
-  assert.deepEqual(all,expected,'bulk affected set '+n+'/'+accept);
-  assert.deepEqual(calls,[['confirm','Снять красную отметку? Объектов: '+n+'.'],...(accept?[['hist'],['changed']]:[])],'bulk confirmation/effect '+n+'/'+accept);
- }
-}
-
-if(require.main===module)run(fs.readFileSync(process.argv[2],'utf8')).catch(e=>{console.error(e);process.exitCode=1;});
-module.exports={run};
-```
-
-- End saved E-ASSEMBLY-1101 packet. Historical NOT_PUBLISHED status superseded by verified §1108 publication; no repeat assignment. MAIN receipt pending; full assembly NOT_RUN.
-
-## 1109. MAIN — owner mandate received; logical role continuity (11.12.2026)
-- USER explicitly appointed this chat XOD MAIN. RECEIVED/role accepted under AGENTS §732/903/10d; MAIN sole strategic/operational lead, integration and roadmap owner; SOL strategic independent audit/specialist only. No new powers, no external execution, no claim that a previous chat was technically stopped or notified. Current chat accepts logical role; other MAIN instances must consult current canon and avoid overlap; no automatic interchat transfer claimed.
-- Preflight: live HAO 2.24.29 raw 1310326 B SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f parsed locally; AGENTS 62d8113c1c6b03508982621cf663ad079f54af2e, worker 33bd48f3151225a69d7d30237b1a614a0c325315, response a2777c1fe786c0a96f8bccc79338b78bd84dae0e; prior §1108 blob 854702b9cab2850847cacd3fd892ccd56f479e87, idle lock 4cbe0660471bbe8c4682757553d081092962e0bf. Current repair branch resolved to 2977629a40ab0c70d34c5b51fbd051e38a4f6f0f. SOL_STATE/WORK_EXECUTION unknown; prior obligations retained. E §1108 returned and visible; detailed integration review/acceptance not yet performed. Next MAIN: review exact E delta against current reserved test and integrate if valid, then full grouped syntax/admission; no duplicate assignments. No engineering progress or runtime/release acceptance claimed; B1 unchanged. One ordinary chat role-receipt cycle, duration/quotas unknown. No product/CI/Work/native/PC/browser/DR/real-data/paid operations. Role receipt only; next engineering cycle requires real trigger.
+## 1110. MAIN — handoff #2 v0.3 received; exact recovery and bounded autonomy (11.12.2026)
+- OWNER supplied XOD_MAIN_branch_handoff_02 (2)(1).md, 75574 bytes SHA256 2562c49419c3d8150c05bdb2eb7303df92c3bb630bc688d296774e72e2769c89; read exact local file; N2-01–05 already received/partly implemented §1101/1107, not repeated. N2-06/07 now received and published in existing worker/response, readback verified; actual behavior and savings OPEN. HAO live raw v2.24.29 1310326 B SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f independently parsed locally this turn (corrects §1109 premature claim of local parsing); AGENTS 62d8113c1c6b03508982621cf663ad079f54af2e. Exact prior hot archived without loss 56e6f922c7d2a4ed8ccf205bce627ec7668d5a84.
+- N2-06 loss incident: original E bytes not recovered; §1108 already contains stronger separately saved exact E replacement, SHA256 130b16a7775232d7334f822a1697a26a50820b10850324be1fa9bdc6915c4d11, no duplicate reconstruction or reassigning E, actual assembly NOT_RUN. N2-06a alternative 5447 B remains fallback, not selected. MAIN next exact E review/integration, then grouped syntax/isolation/admission; preserve C/D/F/G accepted source-only and prior gates. No product change or CI. N2-07 autonomy: explicit bounded milestone portfolio with exact independently READY substeps, one packet/lane; no routine ACK gate, no automatic widening or WIP change. Currently all C–G contributions returned, E tail remains, C measurement and C/D/F/G dependent checks need exact integrated pin/admitted environment or authority; A/B route stopped pending genuinely new evidence. No new READY independent packet proven in this handoff scope; do not fabricate dispatch. Review all eight at next engineering transition, authorize useful nonoverlapping portfolio if proven before long MAIN work. §1097 refs still unadmitted; no repeat probes, no new grants. No assertion previous MAIN stopped. SOL_STATE/WORK_EXECUTION unknown. B1 unchanged, comparable MAIN 0% (organization only); time/quotas/other live activity unknown. Track N2-03/04 client rendering, N2-05 queue, N2-06 exact recovery and N2-07 natural continuation, no artificial tests/extra cycles. One ordinary CHAT handoff activation; no claimed savings. Global HAO editor delta eligible via existing channel, no HAO rewrite. Preserve all gates, scope and 2/3 conditional CI reserve. Next owner MAIN.
