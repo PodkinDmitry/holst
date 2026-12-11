@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-B-CHROMIUM159-1054",
+  "acquired_at": "2026-12-11T00:42:00.955Z",
+  "expires_at": "2026-12-11T00:57:00.955Z",
+  "heartbeat_at": "2026-12-11T00:42:00.955Z",
   "last_completed_at": "2026-12-11T00:39:02.056Z",
   "last_summary": "§1053 MAIN-B exact candidate consumer re-pin and §1050 ACK verified; G2 HOLD, new exact Chromium source lead; no runtime or product changes.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-B-G2-CHROMIUM159-20261211"
 }
