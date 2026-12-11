@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-HANDOFF-G-INTEGRATE-1089",
-  "acquired_at": "2026-12-11T12:46:51.020Z",
-  "expires_at": "2026-12-11T12:56:51.020Z",
-  "heartbeat_at": "2026-12-11T12:46:51.020Z",
-  "last_completed_at": "2026-12-11T12:43:51.053Z",
-  "last_summary": "§1088 MAIN-D D-RECONNECT-ACCEPT-1082 exact criteria published/readback; NOT_RUN; row4 HOLD.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T12:51:12.621Z",
+  "last_summary": "§1089 MAIN handoff 0.4 protocols and G restore test oracle integrated; D/G source criteria accepted; runtime open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1089 MAIN handoff 0.4 + G restore oracle"
+  "task": null
 }
