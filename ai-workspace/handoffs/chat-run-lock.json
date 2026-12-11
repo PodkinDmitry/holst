@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-ORCHESTRATION-GATE-1084",
+  "acquired_at": "2026-12-11T12:27:12Z",
+  "expires_at": "2026-12-11T12:37:12Z",
+  "heartbeat_at": "2026-12-11T12:27:12Z",
   "last_completed_at": "2026-12-11T12:24:48.371Z",
   "last_summary": "§1083 MAIN-A independent lifetime completeness source criteria published/readback; G1 STOP; collector not prepared or run.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §1084 dispatch and acceptance guard"
 }
