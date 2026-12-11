@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-N2-06-07-1110-20261211T164637Z",
-  "acquired_at": "2026-12-11T16:46:37Z",
-  "expires_at": "2026-12-11T16:56:37Z",
-  "heartbeat_at": "2026-12-11T16:46:37Z",
-  "last_completed_at": "2026-12-11T16:43:00Z",
-  "last_summary": "§1109 MAIN mandate receipt published/readback; engineering next E review/integration; no product run",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T16:47:00Z",
+  "last_summary": "§1110 N2-06/07 published and verified; E integration next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "N2-06-07-1110"
+  "task": null
 }
