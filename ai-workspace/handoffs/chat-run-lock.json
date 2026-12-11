@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-MANDATE-1109-20261211T164236Z",
+  "acquired_at": "2026-12-11T16:42:36Z",
+  "expires_at": "2026-12-11T16:49:36Z",
+  "heartbeat_at": "2026-12-11T16:42:36Z",
   "last_completed_at": "2026-12-11T16:40:36.675Z",
   "last_summary": "§1108 MAIN-E E-ASSEMBLY-1101 saved exact test packet published/readback; MAIN receipt pending; assembly NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-MANDATE-1109"
 }
