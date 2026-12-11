@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-PARALLEL-1055-20261211",
+  "acquired_at": "2026-12-11T00:46:46.235Z",
+  "expires_at": "2026-12-11T01:01:46.235Z",
+  "heartbeat_at": "2026-12-11T00:46:46.235Z",
   "last_completed_at": "2026-12-11T00:45:11.918Z",
   "last_summary": "§1054 MAIN-B exact Chromium159 source route excluded; artifact and rollover verified; G2 HOLD, G3 independent source next; no runtime.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD30-PARALLEL-SCOPE-1055"
 }
