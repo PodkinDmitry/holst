@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ADMISSION-1112-20261211T170412Z",
+  "acquired_at": "2026-12-11T17:04:12Z",
+  "expires_at": "2026-12-11T17:14:12Z",
+  "heartbeat_at": "2026-12-11T17:04:12Z",
   "last_completed_at": "2026-12-11T16:53:03Z",
   "last_summary": "§1111 E exact source integrated, all five source returns accepted; grouped harness repinned; full admission next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "ADMISSION-1112-SHELL-ONLY"
 }
