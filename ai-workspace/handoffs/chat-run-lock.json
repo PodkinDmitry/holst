@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-D",
-  "acquired_at": "2026-12-11T12:02:48.941Z",
-  "expires_at": "2026-12-11T12:17:48.941Z",
-  "heartbeat_at": "2026-12-11T12:02:48.941Z",
-  "last_completed_at": "2026-12-11T02:15:28.871Z",
-  "last_summary": "§1078 B-G2-1068 offline source evidence and journal readback exact; reader/fence NOT_PREPARED, G2 HOLD, no test or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T12:03:00.634Z",
+  "last_summary": "§1079 MAIN-D D-FIX-1068 exact staged scope source/test proposal verified; NOT_APPLIED/NOT_RUN; retry HOLD.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "D-FIX-1068"
+  "task": null
 }
