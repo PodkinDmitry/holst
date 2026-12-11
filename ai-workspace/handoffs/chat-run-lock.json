@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-E-COMPILE-CUSTODY-1148-20261212",
+  "acquired_at": "2026-12-11T22:46:18.864Z",
+  "expires_at": "2026-12-11T22:56:18.864Z",
+  "heartbeat_at": "2026-12-11T22:46:18.864Z",
   "last_completed_at": "2026-12-11T22:27:37.755Z",
   "last_summary": "§1147 MAIN exact C/E source tests and archive publication; verify journal",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1148 E full compile and artifact custody checkpoint"
 }
