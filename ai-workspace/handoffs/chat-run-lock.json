@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-N2-15-1117-20261211T173306Z",
-  "acquired_at": "2026-12-11T17:33:06Z",
-  "expires_at": "2026-12-11T17:43:06Z",
-  "heartbeat_at": "2026-12-11T17:33:06Z",
-  "last_completed_at": "2026-12-11T17:30:23Z",
-  "last_summary": "§1116 11 suite receipts retained, G-only exact repair and final run 48836864839 in progress; no usable reserve",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T17:35:01Z",
+  "last_summary": "§1117 v0.7 N2-13–15 integrated/readback, G-only job observed in progress; no reserve",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "N2-13–15 handoff v0.7"
+  "task": null
 }
