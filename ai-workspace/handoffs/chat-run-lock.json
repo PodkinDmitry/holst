@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-V09-1124-20261211T181355054Z",
-  "acquired_at": "2026-12-11T18:13:55.054Z",
-  "expires_at": "2026-12-11T18:23:55.054Z",
-  "heartbeat_at": "2026-12-11T18:13:55.054Z",
-  "last_completed_at": "2026-12-11T18:13:04.610Z",
-  "last_summary": "§1123 F-EXCLUSION-1118 exact staged return published/readback; previous 6/6 reported, physical admission OPEN, MAIN receipt pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T18:17:55.046Z",
+  "last_summary": "§1124 v0.9 canonical readback, C/D/F exact staged receipts, D direct pull, 3.0 baseline reconciled; no CI",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1124 v0.9 integration and C/D/F exact staged receipts"
+  "task": null
 }
