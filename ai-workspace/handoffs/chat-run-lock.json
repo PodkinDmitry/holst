@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-HANDOFF-1113-20261211T171000Z",
-  "acquired_at": "2026-12-11T17:10:00Z",
-  "expires_at": "2026-12-11T17:20:00Z",
-  "heartbeat_at": "2026-12-11T17:10:00Z",
-  "last_completed_at": "2026-12-11T17:06:59Z",
-  "last_summary": "§1112 syntax and source guards verified, workflow staged not triggered, conditional cost/pretrigger admission next",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T17:13:42.433Z",
+  "last_summary": "§1114 handoff v0.6 integrated, exact grouped run 48833700457 in progress; wait for evidence, one reserve",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "N2-08-12 + GROUPED-1112 PRETRIGGER"
+  "task": null
 }
