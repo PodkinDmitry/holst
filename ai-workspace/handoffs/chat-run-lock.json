@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-CAS-ATR-PILOT-20261211-120935Z",
+  "acquired_at": "2026-12-11T12:09:35Z",
+  "expires_at": "2026-12-11T12:19:35Z",
+  "heartbeat_at": "2026-12-11T12:09:35Z",
   "last_completed_at": "2026-12-11T12:05:19.249Z",
   "last_summary": "§1080 MAIN-G G-FIXTURE-1068 fixture/oracle published, verified; integration OPEN, NOT_RUN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "CAS-ATR-STOP-1081 protocol pilot"
 }
