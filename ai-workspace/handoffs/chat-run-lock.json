@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-E-KB-LABEL",
-  "acquired_at": "2026-12-11T13:22:46.061Z",
-  "expires_at": "2026-12-11T13:32:46.061Z",
-  "heartbeat_at": "2026-12-11T13:22:46.061Z",
-  "last_completed_at": "2026-12-11T13:20:44.926Z",
-  "last_summary": "§1095 owner handoff 0.6 ACK, response/worker exact readback, independent return route pending conditional grant/admission",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T13:22:55.612Z",
+  "last_summary": "§1096 E-FINAL-UI-1094 error label behavior criterion published/readback; extracted 6/6, assembly/UI NOT_RUN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-FINAL-UI-1094"
+  "task": null
 }
