@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-REPAIR-1068-20261211",
-  "acquired_at": "2026-12-11T01:30:45.590Z",
-  "expires_at": "2026-12-11T01:45:45.590Z",
-  "heartbeat_at": "2026-12-11T01:30:45.590Z",
-  "last_completed_at": "2026-12-11T01:24:17.186Z",
-  "last_summary": "§1067 grant approved, 0/3 attempts; cost evidence HOLD; B exact hunk prepared not applied; F pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T01:30:57.174Z",
+  "last_summary": "INVALID_ARGUMENT: Error code: INVALID_ARGUMENT; Error: GitHub API error 422: {\"message\":\"Reference update failed\",\"documentation_url\":\"https://docs.github.com/rest/git/refs#create-a-reference\",\"status\":\"422\"}",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD30-ISOLATED-REPAIR-1068"
+  "task": null
 }
