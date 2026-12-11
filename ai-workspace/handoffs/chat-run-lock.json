@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-DETERMINISTIC-1070-20261211",
-  "acquired_at": "2026-12-11T01:41:23.080Z",
-  "expires_at": "2026-12-11T02:01:23.080Z",
-  "heartbeat_at": "2026-12-11T01:41:23.080Z",
-  "last_completed_at": "2026-12-11T01:38:08.479Z",
-  "last_summary": "§1069 exact isolated repair tree recovered and verified, deterministic batch drafted, 0/3 attempts, tests NOT_RUN.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T01:46:12.593Z",
+  "last_summary": "§1071 first bounded deterministic run 48692738223 IN_PROGRESS, exact source and harness verified, 1/3 attempts; no repeat trigger.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD30-DETERMINISTIC-1070"
+  "task": null
 }
