@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-C-PERF-HARNESS-1106",
-  "acquired_at": "2026-12-11T16:21:56.203Z",
-  "expires_at": "2026-12-11T16:26:56.203Z",
-  "heartbeat_at": "2026-12-11T16:21:56.203Z",
-  "last_completed_at": "2026-12-11T16:20:41.589Z",
-  "last_summary": "§1105 F-COMPOSE-1101 exact test-only delta published/readback; actual composition NOT_RUN, MAIN receipt pending.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T16:22:06.882Z",
+  "last_summary": "§1106 MAIN-C C-PERF-HARNESS-1101 exact staged packet published/readback; MAIN receipt pending; runtime NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-PERF-HARNESS-1101 publication only"
+  "task": null
 }
