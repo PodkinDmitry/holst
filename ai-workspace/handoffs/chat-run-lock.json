@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-D-BINDING-1120",
+  "acquired_at": "2026-12-11T17:54:52.618Z",
+  "expires_at": "2026-12-11T18:04:52.618Z",
+  "heartbeat_at": "2026-12-11T17:54:52.618Z",
   "last_completed_at": "2026-12-11T17:54:06.213Z",
   "last_summary": "MAIN-E E-UI-FIXTURE-1118 publication incomplete; inspect archive/journal",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "D-BINDING-1118"
 }
