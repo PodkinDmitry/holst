@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-E",
-  "acquired_at": "2026-12-11T02:11:04.961Z",
-  "expires_at": "2026-12-11T02:26:04.961Z",
-  "heartbeat_at": "2026-12-11T02:11:04.961Z",
-  "last_completed_at": "2026-12-11T02:10:31.490Z",
-  "last_summary": "§1076 MAIN-A A-G1-1068 ACK/PARTIAL source calibration design verified; exact executable observer blocked; G1 STOP; no patch or run.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T02:12:27.727Z",
+  "last_summary": "§1077 MAIN-E E-FIX-1068 exact 12-row delta + regression source published, verified; NOT_RUN; 3.0.4 OPEN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-FIX-1068"
+  "task": null
 }
