@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-B-SYNTH-R-1099",
+  "acquired_at": "2026-12-11T13:39:36.404Z",
+  "expires_at": "2026-12-11T13:49:36.404Z",
+  "heartbeat_at": "2026-12-11T13:39:36.404Z",
   "last_completed_at": "2026-12-11T13:36:14.882Z",
   "last_summary": "§1098 MAIN-G G-CAP-1097 source review published/readback; admission binding gap, NOT_RUN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "B-G2-1068/SYNTH-R trust boundary"
 }
