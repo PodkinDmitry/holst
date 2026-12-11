@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-B-SYNTH-R-1093",
-  "acquired_at": "2026-12-11T12:58:28.803Z",
-  "expires_at": "2026-12-11T13:08:28.803Z",
-  "heartbeat_at": "2026-12-11T12:58:28.803Z",
-  "last_completed_at": "2026-12-11T12:56:42.597Z",
-  "last_summary": "§1092 E-DYNAMIC-1082 source criteria and 7/7 model published/readback; actual assembly/UI NOT_RUN.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T12:59:30.716Z",
+  "last_summary": "§1093 MAIN-B synthetic-only offline reader source 49/49 verified/published; actual G2 HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "B-G2-1068/SYNTH-R"
+  "task": null
 }
