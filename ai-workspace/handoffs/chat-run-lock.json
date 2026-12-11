@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-G-NEGATIVE-1102-2026-12-11T14:22:53.783Z",
-  "acquired_at": "2026-12-11T14:22:53.783Z",
-  "expires_at": "2026-12-11T14:27:53.783Z",
-  "heartbeat_at": "2026-12-11T14:22:53.783Z",
-  "last_completed_at": "2026-12-11T13:59:12.472Z",
-  "last_summary": "§1101 N2 owner handoff accepted; provisional basis and five independent packages published, START unknown",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T14:23:06.071Z",
+  "last_summary": "§1102 MAIN-G G-NEGATIVE-1101 staged exact test delta readback; NOT_RUN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "G-NEGATIVE-1101"
+  "task": null
 }
