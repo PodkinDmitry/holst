@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-1141-ORG12",
+  "acquired_at": "2026-12-11T20:37:06.540Z",
+  "expires_at": "2026-12-11T20:42:06.540Z",
+  "heartbeat_at": "2026-12-11T20:37:06.540Z",
   "last_completed_at": "2026-12-11T20:26:41.877Z",
   "last_summary": "§1140 integrated isolated build PASS, target runtime STOP",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1141 integrate v0.12 ORG and prepare admission ACTION"
 }
