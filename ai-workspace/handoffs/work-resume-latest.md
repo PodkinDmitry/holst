@@ -1,10 +1,10 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1104 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Exact prior hot [§1103](archive/work-resume-1103-through-1103.md) blob `151b8c9d5c7b295f7c0be24f18e191016ef9097b` preserves all prior live facts, history and proofs. Complete index below. §1101 assignments/1101-B1 unchanged except G/D returned.
+**CHECKPOINT_SECTION=1105 · SCHEMA=2 · 11.12.2026 · GOVERNANCE-146 / CONTEXT-226.** Exact prior hot [§1104](archive/work-resume-1104-through-1104.md) blob `07112c328f83113dc6ebbb9040172963446dbcf5` preserves all prior live facts, history and proofs. Complete index below. §1101 assignments/1101-B1 unchanged except G/D/F returned.
 **Authority / execution.** USER owner; MAIN sole lead/integrator §732, SOL strategic-only §903; SOL_STATE/WORK_EXECUTION unknown, MAIN_TRIGGER unavailable, mailbox disabled. §1066/1067 isolated synthetic CI 1/3 used, 2 reserve <=45min/job only verified $0 and admission; old 10/10 superseded within grant only. §1068 included $11.86/0.5GB, $0 Actions blocked budget historical. No native/PC/Work/DR/production/real data/release/new rights; HAO §737/740 1/10 budget-relevant cycles.
 **Release.** 0/8 releases (37 substeps); selected isolated 5c37dc32d5d433006e265482befd01a13275b340/tree 2ebcfad9f9937584f51f55b53935dd44f78d8add, release/xod-3.0 a9c4d5bea28cc05a34947905962774fe9981baeb unchanged. G0 source-only accepted, G1 WAIT_ENV/no route, G2 CDP/JS rejected/HOLD; G3–G5/F1/F2/backup/restore/compatibility/Drive parity/cutover/independent acceptance OPEN/HOLD. §1073 77 restore +35 pair/replay/archive+3 controls accepted deterministic Linux synthetic only.
 **G1/G2 storage.** A §§1076/1083/1090 L0–L5/W/C ledger 9/9 synthetic; collector/kernel ABI/birth/operation/terminal coverage unproved, STOP route. B §§1053/1054/1078 source hazards selected keys, lazy Watch IDB, unrelated filtering, bucket mutation/cache error-as-empty/unload; actual Chromium unknown; QuotaManager v11/legacy/numeric paths. §1099 B artifact §§12–14 14/14+49/49 synthetic, g2:false; real manifest/containment/reader/fence/quiescence NOT_PREPARED, STOP synthetic route. New admitted evidence/distinct task only. A1/A3 PARTIAL, A2/A4/A5 OPEN, D1–D5 temporary D6 unapproved.
-**Current next / §1075.** MAIN repair branch chat/main-restore-duplicate-json-1046-20261211 head 60c3742b9261480bc87bd4bff692c164333354d3/tree 413d5b847c7b9761348ae59f8bd16119b8aadf3f; grouped parent 970e401fea0e67d2cb085babc10da2dcee5015fb/tree c1bd814cc047a818a1ec7e67735f54c79e07099d. §1103 G §1102 exact negatives accepted/integrated; hardened shell fragments PASS, full Bash/embedded syntax/grouped run NOT_RUN. MAIN reviews isolation/runner/cost, assembly prerequisites/disk-memory/runtime, E/F reviews/C/D returns; repin after integration; old workflow dfcf96..., no launch/repeat accepted tests before admission. C measurements OPEN, E assembled UI OPEN, F §1100 outer composition NOT_RUN/native exclusion/first-cut OPEN, G assembly/large roundtrip NOT_RUN. D §1104 strict isolated ledger/test source returned, Node synthetic 13/13, receipt pending; real authority/producer/restore/transport/projection and row4 HOLD. No overlapping edits/new refs.
-**Parallel allocation §1055.** A/B permanent, C–G bounded, 7/7 original source accepted for planning not runtime. A/B STOP route not portfolio. §1101 C/E/F reserved START unknown, G-NEGATIVE-1101 accepted §1103; D-INTENT-IMPL-1101 returned §1104 MAIN receipt pending. Exact paths/bounds §1101. D §1082 13/13 scope synthetic, N1–N4 §1088 accepted §1089, §1091 I1–I5 §1100 12/12 model, new candidate only. E §1077 static/§1092 dynamic/§1097 KB integrated; G §1087 C01–C10/§1098 correction/§1100 controls/§1102 negatives; F §1085 accepted §1086, §1094 29/29 external ledger synthetic, §1100 fixture source. No duplicate launches.
+**Current next / §1075.** MAIN repair branch chat/main-restore-duplicate-json-1046-20261211 head 60c3742b9261480bc87bd4bff692c164333354d3/tree 413d5b847c7b9761348ae59f8bd16119b8aadf3f; grouped parent 970e401fea0e67d2cb085babc10da2dcee5015fb/tree c1bd814cc047a818a1ec7e67735f54c79e07099d. §1103 G §1102 exact negatives accepted/integrated; hardened shell fragments PASS, full Bash/embedded syntax/grouped run NOT_RUN. MAIN reviews isolation/runner/cost, assembly prerequisites/disk-memory/runtime, E/F reviews/C/D returns; repin after integration; old workflow dfcf96..., no launch/repeat accepted tests before admission. C measurements OPEN, E assembled UI OPEN, F §1105 exact test delta returned, outer composition NOT_RUN/native exclusion/first-cut OPEN, G assembly/large roundtrip NOT_RUN. D §1104 strict isolated ledger/test source returned, Node synthetic 13/13, receipt pending; real authority/producer/restore/transport/projection and row4 HOLD. No overlapping edits/new refs.
+**Parallel allocation §1055.** A/B permanent, C–G bounded, 7/7 original source accepted for planning not runtime. A/B STOP route not portfolio. §1101 C/E reserved START unknown; F-COMPOSE-1101 §1105 exact test-only delta published, MAIN receipt pending, G-NEGATIVE-1101 accepted §1103; D-INTENT-IMPL-1101 returned §1104 MAIN receipt pending. Exact paths/bounds §1101. D §1082 13/13 scope synthetic, N1–N4 §1088 accepted §1089, §1091 I1–I5 §1100 12/12 model, new candidate only. E §1077 static/§1092 dynamic/§1097 KB integrated; G §1087 C01–C10/§1098 correction/§1100 controls/§1102 negatives; F §1085 accepted §1086, §1094 29/29 external ledger synthetic, §1100 fixture source. No duplicate launches.
 **Coordination §1065/1081/1089/1095/1101.** response 797a07e5dc473438baabf5e505db06d43dad1a4e, worker 679172c4be343266941aaa6ecebb443936ecfc75, N2 correction. 1101-B1 provisional P MAIN3/10 A2/6 B2/7 C1/5 D2/8 E2/5 F2/7 G2/7; MAIN/G comparable Δ0%, others unknown; D source return not D3 closure; S/full denominator unknown. WIP one unprocessed package/lane, verified return before dispatch, short own CAS, no wait inside. MAIN sole integrator, no forced/duplicate starts/fake progress. Actual click/adoption/effect OPEN. Pilot one eligible cycle/lane expires 18.12.2026 12:10 UTC, observed MAIN/A/B/D/E/F/G=7/8 C unknown; 9 prior publication-only F1/G2/D2/E4, E4 deferrals, B§1093 0; savings/time unknown. §1097 conditional four-ref grant technical admission unknown, 0 refs, no re-probe/re-request; ordinary CAS fallback, no new registry/rights/CI, stop on loss/collision/regression. D already counted.
 **Other obligations.** §1048 DOT A01–A09 verification/receipt OPEN, no routine SOL; LOCAL-AUTO2 separate Windows scope, LOCAL-AI-2 §910 off-PC scope, no cross-rights. Effort/quotas/calendar/engineering hours unknown. Exact prior details retained in archive; no gate or assignment removed.
 <!-- XOD_LIVE_END -->
@@ -122,133 +122,153 @@ Each listed A-B is the exact archive range `archive/work-resume-A-through-B.md`;
 1101-1101 2a323c64a0e563fc324514a3fac2d87c1a95948b
 1102-1102 85ff1abc23bc1922f817c42d6da0c77ead5e2018
 1103-1103 151b8c9d5c7b295f7c0be24f18e191016ef9097b
+1104-1104 07112c328f83113dc6ebbb9040172963446dbcf5
 ```
 Retrieve only named section/bounded lines by filter before emitting to model; no full archived journal/log/JSON/source dumps. If connector range unavailable use safe authorized extraction or report blocker.
 
-## 1104. MAIN-D — D-INTENT-IMPL-1101 / strict ledger candidate and I1–I5 tests (11.12.2026)
-- ACK §1101 exact scope; HAO 2.24.29 raw 1310326 B SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f read/parsed, AGENTS 62d8113c1c6b03508982621cf663ad079f54af2e; §1091/1100/1101 exact archives. Base d1829586ae75a073ab81c6d2de8f0e7a96fbec22/tree c4a0d721eca55b522500bb1c812daa405041776f. base29 6c5da578309e5405a4b6d55c3aafaa2a62b30a9c L2830–2885/3384–3411, beta 9ee25942221e879f77ce3dda578f337b12a3ea48 L279–298/362–389, profile384 de122c752788ed8d6191eb253747ad29981fa21c L19–32/205–217, producer cb329bbc0c4fb501f81a2a1bf357f7702247de2a L4–9/84–90/198–200/2829–2838, model 1e3c820497aafe9074e2876bd2c4e922f45142c4 unchanged at 60c3742b9261480bc87bd4bff692c164333354d3; proposed paths absent there. New prefix unrecognized by profile codec; do not skip as authority (loss) or make portable (replay). Strict IDB boundary, non-rewound digest+seq witness, one-shot permit, exact readback, atomic receipt/mapping within ledger only. Ordinary Drive.st projection not wired. Independently admitted witness/exclusive scope/generation, producer/restore/capacity/transport required; witness gap HOLD, no repair/retransmission. Initial V8 9/9 improved 12/12; final Node 22.16.0 both syntax checks and 13/13 synthetic with real SHA256, mocked IDB/serialized witness/provider; NOT real IDB, authority or provider acceptance. Two journal deferrals; §1081 D already counted, no extra ATR/ACK. Real row4 HOLD. No provider/CI/Work/browser/native/DR/real data/product/refs/cost. Staged SHA256 c0a9160d1edd319b0612e6c47a3babef847b74c85e2c31f4c0ba6d7d367243c2; both file hashes independently matched. MAIN review/integration/admission; STOP bounded contribution after readback/release, receipt pending.
-### v224/drive-intent1101.js — SHA256 54b28ffdf6112055e623d1874e49441f79d19b63b796734d83ceb44ec34459d1
-```js
-'use strict';
-// §1101 isolated candidate. No enrollment, schema migration, network or retry.
-// All injected admission/authority/transport adapters are trusted seams, NOT
-// implemented authority. Never wire this into startup until separately admitted.
-function driveIntent1101(o){
- const hold=m=>{throw Error('HOLD '+m)},need=(v,m)=>{if(!v)hold(m)};
- const cp=v=>v===undefined?undefined:JSON.parse(JSON.stringify(v)),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
- const shape=(v,k)=>v&&[Object.prototype,null].includes(Object.getPrototypeOf(v))&&!Object.getOwnPropertySymbols(v).length&&Object.getOwnPropertyNames(v).sort().join(',')===k;
- const id=v=>typeof v==='string'&&/^[A-Za-z0-9_-]{1,180}$/.test(v)&&v!=='root';
- const str=(v,n=512)=>typeof v==='string'&&v.length>0&&v.length<=n&&!/[\x00-\x1f]/.test(v);
- const sha=v=>typeof v==='string'&&/^[0-9a-f]{64}$/.test(v);
- const scope=Object.freeze(cp(o.scope)),lim=Object.freeze(cp(o.limits)),db=o.store?.db;
- need(shape(scope,'account,assets,root')&&Object.values(scope).every(id)&&scope.root!==scope.assets,'scope');
- need(shape(lim,'bytes,chars,rows')&&Object.values(lim).every(n=>Number.isSafeInteger(n)&&n>0),'limits');
- for(const f of ['admit','guard','exclusive','digest','validate','reserve','transport','readback'])need(typeof o[f]==='function','adapter '+f);
- const key='!xod-drive-intent1101:'+scope.account+':'+scope.root+':'+scope.assets;
- const guard=()=>need(o.store?.mode==='idb'&&o.store.db===db&&o.admit(scope,key)===true&&o.guard(scope)===true,'admission/storage/generation');
- const op=p=>JSON.stringify(p.kind==='attachment'?[p.kind,p.logical]:[p.kind,p.logical,p.revision,p.parentRevision]);
- function plan(p){
-  need(shape(p,'board,bytes,expectedRevision,kind,logical,mime,name,parent,parentRevision,revision,sha,size'),'plan fields');
-  need(['board-revision','attachment'].includes(p.kind)&&id(p.board)&&id(p.logical)&&str(p.expectedRevision)&&str(p.revision)&&(p.parentRevision===''||str(p.parentRevision))&&str(p.name,1024)&&str(p.mime,128)&&/^[A-Za-z0-9!#$&^_.+-]+\/[A-Za-z0-9!#$&^_.+-]+$/.test(p.mime)&&!p.mime.startsWith('application/vnd.google-apps.'),'plan identity');
-  need(p.parent===(p.kind==='attachment'?scope.assets:scope.root)&&(p.kind!=='board-revision'||p.logical===p.board&&p.mime==='application/json'),'parent/kind');
-  need(Number.isSafeInteger(p.size)&&p.size>=0&&p.size<=lim.bytes&&typeof p.bytes==='string'&&p.bytes.length===p.size*2&&/^(?:[0-9a-f]{2})*$/.test(p.bytes)&&sha(p.sha),'bytes');
-  return cp(p);
- }
- function check(s){
-  need(shape(s,'rows,schema,scope,seq')&&s.schema===1&&shape(s.scope,'account,assets,root')&&eq(s.scope,scope)&&Number.isSafeInteger(s.seq)&&s.seq>=0&&Array.isArray(s.rows)&&s.rows.length<=lim.rows&&Object.keys(s.rows).length===s.rows.length,'ledger schema');
-  const keys=new Set(),ids=new Set();let active=0;
-  for(const r of s.rows){
-   need(shape(r,'id,op,phase,plan,receipt')&&id(r.id)&&r.id!==scope.root&&r.id!==scope.assets&&r.op===op(plan(r.plan))&&!keys.has(r.op)&&!ids.has(r.id),'row');keys.add(r.op);ids.add(r.id);
-   if(r.phase==='COMMITTED')need(shape(r.receipt,'id,modifiedTime,sha,version')&&r.receipt.id===r.id&&r.receipt.sha===r.plan.sha&&str(r.receipt.modifiedTime)&&str(r.receipt.version,64)&&/^[0-9]+$/.test(r.receipt.version),'receipt');
-   else{need(['PREPARED','MAY_HAVE_SENT'].includes(r.phase)&&r.receipt===null,'phase');active++}
-  }
-  need(active<=1&&JSON.stringify(s).length<=lim.chars,'unresolved/capacity');return s;
- }
- // Actual IDB API transaction boundary; no safeGet, fallback, or new schema.
- function tx(next,base,p){
-  return new Promise((resolve,reject)=>{
-   let t,err,out,ready=false;const fail=e=>{err=e;try{t.abort()}catch(_){reject(e)}};
-   try{
-    guard();need(db?.name==='holst-whiteboard'&&db.version===1&&Array.from(db.objectStoreNames).join(',')==='kv','strict store');
-    t=next?db.transaction(['kv'],'readwrite',{durability:'strict'}):db.transaction(['kv'],'readonly');
-    t.onabort=()=>reject(err||t.error||Error('HOLD transaction abort'));t.onerror=()=>{};
-    t.oncomplete=()=>{try{guard();need(ready,'transaction incomplete');resolve(cp(out))}catch(e){reject(e)}};
-    need(!next||t.durability==='strict','strict durability');
-    const s=t.objectStore('kv');need(s.keyPath===null&&!s.autoIncrement&&s.indexNames.length===0,'store schema');
-    const r=s.get(key);
-    const done=()=>{try{guard();out=check(r.result);if(next){need(eq(out,base),'stale ledger');check(next);s.put(cp(next),key);out=next}ready=true}catch(e){fail(e)}};
-    r.onsuccess=()=>{try{guard();if(p){const b=s.get('board:'+p.board);b.onsuccess=()=>{try{need(b.result?.id===p.board&&b.result.revision300===p.expectedRevision,'local revision changed');done()}catch(e){fail(e)}}}else done()}catch(e){fail(e)}};
-   }catch(e){if(t)fail(e);else reject(e)}
-  });
- }
- // External witness must survive profile rollback and be bound to scope.
- // DB commit -> witness CAS gap is HOLD, not auto-enrollment or repair.
- async function seal(s){const h=await o.digest('text',JSON.stringify(s));need(sha(h),'seal digest');return {seq:s.seq,sha:h}}
- async function load(w,p){guard();const s=await tx(null,null,p);need(eq(await w.read(),await seal(s)),'missing/rollback/changed witness');guard();return s}
- async function write(w,s,n,p){n.seq=s.seq+1;check(n);const before=await seal(s),after=await seal(n);guard();need(eq(await w.read(),before),'witness changed');await tx(n,s,p);need(eq(await tx(null),n),'commit readback');guard();need(await w.advance(before,after)===true,'witness advance');need(eq(await w.read(),after)&&eq(await tx(null),n),'joint readback');guard();return n}
- const permits=new WeakMap(),proofs=new WeakMap(),row=(s,k)=>s.rows.find(r=>r.op===k);
- const run=f=>{guard();return o.exclusive(scope,async w=>{guard();need(typeof w?.read==='function'&&typeof w?.advance==='function','witness');return f(w)})};
- async function verified(p){need(await o.digest('hex',p.bytes)===p.sha,'payload digest');need(await o.validate(cp(p),scope)===true,'ordinary payload/context/membership');guard()}
- async function exact(r){
-  const p=r.plan,x=await o.readback(r.id,cp(p),scope);guard();
-  const meta=m=>shape(m,'id,mime,modifiedTime,name,parent,size,trashed,version')&&m.id===r.id&&m.parent===p.parent&&m.name===p.name&&m.mime===p.mime&&m.size===p.size&&m.trashed===false&&str(m.modifiedTime)&&str(m.version,64)&&/^[0-9]+$/.test(m.version);
-  if(!shape(x,'after,before,bytes')||!meta(x.before)||!eq(x.before,x.after)||x.bytes!==p.bytes||await o.digest('hex',x.bytes)!==p.sha)return null;
-  guard();return {id:r.id,modifiedTime:x.before.modifiedTime,sha:p.sha,version:x.before.version};
- }
- return Object.freeze({key,
-  begin(input){const p=plan(input);return run(async w=>{const s=await load(w,p),k=op(p),old=row(s,k);if(old){need(eq(old.plan,p),'identity collision');return cp(old)}need(!s.rows.some(r=>r.phase!=='COMMITTED')&&s.rows.length<lim.rows,'pending/capacity');await verified(p);const fid=await o.reserve(scope);guard();need(id(fid)&&fid!==scope.root&&fid!==scope.assets&&!s.rows.some(r=>r.id===fid),'reserved id');const n=cp(s),r={id:fid,op:k,phase:'PREPARED',plan:p,receipt:null};n.rows.push(r);await write(w,s,n,p);return cp(r)})},
-  arm(k){return run(async w=>{const s=await load(w),r=row(s,k);need(r?.phase==='PREPARED','not prepared');await verified(r.plan);const n=cp(s);row(n,k).phase='MAY_HAVE_SENT';await write(w,s,n,r.plan);const p=Object.freeze({});permits.set(p,cp(row(n,k)));return p})},
-  dispatch(p){const r=permits.get(p);permits.delete(p);need(r,'one-shot permit');return run(async w=>{const s=await load(w,r.plan);need(eq(row(s,r.op),r)&&r.phase==='MAY_HAVE_SENT','permit binding');await verified(r.plan);need(eq(await load(w,r.plan),s),'changed before dispatch');guard();return o.transport(cp(r),scope)})},
-  inspect(k){return run(async w=>{const s=await load(w),r=row(s,k);need(r?.phase==='MAY_HAVE_SENT','not armed');let receipt;try{receipt=await exact(r)}catch(_){return null}if(!receipt)return null;const p=Object.freeze({});proofs.set(p,{seq:s.seq,row:cp(r),receipt});return p})},
-  finish(p){const proof=proofs.get(p);proofs.delete(p);need(proof,'readback proof');return run(async w=>{const s=await load(w,proof.row.plan);need(s.seq===proof.seq&&eq(row(s,proof.row.op),proof.row),'stale proof');need(eq(await exact(proof.row),proof.receipt),'target changed');const n=cp(s),r=row(n,proof.row.op);r.phase='COMMITTED';r.receipt=proof.receipt;await write(w,s,n,r.plan);return cp(r)})}
- });
-}
-if(typeof module!=='undefined')module.exports={driveIntent1101};
-```
-### tests/drive-intent1101.test.js — SHA256 a2e7aff488b5b1385187ae6f44d4025255cabad3c71282005956124354095c09
-```js
-'use strict';
-// Actual candidate, synthetic IDB request/abort/complete and external witness.
-// Real SHA-256 in Node; no real provider, IDB, browser or physical durability claim.
-const {driveIntent1101}=require('../v224/drive-intent1101'),a=require('node:assert/strict'),{createHash}=require('node:crypto');
-const cp=v=>v===undefined?undefined:JSON.parse(JSON.stringify(v));
-const scope={account:'A',root:'R',assets:'F'},key='!xod-drive-intent1101:A:R:F';
-const initial={rows:[],schema:1,scope,seq:0},p={board:'B',bytes:'616263',expectedRevision:'local2',kind:'board-revision',logical:'B',mime:'application/json',name:'board.json',parent:'R',parentRevision:'remote1',revision:'local2',sha:'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad',size:3};
-function fixture(){
- const x={data:new Map([[key,cp(initial)],['board:B',{id:'B',revision300:'local2'}]]),mode:'idb',fault:null,active:true,remote:null,posts:0,reserves:0,queue:Promise.resolve()};
- const hash=(k,v)=>createHash('sha256').update(k==='hex'?Buffer.from(v,'hex'):v).digest('hex');
- x.floor={seq:0,sha:hash('text',JSON.stringify(initial))};
- const later=f=>Promise.resolve().then(f);
- const db={name:'holst-whiteboard',version:1,objectStoreNames:['kv'],transaction(_,mode,opt){
-  let dead=false,n=0;const vals=new Map([...x.data].map(([k,v])=>[k,cp(v)]));
-  const t={durability:x.fault==='weak'?'relaxed':opt?.durability,abort(){if(dead)return;dead=true;later(()=>t.onabort())},objectStore(){return {keyPath:null,autoIncrement:false,indexNames:[],get(k){return req(()=>{if(x.fault==='read')throw Error('read fault');return cp(vals.get(k))})},put(v,k){return req(()=>{vals.set(k,cp(v));return k})}}}};
-  function req(f){const r={};n++;later(()=>{if(dead)return;try{r.result=f();r.onsuccess?.()}catch(e){t.error=e;t.abort()}finally{n--;if(!n&&!dead)later(done)}});return r}
-  function done(){if(dead||n)return;if(mode==='readwrite'&&x.fault==='commit'){t.abort();return}dead=true;if(mode==='readwrite')x.data=vals;t.oncomplete?.()}
-  return t;
- }};
- const store={get mode(){return x.mode},db};
- const opts={scope,limits:{bytes:1024,chars:20000,rows:8},store,admit:()=>x.fault!=='unadmitted',guard:()=>x.active,digest:async(k,v)=>hash(k,v),validate:async()=>x.fault!=='invalid',reserve:async()=>{x.reserves++;return x.fault==='bad-id'?'R':'ID'+x.reserves},transport:async()=>{x.posts++;if(x.fault==='lost')throw Error('HOLD lost ACK');return {ack:true}},readback:async()=>{if(['404','403','409','timeout'].includes(x.fault))throw Error(x.fault);return cp(x.remote)},exclusive:(_,fn)=>{const next=x.queue.then(()=>fn({read:async()=>cp(x.floor),advance:async(a,b)=>{if(x.fault==='witness'||JSON.stringify(a)!==JSON.stringify(x.floor))return false;x.floor=cp(b);return true}}));x.queue=next.catch(()=>{});return next}};
- x.open=()=>driveIntent1101(opts);x.state=()=>cp(x.data.get(key));return x;
-}
-const found=r=>{const q=r.plan,m={id:r.id,mime:q.mime,modifiedTime:'time',name:q.name,parent:q.parent,size:q.size,trashed:false,version:'9'};return {before:m,after:cp(m),bytes:q.bytes}};
-async function main(){
- let n=0;const test=async(s,f)=>{await f();n++;console.log('PASS '+s)},reject=f=>a.rejects(async()=>f(),/HOLD|read fault/);
- const ready=async(q=p)=>{const x=fixture(),c=x.open(),r=await c.begin(q);return {x,c,r}};
- await test('I1 missing/unadmitted/weak/read/commit/mem/ls',async()=>{for(const f of ['missing','unadmitted','weak','read','commit','mem','ls']){const x=fixture();if(f==='missing')x.data.delete(key);else if(['mem','ls'].includes(f))x.mode=f;else x.fault=f;await reject(()=>x.open().begin(p));a.equal(x.posts,0);if(f!=='missing')a.equal(x.state().rows.length,0)}});
- await test('I1 arm transaction abort',async()=>{const {x,c,r}=await ready();x.fault='commit';await reject(()=>c.arm(r.op));a.equal(x.state().rows[0].phase,'PREPARED');a.equal(x.posts,0)});
- await test('I2 concurrent claim and consumed permit',async()=>{const {x,c,r}=await ready(),d=x.open(),v=await Promise.allSettled([c.arm(r.op),d.arm(r.op)]);a.equal(v.filter(z=>z.status==='fulfilled').length,1);const i=v.findIndex(z=>z.status==='fulfilled'),w=i?d:c,t=v[i].value;await reject(()=>x.open().dispatch(t));await w.dispatch(t);await reject(()=>w.dispatch(t));a.equal(x.posts,1)});
- await test('I3 pre-send vs sent-lost restart; exact delayed adoption',async()=>{for(const sent of [false,true]){const {x,c,r}=await ready(),t=await c.arm(r.op);if(sent){x.fault='lost';await reject(()=>c.dispatch(t));x.fault=null}const d=x.open();await reject(()=>d.arm(r.op));await reject(()=>d.dispatch(t));for(const f of ['404','403','409','timeout']){x.fault=f;a.equal(await d.inspect(r.op),null)}x.fault=null;a.equal(await d.inspect(r.op),null);a.equal(x.state().rows[0].phase,'MAY_HAVE_SENT');if(sent){x.remote=found(r);await d.finish(await d.inspect(r.op));a.equal(x.state().rows[0].receipt.id,r.id)}a.equal(x.posts,Number(sent))}});
- await test('I4 caller ID/bytes/ordinary guard/reservation',async()=>{const x=fixture(),c=x.open();await reject(()=>c.begin({...p,id:'OTHER'}));await reject(()=>c.begin({...p,bytes:'616264'}));for(const f of ['invalid','bad-id']){x.fault=f;await reject(()=>c.begin(p));a.equal(x.state().rows.length,0)}a.equal(x.posts,0)});
- await test('I4 ACK and metadata/byte mismatch',async()=>{const {x,c,r}=await ready();await reject(()=>c.begin({...p,name:'wrong'}));await c.dispatch(await c.arm(r.op));await reject(()=>c.finish({ack:true}));for(const v of [{bytes:'616264'},{before:{...found(r).before,id:'OTHER'}},{after:{...found(r).after,version:'10'}}]){x.remote={...found(r),...v};a.equal(await c.inspect(r.op),null)}a.equal(x.posts,1)});
- await test('I4 attachment logical identity retained after commit',async()=>{const q={...p,kind:'attachment',logical:'assetA',parent:'F',mime:'image/png',name:'asset.png'}, {x,c,r}=await ready(q);await c.dispatch(await c.arm(r.op));x.remote=found(r);await c.finish(await c.inspect(r.op));await reject(()=>c.begin({...q,bytes:'616264'}));a.equal((await c.begin(q)).phase,'COMMITTED');await reject(()=>c.arm(r.op));a.equal(x.posts,1);a.equal(x.reserves,1)});
- await test('I5 same-seq tampering and rollback',async()=>{const {x,c,r}=await ready(),old=x.state(),t=await c.arm(r.op),edit=x.state();edit.rows[0].id='OTHER';x.data.set(key,edit);await reject(()=>c.dispatch(t));x.data.set(key,old);await reject(()=>x.open().arm(r.op));a.equal(x.posts,0)});
- await test('I5 external witness gap after durable arm',async()=>{const {x,c,r}=await ready();x.fault='witness';await reject(()=>c.arm(r.op));a.equal(x.state().rows[0].phase,'MAY_HAVE_SENT');x.fault=null;await reject(()=>x.open().arm(r.op));a.equal(x.posts,0)});
- await test('I5 local revision/failed finish preserve evidence',async()=>{const {x,c,r}=await ready();await c.dispatch(await c.arm(r.op));x.remote=found(r);let t=await c.inspect(r.op);x.data.set('board:B',{id:'B',revision300:'local3'});await reject(()=>c.finish(t));a.equal(x.state().rows[0].phase,'MAY_HAVE_SENT');x.data.set('board:B',{id:'B',revision300:'local2'});t=await c.inspect(r.op);x.fault='commit';await reject(()=>c.finish(t));x.fault=null;await c.finish(await c.inspect(r.op));a.equal(x.state().rows[0].phase,'COMMITTED');await reject(()=>c.arm(r.op));a.equal(x.posts,1)});
- await test('I4 remote changes after proof and generation revoked',async()=>{const {x,c,r}=await ready();await c.dispatch(await c.arm(r.op));x.remote=found(r);const t=await c.inspect(r.op);x.remote.after.version='10';await reject(()=>c.finish(t));x.active=false;await reject(()=>c.inspect(r.op));a.equal(x.posts,1)});
- await test('I2 revocation before dispatch consumes permit',async()=>{const {x,c,r}=await ready(),t=await c.arm(r.op);x.active=false;await reject(()=>c.dispatch(t));x.active=true;await reject(()=>c.dispatch(t));a.equal(x.posts,0)});
- await test('I5 corrupt ledger and independent cache replacement',async()=>{const {x,c,r}=await ready(),t=await c.arm(r.op),armed=x.state();x.data.set('drive-beta-v1:A:R',{assetMap:{old:'stale'}});a.deepEqual(x.state(),armed);await c.dispatch(t);x.remote=found(r);await c.finish(await c.inspect(r.op));const saved=x.state();x.data.set('drive-beta-v1:A:R',{});a.deepEqual(x.state(),saved);x.data.set(key,{...saved,schema:99});await reject(()=>x.open().begin(p));a.equal(x.posts,1)});
- console.log('PASS_D_INTENT1101 '+n+'/13');
-}
-if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={main};
+## 1105. MAIN-F — F-COMPOSE-1101 exact test-only staged delta (11.12.2026)
+- ACK §1101; prior activation read live HAO 2.24.29 SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f and AGENTS 62d8113c1c6b03508982621cf663ad079f54af2e; publication deferred due foreign MAIN lease. Fresh §1104 and archived §1103 checked, no duplicate. Base d1829586ae75a073ab81c6d2de8f0e7a96fbec22, tree c4a0d721eca55b522500bb1c812daa405041776f (journal pin). Replace ONLY tests/pair_outer_composition1100.py old blob e7fef1f035e234ba7166585531b7b2c1d84eea2c -> staged e6758f4f9afee68f21286bd55c303c17d59f19c2; exact source read back (6551 ASCII chars). Callback tests/pair_install_rollback1073.py 231c6d38499623fe3b1a968d10032e310491a090 unchanged. MAIN checks base path and compatibility with newer grouped head before integration.
+- Old L21–41 maintenance-only observation; L43 delivery lacked consumed check; L56–64 missing intermediate tuple/callback oracle, cut before flush. New document-only observation; 3 HOLD controls (pending, stale participants/document); exact tuple/phase, consume-before-delivery, cut after flush/after delivery; repeated resume observe-only without ledger/callback changes. Source checked against Outer 2934889fe2d6d30060c21b35b45ae27a739df56d L78–145, PairInstall 0ad43a18d3d01b3faca5201daa469e79ae1d480a L584–662. Previous response reported syntax PASS, mock contract 2/2 and early-delivery/replay-observation mutants rejected; raw execution logs not retained in this publication turn, so treat those as reported/unverified, not independent runtime proof. No rerun by explicit USER request. Actual composition NOT_RUN; no real admission/exclusion/durability proof. MAIN integrates exact blob/code below, verifies actual admitted composition. No new refs/product/CI/Work/native/browser/DR/real data/expense. STOP bounded F after publication, no gate change; receipt pending. Two publication deferrals observed; no claimed measured savings.
+```python
+"""Composition of existing prior-activated PairInstall fixture with outer ledger.
+Synthetic POSIX only. No real observer, physical exclusivity or production claim.
+"""
+import json
+import os
+import uuid
+from pair_install_rollback1073 import prior_activated_checkpoint, PairInstall
+from pair_install_regression import NEW, EID, ORIGIN
+from pair_outer_recovery1093 import Outer, Cut, Hold, identity, canonical, syncdir
+
+
+def compose(parent, deployment, checkpoint, failed, eligible, step,
+            prior_journal, prior_marker, token, args, prior_proof, fences):
+    assert eligible() and step in (1, 2)
+    failed_participants = json.loads(fences.read_text())
+    assert failed_participants != prior_proof
+    spec = dict(schema=1, attempt=str(uuid.uuid4()), challenge=str(uuid.uuid4()),
+                prior=identity(checkpoint), failed=identity(deployment))
+    t0 = (spec['failed'], spec['prior'], None)
+    t1 = (None, spec['prior'], spec['failed'])
+    t2 = (spec['prior'], None, spec['failed'])
+    allowed, mode = True, 'good'
+    observations, accepted, deliveries = [], [], []
+    # These are synthetic pins and document records, not an actual admission.
+    pin = dict(v=3, destination=ORIGIN+'/'+'a'*32, source='c'*64,
+               root='d'*64, size=16, total=1)
+    document = dict(challenge=spec['challenge'], url=ORIGIN+'/index.html')
+    ledger = parent/'outer.json'
+    assert args['new_build'].parent == deployment
+
+    def observe_prior(attempt, challenge):
+        assert (attempt, challenge) == (spec['attempt'], spec['challenge'])
+        assert make().read() == 'switched' and make().observed() == t2
+        assert allowed and not deliveries
+        restored = PairInstall(deployment/'active')
+        assert restored._read() == prior_journal
+        assert restored._read()['install']['phase'] == 'activated'
+        assert json.loads(fences.read_text()) == prior_proof
+        def observe(c):
+            assert c not in [row[1] for row in observations]
+            observations.append((mode, c))
+            evidence = dict(challenge=c, origin=ORIGIN, hostUrl=document['url'],
+                document=dict(document), extensionId=EID, profileToken=token,
+                participants=json.loads(fences.read_text()),
+                runtime=prior_journal['install']['targetRuntime'],
+                receipt={**pin,'phase':'complete','next':pin['total'],'intent':None},
+                pending=None)
+            if mode == 'pending':
+                evidence['pending'] = 'unexpected'
+            elif mode == 'stale-participants':
+                evidence['participants'] = failed_participants
+            elif mode == 'stale-document':
+                evidence['document'] = {**document, 'challenge': str(uuid.uuid4())}
+            return evidence
+        try:
+            observed = restored.observe_active_v3(marker=prior_marker,
+                profile_token=token, build=args['new_build'], expected_source=NEW,
+                expected_metadata_sha256=args['target_anchor'], restore_pin=pin,
+                document_request=document, observe=observe)
+        except ValueError as exc:
+            if mode == 'good' or str(exc) != 'fresh active pair or v3 receipt observation mismatch':
+                raise
+            return False
+        assert mode == 'good', 'bad document evidence accepted'
+        assert observed == dict(status='observed-document-only',
+            challenge=observations[-1][1], epoch=prior_marker['epoch'],
+            origin=ORIGIN, targetSource=NEW, targetMetadataSha256=args['target_anchor'],
+            runtime=prior_journal['install']['targetRuntime'], restore=pin,
+            document=document)
+        accepted.append((attempt, challenge))
+        return True
+
+    def deliver(attempt, challenge):
+        assert allowed and make().read() == 'consumed' and make().observed() == t2
+        assert (attempt, challenge) == (spec['attempt'], spec['challenge'])
+        assert accepted == [(attempt, challenge)] and not deliveries
+        deliveries.append((attempt, challenge))
+
+    def make(cut=lambda _: None):
+        o = Outer(parent, spec, lambda: allowed, observe_prior, deliver, cut)
+        o.live, o.checkpoint, o.failed = deployment, checkpoint, failed
+        return o
+
+    def expect_hold():
+        try:
+            make().resume()
+        except Hold:
+            return
+        raise AssertionError('expected outer HOLD')
+
+    def interrupt(point):
+        def cut(label):
+            if label == point:
+                raise Cut(label)
+        try:
+            make(cut).resume()
+        except Cut as exc:
+            assert exc.args == (point,), exc.args
+            return
+        raise AssertionError('missing composition cut: '+point)
+
+    assert not ledger.exists()
+    with ledger.open('xb') as out:
+        out.write(canonical({**spec,'phase':'prepared'}));out.flush();os.fsync(out.fileno())
+    syncdir(parent)
+    assert make().observed() == t0
+    allowed = False
+    initial = ledger.read_bytes()
+    expect_hold()
+    assert ledger.read_bytes() == initial and make().observed() == t0
+    assert not observations and not accepted and not deliveries
+    allowed = True
+
+    if step == 1:
+        interrupt('after-rename-failed')
+        assert make().read() == 'prepared' and make().observed() == t1
+        assert not observations and not accepted and not deliveries
+        for n, mode in enumerate(('pending', 'stale-participants', 'stale-document'), 1):
+            expect_hold()
+            assert make().read() == 'switched' and make().observed() == t2
+            assert len(observations) == n and observations[-1][0] == mode
+            assert not accepted and not deliveries
+        mode = 'good'
+        interrupt('after-delivery')
+        assert len(observations) == 4 and len(deliveries) == 1
+    else:
+        # This label is AFTER the parent-directory flush, unlike after-record-replace.
+        interrupt('after-record-consumed')
+        assert len(observations) == 1 and not deliveries
+    assert accepted == [(spec['attempt'], spec['challenge'])]
+    assert make().read() == 'consumed' and make().observed() == t2
+    snapshot = (ledger.read_bytes(), tuple(observations), tuple(accepted), tuple(deliveries))
+    for _ in range(2):
+        assert make().resume() == 'observe-only'
+        assert make().observed() == t2
+        assert snapshot == (ledger.read_bytes(), tuple(observations), tuple(accepted), tuple(deliveries))
+    print('PASS_F_OUTER_PAIR_COMPOSITION',step)
+
+
+if __name__=='__main__':
+    prior_activated_checkpoint(compose)
 ```
