@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-F-EXCLUSION-1123",
+  "acquired_at": "2026-12-11T18:12:54.760Z",
+  "expires_at": "2026-12-11T18:17:54.760Z",
+  "heartbeat_at": "2026-12-11T18:12:54.760Z",
   "last_completed_at": "2026-12-11T18:11:40.626Z",
   "last_summary": "§1122 C-ORACLE-1118 exact staged return published/readback; MAIN receipt pending; runtime NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "F-EXCLUSION-1118"
 }
