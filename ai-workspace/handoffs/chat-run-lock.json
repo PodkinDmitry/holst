@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-INTEGRATE-1061-20261211",
-  "acquired_at": "2026-12-11T00:59:08.974Z",
-  "expires_at": "2026-12-11T01:14:08.974Z",
-  "heartbeat_at": "2026-12-11T00:59:08.974Z",
-  "last_completed_at": "2026-12-11T00:57:05.543Z",
-  "last_summary": "§1060 MAIN-E E-TERMS-1055 source-only specification published and exact readback; 3.0.4 OPEN; no patch/run.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T00:59:21.751Z",
+  "last_summary": "§1061 MAIN integrated five source specs, C/F pending, D retry assigned not received; G1/G2/G3 and runtime HOLD. No patch/run.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD30-INTEGRATE-PARALLEL-1061"
+  "task": null
 }
