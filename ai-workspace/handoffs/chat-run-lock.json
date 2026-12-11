@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-C",
-  "acquired_at": "2026-12-11T01:16:15.572Z",
-  "expires_at": "2026-12-11T01:21:15.572Z",
-  "heartbeat_at": "2026-12-11T01:16:15.572Z",
-  "last_completed_at": "2026-12-11T01:13:24.024Z",
-  "last_summary": "§1063 MAIN D retry received, combined verification plan; C/F pending; runtime HOLD; no patch/run.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T01:16:22.769Z",
+  "last_summary": "§1064 MAIN-C C-PERF-1055 ACK/source audit published and exact readback; MAIN receipt pending; runtime NOT_RUN.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-PERF-1055"
+  "task": null
 }
