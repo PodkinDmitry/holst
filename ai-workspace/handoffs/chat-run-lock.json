@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-E-1154-20261212",
+  "acquired_at": "2026-12-11T23:58:38.223Z",
+  "expires_at": "2026-12-12T00:08:38.223Z",
+  "heartbeat_at": "2026-12-11T23:58:38.223Z",
   "last_completed_at": "2026-12-11T23:56:18.388Z",
   "last_summary": "§1153 C pair artifact gate and E persistent/source contract published, verified; actual runtime open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1154 exact E local scope reservation"
 }
