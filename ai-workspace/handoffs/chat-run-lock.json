@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-role-receipt-1144",
-  "acquired_at": "2026-12-11T20:59:42.538Z",
-  "expires_at": "2026-12-11T21:02:42.538Z",
-  "heartbeat_at": "2026-12-11T20:59:42.538Z",
-  "last_completed_at": "2026-12-11T20:59:12.121Z",
-  "last_summary": "MAIN role receipt attempt; verify journal before next write",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T20:59:45.229Z",
+  "last_summary": "MAIN role receipt/rollover attempted; verify journal",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN role receipt and standard journal rollover §1144"
+  "task": null
 }
