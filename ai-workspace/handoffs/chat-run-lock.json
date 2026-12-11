@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-1139-ARCHIVE",
+  "acquired_at": "2026-12-11T20:24:15.618Z",
+  "expires_at": "2026-12-11T20:29:15.618Z",
+  "heartbeat_at": "2026-12-11T20:24:15.618Z",
   "last_completed_at": "2026-12-11T20:17:11.343Z",
   "last_summary": "§1138 exact E compatibility compiled, six-file manifest, WAIT verified archive",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1139 archive receipt and admission"
 }
