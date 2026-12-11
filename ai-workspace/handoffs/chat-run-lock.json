@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "MAIN-A-G1-LEDGER-1090",
-  "acquired_at": "2026-12-11T12:52:38.599Z",
-  "expires_at": "2026-12-11T13:02:38.599Z",
-  "heartbeat_at": "2026-12-11T12:52:38.599Z",
-  "last_completed_at": "2026-12-11T12:51:12.621Z",
-  "last_summary": "§1089 MAIN handoff 0.4 protocols and G restore test oracle integrated; D/G source criteria accepted; runtime open",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T12:54:06.037Z",
+  "last_summary": "§1090 MAIN-A independent ledger contract published/readback, synthetic reconciliation 9/9; real source coverage and collector unproved; G1 STOP.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "A-G1-1068/independent-ledger"
+  "task": null
 }
