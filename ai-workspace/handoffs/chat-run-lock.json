@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-ATR-1136-COMPOSE",
+  "acquired_at": "2026-12-11T19:54:02.525Z",
+  "expires_at": "2026-12-11T19:59:02.525Z",
+  "heartbeat_at": "2026-12-11T19:54:02.525Z",
   "last_completed_at": "2026-12-11T19:45:52.344Z",
   "last_summary": "§1135 staged startup correction, historical terminology restored, exact prior stages preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1136 pending UX, post-open probe, exact composition"
 }
