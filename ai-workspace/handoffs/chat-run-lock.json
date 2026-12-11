@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-AUDIT-PLAN-1144-mxjj1j6w",
+  "acquired_at": "2026-12-11T21:57:48.776Z",
+  "expires_at": "2026-12-11T22:02:48.776Z",
+  "heartbeat_at": "2026-12-11T21:57:48.776Z",
   "last_completed_at": "2026-12-11T20:59:45.229Z",
   "last_summary": "MAIN role receipt/rollover attempted; verify journal",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1144 strategic audit receipt only"
 }
