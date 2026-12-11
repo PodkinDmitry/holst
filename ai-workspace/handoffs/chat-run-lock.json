@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-EXACT-TESTS-1147-20261212",
-  "acquired_at": "2026-12-11T22:27:27.399Z",
-  "expires_at": "2026-12-11T22:37:27.399Z",
-  "heartbeat_at": "2026-12-11T22:27:27.399Z",
-  "last_completed_at": "2026-12-11T22:13:33.841Z",
-  "last_summary": "§1146 MAIN C/E source identity published; verify journal",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T22:27:37.755Z",
+  "last_summary": "§1147 MAIN exact C/E source tests and archive publication; verify journal",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1147 exact C/E test validation and rollover"
+  "task": null
 }
