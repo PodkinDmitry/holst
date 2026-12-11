@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-G-RECOVERY-1115-20261211T172715Z",
-  "acquired_at": "2026-12-11T17:27:15Z",
-  "expires_at": "2026-12-11T17:37:15Z",
-  "heartbeat_at": "2026-12-11T17:27:15Z",
-  "last_completed_at": "2026-12-11T17:13:42.433Z",
-  "last_summary": "§1114 handoff v0.6 integrated, exact grouped run 48833700457 in progress; wait for evidence, one reserve",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T17:30:23Z",
+  "last_summary": "§1116 11 suite receipts retained, G-only exact repair and final run 48836864839 in progress; no usable reserve",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "G-RECOVERY-1115"
+  "task": null
 }
