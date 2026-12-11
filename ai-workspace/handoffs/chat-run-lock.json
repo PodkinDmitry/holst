@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "CHAT-MAIN-ATR-1134-LOCAL-HEALTH",
+  "acquired_at": "2026-12-11T19:36:23.204Z",
+  "expires_at": "2026-12-11T19:41:23.204Z",
+  "heartbeat_at": "2026-12-11T19:36:23.204Z",
   "last_completed_at": "2026-12-11T19:32:42.795Z",
   "last_summary": "§1133 E-EXT-UI-1131 exact fixture returned/readback; MAIN receipt pending; browser NOT_RUN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1134 local-cloud status staged evidence and E receipt"
 }
