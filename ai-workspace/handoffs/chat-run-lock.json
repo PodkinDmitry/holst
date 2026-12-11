@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-C-1152-20261212",
-  "acquired_at": "2026-12-11T23:43:25.855Z",
-  "expires_at": "2026-12-11T23:53:25.855Z",
-  "heartbeat_at": "2026-12-11T23:43:25.855Z",
-  "last_completed_at": "2026-12-11T23:31:02.380Z",
-  "last_summary": "§1151 MAIN E retry reproduction and exact C/R recovery map published and verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-11T23:43:35.067Z",
+  "last_summary": "§1152 MAIN exact R recovery/build and E model 19/19 published, verified; runtime/compound proof open",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1152 E model and exact R recovery/build publication"
+  "task": null
 }
