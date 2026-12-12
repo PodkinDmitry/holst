@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261212-1319",
+  "acquired_at": "2026-12-12T17:31:02.597Z",
+  "expires_at": "2026-12-12T17:34:02.597Z",
+  "heartbeat_at": "2026-12-12T17:31:02.597Z",
   "last_completed_at": "2026-12-12T17:27:40.438Z",
   "last_summary": "C-SEED-T-1309/r1 RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-1319 four returns and exact seed diagnostic"
 }
