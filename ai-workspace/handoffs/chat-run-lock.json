@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2207Z-OSTERM",
-  "acquired_at": "2026-12-12T22:13:24.131Z",
-  "expires_at": "2026-12-12T22:16:24.131Z",
-  "heartbeat_at": "2026-12-12T22:13:24.131Z",
-  "last_completed_at": "2026-12-12T22:13:17.727Z",
-  "last_summary": "MAIN native join and E partials accepted",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:13:32.947Z",
+  "last_summary": "POOL OSTERM RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-OS-TERMINAL-1408/r1"
+  "task": null
 }
