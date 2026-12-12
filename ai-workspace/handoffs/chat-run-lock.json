@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-1173-20261212",
-  "acquired_at": "2026-12-12T01:53:35.358Z",
-  "expires_at": "2026-12-12T02:03:35.358Z",
-  "heartbeat_at": "2026-12-12T01:53:35.358Z",
-  "last_completed_at": "2026-12-12T01:50:35.657Z",
-  "last_summary": "§1172 MAIN board view/options29/29 verified; §1170/1171 scopes closed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T01:53:45.383Z",
+  "last_summary": "§1173 MAIN direct moment scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1173 reserve direct moment primary lineage"
+  "task": null
 }
