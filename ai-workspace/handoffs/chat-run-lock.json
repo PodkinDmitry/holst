@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-LOAD-1204-8b29",
+  "acquired_at": "2026-12-12T22:18:22.419Z",
+  "expires_at": "2026-12-12T22:21:22.419Z",
+  "heartbeat_at": "2026-12-12T22:18:22.419Z",
   "last_completed_at": "2026-12-12T22:18:12.309Z",
   "last_summary": "MAIN native OS seam and six returns",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-W-RESIDUAL-1408/r1"
 }
