@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-ATOMIC-1421-f83a",
+  "acquired_at": "2026-12-12T22:37:32.095Z",
+  "expires_at": "2026-12-12T22:40:32.095Z",
+  "heartbeat_at": "2026-12-12T22:37:32.095Z",
   "last_completed_at": "2026-12-12T22:37:12.879Z",
   "last_summary": "POOL expected values claim attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-SETTLEMENT-1436/r1"
 }
