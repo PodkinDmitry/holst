@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-7C21-1296",
+  "acquired_at": "2026-12-12T20:55:42.008Z",
+  "expires_at": "2026-12-12T20:58:42.008Z",
+  "heartbeat_at": "2026-12-12T20:55:42.008Z",
   "last_completed_at": "2026-12-12T20:55:31.802Z",
   "last_summary": "POOL §1373 C-ROOT-BOUND-JOIN-1366/r1 RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-SOURCE-CENSUS-1366/r1"
 }
