@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-ATOMIC-1421-f83a",
+  "acquired_at": "2026-12-12T23:28:30.045Z",
+  "expires_at": "2026-12-12T23:31:30.045Z",
+  "heartbeat_at": "2026-12-12T23:28:30.045Z",
   "last_completed_at": "2026-12-12T23:26:22.876Z",
   "last_summary": "E-PATCH-FINAL-1493/r1 return verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-DECODER-FEAS-1493/r1"
 }
