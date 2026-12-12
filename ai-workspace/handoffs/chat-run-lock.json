@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2226Z-PROFILE-73B1",
+  "acquired_at": "2026-12-12T22:48:55.023Z",
+  "expires_at": "2026-12-12T22:51:55.023Z",
+  "heartbeat_at": "2026-12-12T22:48:55.023Z",
   "last_completed_at": "2026-12-12T22:47:53.121Z",
   "last_summary": "POOL patch rest claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-BASE-REST-1452/r1"
 }
