@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T1144Z-TREE",
+  "acquired_at": "2026-12-12T20:19:40.564Z",
+  "expires_at": "2026-12-12T20:22:40.564Z",
+  "heartbeat_at": "2026-12-12T20:19:40.564Z",
   "last_completed_at": "2026-12-12T20:18:43.277Z",
   "last_summary": "C-ROOT-AUTH-1349/r1 claim verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-UNION-1349/r1"
 }
