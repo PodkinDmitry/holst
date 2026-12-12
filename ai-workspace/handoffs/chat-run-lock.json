@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-20261212T1144Z-AUDIT1161",
-  "acquired_at": "2026-12-12T11:45:04.085Z",
-  "expires_at": "2026-12-12T11:51:04.085Z",
-  "heartbeat_at": "2026-12-12T11:45:04.085Z",
-  "last_completed_at": "2026-12-12T11:44:45Z",
-  "last_summary": "TREE-S1204/r1 claim phase ended; see live",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T11:45:10.250Z",
+  "last_summary": "E-AUDIT-1161/r1 RUN readback, release for isolated work",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "claim E-AUDIT-1161/r1"
+  "task": null
 }
