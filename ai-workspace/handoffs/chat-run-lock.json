@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8",
+  "acquired_at": "2026-12-12T12:31:21.019Z",
+  "expires_at": "2026-12-12T12:34:21.019Z",
+  "heartbeat_at": "2026-12-12T12:31:21.019Z",
   "last_completed_at": "2026-12-12T12:31:11.015Z",
   "last_summary": "§1225 G-ARCHIVE partial RETURN verified; actual restoration OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LIFE-BULK-1223/r1"
 }
