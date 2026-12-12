@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2226Z-PROFILE-73B1",
-  "acquired_at": "2026-12-12T22:41:00.446Z",
-  "expires_at": "2026-12-12T22:44:00.446Z",
-  "heartbeat_at": "2026-12-12T22:41:00.446Z",
-  "last_completed_at": "2026-12-12T22:40:57.210Z",
-  "last_summary": "POOL native route return attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:41:05.739Z",
+  "last_summary": "POOL expected values return attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-EXPECTED-VALUES-1436/r1"
+  "task": null
 }
