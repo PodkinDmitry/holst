@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ROLE-ACK-20261212-7c29",
-  "acquired_at": "2026-12-12T13:42:01.338Z",
-  "expires_at": "2026-12-12T13:44:01.338Z",
-  "heartbeat_at": "2026-12-12T13:42:01.338Z",
-  "last_completed_at": "2026-12-12T13:40:37.763Z",
-  "last_summary": "POOL bulk review own claim released",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T13:42:08.595Z",
+  "last_summary": "§1243 MAIN mandate receipt verified; FLOW unchanged",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN role receipt only"
+  "task": null
 }
