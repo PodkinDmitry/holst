@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-ATOMIC-1421-f83a",
-  "acquired_at": "2026-12-12T23:24:08.784Z",
-  "expires_at": "2026-12-12T23:27:08.784Z",
-  "heartbeat_at": "2026-12-12T23:24:08.784Z",
-  "last_completed_at": "2026-12-12T23:24:05.111Z",
-  "last_summary": "MAIN verified archive custody published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:24:16.978Z",
+  "last_summary": "POOL decoder claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-DECODER-FEAS-1493/r1"
+  "task": null
 }
