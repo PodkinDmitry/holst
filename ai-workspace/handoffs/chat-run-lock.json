@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-E-1159-20261212",
+  "acquired_at": "2026-12-12T00:30:18.796Z",
+  "expires_at": "2026-12-12T00:40:18.796Z",
+  "heartbeat_at": "2026-12-12T00:30:18.796Z",
   "last_completed_at": "2026-12-12T00:23:12.938Z",
   "last_summary": "§1158 E terminal settlement scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1159 publish E terminal evidence and local archive source path"
 }
