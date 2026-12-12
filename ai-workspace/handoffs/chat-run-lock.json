@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-1155-20261212",
-  "acquired_at": "2026-12-12T00:12:21.242Z",
-  "expires_at": "2026-12-12T00:22:21.242Z",
-  "heartbeat_at": "2026-12-12T00:12:21.242Z",
-  "last_completed_at": "2026-12-12T00:02:39.771Z",
-  "last_summary": "§1154 extended local scope; implementation pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T00:12:32.813Z",
+  "last_summary": "§1155 actual E partial source delta 25/25 verified; KB/observer/runtime open; scope released",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1155 publish isolated E first-leg source derivative"
+  "task": null
 }
