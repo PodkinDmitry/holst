@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1233-life-integration",
-  "acquired_at": "2026-12-12T12:56:34.284Z",
-  "expires_at": "2026-12-12T13:04:34.284Z",
-  "heartbeat_at": "2026-12-12T12:56:34.284Z",
-  "last_completed_at": "2026-12-12T12:53:15.853Z",
-  "last_summary": "LIFE r2 exact candidate returned; own CAS released",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T12:56:41.752Z",
+  "last_summary": "MAIN §1233 Life integration reserved; work outside CAS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "verify and integrate returned three-file Life delta; separate from Dot/G"
+  "task": null
 }
