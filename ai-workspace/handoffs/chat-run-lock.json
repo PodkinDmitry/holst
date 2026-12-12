@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-ATOMIC-1421-f83a",
-  "acquired_at": "2026-12-12T22:29:48.200Z",
-  "expires_at": "2026-12-12T22:32:48.200Z",
-  "heartbeat_at": "2026-12-12T22:29:48.200Z",
-  "last_completed_at": "2026-12-12T22:29:29.133Z",
-  "last_summary": "POOL base gaps claim attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:29:57.388Z",
+  "last_summary": "POOL cleanup return attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-PARTIAL-CLEANUP-1421/r1"
+  "task": null
 }
