@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1402-compact",
+  "acquired_at": "2026-12-12T21:50:40.415Z",
+  "expires_at": "2026-12-12T21:53:40.415Z",
+  "heartbeat_at": "2026-12-12T21:50:40.415Z",
   "last_completed_at": "2026-12-12T21:49:48.370Z",
   "last_summary": "MAIN strict pair root join and E partials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish accepted strict pair/root join and exact E partials"
 }
