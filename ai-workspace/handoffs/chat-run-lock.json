@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ENV-1272-RECEIPT",
-  "acquired_at": "2026-12-12T15:50:19.159Z",
-  "expires_at": "2026-12-12T15:52:19.159Z",
-  "heartbeat_at": "2026-12-12T15:50:19.159Z",
-  "last_completed_at": "2026-12-12T15:49:11.799Z",
-  "last_summary": "§1271 actual sandbox and E runtime proven; corrected test pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T15:50:27.025Z",
+  "last_summary": "§1272 actual corrected E run48993749974 in_progress/none; trigger consumed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-ENV-1245 actual corrected E readiness run receipt"
+  "task": null
 }
