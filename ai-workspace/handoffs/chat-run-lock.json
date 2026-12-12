@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T1144Z-TREE",
-  "acquired_at": "2026-12-12T20:20:05.700Z",
-  "expires_at": "2026-12-12T20:23:05.700Z",
-  "heartbeat_at": "2026-12-12T20:20:05.700Z",
-  "last_completed_at": "2026-12-12T20:19:44.329Z",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T20:20:12.145Z",
   "last_summary": "E union claim phase ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-UNION-1349/r1"
+  "task": null
 }
