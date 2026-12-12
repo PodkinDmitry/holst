@@ -1,5 +1,6 @@
 """Read-only preflight for XOD. Python 3.9+, stdlib. No API, writes or launches.
-  python xod_flow.py live.md                 # open launch prompts and integrations
+  python xod_flow.py live.md                 # FLOW-2 in the existing journal
+  python xod_flow.py before.json --compact --next after.json --actor MAIN  # [number,flow]
   python xod_flow.py live.md --pick POOL    # first candidate. Claim via journal CAS
   python xod_flow.py live.md --pick POOL --claim p42 --evidence "§N1 verified input"
   python xod_flow.py before.md --next draft.md --actor MAIN --answer reply.txt
@@ -30,7 +31,7 @@ def unique(pairs):
     need(len(d) == len(pairs), 'DUPLICATE_KEY')
     return d
 
-def parse(text):
+def parse(text,legacy=False):
     start, end = '<!-- XOD_LIVE_START -->', '<!-- XOD_LIVE_END -->'
     need(text.count(start)==text.count(end)==1, 'LIVE')
     hot = text.split(start)[1].split(end)[0]
@@ -39,8 +40,9 @@ def parse(text):
     need(len(n)==1 and headings[-1:]==n,'CHECKPOINT')
     need(text.count(BEGIN)==text.count(END)==hot.count(BEGIN)==hot.count(END)==1,'MISSING_FLOW')
     d = json.loads(hot.split(BEGIN)[1].split(END)[0], object_pairs_hook=unique)
-    need(isinstance(d,dict) and set(d)=={'cards','main','route','flat','split','reason'}, 'FORMAT')
-    need(isinstance(d['cards'],list) and type(d['flat']) is int and d['flat']>=0, 'FORMAT')
+    fields={'cards','main','route','flat','split','reason'}
+    need(isinstance(d,dict) and (set(d)==fields|{'gate'} or (legacy and set(d)==fields)), 'MISSING_GATE_OR_FORMAT')
+    need(isinstance(d['cards'],list) and type(d['flat']) is int and 0<=d['flat']<=2, 'FORMAT')
     need(d['route'] in {'CLOSE','BUILD','STOP'} and d['split'] in {'POOL','SERIAL'},'MODE')
     need(all(isinstance(d[k],str) and d[k].strip() for k in ['main','reason']),'MAIN')
     seen, people, lanes = set(), set(), set()
@@ -61,8 +63,10 @@ def parse(text):
             need(lane not in lanes, 'NAMED_LANE_BUSY')
             lanes.add(lane)
     need(d['route']!='BUILD' or (d['flat']<2 and not any(r[2]=='RETURN' for r in d['cards'])), 'CLOSE_FIRST')
-    need(not (d['route']=='STOP' and any(r[2] in OPEN|{'RETURN'} for r in d['cards'])), 'PORTFOLIO_OPEN')
-    need(d['split']!='POOL' or any(r[2] in OPEN|{'RUN','RETURN'} for r in d['cards']), 'EMPTY_POOL')
+    if 'gate' in d:
+        audit(int(n[0]),d)
+    else:
+        need(d['split']!='POOL' or any(r[2] in OPEN|{'RUN','RETURN'} for r in d['cards']), 'EMPTY_POOL')
     return int(n[0]), d
 
 def project(d):
@@ -71,19 +75,180 @@ def project(d):
 def candidate(d,lane):
     return next((r for r in d['cards'] if r[1]==lane and r[2] in OPEN),None)
 
+# FLOW-2. Mechanical checks do not verify the truth of a human assertion.
+CUTS = set('IXTVN')
+LANES = set('ABCDEFG')
+ALL = CUTS | LANES
+PENDING = OPEN | {'RUN','RETURN','HANDOFF'}
+MANAGERS = {'MAIN','ASTRA'}
+LOW = 2  # review trigger, never a quota
+
+def fact(x):
+    return (isinstance(x,str) and len(x.strip())>=6 and
+            x.strip().lower() not in {'unknown','pending','nothing','serial','no work','нет задач','нет других задач','нет карточек','нет других карточек','нет готовых задач','тесно связано'})
+
+def tagged(x,tags):
+    parts=[x.split(t+'=',1)[-1].split('|',1)[0] if x.count(t+'=')==1 else '' for t in tags]
+    return all(fact(s) for s in parts) and len(set(parts))==len(parts)
+
+def free(d):
+    return sum(r[2]=='READY' for r in d['cards'])
+
+def review(d):
+    # Empty READY is not proof of serial work. RUNs and OFFERs are not spare capacity.
+    return free(d)<LOW or d['gate']['mode']!='DO'
+
+def tags(s):
+    need(isinstance(s,str) and s and set(s)<=ALL and len(s)==len(set(s)), 'BAD_AXIS')
+    return set(s)
+
+def audit(n,d,turn=False):
+    g=d['gate']
+    need(isinstance(g,dict) and set(g)=={'at','mode','axes','blocks','thin','rescue'},'GATE')
+    need(type(g['at']) is int and 0<g['at']<=n and (not turn or g['at']==n),'OLD_DECISION')
+    mode=g['mode']
+    need(mode in ('DO','WAIT','END'),'NO_MAIN_ACTION')
+    need(fact(d['main']) and fact(d['reason']) and '§'+str(g['at']) in d['reason'],'DECISION_PROOF')
+    need((mode=='DO')==(d['route']!='STOP'),'ROUTE_ACTION')
+    if mode=='DO':
+        need(not re.match(r'(?i)^\s*(wait|stop|idle|жд\w*|ожида\w*|пауза)\b',d['main']),'PASSIVE_MAIN')
+    rows={r[0]:r for r in d['cards'] if r[2] not in FINAL}
+    work=any(r[2] in PENDING for r in rows.values())
+    need((d['split']=='POOL')==work,'SPLIT_MISMATCH')
+    if turn and mode!='DO':
+        need(not any(r[2] in OPEN|{'RETURN','HANDOFF'} for r in rows.values()),'WORK_AVAILABLE')
+    if mode=='END':
+        need(not rows and not g['blocks'] and 'ACCEPT=' in d['reason'],'FALSE_FINISH')
+    axes=g['axes']
+    need(isinstance(axes,dict) and set(axes)==set(rows)|({'@'} if mode=='DO' else set()),'CARD_COVERAGE')
+    covered=set()
+    if mode=='DO':
+        mine=tags(axes['@'])
+        need(len(mine&CUTS)==1 and len(mine&LANES)<=1,'MAIN_MONOPOLY')
+        covered.update(mine)
+    seen=set()
+    for key,r in rows.items():
+        scope=tags(axes[key])
+        need(1<=len(scope&CUTS)<=2 and len(scope&LANES)<=1,'SLICE')
+        covered.update(scope)
+        need(fact(r[5]) and re.search(r'§[1-9]\d*',r[4]) and fact(r[6]),'MANDATE '+key)
+        goal=' '.join(r[5].lower().split())
+        need(goal not in seen,'DUPLICATE_WORK')
+        seen.add(goal)
+        if r[2] in {'RUN','RETURN','HANDOFF'}:
+            need(r[3]!='-' and r[3] not in MANAGERS,'NO_WORKER')
+        if r[2]=='HOLD':
+            need(tagged(r[6],('WHY','OWNER','ON')),'UNBOUNDED_HOLD')
+        if r[2]=='HANDOFF':
+            need(tagged(r[6],('PIN','LEFT','FREE')),'NO_RELEASE')
+    need(isinstance(g['blocks'],list),'BLOCKS')
+    for item in g['blocks']:
+        need(isinstance(item,list) and len(item)==4,'BLOCK_ROW')
+        cut,owner,why,event=item
+        group=tags(cut)
+        need(len(group&CUTS)<=1 and len(group&LANES)<=2,'BLANKET_BLOCK')
+        need(isinstance(owner,str) and owner.strip() not in ('','-','?','UNKNOWN') and fact(why) and
+             re.search(r'§[1-9]\d*',why) and fact(event) and why!=event,'MISSING_WAKE_EVENT')
+        covered.update(group)
+    if mode!='END':
+        need(covered==ALL,'UNCOVERED '+''.join(sorted(ALL-covered)))
+    if mode=='WAIT':
+        need(('WAIT=' in d['reason'] and (g['blocks'] or rows)),'NO_SUPPLIER')
+    if mode!='DO' or (turn and not work):
+        need(g['rescue']=='-','NO_EXPANSION')
+    need(isinstance(g['rescue'],str) and (g['rescue']=='-' or
+        (fact(g['rescue']) and re.match(r'§[1-9]\d* ',g['rescue']))),'BAD_RESCUE')
+    thin=g['thin']
+    need(isinstance(thin,list),'THIN')
+    if thin:
+        need(len(thin)==4 and all(map(fact,thin)) and len(set(thin))==4,'WEAK_EXCEPTION')
+    if turn and mode!='END':
+        need(not review(d) or thin,'REFILL_OR_PROVE')
+        need(not any(r[2] in {'RETURN','HANDOFF'} for r in rows.values()),'UNPROCESSED_RETURN')
+        if mode=='DO' and free(d)<LOW:
+            need('§'+str(n) in d['reason'],'MISSING_REVIEW')
+
+def sober(t):
+    return re.sub(r'§\d+|\s+', ' ', ' '.join(t)).strip().lower()
+
+def manager_change(i,b,j,a,actor):
+    if 'gate' not in b:
+        need(actor=='ASTRA','MIGRATION_ONLY')
+        if any(r[2] in {'RETURN','HANDOFF'} for r in b['cards']):
+            need(a['gate']['at']==j and a['route']=='CLOSE' and a['gate']['mode']=='DO' and
+                 all(r in a['cards'] for r in b['cards']) and (not review(a) or a['gate']['thin']),
+                 'MIGRATION_KEEP_RETURNS')
+        else:
+            audit(j,a,True)
+        return
+    audit(j,a,True)
+    need(a['gate']['at']>b['gate']['at'],'STALE_REVIEW')
+    if actor=='MAIN' and a['gate']['mode']=='DO' and a['flat']<2:
+        need(a['flat']==b['flat']+1 or
+             (a['flat']==0 and re.search(r'\bACCEPT=[^\s|]+',a['reason'])) or
+             (a['flat']==b['flat'] and re.search(r'\bEVENT=[^\s|]+',a['reason'])), 'NO_DELTA_OR_COUNT')
+    if review(a) and a['gate']['mode']!='END' and b['gate']['thin']:
+        # A new section number by itself is not a new observation.
+        need(sober(a['gate']['thin'])!=sober(b['gate']['thin']) or
+             (a['gate']['blocks']!=b['gate']['blocks'] and sober([a['reason']])!=sober([b['reason']])),
+             'STALE_EXCEPTION')
+    need(sober([a['reason']])!=sober([b['reason']]) or
+         (a['cards']!=b['cards'] and a['gate']['mode']=='DO'),'NO_NEW_FACT')
+
+def worker_change(b,a,actor,extra):
+    # Claims, returns and a single explicitly delegated read-only check.
+    need('gate' in b and actor not in MANAGERS,'IDENTITY')
+    aa,bb=a['gate'],b['gate']
+    need({k:v for k,v in a.items() if k not in ('cards','gate','split','route')}==
+         {k:v for k,v in b.items() if k not in ('cards','gate','split','route')},'MAIN_SCOPE')
+    need({k:v for k,v in aa.items() if k!='axes'}=={k:v for k,v in bb.items() if k!='axes'},'PLAN_SCOPE')
+    need({k:v for k,v in aa['axes'].items() if k not in extra}==bb['axes'],'PLAN_SCOPE')
+    need(a['route']==b['route'] or (a['route']=='CLOSE' and b['route']=='BUILD' and
+         any(r[2] in {'RETURN','HANDOFF'} for r in a['cards'])),'MAIN_ROUTE')
+    if extra:
+        need(len(extra)==1 and free(b)==0 and bb['mode']=='DO' and bb['rescue']!='-' and
+             not any(r[2] in {'RETURN','HANDOFF'} for r in b['cards']) and
+             b['cards']==[r for r in a['cards'] if r[0] not in extra],'RESCUE_CLOSED')
+        key=next(iter(extra))
+        row=next(r for r in a['cards'] if r[0]==key)
+        need(key.startswith('CHECK-') and row[1:4]==['POOL','RUN',actor] and
+             row[4]==bb['rescue'] and aa['axes'][key] in {'T','V'} and
+             tagged(row[6],('PIN','GAP','NEG','USE')),'RESCUE_SCOPE')
+
+def compact(s):
+    # A selected transcript, never an assertion of remote blob identity.
+    n,d=json.loads(s,object_pairs_hook=unique)
+    need(type(n) is int and n>0,'CHECKPOINT')
+    return parse('<!-- XOD_LIVE_START -->CHECKPOINT_SECTION='+str(n)+'\n'+
+        BEGIN+json.dumps(d,ensure_ascii=False)+END+'\n<!-- XOD_LIVE_END -->\n## '+str(n)+'.')
+
+def advice(d):
+    p=project(d)
+    todo=[]
+    if p['RETURN'] or p['HANDOFF']: todo.append('СВЕСТИ')
+    if review(d) and d['gate']['mode']!='END': todo.append('ПОПОЛНИТЬ ИЛИ ДОКАЗАТЬ')
+    if not free(d) and d['gate']['rescue']!='-' and not (p['RETURN'] or p['HANDOFF']):
+        todo.append('ДОПУЩЕН УЗКИЙ КОНТРОЛЬ '+d['gate']['rescue'])
+    return ' · '.join(todo) or 'ПРОДОЛЖАТЬ'
+
 def validate_change(old, new, actor):
     i,b = old
     j,a = new
     need(i+1==j, 'STALE_BASE')
     x={r[0]:r for r in b['cards']}
     y={r[0]:r for r in a['cards']}
-    main = actor=='MAIN'
+    main = actor in MANAGERS
+    extra=y.keys()-x.keys()
+    need('gate' in a,'DOWNGRADE')
+    audit(j,a)
     need(actor and actor!='-', 'IDENTITY')
     if b['flat']>=2 and a['route']=='BUILD':
         need('ACCEPT=' in a['reason'] and a['reason']!=b['reason'],'NO_ACCEPTANCE')
-    if not main:
-        need({k:v for k,v in b.items() if k!='cards'}=={k:v for k,v in a.items() if k!='cards'}, 'MAIN_SCOPE')
-        need(list(x)==list(y),'OTHER_SCOPE')
+    if main:
+        manager_change(i,b,j,a,actor)
+    else:
+        worker_change(b,a,actor,extra)
+        need([k for k in y if k not in extra]==list(x),'OTHER_SCOPE')
     for k,r in x.items():
         if k not in y:
             need(main and r[2] in FINAL, 'LOST_CARD '+k)
@@ -93,8 +258,20 @@ def validate_change(old, new, actor):
             continue
         need(r[1]==t[1] and r[4:6]==t[4:6],'REVISE_ID '+k)
         before,after=r[2],t[2]
-        need(after in EDGES[before], 'BAD_TRANSITION '+k)
+        pull=(main and before in {'OFFER','RUN'} and after=='DONE' and
+              tagged(t[6],('RECEIPT','CHECK')) and t[3]!='-' and t[3] not in MANAGERS and
+              (before!='RUN' or t[3]==r[3]))
+        need(after in EDGES[before] or pull,'BAD_TRANSITION '+k)
         need(t[6]!='-' and t[6]!=r[6], 'FRESH_EVIDENCE '+k)
+        if after=='DONE':
+            ev=t[6]
+            need((pull or (before=='RETURN' and t[3]==r[3])) and any(ev.startswith(v+k+' ') for v in
+                 ['ACCEPT=','PARTIAL=','REJECT=']) and fact(ev.split(' ',1)[1]),'NO_DISPOSITION')
+            if not ev.startswith('ACCEPT='):
+                rest=re.search(r'\bNEXT=([A-Z0-9-]+/r[1-9]\d*)\b',ev)
+                need(rest and rest[1] in y and y[rest[1]][2] not in FINAL,'LOST_REMAINDER')
+        if pull:
+            continue
         if before in OPEN and after=='RUN':
             need(not main and t[3]==actor, 'CLAIM '+k)
         elif before=='RUN':
@@ -102,15 +279,23 @@ def validate_change(old, new, actor):
         elif before=='OFFER' and after=='RETURN':
             need((main or actor==t[3]) and t[3]!='-', 'RETURN '+k)
         elif before in OPEN and after=='HOLD':
-            need(main or t[3]==actor,'HOLD '+k)
+            need(main,'HOLD '+k)
         else:
             need(main,'MAIN_ONLY '+k)
+            if after=='CANCEL' and before in {'RETURN','HANDOFF'}:
+                need('NEXT=' in t[6] and any('NEXT='+cid in t[6] and y[cid][2] not in FINAL
+                     for cid in y if cid!=k),'LOST_REMAINDER')
             if after in OPEN:
                 need(t[3]=='-' and 'REOPEN=' in t[6],'NO_REOPEN_EVIDENCE')
             if after=='CANCEL':
-                need('CANCEL=' in t[6],'NO_CANCEL_REASON')
-    for k in y.keys()-x.keys():
-        need(main and y[k][2] in OPEN|{'HOLD'}, 'UNASSIGNED '+k)
+                need(tagged(t[6],('CANCEL','PROOF')),'NO_CANCEL_REASON')
+    if main:
+        for k in extra:
+            need(y[k][2] in OPEN|{'HOLD'},'UNASSIGNED '+k)
+        if 'gate' in b:
+            for k in x.keys() & y.keys():
+                if x[k][2] not in FINAL and y[k][2] not in FINAL:
+                    need(b['gate']['axes'][k]==a['gate']['axes'][k],'REVISE_SCOPE '+k)
     if main and a['flat']<b['flat']:
         need(a['reason']!=b['reason'] and 'ACCEPT=' in a['reason'],'NO_ACCEPTANCE')
 
@@ -118,6 +303,7 @@ def preview(old,lane,actor,evidence,preferred=None):
     # A proposal carries no ownership until the current journal CAS and readback.
     n,b = old
     a = json.loads(json.dumps(b))
+    need(not any(r[2]=='RUN' and r[3]==actor for r in a['cards']),'ALREADY_RUNNING')
     pool = [r for r in a['cards'] if r[1]==lane and r[2] in OPEN]
     if preferred:
         pool = [r for r in pool if r[0]==preferred]
@@ -131,6 +317,21 @@ def preview(old,lane,actor,evidence,preferred=None):
     parse('<!-- XOD_LIVE_START -->CHECKPOINT_SECTION='+str(n+1)+'\n'+raw+'\n<!-- XOD_LIVE_END -->\n## '+str(n+1)+'.')
     return raw
 
+def recovery(old,actor,key,goal,evidence,axis='T'):
+    n,b=old
+    a=json.loads(json.dumps(b))
+    a['cards'].append([key,'POOL','RUN',actor,b['gate']['rescue'],goal,evidence])
+    a['gate']['axes'][key]=axis
+    raw=BEGIN+json.dumps(a,ensure_ascii=False,separators=(',',':'))+END
+    new=compact(json.dumps([n+1,a]))
+    validate_change(old,new,actor)
+    return raw
+
+POOL_CMD=('АТР XOD POOL. Живые HAO и PodkinDmitry/holst@ai-workspace, AGENTS, журнал, lock, worker §0.10.4. '
+          'Продолжи свой RUN или возьми одну совместимую READY под короткой CAS. При гонке перечитай. '
+          'Проверь, верни результат и подхвати следующую. Если READY нет, только разрешённая независимая проверка. '
+          'Обычный бесплатный чат, без Work/Codex, CI, расходов, новых прав и изменений продукта.')
+
 def prompt(r):
     key,lane,state,who,base,goal,_=r
     prefix='Если ещё не запущено · '+lane if state=='OFFER' else 'Свободный чат'
@@ -142,13 +343,20 @@ def prompt(r):
 def invites(d):
     # Conditional invitations never become starts merely through publication.
     p=project(d)
-    return [prompt(r) for r in p['OFFER']+p['READY']]
+    out=[prompt(r) for r in p['OFFER']]
+    if p['READY']:
+        out.append('Свободные чаты ×'+str(free(d))+' · '+', '.join(r[0] for r in p['READY'])+'\n'+POOL_CMD)
+    return out
 
 def answer(d,s):
+    if d['gate']['mode']!='END' and review(d):
+        need(d['gate']['thin'],'REFILL_OR_PROVE')
+    need(not any(r[2] in {'RETURN','HANDOFF'} for r in d['cards']),'UNPROCESSED_RETURN')
     # Check the actual visible plain-text action block, not a model-supplied count.
     need(s.count('ТВОИ ДЕЙСТВИЯ')==1,'ACTION_BLOCK')
     body=s.split('ТВОИ ДЕЙСТВИЯ')[1].strip()
     if 'АТР XOD MAIN ·' in body:
+        need(d['gate']['mode']=='DO','NO_ACTION_ON_WAIT')
         body,tail=body.split('АТР XOD MAIN ·',1)
         need('АТР XOD' not in tail and tail.strip(),'MAIN_LAST')
     norm=lambda t:' '.join(t.split())
@@ -164,28 +372,38 @@ def cli():
     p.add_argument('--claim')
     p.add_argument('--evidence')
     p.add_argument('--key')
+    p.add_argument('--compact',action='store_true',help='both inputs are [section,flow], no remote SHA assertion')
+    p.add_argument('--rescue',metavar='GOAL')
     a=p.parse_args()
     raw=a.live.read_bytes()
-    old=parse(raw.decode())
+    old=compact(raw.decode()) if a.compact else parse(raw.decode(),legacy=bool(a.next and a.actor=='ASTRA'))
     new=old
     if a.next:
-        new=parse(a.next.read_text(encoding='utf-8'))
+        new=(compact if a.compact else parse)(a.next.read_text(encoding='utf-8'))
         validate_change(old,new,a.actor)
     n,d=new
     if a.answer:
+        if review(d) and d['gate']['mode']!='END':
+            need(n==d['gate']['at'],'REVIEW_SINCE_WORKER')
         answer(d,a.answer.read_text(encoding='utf-8'))
-    print('read only | base blob',hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest())
+    need(not a.rescue or (a.claim and a.pick=='POOL' and a.key and a.evidence),'RESCUE_FIELDS')
+    if a.compact: print('selected data only | verify live SHA separately')
+    else: print('read only | base blob',hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest())
     if a.claim:
         need(a.pick and not a.next and not a.answer,'USE_PICK_ONLY')
         print('PROPOSAL ONLY')
-        print(preview(old,a.pick,a.claim,a.evidence,a.key))
+        if a.rescue: print(recovery(old,a.claim,a.key,a.rescue,a.evidence))
+        else: print(preview(old,a.pick,a.claim,a.evidence,a.key))
         return
     if a.pick:
         print('CANDIDATE ONLY',candidate(d,a.pick) or 'NONE')
         return
     print(n,d['route'],d['main'])
+    print('MAIN',advice(d))
     for phase,rows in project(d).items():
         if rows: print(phase,', '.join(r[0] for r in rows))
+    if a.answer:
+        print('REQUESTS_MATCH')
     print('ТВОИ ДЕЙСТВИЯ\n'+'\n\n'.join(invites(d)))
 
 if __name__=='__main__':
