@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-1402-return",
+  "acquired_at": "2026-12-12T22:05:31.011Z",
+  "expires_at": "2026-12-12T22:10:31.011Z",
+  "heartbeat_at": "2026-12-12T22:05:31.011Z",
   "last_completed_at": "2026-12-12T22:03:56.308Z",
   "last_summary": "MAIN four-slot source and W/save accepted",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-RAW-SMALL-1402/r1"
 }
