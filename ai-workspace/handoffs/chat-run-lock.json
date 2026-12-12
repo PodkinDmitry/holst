@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-C1359",
+  "acquired_at": "2026-12-12T20:25:51.871Z",
+  "expires_at": "2026-12-12T20:28:51.871Z",
+  "heartbeat_at": "2026-12-12T20:25:51.871Z",
   "last_completed_at": "2026-12-12T20:24:47.667Z",
   "last_summary": "compact assembly audit return ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1359 actual terminal, wrapper correction and FLOW joins"
 }
