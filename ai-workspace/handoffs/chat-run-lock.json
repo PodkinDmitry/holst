@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-raw-observer-compact",
-  "acquired_at": "2026-12-12T22:57:11.664Z",
-  "expires_at": "2026-12-12T23:00:11.664Z",
-  "heartbeat_at": "2026-12-12T22:57:11.664Z",
-  "last_completed_at": "2026-12-12T22:56:02.653Z",
-  "last_summary": "MAIN raw observer increment",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:57:19.138Z",
+  "last_summary": "MAIN exact source increment",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Accept six returns and exact raw increment"
+  "task": null
 }
