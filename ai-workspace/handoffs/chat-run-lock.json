@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-DOT-PILOT-01-1231",
+  "acquired_at": "2026-12-12T12:49:48.694Z",
+  "expires_at": "2026-12-12T12:54:48.694Z",
+  "heartbeat_at": "2026-12-12T12:49:48.694Z",
   "last_completed_at": "2026-12-12T12:45:48.086Z",
   "last_summary": "LIFE r2 own claim released",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "publish one read-only independent Dot pilot mandate; preserve FLOW exactly"
 }
