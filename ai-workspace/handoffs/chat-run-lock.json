@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1190-status-receiver",
-  "acquired_at": "2026-12-12T08:57:16.552Z",
-  "expires_at": "2026-12-12T09:07:16.552Z",
-  "heartbeat_at": "2026-12-12T08:57:16.552Z",
-  "last_completed_at": "2026-12-12T03:22:59.344Z",
-  "last_summary": "§1189 status absence 30/30; §1188 scope closed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T08:57:26.416Z",
+  "last_summary": "§1190 receiver scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1190 status receiver reservation"
+  "task": null
 }
