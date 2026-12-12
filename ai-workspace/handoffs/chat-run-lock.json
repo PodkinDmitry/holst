@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-1160-20261212",
-  "acquired_at": "2026-12-12T00:33:31.978Z",
-  "expires_at": "2026-12-12T00:43:31.978Z",
-  "heartbeat_at": "2026-12-12T00:33:31.978Z",
-  "last_completed_at": "2026-12-12T00:30:30.042Z",
-  "last_summary": "§1159 terminal source derivative 23/23 verified; transport/lineage/runtime open; scope released",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T00:33:41.514Z",
+  "last_summary": "§1160 E receiver/transport scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1160 reserve E transport integration"
+  "task": null
 }
