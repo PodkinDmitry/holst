@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8",
+  "acquired_at": "2026-12-12T18:41:25.854Z",
+  "expires_at": "2026-12-12T18:44:25.854Z",
+  "heartbeat_at": "2026-12-12T18:41:25.854Z",
   "last_completed_at": "2026-12-12T17:32:12.359Z",
   "last_summary": "MAIN §1319 four returns and diagnostic verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-HEIGHT-TRACE-1319/r1"
 }
