@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-39092987181b4f07",
+  "acquired_at": "2026-12-12T20:28:22.892Z",
+  "expires_at": "2026-12-12T20:31:22.896Z",
+  "heartbeat_at": "2026-12-12T20:28:22.892Z",
   "last_completed_at": "2026-12-12T20:28:20.120Z",
   "last_summary": "E-UNION-1349/r1 return phase ended; see live",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-CUT-BOUNDARY-1359/r1"
 }
