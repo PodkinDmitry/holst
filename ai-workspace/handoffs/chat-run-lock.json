@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T1144Z-TREE",
-  "acquired_at": "2026-12-12T20:51:14.552Z",
-  "expires_at": "2026-12-12T20:54:14.552Z",
-  "heartbeat_at": "2026-12-12T20:51:14.552Z",
-  "last_completed_at": "2026-12-12T20:50:32.917Z",
-  "last_summary": "claim ended E-SOURCE-CENSUS-1366/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T20:51:20.999Z",
+  "last_summary": "C index recovery claim phase ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-INDEX-RECOVERY-1366/r1"
+  "task": null
 }
