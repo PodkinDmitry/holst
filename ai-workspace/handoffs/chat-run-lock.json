@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-native-join-1417",
-  "acquired_at": "2026-12-12T22:13:13.624Z",
-  "expires_at": "2026-12-12T22:16:13.624Z",
-  "heartbeat_at": "2026-12-12T22:13:13.624Z",
-  "last_completed_at": "2026-12-12T22:12:32.656Z",
-  "last_summary": "C-W-RECIPE-1408/r1 RETURN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:13:17.727Z",
+  "last_summary": "MAIN native join and E partials accepted",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Accept E/native returns and publish exact native join"
+  "task": null
 }
