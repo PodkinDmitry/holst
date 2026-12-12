@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8-patch-claim",
-  "acquired_at": "2026-12-12T22:27:48.779Z",
-  "expires_at": "2026-12-12T22:32:48.779Z",
-  "heartbeat_at": "2026-12-12T22:27:48.779Z",
-  "last_completed_at": "2026-12-12T22:27:06.601Z",
-  "last_summary": "C-IDB-BINARY-1421/r1 claim attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:27:55.342Z",
+  "last_summary": "§1429 E-PATCH-RAW-1421/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-PATCH-RAW-1421/r1"
+  "task": null
 }
