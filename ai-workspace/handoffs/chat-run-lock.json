@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1247-ENV-20261212T1350Z",
+  "acquired_at": "2026-12-12T13:52:04.536Z",
+  "expires_at": "2026-12-12T13:54:04.536Z",
+  "heartbeat_at": "2026-12-12T13:52:04.536Z",
   "last_completed_at": "2026-12-12T13:46:35.339Z",
   "last_summary": "POOL bulk review verified return; own CAS released",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ENV-1245/r1 return §1244, accept §1246, admission receipt"
 }
