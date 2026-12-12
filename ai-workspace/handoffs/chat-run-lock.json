@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-paired-source-compact",
+  "acquired_at": "2026-12-12T22:35:13.848Z",
+  "expires_at": "2026-12-12T22:38:13.848Z",
+  "heartbeat_at": "2026-12-12T22:35:13.848Z",
   "last_completed_at": "2026-12-12T22:34:01.928Z",
   "last_summary": "MAIN full four-slot source HOLD verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Accept verified returns/full paired HOLD"
 }
