@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1222-ai-bulk-exact",
+  "acquired_at": "2026-12-12T12:18:43.863Z",
+  "expires_at": "2026-12-12T12:26:43.863Z",
+  "heartbeat_at": "2026-12-12T12:18:43.863Z",
   "last_completed_at": "2026-12-12T12:09:54.794Z",
   "last_summary": "MAIN §1222 AI intake; bounded source work outside CAS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "publish bounded strict KB bulk correction and independent Life path"
 }
