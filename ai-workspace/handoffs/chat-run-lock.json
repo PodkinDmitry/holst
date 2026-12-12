@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-7C21-1296",
+  "acquired_at": "2026-12-12T18:44:32.928Z",
+  "expires_at": "2026-12-12T18:47:32.928Z",
+  "heartbeat_at": "2026-12-12T18:44:32.928Z",
   "last_completed_at": "2026-12-12T18:43:20.657Z",
   "last_summary": "E-TOAST-CONTEXT-1319/r1 claim verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LIFE-WRITER-1319/r1"
 }
