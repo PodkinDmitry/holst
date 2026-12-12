@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8",
-  "acquired_at": "2026-12-12T11:45:52.277Z",
-  "expires_at": "2026-12-12T11:48:52.277Z",
-  "heartbeat_at": "2026-12-12T11:45:52.277Z",
-  "last_completed_at": "2026-12-12T11:45:35.297Z",
-  "last_summary": "AI-S1204/r1 claim ended; see live",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T11:46:03.185Z",
+  "last_summary": "POOL STAND source binding returned; 6/6; actual admission OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "STAND-S1204/r1"
+  "task": null
 }
