@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-LOAD-1204-8b29",
+  "acquired_at": "2026-12-12T20:24:24.182Z",
+  "expires_at": "2026-12-12T20:27:24.182Z",
+  "heartbeat_at": "2026-12-12T20:24:24.182Z",
   "last_completed_at": "2026-12-12T20:24:12.557Z",
   "last_summary": "assembly audit return ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-ROOT-AUTH-1349/r1"
 }
