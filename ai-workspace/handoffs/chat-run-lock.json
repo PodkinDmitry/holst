@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8",
-  "acquired_at": "2026-12-12T13:25:51.387Z",
-  "expires_at": "2026-12-12T13:28:51.387Z",
-  "heartbeat_at": "2026-12-12T13:25:51.387Z",
-  "last_completed_at": "2026-12-12T13:23:45.553Z",
-  "last_summary": "Dot first bounded acceptance and DOT-PILOT-02 publication; FLOW unchanged",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T13:26:00.020Z",
+  "last_summary": "YT bulk exact candidate returned; own CAS released",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "YT-BULK-1234/r1"
+  "task": null
 }
