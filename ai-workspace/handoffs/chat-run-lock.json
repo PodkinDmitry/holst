@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T1144Z-TREE",
-  "acquired_at": "2026-12-12T18:45:47.453Z",
-  "expires_at": "2026-12-12T18:48:47.453Z",
-  "heartbeat_at": "2026-12-12T18:45:47.453Z",
-  "last_completed_at": "2026-12-12T18:44:38.659Z",
-  "last_summary": "LIFE-WRITER claim phase ended",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T18:45:56.173Z",
+  "last_summary": "C-GEOMETRY return phase ended; see live",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-GEOMETRY-1319/r1"
+  "task": null
 }
