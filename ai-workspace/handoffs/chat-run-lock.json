@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ENV-HARDSTOP-1254",
-  "acquired_at": "2026-12-12T14:33:57.476Z",
-  "expires_at": "2026-12-12T14:35:57.476Z",
-  "heartbeat_at": "2026-12-12T14:33:57.476Z",
-  "last_completed_at": "2026-12-12T14:30:44.488Z",
-  "last_summary": "§1253 account allowance evidence verified; hard-stop pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T14:34:04.678Z",
+  "last_summary": "§1254 hard-stop evidence and CI trigger finding verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "ENV-REUSE-1245 hard-stop evidence and exact old CI trigger scope"
+  "task": null
 }
