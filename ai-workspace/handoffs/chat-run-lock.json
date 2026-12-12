@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1233-life-integration",
-  "acquired_at": "2026-12-12T13:12:44.332Z",
-  "expires_at": "2026-12-12T13:17:44.332Z",
-  "heartbeat_at": "2026-12-12T13:12:44.332Z",
-  "last_completed_at": "2026-12-12T12:56:41.752Z",
-  "last_summary": "MAIN §1233 Life integration reserved; work outside CAS",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T13:12:55.425Z",
+  "last_summary": "MAIN bounded Life/KB integration accepted; see live",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish bounded Life/KB source integration and independent host video metadata task"
+  "task": null
 }
