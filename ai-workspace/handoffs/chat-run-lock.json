@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-7C21-1296",
+  "acquired_at": "2026-12-12T17:23:24.479Z",
+  "expires_at": "2026-12-12T17:26:24.479Z",
+  "heartbeat_at": "2026-12-12T17:23:24.479Z",
   "last_completed_at": "2026-12-12T17:22:54.301Z",
   "last_summary": "LIFE-CAPTURE claim phase ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-SEED-R-1309/r1"
 }
