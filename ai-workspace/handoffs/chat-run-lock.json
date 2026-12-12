@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-DOT-REVIEW-1238",
-  "acquired_at": "2026-12-12T13:23:32.135Z",
-  "expires_at": "2026-12-12T13:28:32.135Z",
-  "heartbeat_at": "2026-12-12T13:23:32.135Z",
-  "last_completed_at": "2026-12-12T13:21:10.192Z",
-  "last_summary": "§1237 G r2 RETURN verified; cross-kind collision witness",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T13:23:45.553Z",
+  "last_summary": "Dot first bounded acceptance and DOT-PILOT-02 publication; FLOW unchanged",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Dot bounded acceptance and second package; no FLOW change"
+  "task": null
 }
