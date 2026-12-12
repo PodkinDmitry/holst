@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-39092987181b4f07",
-  "acquired_at": "2026-12-12T17:27:30.984Z",
-  "expires_at": "2026-12-12T17:30:30.984Z",
-  "heartbeat_at": "2026-12-12T17:27:30.984Z",
-  "last_completed_at": "2026-12-12T17:25:07.101Z",
-  "last_summary": "LIFE-CAPTURE return phase ended; see live",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T17:27:40.438Z",
+  "last_summary": "C-SEED-T-1309/r1 RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-SEED-T-1309/r1"
+  "task": null
 }
