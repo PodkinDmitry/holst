@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-LOAD-1204-8b29",
+  "acquired_at": "2026-12-12T21:19:41.406Z",
+  "expires_at": "2026-12-12T21:22:41.406Z",
+  "heartbeat_at": "2026-12-12T21:19:41.406Z",
   "last_completed_at": "2026-12-12T21:19:37.417Z",
   "last_summary": "POOL §1384 C-SAVE-CLOSURE-1376/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-PRESAVE-SHAPE-1381/r1"
 }
