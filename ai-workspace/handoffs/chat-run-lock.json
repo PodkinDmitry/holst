@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-1164-20261212",
-  "acquired_at": "2026-12-12T01:02:22.506Z",
-  "expires_at": "2026-12-12T01:12:22.506Z",
-  "heartbeat_at": "2026-12-12T01:02:22.506Z",
-  "last_completed_at": "2026-12-12T00:57:46.058Z",
-  "last_summary": "§1163 MAIN writer/cache 31/31 verified; independent assignments retained, scope released",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T01:02:35.042Z",
+  "last_summary": "§1164 MAIN local sender scope reserved; E/G/LOCAL unchanged",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1164 reserve MAIN sender/legacy dispatch source delta"
+  "task": null
 }
