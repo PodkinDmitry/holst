@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-39092987181b4f07",
-  "acquired_at": "2026-12-12T11:45:29.330Z",
-  "expires_at": "2026-12-12T11:50:29.330Z",
-  "heartbeat_at": "2026-12-12T11:45:29.330Z",
-  "last_completed_at": "2026-12-12T11:45:10.250Z",
-  "last_summary": "E-AUDIT-1161/r1 RUN readback, release for isolated work",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T11:45:35.297Z",
+  "last_summary": "AI-S1204/r1 claim ended; see live",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "AI-S1204/r1"
+  "task": null
 }
