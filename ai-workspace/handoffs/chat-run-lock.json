@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2226Z-PROFILE-73B1",
-  "acquired_at": "2026-12-12T23:11:57.000Z",
-  "expires_at": "2026-12-12T23:14:57.000Z",
-  "heartbeat_at": "2026-12-12T23:11:57.000Z",
-  "last_completed_at": "2026-12-12T23:11:25.796Z",
-  "last_summary": "POOL native hook return attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:12:01.469Z",
+  "last_summary": "POOL native hook return retry complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-NATIVE-HOOK-SPEC-1465/r1"
+  "task": null
 }
