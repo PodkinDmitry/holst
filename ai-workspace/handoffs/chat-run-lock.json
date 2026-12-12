@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-20261212-1342",
-  "acquired_at": "2026-12-12T19:46:55.296Z",
-  "expires_at": "2026-12-12T19:49:55.296Z",
-  "heartbeat_at": "2026-12-12T19:46:55.296Z",
-  "last_completed_at": "2026-12-12T19:46:22.510Z",
-  "last_summary": "MAIN §1342 publication incomplete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T19:47:05.217Z",
+  "last_summary": "MAIN §1342 verified, admission OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1342 join/static/refill"
+  "task": null
 }
