@@ -102,6 +102,13 @@ def tags(s):
     need(isinstance(s,str) and s and set(s)<=ALL and len(s)==len(set(s)), 'BAD_AXIS')
     return set(s)
 
+def pending(d):
+    return {r[0] for r in d['cards'] if r[2] in {'RETURN','HANDOFF'}}
+
+def joining(d):
+    return (d['route']=='CLOSE' and d['gate']['mode']=='DO' and
+            any('JOIN='+k in d['reason'].split() for k in pending(d)))
+
 def audit(n,d,turn=False):
     g=d['gate']
     need(isinstance(g,dict) and set(g)=={'at','mode','axes','blocks','thin','rescue'},'GATE')
@@ -164,7 +171,7 @@ def audit(n,d,turn=False):
         need(len(thin)==4 and all(map(fact,thin)) and len(set(thin))==4,'WEAK_EXCEPTION')
     if turn and mode!='END':
         need(not review(d) or thin,'REFILL_OR_PROVE')
-        need(not any(r[2] in {'RETURN','HANDOFF'} for r in rows.values()),'UNPROCESSED_RETURN')
+        need(not pending(d) or joining(d),'UNPROCESSED_RETURN')
         if mode=='DO' and free(d)<LOW:
             need('§'+str(n) in d['reason'],'MISSING_REVIEW')
 
@@ -182,6 +189,14 @@ def manager_change(i,b,j,a,actor):
             audit(j,a,True)
         return
     audit(j,a,True)
+    if pending(a):
+        # Do not force one very large merge. Each decision must reduce the intake
+        # queue or record a distinct actual effect. A policy-only edit preserves it.
+        frozen=(actor=='ASTRA' and 'EVENT=POLICY' in a['reason'].split() and
+                all(r in a['cards'] for r in b['cards']))
+        received={v for v in a['reason'].split() if re.fullmatch(r'EVENT=RECEIPT-[A-Za-z0-9._-]+',v)}
+        need(frozen or bool(pending(b)-pending(a)) or bool(received-set(b['reason'].split())),
+             'NO_JOIN_PROGRESS')
     need(a['gate']['at']>b['gate']['at'],'STALE_REVIEW')
     if actor=='MAIN' and a['gate']['mode']=='DO' and a['flat']<2:
         need(a['flat']==b['flat']+1 or
@@ -207,10 +222,14 @@ def worker_change(b,a,actor,extra):
          any(r[2] in {'RETURN','HANDOFF'} for r in a['cards'])),'MAIN_ROUTE')
     if extra:
         need(len(extra)==1 and free(b)==0 and bb['mode']=='DO' and bb['rescue']!='-' and
-             not any(r[2] in {'RETURN','HANDOFF'} for r in b['cards']) and
              b['cards']==[r for r in a['cards'] if r[0] not in extra],'RESCUE_CLOSED')
         key=next(iter(extra))
         row=next(r for r in a['cards'] if r[0]==key)
+        if pending(b):
+            targets={('CHECK-'+r[0]) for r in b['cards'] if r[2]=='RETURN' and
+                     not r[0].startswith('CHECK-') and r[3]!=actor}
+            need(key in targets and ' VERIFY ' in bb['rescue'] and aa['axes'][key]=='V',
+                 'PEER_CHECK_ONLY')
         need(key.startswith('CHECK-') and row[1:4]==['POOL','RUN',actor] and
              row[4]==bb['rescue'] and aa['axes'][key] in {'T','V'} and
              tagged(row[6],('PIN','GAP','NEG','USE')),'RESCUE_SCOPE')
@@ -225,9 +244,9 @@ def compact(s):
 def advice(d):
     p=project(d)
     todo=[]
-    if p['RETURN'] or p['HANDOFF']: todo.append('СВЕСТИ')
+    if pending(d): todo.append('СВЕСТИ '+str(len(pending(d)))+' · можно частями с JOIN=ID')
     if review(d) and d['gate']['mode']!='END': todo.append('ПОПОЛНИТЬ ИЛИ ДОКАЗАТЬ')
-    if not free(d) and d['gate']['rescue']!='-' and not (p['RETURN'] or p['HANDOFF']):
+    if not free(d) and d['gate']['rescue']!='-' and (not pending(d) or ' VERIFY ' in d['gate']['rescue']):
         todo.append('ДОПУЩЕН УЗКИЙ КОНТРОЛЬ '+d['gate']['rescue'])
     return ' · '.join(todo) or 'ПРОДОЛЖАТЬ'
 
@@ -351,7 +370,7 @@ def invites(d):
 def answer(d,s):
     if d['gate']['mode']!='END' and review(d):
         need(d['gate']['thin'],'REFILL_OR_PROVE')
-    need(not any(r[2] in {'RETURN','HANDOFF'} for r in d['cards']),'UNPROCESSED_RETURN')
+    need(not pending(d) or joining(d),'UNPROCESSED_RETURN')
     # Check the actual visible plain-text action block, not a model-supplied count.
     need(s.count('ТВОИ ДЕЙСТВИЯ')==1,'ACTION_BLOCK')
     body=s.split('ТВОИ ДЕЙСТВИЯ')[1].strip()
@@ -374,6 +393,7 @@ def cli():
     p.add_argument('--key')
     p.add_argument('--compact',action='store_true',help='both inputs are [section,flow], no remote SHA assertion')
     p.add_argument('--rescue',metavar='GOAL')
+    p.add_argument('--axis',choices=['T','V'],default='T')
     a=p.parse_args()
     raw=a.live.read_bytes()
     old=compact(raw.decode()) if a.compact else parse(raw.decode(),legacy=bool(a.next and a.actor=='ASTRA'))
@@ -383,7 +403,7 @@ def cli():
         validate_change(old,new,a.actor)
     n,d=new
     if a.answer:
-        if review(d) and d['gate']['mode']!='END':
+        if (review(d) or pending(d)) and d['gate']['mode']!='END':
             need(n==d['gate']['at'],'REVIEW_SINCE_WORKER')
         answer(d,a.answer.read_text(encoding='utf-8'))
     need(not a.rescue or (a.claim and a.pick=='POOL' and a.key and a.evidence),'RESCUE_FIELDS')
@@ -392,7 +412,7 @@ def cli():
     if a.claim:
         need(a.pick and not a.next and not a.answer,'USE_PICK_ONLY')
         print('PROPOSAL ONLY')
-        if a.rescue: print(recovery(old,a.claim,a.key,a.rescue,a.evidence))
+        if a.rescue: print(recovery(old,a.claim,a.key,a.rescue,a.evidence,a.axis))
         else: print(preview(old,a.pick,a.claim,a.evidence,a.key))
         return
     if a.pick:
