@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-native-join-final",
+  "acquired_at": "2026-12-12T22:14:51.107Z",
+  "expires_at": "2026-12-12T22:17:51.107Z",
+  "heartbeat_at": "2026-12-12T22:14:51.107Z",
   "last_completed_at": "2026-12-12T22:14:30.928Z",
   "last_summary": "return not committed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Accept five returns and publish native join"
 }
