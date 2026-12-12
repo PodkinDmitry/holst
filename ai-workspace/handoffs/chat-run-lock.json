@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8",
-  "acquired_at": "2026-12-12T13:46:29.165Z",
-  "expires_at": "2026-12-12T13:49:29.165Z",
-  "heartbeat_at": "2026-12-12T13:46:29.165Z",
-  "last_completed_at": "2026-12-12T13:45:54.677Z",
-  "last_summary": "ASTRA §1245 MAIN-ENV priority published, no runtime or receipt inferred.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T13:46:35.339Z",
+  "last_summary": "POOL bulk review verified return; own CAS released",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "BULK-REVIEW-1241/r1"
+  "task": null
 }
