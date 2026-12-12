@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1197-status-portable",
+  "acquired_at": "2026-12-12T10:10:46.330Z",
+  "expires_at": "2026-12-12T10:20:46.330Z",
+  "heartbeat_at": "2026-12-12T10:10:46.330Z",
   "last_completed_at": "2026-12-12T09:35:03.629Z",
   "last_summary": "§1196 status queue 25/25; §1195 scope closed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1197 status portable reservation"
 }
