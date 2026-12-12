@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-1166-20261212",
-  "acquired_at": "2026-12-12T01:12:27.614Z",
-  "expires_at": "2026-12-12T01:22:27.614Z",
-  "heartbeat_at": "2026-12-12T01:12:27.614Z",
-  "last_completed_at": "2026-12-12T01:09:57.909Z",
-  "last_summary": "§1165 MAIN legacy sender/host delta 20/20 verified; §1164 scope closed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T01:12:38.675Z",
+  "last_summary": "§1166 MAIN versioned proof reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1166 reserve versioned first leg proof"
+  "task": null
 }
