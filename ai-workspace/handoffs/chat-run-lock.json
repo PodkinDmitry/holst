@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T1144Z-TREE",
+  "acquired_at": "2026-12-12T21:07:01.201Z",
+  "expires_at": "2026-12-12T21:10:01.201Z",
+  "heartbeat_at": "2026-12-12T21:07:01.201Z",
   "last_completed_at": "2026-12-12T21:06:45.958Z",
   "last_summary": "MAIN actual HEIGHT terminal verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-OVERLAY-RECOVERY-1376/r1"
 }
