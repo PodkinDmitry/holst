@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-G-ARCHIVE1161-r2-20261212T1314Z",
-  "acquired_at": "2026-12-12T13:21:00.252Z",
-  "expires_at": "2026-12-12T13:26:00.252Z",
-  "heartbeat_at": "2026-12-12T13:21:00.252Z",
-  "last_completed_at": "2026-12-12T13:17:35.911Z",
-  "last_summary": "YT bulk own claim released",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T13:21:10.192Z",
+  "last_summary": "§1237 G r2 RETURN verified; cross-kind collision witness",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "G-ARCHIVE-1161/r2"
+  "task": null
 }
