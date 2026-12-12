@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2207Z-OSTERM",
+  "acquired_at": "2026-12-12T22:47:47.436Z",
+  "expires_at": "2026-12-12T22:50:47.436Z",
+  "heartbeat_at": "2026-12-12T22:47:47.436Z",
   "last_completed_at": "2026-12-12T22:46:45.635Z",
   "last_summary": "MAIN value custody join",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-PATCH-REST-1452/r1"
 }
