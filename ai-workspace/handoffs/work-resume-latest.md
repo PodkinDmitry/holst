@@ -1,173 +1,11 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1299 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1294-1295](archive/work-resume-1294-through-1295.md) exact `673fd125afa9c3772c01f0eb9021c447b38d81df`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903. Other SOL_STATE/WORK_EXECUTION UNKNOWN. No automatic trigger.
+**CHECKPOINT_SECTION=1300 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1294-1295](archive/work-resume-1294-through-1295.md) exact `673fd125afa9c3772c01f0eb9021c447b38d81df`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903. Other SOL_STATE/WORK_EXECUTION UNKNOWN. No automatic trigger.
 **§1278 P0 closed, L2 only.** [CI 48995665941](https://github.com/PodkinDmitry/xod-private/actions/runs/48995665941) job150700130186 attempt1 head40f1acca3a63c44ab71f15ad2aa15344f23f011d success exit0, protected browser and cleanup PASS. Isolated yt.js feedback c49dc33ad8591d649c2eb54d3d7324db7a77c473b2501c9f4fdfec2d18f5ca3b pending/reject/synthetic/recycled PASS. Not integrated. Full E, real receiver and L3 OPEN.
 **§1280 P3 C-PERF-HARNESS-1101.** MAIN owns CI, real transport/admission/controls. tests/board_perf1101.py Git645a5fab3f737afa4b979aa05e5dc933ae26442f + §§1146/47 → runner SHA256fc67ed4c1d2d70934850f3a9851b7218a911744f07dc2d6292b611df13b3c4ad. R/T trees and nine R blobs verified, ZIPs not recovered. Manifest §1153 admitted=false. Motion 504s exceeds E cap480. C-specific bound, common settings/refresh and actual measurement OPEN. No Linux private memory claim.
 **FLOW-2 §§1289,1296 · [worker §0.10.4](../protocols/xod-autonomous-worker.md) и [проверка](../tools/xod_flow.py).** MAIN первым делом сводит готовое. Можно частями, при остатке JOIN=ID следующего RETURN. Не ждать всех. Параллельно свой шаг C и все полезные выдачи. Если READY < 2, пополнить либо доказать thin на этот ход. Без Python — числа и факты. Независимый подхват только по worker и gate, WIP1. Чужие строки не терять. Общая команда POOL × READY, затем MAIN. Мандаты §§1279,1289,1296 через индекс.
 <!-- XOD_FLOW_V1 -->
 ```json
-{
-  "main": "P3 MAIN C-PERF-HARNESS-1101 · §1297 guarded C preflight and conditional measurement pending",
-  "route": "CLOSE",
-  "flat": 0,
-  "split": "POOL",
-  "reason": "§1297 ACCEPT=C-INPUT-1279/r1,C-PAIR-1279/r1 plus five bounded returns; exact detached candidate verified, MAIN sole trigger.",
-  "cards": [
-    [
-      "E-TOAST-1279/r1",
-      "POOL",
-      "DONE",
-      "POOL-dea5312149ae41e8",
-      "§1279 · E-TOAST",
-      "E · Два быстрых действия в одном окне",
-      "ACCEPT=E-TOAST-1279/r1 §1284 exact callback counterexample reproduced; old success hides unresolved warning. Model only, repair OPEN."
-    ],
-    [
-      "C-INPUT-1279/r1",
-      "POOL",
-      "DONE",
-      "POOL-39092987181b4f07",
-      "§1279 · C-INPUT",
-      "C · Подготовить точную доставку исходной версии R",
-      "ACCEPT=C-INPUT-1279/r1 §1287 R verifier 9/9 replayed; applied 642/9/24 exact source pins; build pending."
-    ],
-    [
-      "C-PAIR-1279/r1",
-      "POOL",
-      "DONE",
-      "POOL-LOAD-1204-8b29",
-      "§1279 · C-PAIR",
-      "C · Сопоставить условия двух измерений",
-      "ACCEPT=C-PAIR-1279/r1 §1288 17/17 record checks replayed; same settings and nonaliasing gates applied; admission pending."
-    ],
-    [
-      "G-ORIGIN-1279/r1",
-      "POOL",
-      "DONE",
-      "POOL-20261212T1144Z-TREE",
-      "§1279 · G-ORIGIN",
-      "G · Проверить связь исходного описания с записью до импорта",
-      "ACCEPT=G-ORIGIN-1279/r1 §1290 10/10 copied exact slice replay; independent cut authority and actual restore OPEN."
-    ],
-    [
-      "LIFE-SAVE-1279/r1",
-      "POOL",
-      "DONE",
-      "POOL-dea5312149ae41e8",
-      "§1279 · LIFE-SAVE",
-      "Life · Проверить ручное сохранение после автоматического",
-      "ACCEPT=LIFE-SAVE-1279/r1 §1291 7/7 excerpt controls replayed; third edit loses auto property; provenance/physical save OPEN."
-    ],
-    [
-      "C-OUTPUT-1289/r1",
-      "POOL",
-      "DONE",
-      "POOL-20261212T1144Z-TREE",
-      "§1289 · T tests/board_perf1101.py + §§1146/47,1280",
-      "C · Проверить целостность итогового отчёта до сравнения",
-      "ACCEPT=C-OUTPUT-1289/r1 §1294 20 synthetic groups replayed; require ordered14 contexts/48 windows/24 comparisons, no partial."
-    ],
-    [
-      "C-WINDOW-1289/r1",
-      "POOL",
-      "DONE",
-      "POOL-dea5312149ae41e8",
-      "§1289 · T tests/board_perf1101.py, frame_stats",
-      "C · Проверить границы соседних окон измерения",
-      "ACCEPT=C-WINDOW-1289/r1 §1295 4/4 excerpt checks replayed; cross-window interval duplication possible; do not pool counts/quantiles."
-    ],
-    [
-      "C-BIND-1296/r1",
-      "POOL",
-      "RUN",
-      "POOL-20261212T1144Z-TREE",
-      "§1296 · C-BIND",
-      "C · Связать отчёт с точным запуском",
-      "§1298 T 645a5fab3f737afa4b979aa05e5dc933ae26442f; §1297 W bf41b5faece290200e2e87bd945f6339e01e9244; §1296 mandate and prior §1294/1297 accepted boundaries"
-    ],
-    [
-      "C-SAVE-1296/r1",
-      "POOL",
-      "RUN",
-      "POOL-7C21-1296",
-      "§1296 · C-SAVE",
-      "C · Проверить доказательство сохранения в контрольных попытках",
-      "§1299 · HAO2.24.29 verified, §§1296,1280,1294,1146–47; C base Git645a5fab3f737afa4b979aa05e5dc933ae26442f L63–69,181–197, unchanged in derivative fc67ed4c1d2d70934850f3a9851b7218a911744f07dc2d6292b611df13b3c4ad"
-    ],
-    [
-      "C-TRACE-1296/r1",
-      "POOL",
-      "READY",
-      "-",
-      "§1296 · C-TRACE",
-      "C · Сверить длинный кадр с исходной шкалой",
-      "§1296 OPEN"
-    ],
-    [
-      "E-TOAST-FIX-1297/r1",
-      "POOL",
-      "READY",
-      "-",
-      "§1297 E-TOAST-FIX",
-      "E · Сохранить важное предупреждение",
-      "§1297 OPEN"
-    ],
-    [
-      "LIFE-INTENT-1297/r1",
-      "POOL",
-      "READY",
-      "-",
-      "§1297 LIFE-INTENT",
-      "Life · Отличить явное изменение от старого черновика",
-      "§1297 OPEN"
-    ]
-  ],
-  "gate": {
-    "at": 1297,
-    "mode": "DO",
-    "axes": {
-      "@": "CX",
-      "C-BIND-1296/r1": "CIV",
-      "C-SAVE-1296/r1": "CV",
-      "C-TRACE-1296/r1": "CV",
-      "E-TOAST-FIX-1297/r1": "ET",
-      "LIFE-INTENT-1297/r1": "NT"
-    },
-    "blocks": [
-      [
-        "A",
-        "MAIN-A",
-        "§1090 нет полного внешнего наблюдателя",
-        "независимый учёт событий до старта"
-      ],
-      [
-        "B",
-        "MAIN-B",
-        "§1099 нет среза до HTTP",
-        "независимый снимок и декодер хранилищ"
-      ],
-      [
-        "D",
-        "MAIN-D",
-        "§1130 нет независимого источника полномочий",
-        "подтверждённая внешняя граница полномочий"
-      ],
-      [
-        "F",
-        "MAIN-F",
-        "§1123 нет допуска физического сбоя",
-        "контролируемый обрыв и откат"
-      ],
-      [
-        "G",
-        "MAIN-G",
-        "§1290 missing independent original cut authority",
-        "admitted original manifest/source/cut"
-      ]
-    ],
-    "thin": [],
-    "rescue": "-"
-  }
-}
+{"main":"P3 MAIN C-PERF-HARNESS-1101 · §1297 guarded C preflight and conditional measurement pending","route":"CLOSE","flat":0,"split":"POOL","reason":"§1297 ACCEPT=C-INPUT-1279/r1,C-PAIR-1279/r1 plus five bounded returns; exact detached candidate verified, MAIN sole trigger.","cards":[["E-TOAST-1279/r1","POOL","DONE","POOL-dea5312149ae41e8","§1279 · E-TOAST","E · Два быстрых действия в одном окне","ACCEPT=E-TOAST-1279/r1 §1284 exact callback counterexample reproduced; old success hides unresolved warning. Model only, repair OPEN."],["C-INPUT-1279/r1","POOL","DONE","POOL-39092987181b4f07","§1279 · C-INPUT","C · Подготовить точную доставку исходной версии R","ACCEPT=C-INPUT-1279/r1 §1287 R verifier 9/9 replayed; applied 642/9/24 exact source pins; build pending."],["C-PAIR-1279/r1","POOL","DONE","POOL-LOAD-1204-8b29","§1279 · C-PAIR","C · Сопоставить условия двух измерений","ACCEPT=C-PAIR-1279/r1 §1288 17/17 record checks replayed; same settings and nonaliasing gates applied; admission pending."],["G-ORIGIN-1279/r1","POOL","DONE","POOL-20261212T1144Z-TREE","§1279 · G-ORIGIN","G · Проверить связь исходного описания с записью до импорта","ACCEPT=G-ORIGIN-1279/r1 §1290 10/10 copied exact slice replay; independent cut authority and actual restore OPEN."],["LIFE-SAVE-1279/r1","POOL","DONE","POOL-dea5312149ae41e8","§1279 · LIFE-SAVE","Life · Проверить ручное сохранение после автоматического","ACCEPT=LIFE-SAVE-1279/r1 §1291 7/7 excerpt controls replayed; third edit loses auto property; provenance/physical save OPEN."],["C-OUTPUT-1289/r1","POOL","DONE","POOL-20261212T1144Z-TREE","§1289 · T tests/board_perf1101.py + §§1146/47,1280","C · Проверить целостность итогового отчёта до сравнения","ACCEPT=C-OUTPUT-1289/r1 §1294 20 synthetic groups replayed; require ordered14 contexts/48 windows/24 comparisons, no partial."],["C-WINDOW-1289/r1","POOL","DONE","POOL-dea5312149ae41e8","§1289 · T tests/board_perf1101.py, frame_stats","C · Проверить границы соседних окон измерения","ACCEPT=C-WINDOW-1289/r1 §1295 4/4 excerpt checks replayed; cross-window interval duplication possible; do not pool counts/quantiles."],["C-BIND-1296/r1","POOL","RUN","POOL-20261212T1144Z-TREE","§1296 · C-BIND","C · Связать отчёт с точным запуском","§1298 T 645a5fab3f737afa4b979aa05e5dc933ae26442f; §1297 W bf41b5faece290200e2e87bd945f6339e01e9244; §1296 mandate and prior §1294/1297 accepted boundaries"],["C-SAVE-1296/r1","POOL","RUN","POOL-7C21-1296","§1296 · C-SAVE","C · Проверить доказательство сохранения в контрольных попытках","§1299 · HAO2.24.29 verified, §§1296,1280,1294,1146–47; C base Git645a5fab3f737afa4b979aa05e5dc933ae26442f L63–69,181–197, unchanged in derivative fc67ed4c1d2d70934850f3a9851b7218a911744f07dc2d6292b611df13b3c4ad"],["C-TRACE-1296/r1","POOL","RUN","POOL-dea5312149ae41e8","§1296 · C-TRACE","C · Сверить длинный кадр с исходной шкалой","§1300 exact §1296 mandate, T base645a5fab3f737afa4b979aa05e5dc933ae26442f trace_final/window raw/frame_stats; §§1146/47 only manifest/launch; §§1294–95 accepted no replay"],["E-TOAST-FIX-1297/r1","POOL","READY","-","§1297 E-TOAST-FIX","E · Сохранить важное предупреждение","§1297 OPEN"],["LIFE-INTENT-1297/r1","POOL","READY","-","§1297 LIFE-INTENT","Life · Отличить явное изменение от старого черновика","§1297 OPEN"]],"gate":{"at":1297,"mode":"DO","axes":{"@":"CX","C-BIND-1296/r1":"CIV","C-SAVE-1296/r1":"CV","C-TRACE-1296/r1":"CV","E-TOAST-FIX-1297/r1":"ET","LIFE-INTENT-1297/r1":"NT"},"blocks":[["A","MAIN-A","§1090 нет полного внешнего наблюдателя","независимый учёт событий до старта"],["B","MAIN-B","§1099 нет среза до HTTP","независимый снимок и декодер хранилищ"],["D","MAIN-D","§1130 нет независимого источника полномочий","подтверждённая внешняя граница полномочий"],["F","MAIN-F","§1123 нет допуска физического сбоя","контролируемый обрыв и откат"],["G","MAIN-G","§1290 missing independent original cut authority","admitted original manifest/source/cut"]],"thin":[],"rescue":"-"}}
 ```
 <!-- /XOD_FLOW_V1 -->
 **ENV-REUSE-1245 §1252.** §§1253–58 hard-zero блокировка доплат подтверждена в прежней области, баланс и фактическое списание UNKNOWN. Для каждого запуска свежие HEAD/identity/budget/trigger/side effects/limits и terminal receipt. Не повторять эффект. §1259 P1 PASS 48988539945. Feed PASS 48993749974, marker 48994806918. C отдельно.
@@ -442,3 +280,7 @@ POOL-20261212T1144Z-TREE; live HAO2.24.29 SHA256 c76399b7fc2b166e71471c347d85911
 
 ## 1299. POOL C-SAVE-1296/r1 — START
 POOL-7C21-1296; §1299 · HAO2.24.29 verified, §§1296,1280,1294,1146–47; C base Git645a5fab3f737afa4b979aa05e5dc933ae26442f L63–69,181–197, unchanged in derivative fc67ed4c1d2d70934850f3a9851b7218a911744f07dc2d6292b611df13b3c4ad. Synthetic saved-oracle/control evidence only. FLOW-2 manual READY 3, OFFER 0, RUN 2, RETURN/HANDOFF 0; own step C-SAVE, gate unchanged. MAIN accepts. No runtime or product change.
+
+
+## 1300. POOL — C-TRACE-1296/r1 RUN
+POOL-dea5312149ae41e8, USER ATR §§1296–97. HAO2.24.29 raw1310326B SHA256c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f local parse; AGENTS9f8c4cf3ae6ec737129e859e1388a68128d69ec0 worker e4655cfb4be12cf9617ac2b9ea8cd47ee4055fa0 response4f4b912410b1fae930ffc3d48f5ee01870a40ed4 checker c7948d00bc4c343349a495b2a15c17771e1ab9fa. Other executors won C-BIND and C-SAVE; first remaining C-TRACE. Exact base runner645a5fab3f737afa4b979aa05e5dc933ae26442f trace_final and window raw/frame_stats; §§1146/47 admission/launch only, final §1280 pin. Distinct identity linkage of raw window prefixes to final context, equal rare counts with same/different interval identity, no §§1294–95 replay. No product/workflow/runtime/CI/Work/Codex/browser/PC/real data/new rights/spend/release. Other SOL/WORK UNKNOWN. Own row only, gate preserved; targeted manual transition, Python checker not executed. Work outside CAS.
