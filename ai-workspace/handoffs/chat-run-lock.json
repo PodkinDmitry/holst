@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-C1377",
+  "acquired_at": "2026-12-12T21:05:02.839Z",
+  "expires_at": "2026-12-12T21:08:02.839Z",
+  "heartbeat_at": "2026-12-12T21:05:02.839Z",
   "last_completed_at": "2026-12-12T21:04:04.149Z",
   "last_summary": "MAIN §1376 candidate/accept verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "actual height-site conditional run receipt"
 }
