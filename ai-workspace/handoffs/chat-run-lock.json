@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1184-status-terminal",
+  "acquired_at": "2026-12-12T02:55:52.954Z",
+  "expires_at": "2026-12-12T03:05:52.954Z",
+  "heartbeat_at": "2026-12-12T02:55:52.954Z",
   "last_completed_at": "2026-12-12T02:54:32.939Z",
   "last_summary": "§1183 status KB second leg 29/29; §1182 scope closed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1184 status terminal reservation"
 }
