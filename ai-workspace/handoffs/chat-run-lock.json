@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ENV-1261-E-RECEIPT",
-  "acquired_at": "2026-12-12T15:20:01.438Z",
-  "expires_at": "2026-12-12T15:22:01.438Z",
-  "heartbeat_at": "2026-12-12T15:20:01.438Z",
-  "last_completed_at": "2026-12-12T15:18:51.210Z",
-  "last_summary": "§1260 verified exact E1140 pending effect; not triggered",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T15:20:09.802Z",
+  "last_summary": "§1261 actual E1140 run48990669004 completed/failure; trigger consumed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-ENV-1245 record actual E1140 run receipt"
+  "task": null
 }
