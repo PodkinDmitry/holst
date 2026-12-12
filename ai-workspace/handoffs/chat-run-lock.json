@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8",
+  "acquired_at": "2026-12-12T18:49:00.989Z",
+  "expires_at": "2026-12-12T18:52:00.989Z",
+  "heartbeat_at": "2026-12-12T18:49:00.989Z",
   "last_completed_at": "2026-12-12T18:47:40.935Z",
   "last_summary": "LIFE-WRITER return phase ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-HEIGHT-TRACE-1319/r1"
 }
