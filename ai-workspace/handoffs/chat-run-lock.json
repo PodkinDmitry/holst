@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-root-caller-claim",
+  "acquired_at": "2026-12-12T22:38:28.592Z",
+  "expires_at": "2026-12-12T22:43:28.592Z",
+  "heartbeat_at": "2026-12-12T22:38:28.592Z",
   "last_completed_at": "2026-12-12T22:38:24.066Z",
   "last_summary": "C-PROVIDER-FRAME-1436/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-ROOT-CALLER-1436/r1"
 }
