@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8-1369-join-return",
-  "acquired_at": "2026-12-12T20:55:22.564Z",
-  "expires_at": "2026-12-12T21:00:22.564Z",
-  "heartbeat_at": "2026-12-12T20:55:22.564Z",
-  "last_completed_at": "2026-12-12T20:52:04.902Z",
-  "last_summary": "MAIN actual terminal verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T20:55:31.802Z",
+  "last_summary": "POOL §1373 C-ROOT-BOUND-JOIN-1366/r1 RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-ROOT-BOUND-JOIN-1366/r1"
+  "task": null
 }
