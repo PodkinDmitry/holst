@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8-1342-join-claim",
-  "acquired_at": "2026-12-12T19:53:03.355Z",
-  "expires_at": "2026-12-12T19:58:03.355Z",
-  "heartbeat_at": "2026-12-12T19:53:03.355Z",
-  "last_completed_at": "2026-12-12T19:52:19.312Z",
-  "last_summary": "claim not committed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T19:53:09.466Z",
+  "last_summary": "POOL §1344 C-RECEIPT-JOIN-1342/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-RECEIPT-JOIN-1342/r1"
+  "task": null
 }
