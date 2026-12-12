@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8-1336-return",
-  "acquired_at": "2026-12-12T19:21:07.192Z",
-  "expires_at": "2026-12-12T19:26:07.192Z",
-  "heartbeat_at": "2026-12-12T19:21:07.192Z",
-  "last_completed_at": "2026-12-12T19:17:28.738Z",
-  "last_summary": "MAIN §1335 verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T19:21:17.248Z",
+  "last_summary": "POOL §1336 LIFE-AUTHORITY-1328/r1 RETURN verified; reported negative, raw test evidence OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LIFE-AUTHORITY-1328/r1"
+  "task": null
 }
