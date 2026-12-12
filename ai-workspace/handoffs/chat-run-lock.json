@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-1154-SCOPE2",
-  "acquired_at": "2026-12-12T00:02:34.068Z",
-  "expires_at": "2026-12-12T00:12:34.068Z",
-  "heartbeat_at": "2026-12-12T00:02:34.068Z",
-  "last_completed_at": "2026-12-11T23:58:47.618Z",
-  "last_summary": "§1154 E local scope reserved; implementation pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T00:02:39.771Z",
+  "last_summary": "§1154 extended local scope; implementation pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1154 extend exact local E scope for receipt classification"
+  "task": null
 }
