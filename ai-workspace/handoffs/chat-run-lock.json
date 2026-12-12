@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-1336-return",
+  "acquired_at": "2026-12-12T19:21:07.192Z",
+  "expires_at": "2026-12-12T19:26:07.192Z",
+  "heartbeat_at": "2026-12-12T19:21:07.192Z",
   "last_completed_at": "2026-12-12T19:17:28.738Z",
   "last_summary": "MAIN §1335 verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LIFE-AUTHORITY-1328/r1"
 }
