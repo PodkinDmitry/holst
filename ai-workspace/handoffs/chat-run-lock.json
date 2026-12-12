@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "XOD-MAIN-20261212-0230-recovery-1177",
-  "acquired_at": "2026-12-12T02:30:00Z",
-  "expires_at": "2026-12-12T02:40:00Z",
-  "heartbeat_at": "2026-12-12T02:30:00Z",
-  "last_completed_at": "2026-12-12T02:20:44.615Z",
-  "last_summary": "§1176 MAIN moment transport/cache24/24 verified; §1175 scope closed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T02:30:00Z",
+  "last_summary": "§1177 MAIN cumulative recovery and 4 status gap observations verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1177 MAIN recovery and status source evidence publication"
+  "task": null
 }
