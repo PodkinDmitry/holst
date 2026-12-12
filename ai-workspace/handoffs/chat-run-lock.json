@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-os-start-return-compact",
+  "acquired_at": "2026-12-12T22:14:58.737Z",
+  "expires_at": "2026-12-12T22:19:58.737Z",
+  "heartbeat_at": "2026-12-12T22:14:58.737Z",
   "last_completed_at": "2026-12-12T22:14:55.305Z",
   "last_summary": "MAIN native join and five returns",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-OS-START-1408/r1"
 }
