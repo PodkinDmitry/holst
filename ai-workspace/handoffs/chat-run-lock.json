@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2209Z-IDB",
+  "acquired_at": "2026-12-12T22:09:28.355Z",
+  "expires_at": "2026-12-12T22:12:28.355Z",
+  "heartbeat_at": "2026-12-12T22:09:28.355Z",
   "last_completed_at": "2026-12-12T22:09:04.670Z",
   "last_summary": "POOL OSTERM claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-IDB-WITNESS-1408/r1"
 }
