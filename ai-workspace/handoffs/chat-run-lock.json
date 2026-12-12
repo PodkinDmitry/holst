@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1389-merge-returns",
-  "acquired_at": "2026-12-12T21:28:00.100Z",
-  "expires_at": "2026-12-12T21:31:00.100Z",
-  "heartbeat_at": "2026-12-12T21:28:00.100Z",
-  "last_completed_at": "2026-12-12T21:26:09.234Z",
-  "last_summary": "C-PRESAVE-SHAPE-1381/r1 RETURN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T21:28:43.699Z",
+  "last_summary": "MAIN §1389 accepted returns and source merge",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Accept §1386/1387/1388 and publish source merge/next scopes"
+  "task": null
 }
