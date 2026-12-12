@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ENV-1266-RECEIPT",
+  "acquired_at": "2026-12-12T15:36:14.311Z",
+  "expires_at": "2026-12-12T15:38:14.311Z",
+  "heartbeat_at": "2026-12-12T15:36:14.311Z",
   "last_completed_at": "2026-12-12T15:35:02.356Z",
   "last_summary": "§1265 scratch partial PASS; effective mount correction pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ENV-1245 actual corrected scratch run receipt"
 }
