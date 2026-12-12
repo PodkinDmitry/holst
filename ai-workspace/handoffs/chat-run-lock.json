@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-ATOMIC-1421-f83a",
+  "acquired_at": "2026-12-12T22:40:27.378Z",
+  "expires_at": "2026-12-12T22:43:27.378Z",
+  "heartbeat_at": "2026-12-12T22:40:27.378Z",
   "last_completed_at": "2026-12-12T22:39:35.925Z",
   "last_summary": "POOL settlement return attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-PROFILE-REST-1436/r1"
 }
