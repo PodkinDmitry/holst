@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-E-1156-20261212",
+  "acquired_at": "2026-12-12T00:14:45.947Z",
+  "expires_at": "2026-12-12T00:24:45.947Z",
+  "heartbeat_at": "2026-12-12T00:14:45.947Z",
   "last_completed_at": "2026-12-12T00:12:32.813Z",
   "last_summary": "§1155 actual E partial source delta 25/25 verified; KB/observer/runtime open; scope released",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1156 reserve isolated KB leg"
 }
