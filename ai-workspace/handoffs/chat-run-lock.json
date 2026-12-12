@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ENV-1265-EFFECTIVE",
+  "acquired_at": "2026-12-12T15:34:54.799Z",
+  "expires_at": "2026-12-12T15:36:54.799Z",
+  "heartbeat_at": "2026-12-12T15:34:54.799Z",
   "last_completed_at": "2026-12-12T15:32:19.858Z",
   "last_summary": "§1264 exact bounded scratch correction pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ENV-1245 scratch PASS partial and effective mount correction"
 }
