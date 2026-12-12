@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1180-status-primary",
+  "acquired_at": "2026-12-12T02:46:30.084Z",
+  "expires_at": "2026-12-12T02:56:30.084Z",
+  "heartbeat_at": "2026-12-12T02:46:30.084Z",
   "last_completed_at": "2026-12-12T02:40:54.462Z",
   "last_summary": "§1180 MAIN primary source reservation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1181 status primary return"
 }
