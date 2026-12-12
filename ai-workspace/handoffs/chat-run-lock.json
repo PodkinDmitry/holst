@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-E-1176-20261212",
+  "acquired_at": "2026-12-12T02:20:35.239Z",
+  "expires_at": "2026-12-12T02:30:35.239Z",
+  "heartbeat_at": "2026-12-12T02:20:35.239Z",
   "last_completed_at": "2026-12-12T02:06:54.212Z",
   "last_summary": "§1175 MAIN moment transport scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1176 publish moment sender transport/cache evidence"
 }
