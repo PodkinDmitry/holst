@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-raw-observer-1464",
+  "acquired_at": "2026-12-12T22:55:56.307Z",
+  "expires_at": "2026-12-12T22:58:56.307Z",
+  "heartbeat_at": "2026-12-12T22:55:56.307Z",
   "last_completed_at": "2026-12-12T22:54:46.005Z",
   "last_summary": "§1464 C-FIXED-PIN-1452/r1 RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Accept raw returns and publish native route boundary"
 }
