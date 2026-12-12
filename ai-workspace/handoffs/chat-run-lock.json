@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-1175-20261212",
-  "acquired_at": "2026-12-12T02:06:43.704Z",
-  "expires_at": "2026-12-12T02:16:43.704Z",
-  "heartbeat_at": "2026-12-12T02:06:43.704Z",
-  "last_completed_at": "2026-12-12T02:01:06.188Z",
-  "last_summary": "§1174 MAIN moment lineage 16/16 verified; §1173 scope closed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T02:06:54.212Z",
+  "last_summary": "§1175 MAIN moment transport scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1175 reserve moment sender transport/cache"
+  "task": null
 }
