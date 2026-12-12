@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2209Z-IDB",
+  "acquired_at": "2026-12-12T22:10:57.625Z",
+  "expires_at": "2026-12-12T22:13:57.625Z",
+  "heartbeat_at": "2026-12-12T22:10:57.625Z",
   "last_completed_at": "2026-12-12T22:09:48.094Z",
   "last_summary": "C-W-RESIDUAL-1408/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-IDB-WITNESS-1408/r1"
 }
