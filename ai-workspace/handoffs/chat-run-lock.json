@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-1172-20261212",
-  "acquired_at": "2026-12-12T01:50:25.277Z",
-  "expires_at": "2026-12-12T02:00:25.277Z",
-  "heartbeat_at": "2026-12-12T01:50:25.277Z",
-  "last_completed_at": "2026-12-12T01:43:36.945Z",
-  "last_summary": "§1171 MAIN KB typed guard scope reserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T01:50:35.657Z",
+  "last_summary": "§1172 MAIN board view/options29/29 verified; §1170/1171 scopes closed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1172 publish board cache/history and typed option evidence"
+  "task": null
 }
