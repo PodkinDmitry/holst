@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-E-1167-20261212",
+  "acquired_at": "2026-12-12T01:19:43.181Z",
+  "expires_at": "2026-12-12T01:29:43.181Z",
+  "heartbeat_at": "2026-12-12T01:19:43.181Z",
   "last_completed_at": "2026-12-12T01:12:38.675Z",
   "last_summary": "§1166 MAIN versioned proof reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1167 publish local versioned first-leg evidence"
 }
