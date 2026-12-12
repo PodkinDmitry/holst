@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8",
+  "acquired_at": "2026-12-12T11:48:55.533Z",
+  "expires_at": "2026-12-12T11:51:55.533Z",
+  "heartbeat_at": "2026-12-12T11:48:55.533Z",
   "last_completed_at": "2026-12-12T11:47:00Z",
   "last_summary": "POOL LOAD return readback verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "WATCH-S1204/r1"
 }
