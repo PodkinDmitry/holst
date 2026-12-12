@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1402-strict-root",
+  "acquired_at": "2026-12-12T21:49:42.524Z",
+  "expires_at": "2026-12-12T21:52:42.524Z",
+  "heartbeat_at": "2026-12-12T21:49:42.524Z",
   "last_completed_at": "2026-12-12T21:47:18.042Z",
   "last_summary": "C-PAIR-WITNESS-1396/r1 RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Accept three returns and publish strict root receiver integration"
 }
