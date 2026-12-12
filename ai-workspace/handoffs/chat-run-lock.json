@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-1162-20261212",
-  "acquired_at": "2026-12-12T00:49:51.481Z",
-  "expires_at": "2026-12-12T00:59:51.481Z",
-  "heartbeat_at": "2026-12-12T00:49:51.481Z",
-  "last_completed_at": "2026-12-12T00:45:52.103Z",
-  "last_summary": "§1161 E transport return verified; E/G/LOCAL-AUTO2 independent assignments published; MAIN retains caller work",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T00:50:00.697Z",
+  "last_summary": "§1162 MAIN local scope reserved, E/G/LOCAL untouched",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1162 reserve MAIN caller/memory local delta"
+  "task": null
 }
