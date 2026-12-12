@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-LOAD-1204-8b29",
-  "acquired_at": "2026-12-12T11:47:00Z",
-  "expires_at": "2026-12-12T12:05:00Z",
-  "heartbeat_at": "2026-12-12T11:47:00Z",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
   "last_completed_at": "2026-12-12T11:47:00Z",
-  "last_summary": "TREE-S1204/r1 return phase ended; see live",
+  "last_summary": "POOL LOAD return readback verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LOAD-S1204/r1"
+  "task": null
 }
