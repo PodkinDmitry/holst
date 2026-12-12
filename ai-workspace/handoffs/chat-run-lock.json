@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-C1366",
-  "acquired_at": "2026-12-12T20:36:55.609Z",
-  "expires_at": "2026-12-12T20:39:55.609Z",
-  "heartbeat_at": "2026-12-12T20:36:55.609Z",
-  "last_completed_at": "2026-12-12T20:33:47.039Z",
-  "last_summary": "C-FULL-CLOSURE-1359/r1 RETURN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T20:37:05.798Z",
+  "last_summary": "MAIN §1366 four returns accepted and refill verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1366 accept four exact returns and replenish independent work"
+  "task": null
 }
