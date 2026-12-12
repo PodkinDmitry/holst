@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8",
-  "acquired_at": "2026-12-12T13:17:29.945Z",
-  "expires_at": "2026-12-12T13:20:29.945Z",
-  "heartbeat_at": "2026-12-12T13:17:29.945Z",
-  "last_completed_at": "2026-12-12T13:16:39.837Z",
-  "last_summary": "§1235 G r2 RUN verified; released for work",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T13:17:35.911Z",
+  "last_summary": "YT bulk own claim released",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "YT-BULK-1234/r1"
+  "task": null
 }
