@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-39092987181b4f07",
+  "acquired_at": "2026-12-12T21:42:09.275Z",
+  "expires_at": "2026-12-12T21:45:09.275Z",
+  "heartbeat_at": "2026-12-12T21:42:09.275Z",
   "last_completed_at": "2026-12-12T21:41:04.791Z",
   "last_summary": "W raw claim ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-PREDECESSOR-SMALL-1389/r1"
 }
