@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2207Z-OSTERM",
+  "acquired_at": "2026-12-12T22:24:55.832Z",
+  "expires_at": "2026-12-12T22:27:55.832Z",
+  "heartbeat_at": "2026-12-12T22:24:55.832Z",
   "last_completed_at": "2026-12-12T22:21:07.545Z",
   "last_summary": "MAIN exact W full syntax",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-DELIVERY-PROOF-1421/r1"
 }
