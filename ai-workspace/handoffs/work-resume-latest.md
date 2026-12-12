@@ -1,8 +1,9 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1254 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** Verified [§§1245–1247](archive/work-resume-1245-through-1247.md) `cddb0ecca5247b95c1eb124b259f62ff3b7d2da7` preserves exact ASTRA mandate, MAIN admission and returns. [§§1242–1244](archive/work-resume-1242-through-1244.md) `46952eb1523f818763d7f240f6840c49bb266ad8`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903 audit/specialist; this specific Work environment assignment received §1248. Other execution UNKNOWN; no automatic trigger.
+**CHECKPOINT_SECTION=1255 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** Verified [§§1245–1247](archive/work-resume-1245-through-1247.md) `cddb0ecca5247b95c1eb124b259f62ff3b7d2da7` preserves exact ASTRA mandate, MAIN admission and returns. [§§1242–1244](archive/work-resume-1242-through-1244.md) `46952eb1523f818763d7f240f6840c49bb266ad8`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903 audit/specialist; this specific Work environment assignment received §1248. Other execution UNKNOWN; no automatic trigger.
 **P0 · MAIN-ENV-1245/r1 · §1248 actual Work preflight RETURN received by MAIN §1249.** Linux selected environment is accessible; distinct PID1 codex, Chromium path present. No exposed independent external job controller/aggregate limit and terminal receipt API, no usable system manager control sockets observed, included hard-zero budget/total ceiling unverified. Synthetic cleanup and E NOT_RUN before target birth. Exact blocker and provider delivery criterion below; MAIN responsibility and P0 OPEN, no new code reserve. §1145 authority retained.
 **ENV-REUSE-1245 · §1252 ACTIVE.** [worker §0.10.3 unified package](../protocols/xod-autonomous-worker.md) blob `8200183efe973bf078f817141449de608bc4f069`. Reuse CHAT §§1142/1194, Work §§1248/1249, Dot §§1238/1249, LOCAL §1194; no replay unchanged. Actions / Codex Cloud / Codespaces distinct missing account/control/transport facts OPEN; current connector no observed billing/dispatch/Codespaces/Codex task control. One consolidated read-only account evidence request if unavailable; provider docs != admission. L1/L2/L3 purpose distinction, §1145 and every gate unchanged. P1/P2 NOT_RUN, MAIN P0 OPEN, no new code reserve. See §1252.
 **ENV-REUSE-1245 budget/route delta §§1253–1254 (USER evidence 12.12.2026).** Actions GitHub Free personal: $0.23/$12 included compute ($11.77 left), $0 billable, storage 0/0.5GB. Account product hard budgets Actions/Codespaces/Packages/Git LFS/All AI Credit SKUs $0/$0, each Usage blocked; included alerts On. Scoped hard-zero billing configuration evidenced, no need to ask again absent material change; included availability at launch remains volatile, not proof of runtime. Codex Plus 5h35%, week90%, credits0; cumulative task ceiling/outer controller UNKNOWN. Codespaces actual remaining free quota/access UNKNOWN, not needed while Actions first. Exact historic CI workflow blob 0c0eec510260f6e357072fd5a2a1ec888998378d read: push only on chat/main-restore-duplicate-json-1046-20261211 and workflow-file path; attempt==1; fixed old harness dfcf96c0cd7c97c18f3765aa2afafff73dac33ec/tree3e24149111313a859969d7cca2f5e485b454b775; ubuntu-22.04, timeout45min. No manual dispatch; old rerun not new test. Existing approved exact new-input route and controller/network/cleanup still OPEN. Next MAIN: design bounded exact workflow transport on an existing isolated ref, no product/ref writes until side-effect/authority and P0b admission; identify actual permitted trigger or one scoped approval/action only when concrete feasible. No further budget screenshots, no old rerun/failed API probes. P1/P2 NOT_RUN; P0 OPEN.
+**ENV-REUSE-1245 · CI route §1255.** Scoped $0 hard budget and $11.77 included balance §§1253–1254 reused. Actual existing branch chat/main-restore-duplicate-json-1046-20261211 head 7e63a1bf91a8e64ceba80d41ffabd085b2b6349e, workflow blob 679b58bcdd5918746024e7aea3c286c3f8047a37 (1115 G-only, not historical 1070). Exact calibration proposal in Library `/LIFE OS/XOD-ENV-1255-CI-proposal.zip` libfile_1fa527b920d4819189d37ba55200bb67, 7757B SHA256980e0afa8499b2fe3170cb54988ab6b7f13794141e2f3acf7a48565a810825fb; raw readback identical. YAML SHA2566445ead29c8482abe7fbb98c81d098aae432a2c256f8ca7386ddf5487e707b96. No checkout/product, zero token permissions, no third-party actions; existing branch/path, exact parent/first nonforced push, 5min standard ubuntu job, controller bounded synthetic two-process test. Local static + 7 early rejection controls PASS, actual runner/cleanup/browser/E NOT_RUN. Push is execution: no write until repository external push effects/protection/authorized writer established. One read-only owner evidence group: existing private repo Webhooks, Actions workflow list, Rulesets (and relevant app integrations if present); no changes, no new permission, no repeat billing. If evidence sufficient, MAIN can recheck exact head and prepare/admit one-file guarded commit/trigger under §1145; else exact missing fact. P2 separate exact raw artifact transport and normal sandbox, not automatic. G §1251 bounded source finding accepted §1255, original manifest and full physical proof open.
 **MAIN-1244-V1-CONTAIN RETURN §1247.** Source-only v1 origination hold, exact durable original recovery preserved, 5/5 synthetic. libfile_f635e241b8b081918d63672eee89f8cc; candidate expected ae081f3f61b9790da5180d1ab92632f11e550502, no product integration. Reservation released. §1246 BULK bounded return accepted §1247, full-file integration OPEN.
 **FLOW-1 §1206 ACTIVE.** [worker §0.10.4](../protocols/xod-autonomous-worker.md) и [проверка](../tools/xod_flow.py) + CAS. Переносить блок целиком. [§1206](archive/work-resume-1206-through-1206.md) — входы S1204. Проверять эквивалентность дельт. Карточки актуальны.
 **DOT-PILOT-01 §1238.** A 16/16 reproduced, expected a5dfbbbe85ebffe283b70068e8de7ef308e026ed. B model only, durable Watch OPEN. **DOT-PILOT-02 §1249 RETURN received, bounded acceptance.** A exact accepted predecessor consumer seam independently reproduced, no full dispatch/settle. B source loss mechanism confirmed, original log + proposal retained, full independent replay and durable save OPEN; proposal NOT integrated. Reported two subagents/overlapping work, model/quota/telemetry not independently established; actual USER file transfer. Library libfile_bbfaa3cd2a9881918d9e620729bf3363; no third cycle. Direct delivery unproved.
@@ -10,7 +11,132 @@
 **MAIN §1241 CLOSED.** G mixed collision 8/8, YT three-store 3/3 source only. libfile_221878bbe5ac8191bd42edab47aac607, expected e7d229c30fd230b26e229b800e0cecdcc597423d. No full build or runtime.
 <!-- XOD_FLOW_V1 -->
 ```json
-{"main":"P0 MAIN-ENV-1245/r1 · §1248 Work return received §1249; no admitted runner; actual first launch OPEN","route":"CLOSE","flat":2,"split":"POOL","reason":"§1248 distinct Work preflight confirms no exposed independent controller/terminal receipt or hard-zero attestation. Do not replay CHAT/Work probes. Need supplier capability or a separately authorized concrete route; Dot02 parallel return accepted bounded.","cards":[["E-AUDIT-1161/r1","MAIN-E","DONE","MAIN-E-20261212T1144Z-AUDIT1161","§1161","Проверить исходную доставку и восстановление независимо","§1221 ACCEPT=E-AUDIT-1161/r1 conditional rotated compound v1 integrity finding accepted: exact 1391B shared/extension validator SHA2566bb9fa9d15aa3de9f807dfdf52ddb1423a0e2191121db400dd4750dfc4e14730; original sender outcome not transferred; fix/acceptance open"],["G-ARCHIVE-1161/r1","MAIN-G","DONE","MAIN-G-ARCHIVE1161-r1-20261212T1224Z","§1161","Проверить перенос и восстановление без переноса прав","§1227 ACCEPT=G-ARCHIVE-1161/r1 narrow structural validation gap; source-only, restore/semantic acceptance OPEN"],["STAND-S1204/r1","POOL","DONE","POOL-dea5312149ae41e8","§1206 · S1204","Проверить привязку существующего испытательного стенда к новому кандидату","§1219 ACCEPT=STAND-S1204/r1 §1149 receipt and exact new extension pins verified; source-only, no build/runner/UI"],["TREE-S1204/r1","POOL","DONE","POOL-20261212T1144Z-TREE","§1206 · S1204","Свести точный состав кандидата и входы сборки","§1219 ACCEPT=TREE-S1204/r1 independent manifest and expected tree match; combined §1207 tree cb2ea54dcfe4b5dc5c99d95c4bbfb48b6be6d350"],["AI-S1204/r1","POOL","DONE","POOL-39092987181b4f07","§1206 · S1204","Воспроизвести потерю явного выбора при повторе через ИИ и свойства","§1222 ACCEPT=AI-S1204/r1 source fixture custody exact, stale bulk split and KB exact predecessor inspected; bounded finding accepted, fix open"],["LOAD-S1204/r1","POOL","DONE","POOL-LOAD-1204-8b29","§1206 · S1204","Проверить на примерах повтор старого статуса после импорта и отката","§1221 ACCEPT=LOAD-S1204/r1 bounded source rollback counterexample accepted; §1219 seam reproduces exact hypothetical rollback, real restore not demonstrated"],["WATCH-S1204/r1","POOL","DONE","POOL-dea5312149ae41e8","§1206 · S1204","Проверить накопление интервалов и потерю подтверждения между сеансами","§1221 ACCEPT=WATCH-S1204/r1 bounded exact 86% vs rounded90% oracle accepted; identical coverage+yt source; §1207 persistence change not equivalent to old ACK loss, fractional same-projection gap remains"],["LIFE-BULK-1223/r1","POOL","DONE","POOL-dea5312149ae41e8","§1223 · exact source and §1222 patch","Проверить защиту ручного выбора в массовой обработке задач Life OS","§1229 ACCEPT=LIFE-BULK-1223/r1 bounded source witness; raw Library readback recovered, exact 8030B/CRC/5 hashes and current excerpts matched; actual durable correction OPEN"],["G-ARCHIVE-1161/r2","MAIN-G","DONE","MAIN-G-ARCHIVE1161-r2-20261212T1314Z","§1227 · §1225 return + S1204/1207/1223 exact inputs","Разработать проверку сохранности исходных операций в архиве без переноса полномочий","§1241 ACCEPT=G-ARCHIVE-1161/r2 bounded cross-kind collision witness; actual mixed-status containment integrated 8/8 new groups; G-ORIG-1 full logical/physical acceptance OPEN"],["LIFE-BULK-1223/r2","POOL","DONE","POOL-dea5312149ae41e8","§1229 · §1228 witness + §1223 patch + exact m_data300.js","Исправить запись свойств задач Life OS с сохранением ручного выбора","§1234 ACCEPT=LIFE-BULK-1223/r2 exact source pin union, prior KB excerpts preserved, 4/4 independent mixed groups; expected tree 5a0e8b4f211f2dca6f89d0cacd9f00191c382a22; crash-safe save/target acceptance OPEN"],["YT-BULK-1234/r1","POOL","DONE","POOL-dea5312149ae41e8","§1234 · combined expected tree and exact host video property route","Проверить и исправить сохранение ручного выбора в автоматической обработке свойств видео","§1241 ACCEPT=YT-BULK-1234/r1 exact accepted excerpts/9 anchors and 3/3 new combined video/Life/KB groups; full-file pins executor; target/crash/transport OPEN"],["G-ARCHIVE-1161/r3","MAIN-G","RETURN","MAIN-G-ARCHIVE1161-r3-1250","§1241 · §1237 G-ORIG-1 + exact combined source pins","Проверить общую классификацию исходных операций при чтении и переносе архивов","§1251 PARTIAL: exact host v3 decoder accepts 3 stripped originals with unchanged independent address census and recomputed candidate root; pre-map independent descriptor pin refuses; valid source phases/other lineage and ordinary controls pass; original-manifest trust and physical restore OPEN."],["BULK-REVIEW-1241/r1","POOL","DONE","POOL-dea5312149ae41e8","§1241 · exact combined host property route","Проверить защиту ручного статуса при массовой обработке с заменой существующих свойств","§1247 ACCEPT=BULK-REVIEW-1241/r1 bounded source evidence/patch: 8 inputs exact, four reversible anchors, independent Node 16/16 byte-identical log. Full-file output pins and integration OPEN; no product acceptance"]]}
+{
+  "main": "P0 MAIN-ENV-1245/r1 · §1255 exact CI calibration proposal prepared; repo push-effect/admission OPEN, no launch",
+  "route": "CLOSE",
+  "flat": 2,
+  "split": "POOL",
+  "reason": "§1254 cost scope accepted; §1255 current isolated branch head and G-only workflow verified, new guarded calibration package ready locally. Need existing repo-side-effect/protection and authorized writer evidence; no push yet. No repeat of prior diagnostics or old workflow. G return bounded accepted; original manifest/physical restore remain OPEN.",
+  "cards": [
+    [
+      "E-AUDIT-1161/r1",
+      "MAIN-E",
+      "DONE",
+      "MAIN-E-20261212T1144Z-AUDIT1161",
+      "§1161",
+      "Проверить исходную доставку и восстановление независимо",
+      "§1221 ACCEPT=E-AUDIT-1161/r1 conditional rotated compound v1 integrity finding accepted: exact 1391B shared/extension validator SHA2566bb9fa9d15aa3de9f807dfdf52ddb1423a0e2191121db400dd4750dfc4e14730; original sender outcome not transferred; fix/acceptance open"
+    ],
+    [
+      "G-ARCHIVE-1161/r1",
+      "MAIN-G",
+      "DONE",
+      "MAIN-G-ARCHIVE1161-r1-20261212T1224Z",
+      "§1161",
+      "Проверить перенос и восстановление без переноса прав",
+      "§1227 ACCEPT=G-ARCHIVE-1161/r1 narrow structural validation gap; source-only, restore/semantic acceptance OPEN"
+    ],
+    [
+      "STAND-S1204/r1",
+      "POOL",
+      "DONE",
+      "POOL-dea5312149ae41e8",
+      "§1206 · S1204",
+      "Проверить привязку существующего испытательного стенда к новому кандидату",
+      "§1219 ACCEPT=STAND-S1204/r1 §1149 receipt and exact new extension pins verified; source-only, no build/runner/UI"
+    ],
+    [
+      "TREE-S1204/r1",
+      "POOL",
+      "DONE",
+      "POOL-20261212T1144Z-TREE",
+      "§1206 · S1204",
+      "Свести точный состав кандидата и входы сборки",
+      "§1219 ACCEPT=TREE-S1204/r1 independent manifest and expected tree match; combined §1207 tree cb2ea54dcfe4b5dc5c99d95c4bbfb48b6be6d350"
+    ],
+    [
+      "AI-S1204/r1",
+      "POOL",
+      "DONE",
+      "POOL-39092987181b4f07",
+      "§1206 · S1204",
+      "Воспроизвести потерю явного выбора при повторе через ИИ и свойства",
+      "§1222 ACCEPT=AI-S1204/r1 source fixture custody exact, stale bulk split and KB exact predecessor inspected; bounded finding accepted, fix open"
+    ],
+    [
+      "LOAD-S1204/r1",
+      "POOL",
+      "DONE",
+      "POOL-LOAD-1204-8b29",
+      "§1206 · S1204",
+      "Проверить на примерах повтор старого статуса после импорта и отката",
+      "§1221 ACCEPT=LOAD-S1204/r1 bounded source rollback counterexample accepted; §1219 seam reproduces exact hypothetical rollback, real restore not demonstrated"
+    ],
+    [
+      "WATCH-S1204/r1",
+      "POOL",
+      "DONE",
+      "POOL-dea5312149ae41e8",
+      "§1206 · S1204",
+      "Проверить накопление интервалов и потерю подтверждения между сеансами",
+      "§1221 ACCEPT=WATCH-S1204/r1 bounded exact 86% vs rounded90% oracle accepted; identical coverage+yt source; §1207 persistence change not equivalent to old ACK loss, fractional same-projection gap remains"
+    ],
+    [
+      "LIFE-BULK-1223/r1",
+      "POOL",
+      "DONE",
+      "POOL-dea5312149ae41e8",
+      "§1223 · exact source and §1222 patch",
+      "Проверить защиту ручного выбора в массовой обработке задач Life OS",
+      "§1229 ACCEPT=LIFE-BULK-1223/r1 bounded source witness; raw Library readback recovered, exact 8030B/CRC/5 hashes and current excerpts matched; actual durable correction OPEN"
+    ],
+    [
+      "G-ARCHIVE-1161/r2",
+      "MAIN-G",
+      "DONE",
+      "MAIN-G-ARCHIVE1161-r2-20261212T1314Z",
+      "§1227 · §1225 return + S1204/1207/1223 exact inputs",
+      "Разработать проверку сохранности исходных операций в архиве без переноса полномочий",
+      "§1241 ACCEPT=G-ARCHIVE-1161/r2 bounded cross-kind collision witness; actual mixed-status containment integrated 8/8 new groups; G-ORIG-1 full logical/physical acceptance OPEN"
+    ],
+    [
+      "LIFE-BULK-1223/r2",
+      "POOL",
+      "DONE",
+      "POOL-dea5312149ae41e8",
+      "§1229 · §1228 witness + §1223 patch + exact m_data300.js",
+      "Исправить запись свойств задач Life OS с сохранением ручного выбора",
+      "§1234 ACCEPT=LIFE-BULK-1223/r2 exact source pin union, prior KB excerpts preserved, 4/4 independent mixed groups; expected tree 5a0e8b4f211f2dca6f89d0cacd9f00191c382a22; crash-safe save/target acceptance OPEN"
+    ],
+    [
+      "YT-BULK-1234/r1",
+      "POOL",
+      "DONE",
+      "POOL-dea5312149ae41e8",
+      "§1234 · combined expected tree and exact host video property route",
+      "Проверить и исправить сохранение ручного выбора в автоматической обработке свойств видео",
+      "§1241 ACCEPT=YT-BULK-1234/r1 exact accepted excerpts/9 anchors and 3/3 new combined video/Life/KB groups; full-file pins executor; target/crash/transport OPEN"
+    ],
+    [
+      "G-ARCHIVE-1161/r3",
+      "MAIN-G",
+      "DONE",
+      "MAIN-G-ARCHIVE1161-r3-1250",
+      "§1241 · §1237 G-ORIG-1 + exact combined source pins",
+      "Проверить общую классификацию исходных операций при чтении и переносе архивов",
+      "§1255 ACCEPT=G-ARCHIVE-1161/r3 bounded source finding; exact semantic386 and profile-v3-reader396 blobs read independently, inventory binds addresses not original descriptor; §1251 synthetic receipt retained as executor evidence, not independently replayed. Trusted root protection retained; original manifest, full classifier, physical restore OPEN."
+    ],
+    [
+      "BULK-REVIEW-1241/r1",
+      "POOL",
+      "DONE",
+      "POOL-dea5312149ae41e8",
+      "§1241 · exact combined host property route",
+      "Проверить защиту ручного статуса при массовой обработке с заменой существующих свойств",
+      "§1247 ACCEPT=BULK-REVIEW-1241/r1 bounded source evidence/patch: 8 inputs exact, four reversible anchors, independent Node 16/16 byte-identical log. Full-file output pins and integration OPEN; no product acceptance"
+    ]
+  ]
+}
 ```
 <!-- /XOD_FLOW_V1 -->
 **S1204** xod-1204-parallel-input.zip · libfile_1b5e86123200819191e8b56efe87bfac · 385634 B SHA256 c6e90576e8d27fcc2cf99033b33a0b8d6977f5472b0042a27cddb5fecb2802a5. 9 overlays, read-only input §§1177–1204, not build, not §1161. Later changes must be reconciled. For E/G original §1161 see archive 5285458e2c13f107f82b24ea1304199cb6358546. No new rights.
@@ -270,3 +396,9 @@ Direct USER response to §1252 evidence request, two attached WEBP originals vis
 
 ## 1254. MAIN — ENV-REUSE-1245 / account hard-stop evidence accepted, old CI exact transport ruled out
 USER supplied requested Budgets and alerts screenshot image(20261212-143156).webp file_00000000a66481f49161430c70e2d566, raw45738B SHA256 6109eb36b64fc61d883773ff1618188c5d4ddb8714d3b79e054f52e5ca9e28a1, 1238x818, visually inspected and local hash. Account scope PodkinDmitry, five product budgets Codespaces, Packages, Git LFS, Actions, All AI Credit SKUs: $0.00/$0.00 spent, 100%, Usage blocked on each; Included usage alerts On. Accepted account-level hard-zero configuration evidence for listed products under unchanged scope/settings, not blanket guarantee for unrelated products or resources. §1253 remaining included Actions $11.77, storage0/0.5GB; public GitHub docs https://docs.github.com/en/billing/reference/product-usage-included and https://docs.github.com/en/billing/how-tos/set-up-budgets?apiVersion=2022-11-28 confirm distinction between included allowance and metered hard stop. No need to raise budget or request payment method. Actual allowance/eligibility remains volatile; Codespaces remaining free usage unknown; no need for further owner screenshot now. P0a cost config PASS scoped; access/transport remains partial. New distinct read-only route check: fetched exact historical xod-private workflow blob 0c0eec510260f6e357072fd5a2a1ec888998378d (unchanged at §1097): name XOD 3.0 bounded deterministic 1070, push only branch chat/main-restore-duplicate-json-1046-20261211 and .github/workflows/xod-deterministic-1070.yml path; contents:read, concurrency cancel-in-progress:false, repo identity and github.run_attempt==1; ubuntu-22.04, timeout45min, pinned checkout dfcf96c0cd7c97c18f3765aa2afafff73dac33ec with persist-credentials:false, expected tree3e24149111313a859969d7cca2f5e485b454b775, bash tests/xod_deterministic1070.sh. No workflow_dispatch, cannot use historical rerun to test new E input. This is historical blob only, not assertion all current workflows have same trigger. Provider cancellation semantics https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-cancellation show bounded server cancellation, not sufficient evidence of actual runner group emptiness or controlled network. Distinct next work: MAIN design exact bounded CI workflow transport on existing isolated ref (no mutation yet), pin actual test inputs, least-privileged trigger/runner config and admission/cleanup witness; validate only unresolved side effects, scope, P0b and actual trigger. If no admissible existing route, present one concrete scoped change/owner action only after feasibility proved, not repeated consent. No repeat of §1097 denied hooks/rulesets or old Work/CHAT probes. No CI/Work/Codex run, new rights, refs, product changes, settings or extra spending; P1/P2 NOT_RUN. HAO live raw2.24.29 1310326B SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f locally parsed; AGENTS a20fc8930b5caa5854b207cd837469a0892d1ed7 worker8200183efe973bf078f817141449de608bc4f069; entry1253 a1e7402aff67e09821aee57e13481f2e8e814e82. Exact FLOW preservation incl G RETURN, no change in lane metrics; equivalent check, Python checker NOT_RUN. P0 remains MAIN OPEN; no background claim.
+
+## 1255. MAIN — MAIN-ENV-1245 / exact guarded CI calibration proposal; G return bounded acceptance
+Live HAO2.24.29 raw1310326B SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f fetched and locally parsed; AGENTS a20fc8930b5caa5854b207cd837469a0892d1ed7, worker8200183efe973bf078f817141449de608bc4f069 §0.10.3/0.10.4, response d65c0c896de654ad18ee0e0a0bb4f1d6e3685721 §4.21; §1245 mandate, §1149 exact E, §1097, §1251 return and §§1252–1254 read. Entry1254 c38a329ca34697a803aa305eeff53b118d6fd0d8. G return reconciled before new preparation: independently fetched detached semantic386 acf7a2db5dc6b53171e8fafbda72331f03625319 (L24–30 address-only triple; L227–242 archive digest over candidate), profile-v3-reader396 af60def40308176f4f86bacc2d5f2819f9b2a8a7 (L27–38 package-relative inventory, trusted expected root/total check retained). This confirms bounded source mechanism: original descriptor cannot be established by identity census alone when no independent original commitment. §1251 three-row synthetic witness retained as executor evidence; no independent execution of exact encoded candidate, no claim trusted root bypass. Accept bounded finding/design only, G card DONE for this return, G-ORIG-1 original trusted manifest wiring, full classifier/manual/Watch/compound/settled, physical acceptance OPEN; no new G reserve or integration under P0. No other card changed.
+New distinct read-only private repo evidence: branch search shows existing chat/main-restore-duplicate-json-1046-20261211; self-compare identical base and merge base 7e63a1bf91a8e64ceba80d41ffabd085b2b6349e. Actual branch .github/workflows/xod-deterministic-1070.yml blob 679b58bcdd5918746024e7aea3c286c3f8047a37, XOD 3.0 targeted G-only 1115, push-only on exact existing branch/path, first attempt and previous-head123981562f0fc225955743c111d12136d0a62d35, fixed checkout and G_ONLY harness. This differs from §1254 historical blob, neither can launch new E by rerun. Current tests/xod_deterministic1100.sh d91e4e30aa2a09e08d003322984099459905f4f7 includes sudo/unshare private chroot+network for deterministic prior work, not browser/aggregate lifecycle proof. No replay. Public capability docs https://docs.github.com/en/actions/reference/runners/github-hosted-runners fresh standard VM/passwordless sudo; https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax manual dispatch requires default branch and branch/path push filters; https://www.freedesktop.org/software/systemd/man/latest/systemd.resource-control.html and systemd.exec systemd group resource and isolation capabilities. Actual hosted controller remains unverified. Chose new distinguishing synthetic controller preflight over old test rerun or default branch workflow change.
+Concrete prepared package (not deployed): `/LIFE OS/XOD-ENV-1255-CI-proposal.zip` Library libfile_1fa527b920d4819189d37ba55200bb67 backing file_00000000348082109fd517b5471e0ff6, generated file_00000000735c821093bed9e5f3dbec44; 7757B SHA256980e0afa8499b2fe3170cb54988ab6b7f13794141e2f3acf7a48565a810825fb, materialized and cmp identical. Five members CRC and 4 SHA256 exact. YAML7993B SHA2566445ead29c8482abe7fbb98c81d098aae432a2c256f8ca7386ddf5487e707b96; shell6138B 174124de985e53ab04941e549a9a0ad6766508f22e0ce88ab26483f1b49b0742; verification653B 6a438caffb467ac391da5ba2fd033eba2cd3394e545da07dc531b5a9616fed2e. One standard ubuntu-22.04 job, 5min, no checkout, permissions {}, no third-party actions, exact parent7e63..., existing branch and workflow path, first nonforced push, no default branch change. Shell verifies hosted Linux/repo/ref/attempt/event/run ID and systemd+cgroup v2; tiny fixed Python/sleep parent+child under systemd DynamicUser, no caps/no new privs, private network loopback, control groups protected, root filesystem restrictions, tmpfs64MiB, group memory512MiB/no swap, CPU100%, tasks32, 35s runtime, 3s stop. Independent manager/cgroup/namespace readback at birth and terminal normal/forced SIGKILL, exact membership, limits, group empty/removed, cleanup on error with explicit failure. Temporary limits only for fixture. Local PyYAML parsed, exact embedded shell compared, branch/path/parent/attempt guards, empty permissions/no checkout/third party/5min static check, bash -n, 7/7 isolated wrong-input early refusals before sudo, ZIP CRC and checksums. Improved error cleanup and exact parent guard before final. No actual systemd manager/service, no remote job, no browser, no disk/sandbox production admission tested. P0b/P1 not PASS; actual test of these new facts only under safe bounded diagnostic admission. No new product file, ref, rights, service, billing, CI, Work/Codex, PC/native, real data or spend. 
+Remaining concrete transport gate: proposed replacement only of existing isolated workflow file on exact old head; its push triggers job, not safe staging. Need actual repository external hooks/other workflow/app side effects and protection/authorized writer; previous §1097 endpoint denials not repeated. Exact known existing branch already used, no new ref grant. Next ACTION: owner read-only evidence once from xod-private Settings→Webhooks, Actions workflow list, Settings→Rulesets (relevant app integrations if present), no settings changes, no new grant or payment details. No further budget screenshots; recheck volatile allowance only at actual launch. If existing scope and side effects proven, MAIN validates exact one-file transition and head/old blob then uses admitted trigger; if connector write not authorized, one concrete owner UI action after all prerequisites, not another speculative run. Actual remote P1 only bounded sterile controller fixture; normal browser sandbox, exact E app/extension/runner transport and appropriate aggregate disk/network/process proof still OPEN for P2. §1149 input hashes retained; targeted library search did not recover exact three archives in this context, no replacement/guess, do not ask to re-upload before actual need. No blanket claim future CI possible, no repeated Work/CHAT diagnostics. FLOW only MAIN/reason and G RETURN→DONE changed with bounded ACCEPT; other cards exact, local equivalent transition validation; canonical Python checker NOT_RUN. route CLOSE flat2, no lane percent increment; current metrics unchanged. P0 remains OPEN. No automatic continuation or external launch claimed.
