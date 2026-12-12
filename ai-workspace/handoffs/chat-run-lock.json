@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-full-union-537e7c28",
-  "acquired_at": "2026-12-12T23:33:15.271Z",
-  "expires_at": "2026-12-12T23:36:15.271Z",
-  "heartbeat_at": "2026-12-12T23:33:15.271Z",
-  "last_completed_at": "2026-12-12T23:29:11.609Z",
-  "last_summary": "§1504 E-BASE-NEXT-1493/r1 RETURN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:33:22.339Z",
+  "last_summary": "MAIN full union publication unsuccessful",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Accept five returns; publish exact integrated source and offline build"
+  "task": null
 }
