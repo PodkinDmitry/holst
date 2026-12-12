@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1240-return-integration",
+  "acquired_at": "2026-12-12T13:38:13.637Z",
+  "expires_at": "2026-12-12T13:43:13.637Z",
+  "heartbeat_at": "2026-12-12T13:38:13.637Z",
   "last_completed_at": "2026-12-12T13:29:40.278Z",
   "last_summary": "§1240 MAIN integration reserved; work outside lock",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "publish bounded acceptance, exact candidate union and two nonoverlapping remainder packets"
 }
