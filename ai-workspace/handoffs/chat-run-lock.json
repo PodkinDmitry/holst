@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-LOAD-1204-8b29",
+  "acquired_at": "2026-12-12T11:45:45Z",
+  "expires_at": "2026-12-12T12:00:00Z",
+  "heartbeat_at": "2026-12-12T11:45:45Z",
   "last_completed_at": "2026-12-12T11:46:03.185Z",
   "last_summary": "POOL STAND source binding returned; 6/6; actual admission OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LOAD-S1204/r1"
 }
