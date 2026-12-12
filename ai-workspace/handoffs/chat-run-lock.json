@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-LOAD-1204-8b29",
-  "acquired_at": "2026-12-12T22:09:41.295Z",
-  "expires_at": "2026-12-12T22:12:41.295Z",
-  "heartbeat_at": "2026-12-12T22:09:41.295Z",
-  "last_completed_at": "2026-12-12T22:09:33.938Z",
-  "last_summary": "POOL IDB claim attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:09:48.094Z",
+  "last_summary": "C-W-RESIDUAL-1408/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-W-RESIDUAL-1408/r1"
+  "task": null
 }
