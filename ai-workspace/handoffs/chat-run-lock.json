@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-G-ARCHIVE1161-r2-20261212T1314Z",
-  "acquired_at": "2026-12-12T13:16:32.353Z",
-  "expires_at": "2026-12-12T13:21:32.353Z",
-  "heartbeat_at": "2026-12-12T13:16:32.353Z",
-  "last_completed_at": "2026-12-12T13:12:55.425Z",
-  "last_summary": "MAIN bounded Life/KB integration accepted; see live",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T13:16:39.837Z",
+  "last_summary": "§1235 G r2 RUN verified; released for work",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "G-ARCHIVE-1161/r2"
+  "task": null
 }
