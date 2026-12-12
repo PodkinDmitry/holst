@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1203-manual-intent",
-  "acquired_at": "2026-12-12T11:18:29.866Z",
-  "expires_at": "2026-12-12T11:28:29.866Z",
-  "heartbeat_at": "2026-12-12T11:18:29.866Z",
-  "last_completed_at": "2026-12-12T11:01:02.696Z",
-  "last_summary": "§1203 manual intent scope reserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T11:18:40.684Z",
+  "last_summary": "§1204 manual/Watch prep 25/25; §1203 scope closed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1204 manual origin return"
+  "task": null
 }
