@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-G-ARCHIVE1161-r1-20261212T1224Z",
-  "acquired_at": "2026-12-12T12:25:14.524Z",
-  "expires_at": "2026-12-12T12:30:14.524Z",
-  "heartbeat_at": "2026-12-12T12:25:14.524Z",
-  "last_completed_at": "2026-12-12T12:18:56.913Z",
-  "last_summary": "MAIN bounded KB bulk return; see current journal",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T12:25:26.087Z",
+  "last_summary": "§1224 G-ARCHIVE RUN verified, CAS released for work",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "G-ARCHIVE-1161/r1"
+  "task": null
 }
