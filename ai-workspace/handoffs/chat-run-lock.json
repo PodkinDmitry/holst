@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1184-status-terminal",
+  "acquired_at": "2026-12-12T03:04:27.916Z",
+  "expires_at": "2026-12-12T03:14:27.916Z",
+  "heartbeat_at": "2026-12-12T03:04:27.916Z",
   "last_completed_at": "2026-12-12T02:56:02.310Z",
   "last_summary": "§1184 MAIN terminal scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1185 status terminal return"
 }
