@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ENV-CI-1255",
+  "acquired_at": "2026-12-12T14:42:50.351Z",
+  "expires_at": "2026-12-12T14:44:50.351Z",
+  "heartbeat_at": "2026-12-12T14:42:50.351Z",
   "last_completed_at": "2026-12-12T14:34:04.678Z",
   "last_summary": "§1254 hard-stop evidence and CI trigger finding verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ENV-1245 exact CI proposal and G bounded intake §1255"
 }
