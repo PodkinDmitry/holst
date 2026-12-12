@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-shared-blob-compact",
-  "acquired_at": "2026-12-12T23:10:57.290Z",
-  "expires_at": "2026-12-12T23:13:57.290Z",
-  "heartbeat_at": "2026-12-12T23:10:57.290Z",
-  "last_completed_at": "2026-12-12T23:09:43.788Z",
-  "last_summary": "MAIN exact shared source and two returns",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:11:03.965Z",
+  "last_summary": "MAIN shared source and four accepted returns",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Accept four source returns and shared source"
+  "task": null
 }
