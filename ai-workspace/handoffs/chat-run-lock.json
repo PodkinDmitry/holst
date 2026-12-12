@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-LOAD-1204-8b29",
+  "acquired_at": "2026-12-12T21:36:40.244Z",
+  "expires_at": "2026-12-12T21:39:40.244Z",
+  "heartbeat_at": "2026-12-12T21:36:40.244Z",
   "last_completed_at": "2026-12-12T21:35:39.400Z",
   "last_summary": "C-FIX-SITE-1389/r1 return phase ended; see live",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-SAVE-BOUND-1389/r1"
 }
