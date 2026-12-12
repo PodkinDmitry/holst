@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1383-cut-discriminator",
-  "acquired_at": "2026-12-12T21:16:05.510Z",
-  "expires_at": "2026-12-12T21:19:05.510Z",
-  "heartbeat_at": "2026-12-12T21:16:05.510Z",
-  "last_completed_at": "2026-12-12T21:12:47.939Z",
-  "last_summary": "POOL §1382 C-ROOT-REBASE-1376/r1 RETURN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T21:16:11.437Z",
+  "last_summary": "MAIN cut diagnostic/root return checkpoint",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish cut discriminator and accept root rebase bounded source"
+  "task": null
 }
