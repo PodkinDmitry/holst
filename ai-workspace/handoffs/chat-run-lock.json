@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-STAND-12071212T1144Z",
+  "acquired_at": "2026-12-12T11:44:00Z",
+  "expires_at": "2026-12-12T12:54:00Z",
+  "heartbeat_at": "2026-12-12T11:44:00Z",
   "last_completed_at": "2026-12-12T11:43:47.784Z",
   "last_summary": "POOL STAND claim checked; lease released for isolated work",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "STAND-S1204/r1"
 }
