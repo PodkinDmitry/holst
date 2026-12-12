@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1180-status-primary",
-  "acquired_at": "2026-12-12T02:40:46.065Z",
-  "expires_at": "2026-12-12T02:50:46.065Z",
-  "heartbeat_at": "2026-12-12T02:40:46.065Z",
-  "last_completed_at": "2026-12-12T02:38:38.170Z",
-  "last_summary": "§1179 status plan and guard 31/31; §1178 scope closed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T02:40:54.462Z",
+  "last_summary": "§1180 MAIN primary source reservation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1180 status primary reservation"
+  "task": null
 }
