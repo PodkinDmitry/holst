@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-ATOMIC-1421-f83a",
-  "acquired_at": "2026-12-12T23:06:13.355Z",
-  "expires_at": "2026-12-12T23:09:13.355Z",
-  "heartbeat_at": "2026-12-12T23:06:13.355Z",
-  "last_completed_at": "2026-12-12T23:05:48.588Z",
-  "last_summary": "E-UNCHANGED-A-1465/r1 RUN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:06:19.064Z",
+  "last_summary": "POOL unchanged B claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-UNCHANGED-B-1465/r1"
+  "task": null
 }
