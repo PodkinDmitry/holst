@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-1167-20261212",
-  "acquired_at": "2026-12-12T01:19:43.181Z",
-  "expires_at": "2026-12-12T01:29:43.181Z",
-  "heartbeat_at": "2026-12-12T01:19:43.181Z",
-  "last_completed_at": "2026-12-12T01:12:38.675Z",
-  "last_summary": "§1166 MAIN versioned proof reserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T01:19:53.747Z",
+  "last_summary": "§1167 MAIN v2 proof 20/20 verified; G interface published; §1166 scope closed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1167 publish local versioned first-leg evidence"
+  "task": null
 }
