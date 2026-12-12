@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-39092987181b4f07",
+  "acquired_at": "2026-12-12T21:32:03.678Z",
+  "expires_at": "2026-12-12T21:35:03.678Z",
+  "heartbeat_at": "2026-12-12T21:32:03.678Z",
   "last_completed_at": "2026-12-12T21:31:19.233Z",
   "last_summary": "C-SAVE-BOUND-1389/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-PREDECESSOR-SMALL-1389/r1"
 }
