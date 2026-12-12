@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ORG-1161-20261212",
+  "acquired_at": "2026-12-12T00:45:40.081Z",
+  "expires_at": "2026-12-12T00:55:40.081Z",
+  "heartbeat_at": "2026-12-12T00:45:40.081Z",
   "last_completed_at": "2026-12-12T00:33:41.514Z",
   "last_summary": "§1160 E receiver/transport scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1161 interrupted result recovery and independent E/G/LOCAL-AUTO2 assignments"
 }
