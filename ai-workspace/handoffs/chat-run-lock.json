@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T1144Z-TREE",
+  "acquired_at": "2026-12-12T19:54:03.844Z",
+  "expires_at": "2026-12-12T19:57:03.844Z",
+  "heartbeat_at": "2026-12-12T19:54:03.844Z",
   "last_completed_at": "2026-12-12T19:53:09.466Z",
   "last_summary": "POOL §1344 C-RECEIPT-JOIN-1342/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-PACKAGE-1342/r1"
 }
