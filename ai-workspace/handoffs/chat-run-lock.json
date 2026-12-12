@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2207Z-OSTERM",
-  "acquired_at": "2026-12-12T23:56:42.840Z",
-  "expires_at": "2026-12-12T23:59:42.840Z",
-  "heartbeat_at": "2026-12-12T23:56:42.840Z",
-  "last_completed_at": "2026-12-12T23:55:52.859Z",
-  "last_summary": "§1520 C-OUTER-LIFETIME-1518/r1 RUN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:56:48.307Z",
+  "last_summary": "POOL packed fields RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-EXPECTED-PACKED-1518/r1"
+  "task": null
 }
