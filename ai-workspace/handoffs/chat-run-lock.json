@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-39092987181b4f07",
-  "acquired_at": "2026-12-12T16:26:27.902Z",
-  "expires_at": "2026-12-12T16:29:27.902Z",
-  "heartbeat_at": "2026-12-12T16:26:27.902Z",
-  "last_completed_at": "2026-12-12T16:26:06.596Z",
-  "last_summary": "POOL Life save own claim released",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T16:26:33.473Z",
+  "last_summary": "C-INPUT-1279/r1 RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-INPUT-1279/r1"
+  "task": null
 }
