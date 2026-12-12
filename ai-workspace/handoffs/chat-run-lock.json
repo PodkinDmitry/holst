@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ASTRA-FLOW-1279-1797091889572",
+  "acquired_at": "2026-12-12T16:11:29.572Z",
+  "expires_at": "2026-12-12T16:16:29.572Z",
+  "heartbeat_at": "2026-12-12T16:11:29.572Z",
   "last_completed_at": "2026-12-12T16:10:37.314Z",
   "last_summary": "§1278 actual feedback PASS, bounded L2 accepted; C next",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "ASTRA: issue independent POOL checks, preserve MAIN C and CI control"
 }
