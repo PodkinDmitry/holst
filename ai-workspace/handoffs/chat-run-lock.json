@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-ATOMIC-1421-f83a",
+  "acquired_at": "2026-12-12T22:26:14.995Z",
+  "expires_at": "2026-12-12T22:29:14.995Z",
+  "heartbeat_at": "2026-12-12T22:26:14.995Z",
   "last_completed_at": "2026-12-12T22:25:46.367Z",
   "last_summary": "E-DATA-RAW-1421/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-PARTIAL-CLEANUP-1421/r1"
 }
