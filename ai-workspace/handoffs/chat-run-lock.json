@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-1478-claim",
+  "acquired_at": "2026-12-12T23:13:50.319Z",
+  "expires_at": "2026-12-12T23:18:50.319Z",
+  "heartbeat_at": "2026-12-12T23:13:50.319Z",
   "last_completed_at": "2026-12-12T23:13:41.979Z",
   "last_summary": "POOL base claim attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-UNCHANGED-C-1478/r1"
 }
