@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ENV-1267-COPYMODE",
-  "acquired_at": "2026-12-12T15:38:04.318Z",
-  "expires_at": "2026-12-12T15:40:04.318Z",
-  "heartbeat_at": "2026-12-12T15:38:04.318Z",
-  "last_completed_at": "2026-12-12T15:36:21.294Z",
-  "last_summary": "§1266 actual run48992320785 completed/failure; trigger consumed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T15:38:11.776Z",
+  "last_summary": "§1267 bounded scratch PASS; source copy-mode correction pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-ENV-1245 accept scratch and correct source copy mode"
+  "task": null
 }
