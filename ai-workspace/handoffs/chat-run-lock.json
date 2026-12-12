@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ENV-1268-RECEIPT",
+  "acquired_at": "2026-12-12T15:39:21.985Z",
+  "expires_at": "2026-12-12T15:41:21.985Z",
+  "heartbeat_at": "2026-12-12T15:39:21.985Z",
   "last_completed_at": "2026-12-12T15:38:11.776Z",
   "last_summary": "§1267 bounded scratch PASS; source copy-mode correction pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ENV-1245 protected source build actual receipt"
 }
