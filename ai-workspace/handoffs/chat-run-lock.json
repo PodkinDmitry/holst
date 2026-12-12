@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-os-native-compact",
-  "acquired_at": "2026-12-12T22:19:04.711Z",
-  "expires_at": "2026-12-12T22:22:04.711Z",
-  "heartbeat_at": "2026-12-12T22:19:04.711Z",
-  "last_completed_at": "2026-12-12T22:18:30.002Z",
-  "last_summary": "C-W-RESIDUAL-1408/r1 RETURN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:19:14.057Z",
+  "last_summary": "MAIN source joins six returns",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish verified native/OS source integration"
+  "task": null
 }
