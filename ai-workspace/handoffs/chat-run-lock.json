@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261212-C1350",
-  "acquired_at": "2026-12-12T20:01:46.273Z",
-  "expires_at": "2026-12-12T20:04:46.273Z",
-  "heartbeat_at": "2026-12-12T20:01:46.273Z",
-  "last_completed_at": "2026-12-12T20:00:51.195Z",
-  "last_summary": "MAIN §1349 pending C exact trigger verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T20:01:56.840Z",
+  "last_summary": "MAIN §1350 verified actual CI run",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1350 actual C run receipt"
+  "task": null
 }
