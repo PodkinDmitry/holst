@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8-1505-claim",
-  "acquired_at": "2026-12-12T23:37:26.222Z",
-  "expires_at": "2026-12-12T23:42:26.222Z",
-  "heartbeat_at": "2026-12-12T23:37:26.222Z",
-  "last_completed_at": "2026-12-12T23:36:34.575Z",
-  "last_summary": "POOL packaged RUN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:37:33.954Z",
+  "last_summary": "§1508 C-DECODER-DOMAIN-1505/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-DECODER-DOMAIN-1505/r1"
+  "task": null
 }
