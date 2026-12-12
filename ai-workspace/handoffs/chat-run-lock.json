@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ENV-1271-E-READINESS",
+  "acquired_at": "2026-12-12T15:49:03.792Z",
+  "expires_at": "2026-12-12T15:51:03.792Z",
+  "heartbeat_at": "2026-12-12T15:49:03.792Z",
   "last_completed_at": "2026-12-12T15:42:28.763Z",
   "last_summary": "§1270 actual run48992943472 in_progress/none; trigger consumed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ENV-1245 accept actual browser and E failure, correct disabled-feed fixture"
 }
