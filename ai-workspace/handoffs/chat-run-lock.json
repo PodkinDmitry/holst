@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1178-status-20261212T023245Z",
-  "acquired_at": "2026-12-12T02:33:25.433Z",
-  "expires_at": "2026-12-12T02:43:25.433Z",
-  "heartbeat_at": "2026-12-12T02:33:25.433Z",
-  "last_completed_at": "2026-12-12T02:30:00Z",
-  "last_summary": "§1177 MAIN cumulative recovery and 4 status gap observations verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T02:33:33.943Z",
+  "last_summary": "§1178 MAIN status source scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "1178 status reservation"
+  "task": null
 }
