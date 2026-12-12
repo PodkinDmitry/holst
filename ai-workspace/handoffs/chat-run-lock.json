@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-7C21-1296",
-  "acquired_at": "2026-12-12T19:54:48.278Z",
-  "expires_at": "2026-12-12T19:57:48.278Z",
-  "heartbeat_at": "2026-12-12T19:54:48.278Z",
-  "last_completed_at": "2026-12-12T19:54:10.577Z",
-  "last_summary": "E package claim phase ended",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T19:54:57.974Z",
+  "last_summary": "epoch root return ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-EPOCH-ROOT-1342/r1"
+  "task": null
 }
