@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-ATOMIC-1421-f83a",
+  "acquired_at": "2026-12-12T22:53:58.954Z",
+  "expires_at": "2026-12-12T22:56:58.954Z",
+  "heartbeat_at": "2026-12-12T22:53:58.954Z",
   "last_completed_at": "2026-12-12T22:53:10.013Z",
   "last_summary": "POOL base residual return attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-LIFECYCLE-AUTH-1452/r1"
 }
