@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ENV-1269-SANDBOX",
+  "acquired_at": "2026-12-12T15:41:00.870Z",
+  "expires_at": "2026-12-12T15:43:00.870Z",
+  "heartbeat_at": "2026-12-12T15:41:00.870Z",
   "last_completed_at": "2026-12-12T15:39:29.112Z",
   "last_summary": "§1268 actual run48992638526 completed/failure; trigger consumed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ENV-1245 exact build accepted and browser report parser correction"
 }
