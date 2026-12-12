@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2226Z-PROFILE-73B1",
+  "acquired_at": "2026-12-12T22:26:35Z",
+  "expires_at": "2026-12-12T22:31:35Z",
+  "heartbeat_at": "2026-12-12T22:26:35Z",
   "last_completed_at": "2026-12-12T22:26:20.764Z",
   "last_summary": "POOL cleanup claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-PROFILE-RAW-1421/r1"
 }
