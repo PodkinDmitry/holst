@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8",
-  "acquired_at": "2026-12-12T12:45:41.860Z",
-  "expires_at": "2026-12-12T12:48:41.860Z",
-  "heartbeat_at": "2026-12-12T12:45:41.860Z",
-  "last_completed_at": "2026-12-12T12:42:38.332Z",
-  "last_summary": "MAIN portable containment and Life return; see current journal",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T12:45:48.086Z",
+  "last_summary": "LIFE r2 own claim released",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "LIFE-BULK-1223/r2"
+  "task": null
 }
