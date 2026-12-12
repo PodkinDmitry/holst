@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-C-bootstrap-1522",
+  "acquired_at": "2026-12-12T23:57:56.735Z",
+  "expires_at": "2026-12-13T00:00:56.735Z",
+  "heartbeat_at": "2026-12-12T23:57:56.735Z",
   "last_completed_at": "2026-12-12T23:56:48.307Z",
   "last_summary": "POOL packed fields RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish verified pre-import bootstrap and child execution residual"
 }
