@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1201-auto-prepare",
-  "acquired_at": "2026-12-12T10:42:21.559Z",
-  "expires_at": "2026-12-12T10:52:21.559Z",
-  "heartbeat_at": "2026-12-12T10:42:21.559Z",
-  "last_completed_at": "2026-12-12T10:39:37.805Z",
-  "last_summary": "§1200 watch split/current display 22/22; §1199 scope closed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T10:42:31.697Z",
+  "last_summary": "§1201 auto preparation reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1201 automatic preparation reservation"
+  "task": null
 }
