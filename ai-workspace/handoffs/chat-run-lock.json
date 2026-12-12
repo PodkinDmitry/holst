@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-39092987181b4f07",
-  "acquired_at": "2026-12-12T23:08:46.998Z",
-  "expires_at": "2026-12-12T23:11:46.998Z",
-  "heartbeat_at": "2026-12-12T23:08:46.998Z",
-  "last_completed_at": "2026-12-12T23:08:43.341Z",
-  "last_summary": "POOL native hook claim attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:08:53.212Z",
+  "last_summary": "E-UNCHANGED-A-1465/r1 RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-UNCHANGED-A-1465/r1"
+  "task": null
 }
