@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261212-1310",
+  "acquired_at": "2026-12-12T17:18:02.176Z",
+  "expires_at": "2026-12-12T17:21:02.176Z",
+  "heartbeat_at": "2026-12-12T17:18:02.176Z",
   "last_completed_at": "2026-12-12T17:12:43.205Z",
   "last_summary": "MAIN §1309 receipt and intake verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-1310 seed diagnostic overlay"
 }
