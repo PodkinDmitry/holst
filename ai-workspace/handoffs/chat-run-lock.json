@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ENV-1262-FAILURE-WITNESS",
-  "acquired_at": "2026-12-12T15:22:36.535Z",
-  "expires_at": "2026-12-12T15:24:36.535Z",
-  "heartbeat_at": "2026-12-12T15:22:36.535Z",
-  "last_completed_at": "2026-12-12T15:20:09.802Z",
-  "last_summary": "§1261 actual E1140 run48990669004 completed/failure; trigger consumed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T15:22:43.443Z",
+  "last_summary": "§1262 exact source restored; distinct guarded diagnostic pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-ENV-1245 record first guard failure and diagnostic pending effect"
+  "task": null
 }
