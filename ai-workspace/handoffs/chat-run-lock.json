@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261212-C1351",
-  "acquired_at": "2026-12-12T20:10:25.980Z",
-  "expires_at": "2026-12-12T20:13:25.980Z",
-  "heartbeat_at": "2026-12-12T20:10:25.980Z",
-  "last_completed_at": "2026-12-12T20:01:56.840Z",
-  "last_summary": "MAIN §1350 verified actual CI run",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T20:10:32.933Z",
+  "last_summary": "MAIN §1351 pending publication",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1351 actual terminal and verified cut correction"
+  "task": null
 }
