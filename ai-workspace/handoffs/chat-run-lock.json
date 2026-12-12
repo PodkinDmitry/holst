@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ASTRA-ENV-1245-1797083148865",
+  "acquired_at": "2026-12-12T13:45:48.865Z",
+  "expires_at": "2026-12-12T13:50:48.865Z",
+  "heartbeat_at": "2026-12-12T13:45:48.865Z",
   "last_completed_at": "2026-12-12T13:45:36.681Z",
   "last_summary": "ASTRA MAIN-ENV lease released. Verify latest journal.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "P0 MAIN-ENV-1245 assignment and exact rollover only"
 }
