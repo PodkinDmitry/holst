@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8-large-return",
-  "acquired_at": "2026-12-12T21:45:39.456Z",
-  "expires_at": "2026-12-12T21:50:39.456Z",
-  "heartbeat_at": "2026-12-12T21:45:39.456Z",
-  "last_completed_at": "2026-12-12T21:42:55.554Z",
-  "last_summary": "C-PAIR-WITNESS-1396/r1 RUN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T21:45:49.534Z",
+  "last_summary": "POOL §1400 E-PREDECESSOR-LARGE-1389/r1 partial RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-PREDECESSOR-LARGE-1389/r1"
+  "task": null
 }
