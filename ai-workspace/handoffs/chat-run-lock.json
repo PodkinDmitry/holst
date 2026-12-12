@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-C1376",
-  "acquired_at": "2026-12-12T21:03:53.857Z",
-  "expires_at": "2026-12-12T21:06:53.857Z",
-  "heartbeat_at": "2026-12-12T21:03:53.857Z",
-  "last_completed_at": "2026-12-12T20:57:41.369Z",
-  "last_summary": "C-INDEX-RECOVERY-1366/r1 return phase ended; see live",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T21:04:04.149Z",
+  "last_summary": "MAIN §1376 candidate/accept verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1376 accept returns and exact height site candidate"
+  "task": null
 }
