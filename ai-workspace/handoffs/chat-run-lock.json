@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1192-status-observer",
+  "acquired_at": "2026-12-12T09:17:39.912Z",
+  "expires_at": "2026-12-12T09:27:39.912Z",
+  "heartbeat_at": "2026-12-12T09:17:39.912Z",
   "last_completed_at": "2026-12-12T09:09:27.455Z",
   "last_summary": "§1192 observer scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1193 status observer return"
 }
