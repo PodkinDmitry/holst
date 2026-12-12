@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2207Z-OSTERM",
-  "acquired_at": "2026-12-12T22:29:23.775Z",
-  "expires_at": "2026-12-12T22:32:23.775Z",
-  "heartbeat_at": "2026-12-12T22:29:23.775Z",
-  "last_completed_at": "2026-12-12T22:29:18.053Z",
-  "last_summary": "C-IDB-BINARY-1421/r1 return attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:29:29.133Z",
+  "last_summary": "POOL base gaps claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-BASE-GAPS-1421/r1"
+  "task": null
 }
