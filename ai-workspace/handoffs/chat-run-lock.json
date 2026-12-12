@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-7C21-1296",
+  "acquired_at": "2026-12-12T23:36:13.809Z",
+  "expires_at": "2026-12-12T23:39:13.809Z",
+  "heartbeat_at": "2026-12-12T23:36:13.809Z",
   "last_completed_at": "2026-12-12T23:34:28.240Z",
   "last_summary": "MAIN exact E union and offline build published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-PACK-ENTRY-1505/r1"
 }
