@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-1402-claim",
+  "acquired_at": "2026-12-12T21:53:40.813Z",
+  "expires_at": "2026-12-12T21:58:40.813Z",
+  "heartbeat_at": "2026-12-12T21:53:40.813Z",
   "last_completed_at": "2026-12-12T21:50:47.032Z",
   "last_summary": "MAIN accepted strict root join and E partials",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-RAW-SMALL-1402/r1"
 }
