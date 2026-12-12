@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1199-watch-split",
-  "acquired_at": "2026-12-12T10:39:27.032Z",
-  "expires_at": "2026-12-12T10:49:27.032Z",
-  "heartbeat_at": "2026-12-12T10:39:27.032Z",
-  "last_completed_at": "2026-12-12T10:26:38.224Z",
-  "last_summary": "§1199 watch split scope reserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T10:39:37.805Z",
+  "last_summary": "§1200 watch split/current display 22/22; §1199 scope closed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1200 watch split return"
+  "task": null
 }
