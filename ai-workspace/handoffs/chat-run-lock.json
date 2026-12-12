@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T1144Z-TREE",
-  "acquired_at": "2026-12-12T21:35:28.463Z",
-  "expires_at": "2026-12-12T21:38:28.463Z",
-  "heartbeat_at": "2026-12-12T21:35:28.463Z",
-  "last_completed_at": "2026-12-12T21:33:22.093Z",
-  "last_summary": "POOL §1393 E-PREDECESSOR-LARGE-1389/r1 RUN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T21:35:39.400Z",
+  "last_summary": "C-FIX-SITE-1389/r1 return phase ended; see live",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-FIX-SITE-1389/r1"
+  "task": null
 }
