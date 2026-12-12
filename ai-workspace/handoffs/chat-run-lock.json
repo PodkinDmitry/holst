@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-ATOMIC-1421-f83a",
-  "acquired_at": "2026-12-12T22:51:43.413Z",
-  "expires_at": "2026-12-12T22:54:43.413Z",
-  "heartbeat_at": "2026-12-12T22:51:43.413Z",
-  "last_completed_at": "2026-12-12T22:51:10.402Z",
-  "last_summary": "§1458 C-FIXED-PIN-1452/r1 RUN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:51:48.499Z",
+  "last_summary": "POOL lifecycle claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-LIFECYCLE-AUTH-1452/r1"
+  "task": null
 }
