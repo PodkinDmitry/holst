@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-C1369",
-  "acquired_at": "2026-12-12T20:51:55.239Z",
-  "expires_at": "2026-12-12T20:54:55.239Z",
-  "heartbeat_at": "2026-12-12T20:51:55.239Z",
-  "last_completed_at": "2026-12-12T20:51:20.999Z",
-  "last_summary": "C index recovery claim phase ended",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T20:52:04.902Z",
+  "last_summary": "MAIN actual terminal verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "actual terminal receipt"
+  "task": null
 }
