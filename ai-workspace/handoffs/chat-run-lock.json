@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-patch-return",
+  "acquired_at": "2026-12-12T22:35:58.337Z",
+  "expires_at": "2026-12-12T22:40:58.337Z",
+  "heartbeat_at": "2026-12-12T22:35:58.337Z",
   "last_completed_at": "2026-12-12T22:35:19.840Z",
   "last_summary": "MAIN full paired W source HOLD checkpoint",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-PATCH-RAW-1421/r1"
 }
