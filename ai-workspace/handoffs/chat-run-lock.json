@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-E-1163-20261212",
+  "acquired_at": "2026-12-12T00:57:35.514Z",
+  "expires_at": "2026-12-12T01:07:35.514Z",
+  "heartbeat_at": "2026-12-12T00:57:35.514Z",
   "last_completed_at": "2026-12-12T00:50:00.697Z",
   "last_summary": "§1162 MAIN local scope reserved, E/G/LOCAL untouched",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1163 publish MAIN local writer fence and guarded memory adoption"
 }
