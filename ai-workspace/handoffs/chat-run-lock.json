@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1205-durable-evidence",
+  "acquired_at": "2026-12-12T11:24:39.433Z",
+  "expires_at": "2026-12-12T11:34:39.433Z",
+  "heartbeat_at": "2026-12-12T11:24:39.433Z",
   "last_completed_at": "2026-12-12T11:18:40.684Z",
   "last_summary": "§1204 manual/Watch prep 25/25; §1203 scope closed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1205 durable evidence reservation"
 }
