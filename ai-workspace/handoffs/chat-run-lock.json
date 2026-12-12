@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ENV-1274-MARKER",
+  "acquired_at": "2026-12-12T15:59:44.621Z",
+  "expires_at": "2026-12-12T16:01:44.621Z",
+  "heartbeat_at": "2026-12-12T15:59:44.621Z",
   "last_completed_at": "2026-12-12T15:55:39.264Z",
   "last_summary": "§1273 seven actual feed cases PASS; marker route blocked, corrected FLOW split",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ENV-1245 residual marker-only guarded trigger checkpoint"
 }
