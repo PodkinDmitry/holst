@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2209Z-IDB",
+  "acquired_at": "2026-12-12T22:50:12.765Z",
+  "expires_at": "2026-12-12T22:53:12.765Z",
+  "heartbeat_at": "2026-12-12T22:50:12.765Z",
   "last_completed_at": "2026-12-12T22:49:36.901Z",
   "last_summary": "E-PROFILE-LAST-1452/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-EXPECTED-TEMPLATE-1452/r1"
 }
