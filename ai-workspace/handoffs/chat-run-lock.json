@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T1144Z-TREE",
-  "acquired_at": "2026-12-12T16:44:39.313Z",
-  "expires_at": "2026-12-12T17:54:39.313Z",
-  "heartbeat_at": "2026-12-12T16:44:39.313Z",
-  "last_completed_at": "2026-12-12T16:44:09.087Z",
-  "last_summary": "POOL C trace own claim released",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T16:44:47.327Z",
+  "last_summary": "C-BIND return phase ended; see live",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-BIND-1296/r1"
+  "task": null
 }
