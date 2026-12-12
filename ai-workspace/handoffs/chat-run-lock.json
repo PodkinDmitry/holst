@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8",
-  "acquired_at": "2026-12-12T11:46:45.331Z",
-  "expires_at": "2026-12-12T11:49:45.331Z",
-  "heartbeat_at": "2026-12-12T11:46:45.331Z",
-  "last_completed_at": "2026-12-12T11:45:45Z",
-  "last_summary": "POOL LOAD claim readback verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T11:46:50.814Z",
+  "last_summary": "POOL next claim checked; lease released for isolated work",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "WATCH-S1204/r1"
+  "task": null
 }
