@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-LOAD-1204-8b29",
+  "acquired_at": "2026-12-12T22:06:23.211Z",
+  "expires_at": "2026-12-12T22:09:23.211Z",
+  "heartbeat_at": "2026-12-12T22:06:23.211Z",
   "last_completed_at": "2026-12-12T22:05:40.784Z",
   "last_summary": "POOL §1409 E-RAW-SMALL-1402/r1 partial RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-RAW-LARGE-1402/r1"
 }
