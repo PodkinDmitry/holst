@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ENV-1259-CALIBRATION-ACCEPT",
+  "acquired_at": "2026-12-12T15:00:55.140Z",
+  "expires_at": "2026-12-12T15:02:55.140Z",
+  "heartbeat_at": "2026-12-12T15:00:55.140Z",
   "last_completed_at": "2026-12-12T14:59:35.214Z",
   "last_summary": "§1258 actual run48988539945 job150677534464 observed completed/success; no duplicate",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ENV-1245 accept real completed calibration"
 }
