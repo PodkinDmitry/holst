@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1205-durable-evidence",
+  "acquired_at": "2026-12-12T11:39:25.584Z",
+  "expires_at": "2026-12-12T11:49:25.584Z",
+  "heartbeat_at": "2026-12-12T11:39:25.584Z",
   "last_completed_at": "2026-12-12T11:33:07.721Z",
   "last_summary": "§1206 XOD MAIN ASTRA FLOW-1 verified. Preserve MAIN-1205, 2 conditional offers + 5 open pool tasks. No starts inferred.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1207 §1205 return under FLOW-1 CLOSE"
 }
