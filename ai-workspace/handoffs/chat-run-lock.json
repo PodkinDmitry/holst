@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8",
-  "acquired_at": "2026-12-12T11:43:42.251Z",
-  "expires_at": "2026-12-12T11:46:42.251Z",
-  "heartbeat_at": "2026-12-12T11:43:42.251Z",
-  "last_completed_at": "2026-12-12T11:39:37.208Z",
-  "last_summary": "§1207 MAIN §1205 scope closed, 22/22 partial, FLOW-1 CLOSE cards preserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T11:43:47.784Z",
+  "last_summary": "POOL STAND claim checked; lease released for isolated work",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "STAND-S1204/r1"
+  "task": null
 }
