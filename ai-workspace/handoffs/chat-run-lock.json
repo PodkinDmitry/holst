@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-39092987181b4f07",
-  "acquired_at": "2026-12-12T22:07:53.536Z",
-  "expires_at": "2026-12-12T22:10:53.536Z",
-  "heartbeat_at": "2026-12-12T22:07:53.536Z",
-  "last_completed_at": "2026-12-12T22:07:35.490Z",
-  "last_summary": "POOL §1411 C-OS-START-1408/r1 RUN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:07:59.879Z",
+  "last_summary": "C-W-RECIPE-1408/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-W-RECIPE-1408/r1"
+  "task": null
 }
