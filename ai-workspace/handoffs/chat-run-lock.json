@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ENV-REUSE-1252",
-  "acquired_at": "2026-12-12T14:21:31.741Z",
-  "expires_at": "2026-12-12T14:23:31.741Z",
-  "heartbeat_at": "2026-12-12T14:21:31.741Z",
-  "last_completed_at": "2026-12-12T14:18:55.672Z",
-  "last_summary": "§1251 G r3 RETURN verified; actual decoder stripped-origin witness",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T14:21:41.935Z",
+  "last_summary": "§1252 ENV-REUSE standard and journal verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "ENV-REUSE-1245 §1252"
+  "task": null
 }
