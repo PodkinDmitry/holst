@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "ASTRA-ENV-1245-1797083129443",
-  "acquired_at": "2026-12-12T13:45:29.443Z",
-  "expires_at": "2026-12-12T13:50:29.443Z",
-  "heartbeat_at": "2026-12-12T13:45:29.443Z",
-  "last_completed_at": "2026-12-12T13:45:09.507Z",
-  "last_summary": "§1244 MAIN isolated receiver scope reserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T13:45:36.681Z",
+  "last_summary": "ASTRA MAIN-ENV lease released. Verify latest journal.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "P0 MAIN-ENV-1245 assignment and exact rollover only"
+  "task": null
 }
