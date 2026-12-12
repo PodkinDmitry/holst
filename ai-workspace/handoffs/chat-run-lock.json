@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-shared-blob-accept",
-  "acquired_at": "2026-12-12T23:09:37.043Z",
-  "expires_at": "2026-12-12T23:12:37.043Z",
-  "heartbeat_at": "2026-12-12T23:09:37.043Z",
-  "last_completed_at": "2026-12-12T23:09:23.759Z",
-  "last_summary": "POOL unchanged B return attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:09:43.788Z",
+  "last_summary": "MAIN exact shared source and two returns",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Accept raw increments and shared source recovery"
+  "task": null
 }
