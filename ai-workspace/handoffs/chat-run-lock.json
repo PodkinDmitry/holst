@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1188-status-absence",
-  "acquired_at": "2026-12-12T03:16:18.159Z",
-  "expires_at": "2026-12-12T03:26:18.159Z",
-  "heartbeat_at": "2026-12-12T03:16:18.159Z",
-  "last_completed_at": "2026-12-12T03:13:53.066Z",
-  "last_summary": "§1187 compact status 25/25; §1186 scope closed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T03:16:26.108Z",
+  "last_summary": "§1188 absence scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1188 absence status reservation"
+  "task": null
 }
