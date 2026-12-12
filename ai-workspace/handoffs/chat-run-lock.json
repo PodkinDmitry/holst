@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ENV-BUDGET-1253",
+  "acquired_at": "2026-12-12T14:30:38.081Z",
+  "expires_at": "2026-12-12T14:32:38.081Z",
+  "heartbeat_at": "2026-12-12T14:30:38.081Z",
   "last_completed_at": "2026-12-12T14:21:41.935Z",
   "last_summary": "§1252 ENV-REUSE standard and journal verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "ENV-REUSE-1245 user budget evidence §1253"
 }
