@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-intake-1511",
-  "acquired_at": "2026-12-12T23:41:44.757Z",
-  "expires_at": "2026-12-12T23:44:44.757Z",
-  "heartbeat_at": "2026-12-12T23:41:44.757Z",
-  "last_completed_at": "2026-12-12T23:40:06.051Z",
-  "last_summary": "MAIN conditional projection published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:41:54.912Z",
+  "last_summary": "MAIN packaged static compatibility accepted",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Accept verified packaged resource/profile returns"
+  "task": null
 }
