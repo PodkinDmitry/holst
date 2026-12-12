@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-exact-W",
+  "acquired_at": "2026-12-12T22:20:58.057Z",
+  "expires_at": "2026-12-12T22:23:58.057Z",
+  "heartbeat_at": "2026-12-12T22:20:58.057Z",
   "last_completed_at": "2026-12-12T22:19:14.057Z",
   "last_summary": "MAIN source joins six returns",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Accept exact C_RECIPE and full W syntax"
 }
