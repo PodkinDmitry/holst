@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ENV-1260-E-PENDING",
-  "acquired_at": "2026-12-12T15:18:42.211Z",
-  "expires_at": "2026-12-12T15:20:42.211Z",
-  "heartbeat_at": "2026-12-12T15:18:42.211Z",
-  "last_completed_at": "2026-12-12T15:01:01.233Z",
-  "last_summary": "§1259 real controller calibration PASS; P2 open, no repeat",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T15:18:51.210Z",
+  "last_summary": "§1260 verified exact E1140 pending effect; not triggered",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-ENV-1245 reserve one exact E1140 gated CI trigger"
+  "task": null
 }
