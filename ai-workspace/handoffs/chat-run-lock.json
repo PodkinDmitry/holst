@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ENV-1258-RUN-RECEIPT",
+  "acquired_at": "2026-12-12T14:59:29.018Z",
+  "expires_at": "2026-12-12T15:01:29.018Z",
+  "heartbeat_at": "2026-12-12T14:59:29.018Z",
   "last_completed_at": "2026-12-12T14:57:51.836Z",
   "last_summary": "§1257 incomplete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ENV-1245 record actual run receipt"
 }
