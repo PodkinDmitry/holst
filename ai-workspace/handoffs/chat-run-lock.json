@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "held",
+  "owner": "MAIN-G-ARCHIVE1161-r3-1250",
+  "acquired_at": "2026-12-12T14:10:00.062Z",
+  "expires_at": "2026-12-12T14:15:00.062Z",
+  "heartbeat_at": "2026-12-12T14:10:00.062Z",
   "last_completed_at": "2026-12-12T14:08:13.749Z",
   "last_summary": "§1249 Dot02 and Work return intake verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "G-ARCHIVE-1161/r3"
 }
