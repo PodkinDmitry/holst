@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2207Z-OSTERM",
+  "acquired_at": "2026-12-12T23:47:32.104Z",
+  "expires_at": "2026-12-12T23:50:32.104Z",
+  "heartbeat_at": "2026-12-12T23:47:32.104Z",
   "last_completed_at": "2026-12-12T23:45:14.323Z",
   "last_summary": "POOL cache RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-CACHE-COHERENCE-1511/r1"
 }
