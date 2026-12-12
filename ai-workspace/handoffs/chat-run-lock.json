@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1186-status-bounded",
+  "acquired_at": "2026-12-12T03:06:14.212Z",
+  "expires_at": "2026-12-12T03:16:14.212Z",
+  "heartbeat_at": "2026-12-12T03:06:14.212Z",
   "last_completed_at": "2026-12-12T03:04:36.952Z",
   "last_summary": "§1185 status terminal 33/33; §1184 scope closed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1186 bounded status reservation"
 }
