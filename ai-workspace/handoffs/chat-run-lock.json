@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2227Z-BINARY",
+  "acquired_at": "2026-12-12T23:15:16.599Z",
+  "expires_at": "2026-12-12T23:18:16.599Z",
+  "heartbeat_at": "2026-12-12T23:15:16.599Z",
   "last_completed_at": "2026-12-12T23:14:40.007Z",
   "last_summary": "POOL named raw claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-UNCHANGED-A2-1478/r1"
 }
