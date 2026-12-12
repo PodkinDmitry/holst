@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-39092987181b4f07",
-  "acquired_at": "2026-12-12T11:52:19.587Z",
-  "expires_at": "2026-12-12T11:57:19.587Z",
-  "heartbeat_at": "2026-12-12T11:52:19.587Z",
-  "last_completed_at": "2026-12-12T11:50:54.403Z",
-  "last_summary": "STAND/TREE source accepted; MAIN seam reserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T11:52:30.104Z",
+  "last_summary": "AI-S1204/r1 RETURN verified; MAIN receipt pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "AI-S1204/r1"
+  "task": null
 }
