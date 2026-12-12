@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-CLOSE-seam-1207",
+  "acquired_at": "2026-12-12T11:50:46.861Z",
+  "expires_at": "2026-12-12T12:00:46.861Z",
+  "heartbeat_at": "2026-12-12T11:50:46.861Z",
   "last_completed_at": "2026-12-12T11:49:57.432Z",
   "last_summary": "E-AUDIT-1161/r1 RETURN verified; rotated v1 counterexample; MAIN receipt pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN common seam reserve and source intake"
 }
