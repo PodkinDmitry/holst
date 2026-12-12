@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T1144Z-TREE",
-  "acquired_at": "2026-12-12T19:56:48.154Z",
-  "expires_at": "2026-12-12T19:59:48.154Z",
-  "heartbeat_at": "2026-12-12T19:56:48.154Z",
-  "last_completed_at": "2026-12-12T19:54:57.974Z",
-  "last_summary": "epoch root return ended",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T19:56:55.187Z",
+  "last_summary": "E-PACKAGE-1342/r1 return phase ended; see live",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-PACKAGE-1342/r1"
+  "task": null
 }
