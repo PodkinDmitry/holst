@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261212-1319",
+  "acquired_at": "2026-12-12T17:32:05.012Z",
+  "expires_at": "2026-12-12T17:35:05.012Z",
+  "heartbeat_at": "2026-12-12T17:32:05.012Z",
   "last_completed_at": "2026-12-12T17:31:08.492Z",
   "last_summary": "MAIN §1319 stopped; read status",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-1319 compact publication"
 }
