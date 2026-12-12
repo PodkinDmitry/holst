@@ -1,5 +1,5 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1298 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1294-1295](archive/work-resume-1294-through-1295.md) exact `673fd125afa9c3772c01f0eb9021c447b38d81df`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903. Other SOL_STATE/WORK_EXECUTION UNKNOWN. No automatic trigger.
+**CHECKPOINT_SECTION=1299 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1294-1295](archive/work-resume-1294-through-1295.md) exact `673fd125afa9c3772c01f0eb9021c447b38d81df`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903. Other SOL_STATE/WORK_EXECUTION UNKNOWN. No automatic trigger.
 **§1278 P0 closed, L2 only.** [CI 48995665941](https://github.com/PodkinDmitry/xod-private/actions/runs/48995665941) job150700130186 attempt1 head40f1acca3a63c44ab71f15ad2aa15344f23f011d success exit0, protected browser and cleanup PASS. Isolated yt.js feedback c49dc33ad8591d649c2eb54d3d7324db7a77c473b2501c9f4fdfec2d18f5ca3b pending/reject/synthetic/recycled PASS. Not integrated. Full E, real receiver and L3 OPEN.
 **§1280 P3 C-PERF-HARNESS-1101.** MAIN owns CI, real transport/admission/controls. tests/board_perf1101.py Git645a5fab3f737afa4b979aa05e5dc933ae26442f + §§1146/47 → runner SHA256fc67ed4c1d2d70934850f3a9851b7218a911744f07dc2d6292b611df13b3c4ad. R/T trees and nine R blobs verified, ZIPs not recovered. Manifest §1153 admitted=false. Motion 504s exceeds E cap480. C-specific bound, common settings/refresh and actual measurement OPEN. No Linux private memory claim.
 **FLOW-2 §§1289,1296 · [worker §0.10.4](../protocols/xod-autonomous-worker.md) и [проверка](../tools/xod_flow.py).** MAIN первым делом сводит готовое. Можно частями, при остатке JOIN=ID следующего RETURN. Не ждать всех. Параллельно свой шаг C и все полезные выдачи. Если READY < 2, пополнить либо доказать thin на этот ход. Без Python — числа и факты. Независимый подхват только по worker и gate, WIP1. Чужие строки не терять. Общая команда POOL × READY, затем MAIN. Мандаты §§1279,1289,1296 через индекс.
@@ -87,11 +87,11 @@
     [
       "C-SAVE-1296/r1",
       "POOL",
-      "READY",
-      "-",
+      "RUN",
+      "POOL-7C21-1296",
       "§1296 · C-SAVE",
       "C · Проверить доказательство сохранения в контрольных попытках",
-      "§1296 OPEN"
+      "§1299 · HAO2.24.29 verified, §§1296,1280,1294,1146–47; C base Git645a5fab3f737afa4b979aa05e5dc933ae26442f L63–69,181–197, unchanged in derivative fc67ed4c1d2d70934850f3a9851b7218a911744f07dc2d6292b611df13b3c4ad"
     ],
     [
       "C-TRACE-1296/r1",
@@ -439,3 +439,6 @@ E-TOAST-FIX-1297/r1: exact yt.js eeaf147dc0e593c484bee90d48f289eaa792aa88, §128
 
 ## 1298. POOL — C-BIND-1296/r1 RUN
 POOL-20261212T1144Z-TREE; live HAO2.24.29 SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f parsed; AGENTS9f8c4cf3ae6ec737129e859e1388a68128d69ec0 worker e4655cfb4be12cf9617ac2b9ea8cd47ee4055fa0 FLOW-2. Exact T and W read, only synthetic binding/receipt control, no CI or product. Own row only, gate preserved, targeted equivalent check; Python checker not run. Work outside CAS.
+
+## 1299. POOL C-SAVE-1296/r1 — START
+POOL-7C21-1296; §1299 · HAO2.24.29 verified, §§1296,1280,1294,1146–47; C base Git645a5fab3f737afa4b979aa05e5dc933ae26442f L63–69,181–197, unchanged in derivative fc67ed4c1d2d70934850f3a9851b7218a911744f07dc2d6292b611df13b3c4ad. Synthetic saved-oracle/control evidence only. FLOW-2 manual READY 3, OFFER 0, RUN 2, RETURN/HANDOFF 0; own step C-SAVE, gate unchanged. MAIN accepts. No runtime or product change.
