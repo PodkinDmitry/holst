@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ENV-CI-1255",
-  "acquired_at": "2026-12-12T14:42:50.351Z",
-  "expires_at": "2026-12-12T14:44:50.351Z",
-  "heartbeat_at": "2026-12-12T14:42:50.351Z",
-  "last_completed_at": "2026-12-12T14:34:04.678Z",
-  "last_summary": "§1254 hard-stop evidence and CI trigger finding verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T14:42:56.846Z",
+  "last_summary": "§1255 exact CI proposal saved and readback; G bounded receipt accepted; no run",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-ENV-1245 exact CI proposal and G bounded intake §1255"
+  "task": null
 }
