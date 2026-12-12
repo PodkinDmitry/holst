@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-7C21-1296",
-  "acquired_at": "2026-12-12T23:13:10.259Z",
-  "expires_at": "2026-12-12T23:16:10.259Z",
-  "heartbeat_at": "2026-12-12T23:13:10.259Z",
-  "last_completed_at": "2026-12-12T23:13:07.163Z",
-  "last_summary": "POOL native hook return compact complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:13:16.017Z",
+  "last_summary": "patch remainder claim ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-PATCH-REMAIN-1478/r1"
+  "task": null
 }
