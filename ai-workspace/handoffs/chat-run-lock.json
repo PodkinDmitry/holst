@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1381-cut-diagnostic",
+  "acquired_at": "2026-12-12T21:12:22.324Z",
+  "expires_at": "2026-12-12T21:15:22.324Z",
+  "heartbeat_at": "2026-12-12T21:12:22.324Z",
   "last_completed_at": "2026-12-12T21:07:08.370Z",
   "last_summary": "overlay recovery claim ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "FLOW-2 §1381 independent preSave shape audit"
 }
