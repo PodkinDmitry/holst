@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2207Z-OSTERM",
+  "acquired_at": "2026-12-12T22:50:52.278Z",
+  "expires_at": "2026-12-12T22:53:52.278Z",
+  "heartbeat_at": "2026-12-12T22:50:52.278Z",
   "last_completed_at": "2026-12-12T22:50:18.189Z",
   "last_summary": "POOL template claim attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-PATCH-REST-1452/r1"
 }
