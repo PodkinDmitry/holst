@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-1342-claim",
+  "acquired_at": "2026-12-12T19:52:15.872Z",
+  "expires_at": "2026-12-12T19:57:15.872Z",
+  "heartbeat_at": "2026-12-12T19:52:15.872Z",
   "last_completed_at": "2026-12-12T19:52:10.569Z",
   "last_summary": "epoch root claim ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-EPOCH-ROOT-1342/r1"
 }
