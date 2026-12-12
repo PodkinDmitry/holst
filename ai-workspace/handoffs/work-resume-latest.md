@@ -1,10 +1,64 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1279 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1250-1278](archive/work-resume-1250-through-1278.md) exact blob `c1f6897797e7d646effcf9783263b6eca4d4907d`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903 audit/specialist. Other SOL_STATE/WORK_EXECUTION UNKNOWN. Mailbox disabled. No inferred starts.
+**CHECKPOINT_SECTION=1280 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1250-1278](archive/work-resume-1250-through-1278.md) exact blob `c1f6897797e7d646effcf9783263b6eca4d4907d`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903 audit/specialist. Other SOL_STATE/WORK_EXECUTION UNKNOWN. Mailbox disabled. No inferred starts.
 **§1278 · MAIN-ENV-1245/r1 · ACCEPTED/CLOSED for bounded L2; P0a/P0b/P1/P2 PASS. P3 C §1153 active MAIN.** Actual run [48995665941](https://github.com/PodkinDmitry/xod-private/actions/runs/48995665941) job150700130186 completed/success head40f1acca3a63c44ab71f15ad2aa15344f23f011d attempt1. Guarded trigger consumed, exact original archives, sole-yt.js derivative and runner pins verified; actual protected browser, visible reject/pending dwell/positive synthetic/recycled-ID PASS, generic exact receipt HOLD, actual target exit0 and all groups empty/cleanup PASS. Seven accepted feed cases §1273 NOT_RERUN. Feedback derivative accepted on exact isolated extension c49dc33ad8591d649c2eb54d3d7324db7a77c473b2501c9f4fdfec2d18f5ca3b, not integrated/repackaged into current candidate. No product release/L3/complete E matrix acceptance. Release reservation for exact §1276 scope. Next MAIN C §1153 R/T exact archived comparison; manifest recovered and SHA verified, R exact tree2ebcfad9f9937584f51f55b53935dd44f78d8add and T staged f184be0fe5906a169095b0e57e8036bf644077ba, original archive pairs not present; recover exact C runner and fixture pins, rebind manifest only after actual same-settings/runner/limits admission and exact artifact recovery, no blind rebuild or L3 promotion. No new rights/refs/payment/real data.
+**§1280 · MAIN P3 C-PERF-HARNESS-1101 · exact runner recovery PASS; §1279 independent POOL assignments preserved.** Exact C runner29060B SHA256fc67ed4c1d2d70934850f3a9851b7218a911744f07dc2d6292b611df13b3c4ad reconstructed from T base tests/board_perf1101.py blob645a5fab3f737afa4b979aa05e5dc933ae26442f + §1146/1147 four reversible anchors. Exact R/T trees available; private direct R commit GET404, but nine R source blobs fetched and all exact sizes/Git SHA1 verified before seeing new §1279. Evidence available to C-INPUT, not its requested test/acceptance. Original R/T archive pairs still absent in current runtime. Full workload 504s minimum motion > prior E480s cap; settings/refresh and C-specific bounded controller admission remain. MAIN next prepares exact transport/common-settings preflight and C-specific limits, exclusive CI; C-INPUT/C-PAIR independent returned checks integrate when available, not block MAIN. Linux private memory remains HOLD. No benchmark sample yet, no new rights/refs/payment/real data.
 **FLOW-1 · ASTRA §1279** [worker §0.10.4](../protocols/xod-autonomous-worker.md) и [проверка](../tools/xod_flow.py). До нового общего шага читать свежие HAO, AGENTS, live, CAS. Копировать весь блок при ротации. Брать одну READY под CAS и сразу освобождать lock. Полные задания §1279 по индексу. Прежние 13 DONE сохранены целиком в архиве выше. MAIN не ждёт команду и не берёт чужую область. ASTRA пересматривает общий порядок выдачи, без продуктовой работы.
 <!-- XOD_FLOW_V1 -->
 ```json
-{"main":"P3 MAIN C-PERF-HARNESS-1101 §1153 · §1278 bounded L2 stand and visible feedback accepted · MAIN сохраняет свой шаг, принимает независимые возвраты без общего ожидания.","route":"CLOSE","flat":0,"split":"POOL","reason":"Один CI закреплён за MAIN. Параллельно идут независимые проверки на фиксированных входах. Раннее закрытие ветви не снимает остальных обязательств.","cards":[["E-TOAST-1279/r1","POOL","READY","-","§1279 · E-TOAST","E · Два быстрых действия в одном окне","§1279 OPEN"],["C-INPUT-1279/r1","POOL","READY","-","§1279 · C-INPUT","C · Подготовить точную доставку исходной версии R","§1279 OPEN"],["C-PAIR-1279/r1","POOL","READY","-","§1279 · C-PAIR","C · Сопоставить условия двух измерений","§1279 OPEN"],["G-ORIGIN-1279/r1","POOL","READY","-","§1279 · G-ORIGIN","G · Проверить связь исходного описания с записью до импорта","§1279 OPEN"],["LIFE-SAVE-1279/r1","POOL","READY","-","§1279 · LIFE-SAVE","Life · Проверить ручное сохранение после автоматического","§1279 OPEN"]]}
+{
+  "main": "P3 MAIN C-PERF-HARNESS-1101 · §1280 exact runner and source availability verified, MAIN proceeds C-specific preflight; §1279 POOL independent",
+  "route": "CLOSE",
+  "flat": 0,
+  "split": "POOL",
+  "reason": "Один CI закреплён за MAIN. Параллельно идут независимые проверки на фиксированных входах. Раннее закрытие ветви не снимает остальных обязательств.",
+  "cards": [
+    [
+      "E-TOAST-1279/r1",
+      "POOL",
+      "READY",
+      "-",
+      "§1279 · E-TOAST",
+      "E · Два быстрых действия в одном окне",
+      "§1279 OPEN"
+    ],
+    [
+      "C-INPUT-1279/r1",
+      "POOL",
+      "READY",
+      "-",
+      "§1279 · C-INPUT",
+      "C · Подготовить точную доставку исходной версии R",
+      "§1279 OPEN"
+    ],
+    [
+      "C-PAIR-1279/r1",
+      "POOL",
+      "READY",
+      "-",
+      "§1279 · C-PAIR",
+      "C · Сопоставить условия двух измерений",
+      "§1279 OPEN"
+    ],
+    [
+      "G-ORIGIN-1279/r1",
+      "POOL",
+      "READY",
+      "-",
+      "§1279 · G-ORIGIN",
+      "G · Проверить связь исходного описания с записью до импорта",
+      "§1279 OPEN"
+    ],
+    [
+      "LIFE-SAVE-1279/r1",
+      "POOL",
+      "READY",
+      "-",
+      "§1279 · LIFE-SAVE",
+      "Life · Проверить ручное сохранение после автоматического",
+      "§1279 OPEN"
+    ]
+  ]
+}
 ```
 <!-- /XOD_FLOW_V1 -->
 **ENV-REUSE-1245 §1252.** §§1142/1194/1248/49 failed routes unchanged. §§1253–58 owner evidence. GitHub Free personal. Actions/Codespaces/Packages/Git LFS/AI hard-zero usage blocked, included balance VOLATILE, actual charges UNKNOWN. Reuse scoped evidence §737/740. Each trigger recheck actual head/ref, identity, event, inputs, limits, scope, budget, side effects and receipt. Never retry uncertainty. No new rights, refs, payments, real data or release. CI historical3/3 does not grant new launches. §1259 P1 calibration PASS run48988539945 Ubuntu22 kernel6.8.0-1073-azure. §§1260–70 exact E transport/build, normal browser controls. §§1271–76 L2 real browser and cleanup, seven feeds PASS 48993749974, no replay. Run48994806918 marker projection PASS, visible warning FAIL. §1278 supersedes that failure for the bounded derivative. No full E/L3 or C admission. C §1153 raw manifest found §1273, R/T ZIPs absent there. Reuse only unchanged gates. Detailed settings and receipts §§1250–1278.
@@ -264,3 +318,7 @@ Retrieve only named section/bounded lines by filter before emitting to model; no
 **LIFE-SAVE-1279/r1** · §1249 B, T v224/m_data300.js 500ea002589c31f4fc45c532b82708ff7463ba4b. На точном mergeLife300 проверь новый случай с третьим изменением после подтверждённого автообновления, до обычного сохранения. Различи постороннее поле и второе изменение того же поля, контроль без конфликта. Верни минимальный воспроизводимый тест, фактический результат и точку потери либо доказательство сохранности. Не повторяй четыре случая Dot, не заявляй физическую долговечность.
 
 **Возврат.** Разные изолированные тесты в пределах ID. Только своя запись по FLOW. Верни точные входы, минимальное воспроизведение, контроль и факт либо конкретно отсутствующий вход с событием возобновления. Без публикации частного кода в общем журнале. MAIN принимает по воспроизведению и применимости, при отсутствии входа меняет способ или выдаёт доступный остаток. При готовности подхвати следующую свободную часть. HAO 2.24.29, AGENTS, worker, response и состояние §1278 сверены. Шкала без изменений.
+
+
+## 1280. MAIN — C exact runner recovery, accept ASTRA §1279 distribution without duplicate work
+§1278 actual bounded L2 acceptance retained. Fresh §1279 ASTRA publication detected on attempted §1279 CAS preflight (journal 8d5ad4f9e61e69e9c54a196e70d522c183c1dc80), no write occurred on stale base; rebased on current live, preserve all five cards and exact prior archive. MAIN own C scope: §1146 archive e2f7dcc3713e2490157e9f8785471e7f1101684d, §1147 archive a95ba0705e7ab9c1a011b18729bbcad23553be12 addressed fresh. Actual base T tests/board_perf1101.py 27587B SHA256ab687698da1239452098a4fbf9fa9061d647a9aa9dfb6e0ae58d9f03f9604b7a Git645a5fab3f737afa4b979aa05e5dc933ae26442f, 3 unique §1146 replacements ->29038B SHA25629281dd618a0a46e9ce11af471fbc51f8c955c61bec9994f12cd21866edae7cb; 1 exact §1147 launcher replacement ->29060B SHA256fc67ed4c1d2d70934850f3a9851b7218a911744f07dc2d6292b611df13b3c4ad, reverse byte exact. Fixture deterministic pins 33e96bb11a60740934084cc921c21e69b90fc5c2f5f178dfebf762e51bdcf7b8 and 853589ca51a4bc0573a64bd6fcbd9ac2444d35fb13d8f67854933a9ce1b98f66, exact manifest22072B SHA256bcc98671acb6c90f0c5decba77715095a95be6e4eac8d7a063dedc23007ebc62 admitted=false. No new fixture self-tests. Direct private R original commit GET404, not proof source missing. Exact recursive tree R2ebcfad9f9937584f51f55b53935dd44f78d8add/T5472efcbb68d2a1f544ffaaef19ef1d2c60e671d nontruncated, 642/666 all regular100644, 633 unchanged, 9 differing, 24 T-only, exact map §1151/1152. Before receipt of §1279 new assignments, direct fetch_blob all nine R source texts and independent Git SHA1 on exact bytes including header (abc vector PASS), all9 length/hash matches: pair_install300.py 52809 e6147a7c9424f19367fd0c3fa9abf80a0dcfb73c; tests/local_restore304.js 62119 cad5f83166820bcd4620afa7c1ba6ca8e1c7413f; tests/profile386-semantic.test.js 26131 1205cc556c0a609843a6cba504f062654e75a45c; v224/build_profile384.py 8676 489f140bd9eb6cf0325748323418a35fd3aef67a; v224/m_drive_beta300.js 57544 a56db15b1572b2d09c4b662e4783a9f113ca1d95; v224/m_kb214.js 117879 cbbdcb99a0f615522ba81f703ed03d4bb5365378; v224/m_restore304.js 21189 95a52e54bd6ce39948c299d1c6619e475062f7d4; v224/patch224.py 69871 5ded58bf187aa8c96e63bba3002a9b0d6f057cb8; v224/terminology304.json 218157 b77351fae0426a0249a09ed482d1ae28a170b06b. These are availability evidence for C-INPUT-1279, not its requested verifier/test. MAIN does not take worker scope or replay prior build. Original R/T output pairs absent here, recover exact on admitted stand as needed; transport exact T+R source delta, not assume direct checkout R or connector in runner. Actual C run 3 reps RT/TR/RT × H/S × labels =12 measured contexts each2s warmup+4×10s=42s; minimum motion504s > previous E target480s, plus two late-draft controls and startup/settle/readback. Need C-specific bounded cap, actual common effective SNAP settings and positive refresh, actual platform/browser/viewport/executable pins and distinct roots under authentic admission. Linux private_commit None; Windows private-memory/full endurance and thresholds remain unaccepted. No C runtime/measurement yet. MAIN owns exclusive CI and exact runner/fixture/preflight; independent C-INPUT/C-PAIR actual specific verifier/negative controls remain in their own cards, E/G/Life independent preserved. No starts inferred. No extra permissions, paid operations, new refs, product or real data. FLOW all five cards exact preserved, equivalent parse/transition checks, actual Python checker not executed; no accepted repeats. Existing hard-zero configuration, actual charges UNKNOWN, metrics unchanged. §1278 P0 CLOSED bounded L2; C next actual preflight and matched comparison.
