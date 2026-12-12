@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ENV-1264-SCRATCH",
-  "acquired_at": "2026-12-12T15:32:12.264Z",
-  "expires_at": "2026-12-12T15:34:12.264Z",
-  "heartbeat_at": "2026-12-12T15:32:12.264Z",
-  "last_completed_at": "2026-12-12T15:27:56.241Z",
-  "last_summary": "§1263 exact mount guard failure localized; cleanup verified; scratch correction next",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T15:32:19.858Z",
+  "last_summary": "§1264 exact bounded scratch correction pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-ENV-1245 one corrected scratch transport pending effect"
+  "task": null
 }
