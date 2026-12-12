@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ENV-1277-FEEDBACK",
-  "acquired_at": "2026-12-12T16:07:54.035Z",
-  "expires_at": "2026-12-12T16:09:54.035Z",
-  "heartbeat_at": "2026-12-12T16:07:54.035Z",
-  "last_completed_at": "2026-12-12T16:04:58.209Z",
-  "last_summary": "§1276 bounded feedback correction reserved, marker seam accepted",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T16:08:02.270Z",
+  "last_summary": "§1277 exact feedback derivative verified, trigger pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-ENV-1245 isolated feedback candidate pending effect"
+  "task": null
 }
