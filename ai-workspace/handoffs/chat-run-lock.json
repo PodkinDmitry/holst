@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-LOAD-1204-8b29",
-  "acquired_at": "2026-12-12T19:10:25.884Z",
-  "expires_at": "2026-12-12T19:13:25.884Z",
-  "heartbeat_at": "2026-12-12T19:10:25.884Z",
-  "last_completed_at": "2026-12-12T19:09:37.295Z",
-  "last_summary": "receipt adapter claim phase ended",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T19:10:33.940Z",
+  "last_summary": "E-OVERLAY-INTEGRATION-1328/r1 claim verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-OVERLAY-INTEGRATION-1328/r1"
+  "task": null
 }
