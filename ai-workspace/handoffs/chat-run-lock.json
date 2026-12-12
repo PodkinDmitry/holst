@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1179-publish-repair-20261212",
+  "acquired_at": "2026-12-12T02:38:32.514Z",
+  "expires_at": "2026-12-12T02:48:32.514Z",
+  "heartbeat_at": "2026-12-12T02:38:32.514Z",
   "last_completed_at": "2026-12-12T02:37:27.581Z",
   "last_summary": "§1179 incomplete publication, inspect canon",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1179 status preparation return"
 }
