@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-C-exact-pair-1517-compact",
-  "acquired_at": "2026-12-12T23:52:40.659Z",
-  "expires_at": "2026-12-12T23:55:40.659Z",
-  "heartbeat_at": "2026-12-12T23:52:40.659Z",
-  "last_completed_at": "2026-12-12T23:52:05.733Z",
-  "last_summary": "MAIN publication unsuccessful",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:52:47.399Z",
+  "last_summary": "MAIN exact C pair and raw root join published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Compact exact pair and raw join publication"
+  "task": null
 }
