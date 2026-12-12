@@ -305,5 +305,47 @@ class Flow(unittest.TestCase):
         self.assertEqual(len(f.project(b[1])['RUN']),15)
         self.assertEqual(f.free(b[1]),87)
 
+    def test_rolling_join_multiple_returns(self):
+        b=claim(claim(self.base),'second')
+        c=change(b,'p',finish)
+        c=change(c,'second',lambda a:finish(a,3))
+        def roll(d):
+            finish(d,2,'DONE','ACCEPT=ONE/r1 §5 verified source')
+            del d['gate']['axes']['ONE/r1']
+            d['gate']['blocks'].append(['AI','A','§5 verified control','different root'])
+            d['reason']='§6 ACCEPT=ONE/r1 JOIN=TWO/r1 second result open'
+        a=change(c,'MAIN',roll)
+        self.assertEqual(f.pending(a[1]),{'TWO/r1'})
+        f.answer(a[1],'ТВОИ ДЕЙСТВИЯ\n'+'\n\n'.join(f.invites(a[1])))
+        self.bad(change,a,'MAIN',lambda d:d.update(reason='§7 JOIN=TWO/r1 next unverified'))
+        self.bad(change,a,'MAIN',lambda d:d.update(reason='§7 JOIN=ONE/r1 fake residual'))
+        def receipt(d):
+            d['reason']='§7 EVENT=RECEIPT-123 JOIN=TWO/r1 measured job exit'
+            d['gate']['thin'][0]='job complete, next requires artifact'
+        b=change(a,'MAIN',receipt)
+        self.bad(change,b,'MAIN',lambda d:d.update(reason='§8 EVENT=RECEIPT-123 JOIN=TWO/r1 repeated receipt'))
+
+    def test_policy_update_does_not_accept_for_main(self):
+        a=change(claim(self.base),'p',finish)
+        updates=lambda d:d.update(reason='§4 EVENT=POLICY JOIN=ONE/r1 new check')
+        self.bad(change,a,'MAIN',updates)
+        b=change(a,'ASTRA',updates)
+        self.assertEqual(b[1]['cards'],a[1]['cards'])
+
+    def test_review_requires_scoped_permission_distinct_author_and_unique_target(self):
+        b=claim(claim(self.base),'second')
+        b=change(b,'p',finish)
+        ev='PIN=§4 verified bytes|GAP=other control|NEG=wrong pair|USE=review decision'
+        args=['x','CHECK-ONE/r1','different test under the same mandate',ev,'V']
+        self.bad(f.recovery,b,*args)
+        b[1]['gate']['rescue']='§4 VERIFY other report only'
+        self.bad(f.recovery,b,'p',*args[1:])
+        self.bad(f.recovery,b,'x','CHECK-OTHER/r1',*args[2:])
+        self.bad(f.recovery,b,*args[:-1])
+        raw=f.recovery(b,*args)
+        c=f.parse('<!-- XOD_LIVE_START -->CHECKPOINT_SECTION=5\n'+raw+'\n<!-- XOD_LIVE_END -->\n## 5. new')
+        self.bad(f.recovery,c,'another',*args[1:])
+        self.assertEqual(b[1]['cards'],c[1]['cards'][:-1])
+
 if __name__=='__main__':
     unittest.main()
