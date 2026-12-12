@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8-1518-outer",
-  "acquired_at": "2026-12-12T23:55:42.688Z",
-  "expires_at": "2026-12-13T00:00:42.688Z",
-  "heartbeat_at": "2026-12-12T23:55:42.688Z",
-  "last_completed_at": "2026-12-12T23:55:02.910Z",
-  "last_summary": "cache fix claim ended",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:55:52.859Z",
+  "last_summary": "§1520 C-OUTER-LIFETIME-1518/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-OUTER-LIFETIME-1518/r1"
+  "task": null
 }
