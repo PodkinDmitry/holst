@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2227Z-BINARY",
-  "acquired_at": "2026-12-12T22:52:21.211Z",
-  "expires_at": "2026-12-12T22:55:21.211Z",
-  "heartbeat_at": "2026-12-12T22:52:21.211Z",
-  "last_completed_at": "2026-12-12T22:51:48.499Z",
-  "last_summary": "POOL lifecycle claim attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:52:28.036Z",
+  "last_summary": "E-PROFILE-LAST-1452/r1 return verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-PROFILE-LAST-1452/r1"
+  "task": null
 }
