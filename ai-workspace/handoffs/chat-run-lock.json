@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261212-1335",
+  "acquired_at": "2026-12-12T19:15:49.037Z",
+  "expires_at": "2026-12-12T19:18:49.037Z",
+  "heartbeat_at": "2026-12-12T19:15:49.037Z",
   "last_completed_at": "2026-12-12T19:15:13.265Z",
   "last_summary": "C-CONTROLLER-COMPILE return phase ended; see live",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-1335 admission bytes + accepted returns + FLOW refill"
 }
