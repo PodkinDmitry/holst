@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "SOL-MAIN-ENV-1245-1248",
-  "acquired_at": "2026-12-12T14:02:31.873Z",
-  "expires_at": "2026-12-12T14:12:31.873Z",
-  "heartbeat_at": "2026-12-12T14:02:31.873Z",
-  "last_completed_at": "2026-12-12T13:52:11.651Z",
-  "last_summary": "§1247 verified source return, bounded acceptance and P0 admission receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T14:03:10.012Z",
+  "last_summary": "§1248 actual Work preflight: external controller/budget admission unavailable; no test target born; MAIN P0 OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish actual Work preflight MAIN-ENV-1245/r1 return §1248"
+  "task": null
 }
