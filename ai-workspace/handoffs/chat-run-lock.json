@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-C1368",
+  "acquired_at": "2026-12-12T20:49:02.324Z",
+  "expires_at": "2026-12-12T20:52:02.324Z",
+  "heartbeat_at": "2026-12-12T20:49:02.324Z",
   "last_completed_at": "2026-12-12T20:47:53.705Z",
   "last_summary": "MAIN §1367 verified pending conditional effect",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "actual site-bound run receipt"
 }
