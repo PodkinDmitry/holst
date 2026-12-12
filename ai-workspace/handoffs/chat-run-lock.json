@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1182-status-kb",
+  "acquired_at": "2026-12-12T02:48:30.525Z",
+  "expires_at": "2026-12-12T02:58:30.525Z",
+  "heartbeat_at": "2026-12-12T02:48:30.525Z",
   "last_completed_at": "2026-12-12T02:46:40.715Z",
   "last_summary": "§1181 primary status 24/24; §1180 scope closed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1182 status KB reservation"
 }
