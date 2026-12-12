@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8",
+  "acquired_at": "2026-12-12T13:46:29.165Z",
+  "expires_at": "2026-12-12T13:49:29.165Z",
+  "heartbeat_at": "2026-12-12T13:46:29.165Z",
   "last_completed_at": "2026-12-12T13:45:54.677Z",
   "last_summary": "ASTRA §1245 MAIN-ENV priority published, no runtime or receipt inferred.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "BULK-REVIEW-1241/r1"
 }
