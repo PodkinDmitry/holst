@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-LOAD-1204-8b29",
-  "acquired_at": "2026-12-12T18:43:14.382Z",
-  "expires_at": "2026-12-12T18:46:14.382Z",
-  "heartbeat_at": "2026-12-12T18:43:14.382Z",
-  "last_completed_at": "2026-12-12T18:42:25.387Z",
-  "last_summary": "C-GEOMETRY claim phase ended",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T18:43:20.657Z",
+  "last_summary": "E-TOAST-CONTEXT-1319/r1 claim verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-TOAST-CONTEXT-1319/r1"
+  "task": null
 }
