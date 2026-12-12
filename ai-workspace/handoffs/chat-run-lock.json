@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T1144Z-TREE",
-  "acquired_at": "2026-12-12T21:40:56.867Z",
-  "expires_at": "2026-12-12T21:43:56.867Z",
-  "heartbeat_at": "2026-12-12T21:40:56.867Z",
-  "last_completed_at": "2026-12-12T21:38:19.809Z",
-  "last_summary": "MAIN accepted pair/save source returns",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T21:41:04.791Z",
+  "last_summary": "W raw claim ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-W-RAW-1396/r1"
+  "task": null
 }
