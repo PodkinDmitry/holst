@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1195-status-queue",
+  "acquired_at": "2026-12-12T09:24:05.499Z",
+  "expires_at": "2026-12-12T09:34:05.499Z",
+  "heartbeat_at": "2026-12-12T09:24:05.499Z",
   "last_completed_at": "2026-12-12T09:23:39.355Z",
   "last_summary": "§1194 LOCAL-ENV-1161 evidence return verified; BLOCKED_NO_ADMITTED_RUNNER",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1195 status queue reservation"
 }
