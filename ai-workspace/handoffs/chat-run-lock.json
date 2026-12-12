@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T1144Z-TREE",
-  "acquired_at": "2026-12-12T22:01:40.914Z",
-  "expires_at": "2026-12-12T22:04:40.914Z",
-  "heartbeat_at": "2026-12-12T22:01:40.914Z",
-  "last_completed_at": "2026-12-12T21:57:25.904Z",
-  "last_summary": "save auth claim ended",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T22:01:51.874Z",
+  "last_summary": "C-SAVE-AUTH-1402/r1 return verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-SAVE-AUTH-1402/r1"
+  "task": null
 }
