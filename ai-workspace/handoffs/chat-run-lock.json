@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8-save-claim",
-  "acquired_at": "2026-12-12T21:19:30.972Z",
-  "expires_at": "2026-12-12T21:24:30.972Z",
-  "heartbeat_at": "2026-12-12T21:19:30.972Z",
-  "last_completed_at": "2026-12-12T21:16:11.437Z",
-  "last_summary": "MAIN cut diagnostic/root return checkpoint",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T21:19:37.417Z",
+  "last_summary": "POOL §1384 C-SAVE-CLOSURE-1376/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-SAVE-CLOSURE-1376/r1"
+  "task": null
 }
