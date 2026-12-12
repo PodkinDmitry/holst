@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1244-V1-CONTAIN-7c29",
-  "acquired_at": "2026-12-12T13:45:02.932Z",
-  "expires_at": "2026-12-12T13:47:02.932Z",
-  "heartbeat_at": "2026-12-12T13:45:02.932Z",
-  "last_completed_at": "2026-12-12T13:42:08.595Z",
-  "last_summary": "§1243 MAIN mandate receipt verified; FLOW unchanged",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T13:45:09.507Z",
+  "last_summary": "§1244 MAIN isolated receiver scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "reserve bounded MAIN v1 receiver containment"
+  "task": null
 }
