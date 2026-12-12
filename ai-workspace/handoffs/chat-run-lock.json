@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-save-return",
+  "acquired_at": "2026-12-12T21:24:10.909Z",
+  "expires_at": "2026-12-12T21:29:10.909Z",
+  "heartbeat_at": "2026-12-12T21:24:10.909Z",
   "last_completed_at": "2026-12-12T21:20:58.185Z",
   "last_summary": "E-OVERLAY-RECOVERY-1376/r1 return phase ended; see live",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-SAVE-CLOSURE-1376/r1"
 }
