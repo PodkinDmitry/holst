@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2207Z-OSTERM",
-  "acquired_at": "2026-12-12T23:15:33.450Z",
-  "expires_at": "2026-12-12T23:18:33.450Z",
-  "heartbeat_at": "2026-12-12T23:15:33.450Z",
-  "last_completed_at": "2026-12-12T23:15:22.479Z",
-  "last_summary": "E-UNCHANGED-A2-1478/r1 claim attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:15:42.139Z",
+  "last_summary": "POOL layout partial RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-LAYOUT-ORACLE-1465/r1"
+  "task": null
 }
