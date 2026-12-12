@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-1157-20261212",
-  "acquired_at": "2026-12-12T00:21:25.705Z",
-  "expires_at": "2026-12-12T00:31:25.705Z",
-  "heartbeat_at": "2026-12-12T00:21:25.705Z",
-  "last_completed_at": "2026-12-12T00:14:55.814Z",
-  "last_summary": "§1156 E KB leg reserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T00:21:35.374Z",
+  "last_summary": "§1157 isolated E KB leg and read-only observer 34/34 verified; terminal/transport/runtime open; scope released",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1157 publish isolated KB leg and read-only observation"
+  "task": null
 }
