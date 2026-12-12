@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-E-1169-20261212",
+  "acquired_at": "2026-12-12T01:33:35.425Z",
+  "expires_at": "2026-12-12T01:43:35.425Z",
+  "heartbeat_at": "2026-12-12T01:33:35.425Z",
   "last_completed_at": "2026-12-12T01:24:48.387Z",
   "last_summary": "§1168 MAIN local board compound reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1169 publish typed board compound local delta"
 }
