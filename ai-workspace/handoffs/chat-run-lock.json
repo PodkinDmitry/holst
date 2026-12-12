@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-1511-return",
+  "acquired_at": "2026-12-12T23:48:52.321Z",
+  "expires_at": "2026-12-12T23:53:52.321Z",
+  "heartbeat_at": "2026-12-12T23:48:52.321Z",
   "last_completed_at": "2026-12-12T23:47:40.616Z",
   "last_summary": "POOL cache RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-RAW-CENSUS-1511/r1"
 }
