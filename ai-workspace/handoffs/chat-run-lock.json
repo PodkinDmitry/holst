@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-CLOSE-seam-1207",
-  "acquired_at": "2026-12-12T11:55:03.990Z",
-  "expires_at": "2026-12-12T12:05:03.990Z",
-  "heartbeat_at": "2026-12-12T11:55:03.990Z",
-  "last_completed_at": "2026-12-12T11:52:30.104Z",
-  "last_summary": "AI-S1204/r1 RETURN verified; MAIN receipt pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T11:55:11.344Z",
+  "last_summary": "MAIN CLOSE common seam 5/5 controls, target FAIL; bounded returns accepted, own reservation closed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN CLOSE publish integrated seam and bounded returns"
+  "task": null
 }
