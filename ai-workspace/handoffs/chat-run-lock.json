@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2226Z-PROFILE-73B1",
-  "acquired_at": "2026-12-12T23:16:30.777Z",
-  "expires_at": "2026-12-12T23:19:30.777Z",
-  "heartbeat_at": "2026-12-12T23:16:30.777Z",
-  "last_completed_at": "2026-12-12T23:16:12.547Z",
-  "last_summary": "patch remainder return ended",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:16:41.005Z",
+  "last_summary": "POOL raw claim attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-UNCHANGED-B2-1478/r1"
+  "task": null
 }
