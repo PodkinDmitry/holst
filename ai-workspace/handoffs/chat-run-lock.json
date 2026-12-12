@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-C1353",
+  "acquired_at": "2026-12-12T20:18:11.850Z",
+  "expires_at": "2026-12-12T20:21:11.850Z",
+  "heartbeat_at": "2026-12-12T20:18:11.850Z",
   "last_completed_at": "2026-12-12T20:17:36.688Z",
   "last_summary": "POOL §1352 C-EPOCH-BOUNDS-1349/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1353 corrected diagnostic admission"
 }
