@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1178-status-20261212T023245Z",
+  "acquired_at": "2026-12-12T02:37:21.696Z",
+  "expires_at": "2026-12-12T02:47:21.696Z",
+  "heartbeat_at": "2026-12-12T02:37:21.696Z",
   "last_completed_at": "2026-12-12T02:33:33.943Z",
   "last_summary": "§1178 MAIN status source scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1179 status preparation return"
 }
