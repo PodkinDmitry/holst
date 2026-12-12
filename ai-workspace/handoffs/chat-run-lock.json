@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-E-1171-20261212",
-  "acquired_at": "2026-12-12T01:43:26.224Z",
-  "expires_at": "2026-12-12T01:53:26.224Z",
-  "heartbeat_at": "2026-12-12T01:43:26.224Z",
-  "last_completed_at": "2026-12-12T01:36:41.307Z",
-  "last_summary": "§1170 MAIN board view scope reserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T01:43:36.945Z",
+  "last_summary": "§1171 MAIN KB typed guard scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1171 extend local KB typed option reservation"
+  "task": null
 }
