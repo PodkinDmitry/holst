@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2226Z-PROFILE-73B1",
-  "acquired_at": "2026-12-12T23:07:15.180Z",
-  "expires_at": "2026-12-12T23:10:15.180Z",
-  "heartbeat_at": "2026-12-12T23:07:15.180Z",
-  "last_completed_at": "2026-12-12T23:07:04.780Z",
-  "last_summary": "POOL layout oracle claim finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T23:07:17.740Z",
+  "last_summary": "POOL patch tail return attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-PATCH-TAIL-1465/r1"
+  "task": null
 }
