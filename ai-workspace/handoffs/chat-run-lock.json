@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ENV-SIDEFX-1256",
-  "acquired_at": "2026-12-12T14:53:56.011Z",
-  "expires_at": "2026-12-12T14:55:56.011Z",
-  "heartbeat_at": "2026-12-12T14:53:56.011Z",
-  "last_completed_at": "2026-12-12T14:42:56.846Z",
-  "last_summary": "§1255 exact CI proposal saved and readback; G bounded receipt accepted; no run",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T14:54:02.512Z",
+  "last_summary": "§1256 screenshots and exact branch census verified; no launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-ENV-1245 §1256 owner screenshots and exact branch side-effect delta"
+  "task": null
 }
