@@ -1,12 +1,174 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1307 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1294-1295](archive/work-resume-1294-through-1295.md) exact `673fd125afa9c3772c01f0eb9021c447b38d81df`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903. Other SOL_STATE/WORK_EXECUTION UNKNOWN. No automatic trigger.
+**CHECKPOINT_SECTION=1308 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1294-1295](archive/work-resume-1294-through-1295.md) exact `673fd125afa9c3772c01f0eb9021c447b38d81df`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903. Other SOL_STATE/WORK_EXECUTION UNKNOWN. No automatic trigger.
 **§1278 P0 closed, L2 only.** [CI 48995665941](https://github.com/PodkinDmitry/xod-private/actions/runs/48995665941) job150700130186 attempt1 head40f1acca3a63c44ab71f15ad2aa15344f23f011d success exit0, protected browser and cleanup PASS. Isolated yt.js feedback c49dc33ad8591d649c2eb54d3d7324db7a77c473b2501c9f4fdfec2d18f5ca3b pending/reject/synthetic/recycled PASS. Not integrated. Full E, real receiver and L3 OPEN.
 **§1280 P3 C-PERF-HARNESS-1101.** MAIN owns CI, real transport/admission/controls. tests/board_perf1101.py Git645a5fab3f737afa4b979aa05e5dc933ae26442f + §§1146/47 → runner SHA256fc67ed4c1d2d70934850f3a9851b7218a911744f07dc2d6292b611df13b3c4ad. R/T trees and nine R blobs verified, ZIPs not recovered. Manifest §1153 admitted=false. Motion 504s exceeds E cap480. C-specific bound, common settings/refresh and actual measurement OPEN. No Linux private memory claim.
 **FLOW-2 §§1289,1296 · [worker §0.10.4](../protocols/xod-autonomous-worker.md) и [проверка](../tools/xod_flow.py).** MAIN первым делом сводит готовое. Можно частями, при остатке JOIN=ID следующего RETURN. Не ждать всех. Параллельно свой шаг C и все полезные выдачи. Если READY < 2, пополнить либо доказать thin на этот ход. Без Python — числа и факты. Независимый подхват только по worker и gate, WIP1. Чужие строки не терять. Общая команда POOL × READY, затем MAIN. Мандаты §§1279,1289,1296 через индекс.
 **DOT AUTO · §1307 USER naming, bounded pilot preparation.** Upgrade АТР via Dot scheduled resumption + Astra 6.3 target subagents; actual schedule/model/quota/stop not proved. DOT-AUTO-PILOT-03/r1 separate from FLOW, conditional scope only; no launch, no live writes by Dot. MAIN integrates; ASTRA/SOL unchanged.
 <!-- XOD_FLOW_V1 -->
 ```json
-{"main":"P3 MAIN C-PERF-HARNESS-1101 · §1297 guarded C preflight and conditional measurement pending","route":"CLOSE","flat":0,"split":"POOL","reason":"§1297 ACCEPT=C-INPUT-1279/r1,C-PAIR-1279/r1 plus five bounded returns; exact detached candidate verified, MAIN sole trigger.","cards":[["E-TOAST-1279/r1","POOL","DONE","POOL-dea5312149ae41e8","§1279 · E-TOAST","E · Два быстрых действия в одном окне","ACCEPT=E-TOAST-1279/r1 §1284 exact callback counterexample reproduced; old success hides unresolved warning. Model only, repair OPEN."],["C-INPUT-1279/r1","POOL","DONE","POOL-39092987181b4f07","§1279 · C-INPUT","C · Подготовить точную доставку исходной версии R","ACCEPT=C-INPUT-1279/r1 §1287 R verifier 9/9 replayed; applied 642/9/24 exact source pins; build pending."],["C-PAIR-1279/r1","POOL","DONE","POOL-LOAD-1204-8b29","§1279 · C-PAIR","C · Сопоставить условия двух измерений","ACCEPT=C-PAIR-1279/r1 §1288 17/17 record checks replayed; same settings and nonaliasing gates applied; admission pending."],["G-ORIGIN-1279/r1","POOL","DONE","POOL-20261212T1144Z-TREE","§1279 · G-ORIGIN","G · Проверить связь исходного описания с записью до импорта","ACCEPT=G-ORIGIN-1279/r1 §1290 10/10 copied exact slice replay; independent cut authority and actual restore OPEN."],["LIFE-SAVE-1279/r1","POOL","DONE","POOL-dea5312149ae41e8","§1279 · LIFE-SAVE","Life · Проверить ручное сохранение после автоматического","ACCEPT=LIFE-SAVE-1279/r1 §1291 7/7 excerpt controls replayed; third edit loses auto property; provenance/physical save OPEN."],["C-OUTPUT-1289/r1","POOL","DONE","POOL-20261212T1144Z-TREE","§1289 · T tests/board_perf1101.py + §§1146/47,1280","C · Проверить целостность итогового отчёта до сравнения","ACCEPT=C-OUTPUT-1289/r1 §1294 20 synthetic groups replayed; require ordered14 contexts/48 windows/24 comparisons, no partial."],["C-WINDOW-1289/r1","POOL","DONE","POOL-dea5312149ae41e8","§1289 · T tests/board_perf1101.py, frame_stats","C · Проверить границы соседних окон измерения","ACCEPT=C-WINDOW-1289/r1 §1295 4/4 excerpt checks replayed; cross-window interval duplication possible; do not pool counts/quantiles."],["C-BIND-1296/r1","POOL","RETURN","POOL-20261212T1144Z-TREE","§1296 · C-BIND","C · Связать отчёт с точным запуском","§1301 19/19 synthetic binding controls; actual workflow emits admission hash only, full bytes OPEN; independently match run/job/head/attempt and report pins, terminal and cleanup; libfile_b58633cc11a481919cc83286041053ef"],["C-SAVE-1296/r1","POOL","RETURN","POOL-7C21-1296","§1296 · C-SAVE","C · Проверить доказательство сохранения в контрольных попытках","§1304 · 14/14 synthetic oracle/report outcomes; stale first draft rejected inside run_one even with fresh revision; independent expected digest absent in report alone; libfile_9abe8fe22c6081918589d15176915d79 SHA25669714ce9b77ba5836588146ddb98e34fbcfbeb3e9adecc4f0877e73a13fe6650"],["C-TRACE-1296/r1","POOL","RETURN","POOL-dea5312149ae41e8","§1296 · C-TRACE","C · Сверить длинный кадр с исходной шкалой","§1305 10/10 exact-function synthetic trace-identity groups; same rare counts [1,1], same/different interval IDs distinguished; reject missing/drifted raw/final evidence as UNKNOWN; libfile_2bac34f6814881918eb950ad1267c87e SHA2564834f3988b012ba9ca0acaa2523d95f897c13542fbdf0c72e012ea43b3166999 raw readback equal; runtime OPEN"],["E-TOAST-FIX-1297/r1","POOL","RETURN","POOL-LOAD-1204-8b29","§1297 E-TOAST-FIX","E · Сохранить важное предупреждение","§1306 · 10/10 synthetic fake-clock groups PASS; three reversible anchors; Library libfile_f982829c4ecc81918a8d186cdde2ee45 SHA2563d8a8c5f21702ad50db6317f3263e9c54915e41edfce0edf266798cf25c71f0c raw readback exact; proposal only, real browser/integration OPEN"],["LIFE-INTENT-1297/r1","POOL","RUN","POOL-20261212T1144Z-TREE","§1297 LIFE-INTENT","Life · Отличить явное изменение от старого черновика","§1303 §1297 mandate, exact T m_data300.js500ea002589c31f4fc45c532b82708ff7463ba4b/base29.html6c5da578309e5405a4b6d55c3aafaa2a62b30a9c; §1291 accepted evidence read, no repeat"]],"gate":{"at":1297,"mode":"DO","axes":{"@":"CX","C-BIND-1296/r1":"CIV","C-SAVE-1296/r1":"CV","C-TRACE-1296/r1":"CV","E-TOAST-FIX-1297/r1":"ET","LIFE-INTENT-1297/r1":"NT"},"blocks":[["A","MAIN-A","§1090 нет полного внешнего наблюдателя","независимый учёт событий до старта"],["B","MAIN-B","§1099 нет среза до HTTP","независимый снимок и декодер хранилищ"],["D","MAIN-D","§1130 нет независимого источника полномочий","подтверждённая внешняя граница полномочий"],["F","MAIN-F","§1123 нет допуска физического сбоя","контролируемый обрыв и откат"],["G","MAIN-G","§1290 missing independent original cut authority","admitted original manifest/source/cut"]],"thin":[],"rescue":"-"}}
+{
+  "main": "P3 MAIN C-PERF-HARNESS-1101 · §1297 guarded C preflight and conditional measurement pending",
+  "route": "CLOSE",
+  "flat": 0,
+  "split": "POOL",
+  "reason": "§1297 ACCEPT=C-INPUT-1279/r1,C-PAIR-1279/r1 plus five bounded returns; exact detached candidate verified, MAIN sole trigger.",
+  "cards": [
+    [
+      "E-TOAST-1279/r1",
+      "POOL",
+      "DONE",
+      "POOL-dea5312149ae41e8",
+      "§1279 · E-TOAST",
+      "E · Два быстрых действия в одном окне",
+      "ACCEPT=E-TOAST-1279/r1 §1284 exact callback counterexample reproduced; old success hides unresolved warning. Model only, repair OPEN."
+    ],
+    [
+      "C-INPUT-1279/r1",
+      "POOL",
+      "DONE",
+      "POOL-39092987181b4f07",
+      "§1279 · C-INPUT",
+      "C · Подготовить точную доставку исходной версии R",
+      "ACCEPT=C-INPUT-1279/r1 §1287 R verifier 9/9 replayed; applied 642/9/24 exact source pins; build pending."
+    ],
+    [
+      "C-PAIR-1279/r1",
+      "POOL",
+      "DONE",
+      "POOL-LOAD-1204-8b29",
+      "§1279 · C-PAIR",
+      "C · Сопоставить условия двух измерений",
+      "ACCEPT=C-PAIR-1279/r1 §1288 17/17 record checks replayed; same settings and nonaliasing gates applied; admission pending."
+    ],
+    [
+      "G-ORIGIN-1279/r1",
+      "POOL",
+      "DONE",
+      "POOL-20261212T1144Z-TREE",
+      "§1279 · G-ORIGIN",
+      "G · Проверить связь исходного описания с записью до импорта",
+      "ACCEPT=G-ORIGIN-1279/r1 §1290 10/10 copied exact slice replay; independent cut authority and actual restore OPEN."
+    ],
+    [
+      "LIFE-SAVE-1279/r1",
+      "POOL",
+      "DONE",
+      "POOL-dea5312149ae41e8",
+      "§1279 · LIFE-SAVE",
+      "Life · Проверить ручное сохранение после автоматического",
+      "ACCEPT=LIFE-SAVE-1279/r1 §1291 7/7 excerpt controls replayed; third edit loses auto property; provenance/physical save OPEN."
+    ],
+    [
+      "C-OUTPUT-1289/r1",
+      "POOL",
+      "DONE",
+      "POOL-20261212T1144Z-TREE",
+      "§1289 · T tests/board_perf1101.py + §§1146/47,1280",
+      "C · Проверить целостность итогового отчёта до сравнения",
+      "ACCEPT=C-OUTPUT-1289/r1 §1294 20 synthetic groups replayed; require ordered14 contexts/48 windows/24 comparisons, no partial."
+    ],
+    [
+      "C-WINDOW-1289/r1",
+      "POOL",
+      "DONE",
+      "POOL-dea5312149ae41e8",
+      "§1289 · T tests/board_perf1101.py, frame_stats",
+      "C · Проверить границы соседних окон измерения",
+      "ACCEPT=C-WINDOW-1289/r1 §1295 4/4 excerpt checks replayed; cross-window interval duplication possible; do not pool counts/quantiles."
+    ],
+    [
+      "C-BIND-1296/r1",
+      "POOL",
+      "RETURN",
+      "POOL-20261212T1144Z-TREE",
+      "§1296 · C-BIND",
+      "C · Связать отчёт с точным запуском",
+      "§1301 19/19 synthetic binding controls; actual workflow emits admission hash only, full bytes OPEN; independently match run/job/head/attempt and report pins, terminal and cleanup; libfile_b58633cc11a481919cc83286041053ef"
+    ],
+    [
+      "C-SAVE-1296/r1",
+      "POOL",
+      "RETURN",
+      "POOL-7C21-1296",
+      "§1296 · C-SAVE",
+      "C · Проверить доказательство сохранения в контрольных попытках",
+      "§1304 · 14/14 synthetic oracle/report outcomes; stale first draft rejected inside run_one even with fresh revision; independent expected digest absent in report alone; libfile_9abe8fe22c6081918589d15176915d79 SHA25669714ce9b77ba5836588146ddb98e34fbcfbeb3e9adecc4f0877e73a13fe6650"
+    ],
+    [
+      "C-TRACE-1296/r1",
+      "POOL",
+      "RETURN",
+      "POOL-dea5312149ae41e8",
+      "§1296 · C-TRACE",
+      "C · Сверить длинный кадр с исходной шкалой",
+      "§1305 10/10 exact-function synthetic trace-identity groups; same rare counts [1,1], same/different interval IDs distinguished; reject missing/drifted raw/final evidence as UNKNOWN; libfile_2bac34f6814881918eb950ad1267c87e SHA2564834f3988b012ba9ca0acaa2523d95f897c13542fbdf0c72e012ea43b3166999 raw readback equal; runtime OPEN"
+    ],
+    [
+      "E-TOAST-FIX-1297/r1",
+      "POOL",
+      "RETURN",
+      "POOL-LOAD-1204-8b29",
+      "§1297 E-TOAST-FIX",
+      "E · Сохранить важное предупреждение",
+      "§1306 · 10/10 synthetic fake-clock groups PASS; three reversible anchors; Library libfile_f982829c4ecc81918a8d186cdde2ee45 SHA2563d8a8c5f21702ad50db6317f3263e9c54915e41edfce0edf266798cf25c71f0c raw readback exact; proposal only, real browser/integration OPEN"
+    ],
+    [
+      "LIFE-INTENT-1297/r1",
+      "POOL",
+      "RETURN",
+      "POOL-20261212T1144Z-TREE",
+      "§1297 LIFE-INTENT",
+      "Life · Отличить явное изменение от старого черновика",
+      "§1308 13/13 new provenance controls on exact prior pinned merge excerpts; identical stale/clear draft distinguished, competing auto/manual and ABA HOLD; libfile_6f547c0654448191bf5f6d4ba84311e7; real capture/authority/physical save OPEN"
+    ]
+  ],
+  "gate": {
+    "at": 1297,
+    "mode": "DO",
+    "axes": {
+      "@": "CX",
+      "C-BIND-1296/r1": "CIV",
+      "C-SAVE-1296/r1": "CV",
+      "C-TRACE-1296/r1": "CV",
+      "E-TOAST-FIX-1297/r1": "ET",
+      "LIFE-INTENT-1297/r1": "NT"
+    },
+    "blocks": [
+      [
+        "A",
+        "MAIN-A",
+        "§1090 нет полного внешнего наблюдателя",
+        "независимый учёт событий до старта"
+      ],
+      [
+        "B",
+        "MAIN-B",
+        "§1099 нет среза до HTTP",
+        "независимый снимок и декодер хранилищ"
+      ],
+      [
+        "D",
+        "MAIN-D",
+        "§1130 нет независимого источника полномочий",
+        "подтверждённая внешняя граница полномочий"
+      ],
+      [
+        "F",
+        "MAIN-F",
+        "§1123 нет допуска физического сбоя",
+        "контролируемый обрыв и откат"
+      ],
+      [
+        "G",
+        "MAIN-G",
+        "§1290 missing independent original cut authority",
+        "admitted original manifest/source/cut"
+      ]
+    ],
+    "thin": [],
+    "rescue": "-"
+  }
+}
 ```
 <!-- /XOD_FLOW_V1 -->
 **ENV-REUSE-1245 §1252.** §§1253–58 hard-zero блокировка доплат подтверждена в прежней области, баланс и фактическое списание UNKNOWN. Для каждого запуска свежие HEAD/identity/budget/trigger/side effects/limits и terminal receipt. Не повторять эффект. §1259 P1 PASS 48988539945. Feed PASS 48993749974, marker 48994806918. C отдельно.
@@ -256,14 +418,10 @@ Each listed A-B is the exact archive range `archive/work-resume-A-through-B.md`;
 1296-1300 9667d9c35d88ac91fbe13d8f650efcf52cd32bd8
 1301-1303 96ae029a23064e11840f8e43e9a13785d4490f60
 1304-1305 cef1d438886c3cc83714c7fe9d1b85c671d7cf0e
+1306-1307 3263c7077fe2aba6e82e39af2891b97cbf7b4bb8
 ```
 Retrieve only named section/bounded lines by filter before emitting to model; no full archived journal/log/JSON/source dumps. If connector range unavailable use safe authorized extraction or report blocker.
 
 
-## 1306. POOL · E-TOAST-FIX-1297/r1 RETURN — independent notice deadlines
-POOL-LOAD-1204-8b29, own §1302 RUN. §1297 exact mandate; actual derivative yt.js blob eeaf147dc0e593c484bee90d48f289eaa792aa88, L100 classifier, L228 hToast, L406 guarded callback. Prior §1284 evidence libfile_0158850080b88191a8ac6dea37aa73a3 ZIP4889B SHA2564f3b778880499904c0fcc080861aa2ca924af2e90ad5d5c73cc646a8715dd32e read raw, CRC and all member hashes matched. Exact prior source fragments UTF16/FNV (616/033771e7,754/4851854b,507/878c648f) matched current connector excerpts. Full original byte hash not recomputed locally. Three unique reversible anchor pairs in isolated test; hToast adds optional per-action slot, each card callback passes fresh action object with subject title or ID, each notice owns own timer; root text shows simultaneous messages with subject in multi-notice mode, exact single text and role=status retained, default unkeyed callers still replace their own slot and keep default 2600ms; error/uncertain 8000ms per original callback. No classifier, recycled-ID guard, queue, receiver or product change. No full candidate file assembled. Actual Node22.16.0 10/10 new candidate fake-clock groups exit0: reverse B warning at0, A late success at500, both present, A expires3100, B remains through7999 and expires8000; forward independent deadlines, error coexistence, recycled ID, detached DOM timer, single warning/success dwell, ordinary default replacement, unrelated notice alongside warning, distinct attempts same video. No original accepted unchanged test replay; prior evidence reused. Negative control is §1284 observed overwrite/shortened deadline. Three anchors reverse exact excerpts. Actual DOM/CSS/ARIA layout and screen reader, heavy notice density, complete source candidate hash and real integration remain OPEN; single surviving notice loses subject prefix by deliberate single-message text compatibility; same-title labels can be ambiguous, MAIN should check usability before integrating. No delivery proof or retry permission inferred from synthetic success. Other caller delivery semantics unchanged.
-Evidence ZIP7009B SHA2563d8a8c5f21702ad50db6317f3263e9c54915e41edfce0edf266798cf25c71f0c Library libfile_f982829c4ecc81918a8d186cdde2ee45 backing file_000000007ba082108fd03007faa91446 raw materialization cmp byte-identical CRC PASS. test.cjs SHA256a4571dc0555c3b99b61f794da31a3fae52d6d832ecfbcf06e5127f30fa11341c, anchors.json 23bdeffa0009944887acdf92d0151adf10393ca20b1c67347ca6e04c0eceb644, log a5841a8b482bf1294b3b21f9dba51fdfdbf40c7c0aa34025738425bf7e9f6bb9. Run node test.cjs excerpts.js --excerpt or node test.cjs exact/yt.js for full original SHA check and whole candidate hash/reverse. MAIN independently review minimal proposal then integrate only in its own admitted scope and test changed UI. No CI/Work/Codex/browser/PC/new rights/spend/real data/product/workflow/release mutation. Manual FLOW-2 READY 0, OFFER 0, RUN 1, RETURN/HANDOFF 4; own E-TOAST-FIX return, missing axes none; MAIN review required: refill or fresh thin, no worker gate changes; other rows, main/reason/gate preserved. MAIN acceptance separate.
-
-
-## 1307. MAIN · DOT AUTO — название и отдельный пилотный пакет
-USER 12.12: текущий чат принимает обычный MAIN §732; сначала выделить DOT AUTO, развитие АТР без ручных продолжений с целевой моделью субагентов Astra 6.3. Предыдущий MAIN runtime UNKNOWN, чужие RUN/допуски не перехватывать. HAO2.24.29 SHA256c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f; AGENTS9f8c4cf3ae6ec737129e859e1388a68128d69ec0; worker e4655cfb4be12cf9617ac2b9ea8cd47ee4055fa0; вход §1306 blob 5b3ea4ae5bee4969fa035cae794861a8b04fef30; DOT-PILOT-03 owner attachment SHA2562117b40f303a228306a212fb2c9b638393507290eff6c466bc7b4ec47993d08d; §§1238/1249 prior limited evidence, not repeat. REVISE / conditional package DOT-AUTO-PILOT-03/r1, NOT_STARTED. Two novel source-only residuals of §§1301/1304 (returns pending MAIN acceptance); synthetic fixtures only, no replay of C-BIND/C-SAVE/C-TRACE or product tests. A: C-ADMISSION-BYTES — exact W 5c4cb2b0e7002f5f22d3a9bbcb16e42d66b40f88 .github/workflows/xod-deterministic-1070.yml blob bf41b5faece290200e2e87bd945f6339e01e9244 L458–509; portable bounded complete admission-byte receipt/decoder proposal with valid, truncated, mutated controls, not rerun CI or report-binding checks. B: C-EXPECTED-SEMANTICS — T 48532b26c8895f0071ac05bb75a61caaf4199217 tests/board_perf1101.py blob645a5fab3f737afa4b979aa05e5dc933ae26442f L17–69,182–197; independent pre-edit semantic reference/digest and expected late marker derivation, distinguish missing/authentic metadata, old draft and unrelated field loss; synthetic only, not repeat saved_oracle. C: Dot joins A/B after separate verification, produces portable evidence contract for MAIN, no third agent. A/B distinct artifacts, no shared writes, no active FLOW IDs claimed; MAIN remains sole CI/acceptance owner. Pilot T0/T1: three automatic wakes maximum, up to two Astra starts total, $0 extra, target 10min only if supported, proposed 24h maximum after activation; exact interval/isolated durable journal/CAS readback/stop control/hard-zero capacity and owner grant all pending, fail closed. B evidence saved before simulated missing ACK; next wake recover once by key/hash, C then stop and verify schedule disabled. No Work/Codex/CI/PC/real data/new rights/refs/product/release, no working CAS for pilot. MAIN records only naming and conditional allocation now; Dot doesn't write live. No inference unlimited/free or model guarantee. T2–T4 separate gates, no MAIN transfer. FLOW unchanged by direct owner priority; outstanding returns preserved, next MAIN intake C-BIND/C-SAVE. No new metrics or engineering acceptance.
+## 1308. POOL — LIFE-INTENT-1297/r1 RETURN · provenance before merge
+POOL-20261212T1144Z-TREE; own §1303 RUN, §1297 mandate. HAO2.24.29 raw SHA256 c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f parsed; exact T m_data300.js blob500ea002589c31f4fc45c532b82708ff7463ba4b L74–150 (whole-object fast paths L75–76/L107–108 and record merge L91–101), L305–318 draft/base and prepare, L319–342 both storage paths, L344–356 postcommit reconcile; base29.html blob6c5da578309e5405a4b6d55c3aafaa2a62b30a9c L9696–9706 loPut/loSame/loSet. loSet receives explicit patch BEFORE Object.assign, loPut can early-return via narrow LO_CMP, which omits p216; undefined/null compared equal there. So capture explicit semantic edit at actual edit entry before snapshot/loSame, NOT infer intent from missing field, timestamps, or whole stale composite; do not assume generic loSet covers every writer. p216.weight is illustrative fixture, no actual property-specific writer asserted. No new product edits. Proposed narrow TEST seam before mergeLife300, limited to same active record/model and plain parent object present in all three versions, no tombstone/trash/restore. Independent trusted complete edit-capture and actual current field witness (presence/value, model/record/path, per-field revision) distinguish proven untouched vs explicit replace/clear with original observed predecessor and unique operation ID; unknown coverage/identity/shape/observation or draft mismatch fails closed. For one protected leaf project it out of three snapshots, merge remaining fields with existing exact merge, then restore independently chosen leaf only to same active record. If explicit predecessor value or revision differs, preserve current and retain full intent separately HOLD (no permission to commit or discard); no ABA authorization from equality alone. Existing other conflicts retained. 13/13 NEW Node synthetic groups: exact same missing draft bytes, proven untouched retains70 while explicit clear removes; intentional replace95; competing auto90 vs clear/replace holds manual intent; ABA same70 different revision holds; automatic clear+untouched remains absent; no complete proof, unknown coverage, foreign model, draft mismatch, deleted record and current witness mismatch refused. Independent manual title, external notes, sibling p216.other and custom field preserved in all seven positive/held fixture cases. Exact prior accepted §1291 evidence ZIP SHA256341b5f2392903a3fc32a4f6b68ba1066f5717c09d6fc6df0aef315019b32e43f materialized and exact excerpt SHA25646d8376b6d12c2f5194e8b24a6045d6f21e99e95a697056eeeaec98da8dacceb verified; executed actual existing merge excerpts with synthetic new adapter only, not old seven cases. Test /LIFE OS/life-intent-1297.cjs libfile_6f547c0654448191bf5f6d4ba84311e7 backing file_00000000d76081f4a90a87376aba9099 6387B SHA256b61e784dc7ab800605e2edf7fec9a1ad5868c56fa9f4bedd31e51d1cb5baf405, raw materialization cmp identical + rerun 13/13; log949B SHA25663742ddd240fdd5ab57c2674590719a62052972e6816926360318b862a05dbb7. Replay node test.cjs --excerpt excerpts.json from accepted §1291 ZIP, or exact full m_data300.js/base29.html paths verified by script Git blob. No private source in new evidence file. MAIN next reserve actual complete capture (including direct writers/clear semantics and operation identity), atomic snapshot draft+intent sequence retained across retry, reconcile edits arriving during write at L344–356, consume only exact committed intent not newer edits; independently establish trustworthy per-leaf revision/ABA witness, validate intent shape and bounded retention, do not enable seam on unknown coverage or unrelated records. Current model proof and per-leaf revisions are fixtures, NOT existing authority, full product integration/physical write/restart and conflict-note preservation for unsupported nested sibling collisions OPEN; test is not production validator, no broad path merge claim. No product/workflow/refs/CI/Work/Codex/browser/PC/real data/rights/extra cost. Own row only, gate preserved; targeted equivalent checks, canonical Python checker NOT_RUN. MAIN owns acceptance.
