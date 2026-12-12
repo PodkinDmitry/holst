@@ -1,10 +1,10 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1274 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** Verified [§§1245–1247](archive/work-resume-1245-through-1247.md) `cddb0ecca5247b95c1eb124b259f62ff3b7d2da7` preserves exact ASTRA mandate, MAIN admission and returns. [§§1242–1244](archive/work-resume-1242-through-1244.md) `46952eb1523f818763d7f240f6840c49bb266ad8`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903 audit/specialist; this specific Work environment assignment received §1248. Other execution UNKNOWN; no automatic trigger.
+**CHECKPOINT_SECTION=1275 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** Verified [§§1245–1247](archive/work-resume-1245-through-1247.md) `cddb0ecca5247b95c1eb124b259f62ff3b7d2da7` preserves exact ASTRA mandate, MAIN admission and returns. [§§1242–1244](archive/work-resume-1242-through-1244.md) `46952eb1523f818763d7f240f6840c49bb266ad8`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903 audit/specialist; this specific Work environment assignment received §1248. Other execution UNKNOWN; no automatic trigger.
 **P0 · MAIN-ENV-1245/r1 · §1248 actual Work preflight RETURN received by MAIN §1249.** Linux selected environment is accessible; distinct PID1 codex, Chromium path present. No exposed independent external job controller/aggregate limit and terminal receipt API, no usable system manager control sockets observed, included hard-zero budget/total ceiling unverified. Synthetic cleanup and E NOT_RUN before target birth. Exact blocker and provider delivery criterion below; MAIN responsibility and P0 OPEN, no new code reserve. §1145 authority retained.
 **ENV-REUSE-1245 · §1252 ACTIVE.** [worker §0.10.3 unified package](../protocols/xod-autonomous-worker.md) blob `8200183efe973bf078f817141449de608bc4f069`. Reuse CHAT §§1142/1194, Work §§1248/1249, Dot §§1238/1249, LOCAL §1194; no replay unchanged. Actions / Codex Cloud / Codespaces distinct missing account/control/transport facts OPEN; current connector no observed billing/dispatch/Codespaces/Codex task control. One consolidated read-only account evidence request if unavailable; provider docs != admission. L1/L2/L3 purpose distinction, §1145 and every gate unchanged. P1/P2 NOT_RUN, MAIN P0 OPEN, no new code reserve. See §1252.
 **ENV-REUSE-1245 budget/route delta §§1253–1254 (USER evidence 12.12.2026).** Actions GitHub Free personal: $0.23/$12 included compute ($11.77 left), $0 billable, storage 0/0.5GB. Account product hard budgets Actions/Codespaces/Packages/Git LFS/All AI Credit SKUs $0/$0, each Usage blocked; included alerts On. Scoped hard-zero billing configuration evidenced, no need to ask again absent material change; included availability at launch remains volatile, not proof of runtime. Codex Plus 5h35%, week90%, credits0; cumulative task ceiling/outer controller UNKNOWN. Codespaces actual remaining free quota/access UNKNOWN, not needed while Actions first. Exact historic CI workflow blob 0c0eec510260f6e357072fd5a2a1ec888998378d read: push only on chat/main-restore-duplicate-json-1046-20261211 and workflow-file path; attempt==1; fixed old harness dfcf96c0cd7c97c18f3765aa2afafff73dac33ec/tree3e24149111313a859969d7cca2f5e485b454b775; ubuntu-22.04, timeout45min. No manual dispatch; old rerun not new test. Existing approved exact new-input route and controller/network/cleanup still OPEN. Next MAIN: design bounded exact workflow transport on an existing isolated ref, no product/ref writes until side-effect/authority and P0b admission; identify actual permitted trigger or one scoped approval/action only when concrete feasible. No further budget screenshots, no old rerun/failed API probes. P1/P2 NOT_RUN; P0 OPEN.
 **ENV-REUSE-1245 · CI route §§1255–1259 · REAL CONTROLLER CALIBRATION PASS.** Scoped budget and side-effect/trigger evidence §§1253–58 retained, exact first-attempt push run [48988539945](https://github.com/PodkinDmitry/xod-private/actions/runs/48988539945) completed success, job150677534464. Exact head e9de09339186cca90c61e957a7535fe9219c27ca tree ca69e0786121b7bec4025203578d73b86b9570bd, sole workflow change, YAML blob1e200cc50410f6c6003aab98d90077fdabea1475 SHA2566445ead29c8482abe7fbb98c81d098aae432a2c256f8ca7386ddf5487e707b96. Runner Ubuntu22 image20261207.385.1 kernel6.8.0-1073-azure; controller systemd/cgroup2, fixed 2-process fixture, actual 1CPU/512MiB/32 tasks, swap0, 35s service and 5min job bounds, loopback only, nonroot/no capabilities/no new privileges; both actual normal and forced exits with cgroup removed, independent final cleanup, exact observed lines §1259. P0a scoped preflight PASS, P0b controller for this fixture PASS, P1 PASS under proved identity/policy, not general browser/L3 admission. No replay. P2 remains NOT_RUN: MAIN recover exact raw E1140 package/runner via existing sources, design one guarded continuation on existing ref with verified transport, workload-appropriate bounds and ordinary Chromium sandbox preflight (no disable; stop before product if not established); carry forward actual controller evidence, recheck identity/policy and current head, no duplicate calibration. P0 overall OPEN until actual E/equivalent. No new owner screenshots or repeat consent in scope, no new code reserve. No actual billable charge readback yet, hard-zero configured. Next ATR in same MAIN, no other ready cards.
-**§1274 · MAIN-ENV-1245 · marker-only exact correction VERIFIED_DETACHED, trigger PENDING_EFFECT.** §1273 seven E feed cases accepted, no rerun. Exact original source/app/ext unchanged, previous two runner pins retained. New runner39034B SHA256cdd5fac87b14c17de3e7409f2809c6937ae66c82c2af90e1048bfca3407f9088, 4 reversible test-only edits: remove accepted feed execution with explicit reused marker, actual right-click thumbnail→visible panel data-a=add→hidden legacy seam, retain original all receipt/queue/marker/recycle checks; require separately visible truthful pending status or fail. Candidate d76661dc9226dfc1c898683e9c258791a216a058 tree ee2cc62f923e66cda9d4102d352c4b43504025b5 workflow blobccaca46aae328e5c8318991e301bad12c3dd734d SHA256218406170746b3df1febfcd68bfe4cc0b7ee3cf1f00bba9ed88cde2740428245 parent f3ca8c57e4b47f9ba954cc96ac7bc36f6555f249; readback exact, sole workflow change. One nonforce expected-parent trigger on existing admitted isolated ref; first inspect branch and active runs; no previous job rerun or new refs/rights/payment/data/release. P0/P2 overall remains OPEN. Actual visible feedback absence hypothesized from source; no product modification or hidden seam equivalence claim. Next inspect run receipt by exact commit before any retry.
+**§1275 · MAIN-ENV-1245 · actual marker-only run completed/failure.** §1273 seven E feed cases accepted, no replay. §1274 exact marker-only runner39034B SHA256cdd5fac87b14c17de3e7409f2809c6937ae66c82c2af90e1048bfca3407f9088, exact product unchanged, real visible context-menu route and separate hidden/visible status checks. Guarded existing isolated ref head d76661dc9226dfc1c898683e9c258791a216a058 readback; run [48994806918](https://github.com/PodkinDmitry/xod-private/actions/runs/48994806918) job150697383398 push attempt1. Trigger consumed. Terminal evidence in §1275; reconcile criterion and actual first failure before next action. P0/P2 overall OPEN; bounded L2 and feed evidence retained. C §1153 exact manifest recovered, not admitted. No new rights/refs/payment/real data/release.
 **MAIN-1244-V1-CONTAIN RETURN §1247.** Source-only v1 origination hold, exact durable original recovery preserved, 5/5 synthetic. libfile_f635e241b8b081918d63672eee89f8cc; candidate expected ae081f3f61b9790da5180d1ab92632f11e550502, no product integration. Reservation released. §1246 BULK bounded return accepted §1247, full-file integration OPEN.
 **FLOW-1 §1206 ACTIVE.** [worker §0.10.4](../protocols/xod-autonomous-worker.md) и [проверка](../tools/xod_flow.py) + CAS. Переносить блок целиком. [§1206](archive/work-resume-1206-through-1206.md) — входы S1204. Проверять эквивалентность дельт. Карточки актуальны.
 **DOT-PILOT-01 §1238.** A 16/16 reproduced, expected a5dfbbbe85ebffe283b70068e8de7ef308e026ed. B model only, durable Watch OPEN. **DOT-PILOT-02 §1249 RETURN received, bounded acceptance.** A exact accepted predecessor consumer seam independently reproduced, no full dispatch/settle. B source loss mechanism confirmed, original log + proposal retained, full independent replay and durable save OPEN; proposal NOT integrated. Reported two subagents/overlapping work, model/quota/telemetry not independently established; actual USER file transfer. Library libfile_bbfaa3cd2a9881918d9e620729bf3363; no third cycle. Direct delivery unproved.
@@ -13,11 +13,11 @@
 <!-- XOD_FLOW_V1 -->
 ```json
 {
-  "main": "P0 MAIN-ENV-1245/r1 · §1274 marker-only exact candidate verified, trigger pending effect",
+  "main": "P0 MAIN-ENV-1245/r1 · §1275 actual marker-only run48994806918 job150697383398 completed/failure",
   "route": "CLOSE",
   "flat": 0,
   "split": "SERIAL",
-  "reason": "§1273 ACCEPT=E1140-FEED retained. Only remaining visible panel/marker/queue/recycled-ID test on identical product, C admission dependent. All cards DONE; SERIAL until residual result.",
+  "reason": "§1273 ACCEPT=E1140-FEED retained; marker-only trigger consumed. No other active cards; SERIAL pending real residual user-route/visible-status receipt.",
   "cards": [
     [
       "E-AUDIT-1161/r1",
@@ -579,3 +579,64 @@ USER ATR §1272; fresh raw HAO2.24.29 1310326B SHA256c76399b7fc2b166e71471c347d8
 
 ## 1274. MAIN — exact marker-only test derivative prepared, no repeat of accepted feed
 §1273 accepted seven actual feed cases; E marker click failure due intentionally hidden .holst-add. Reconstructed exact original runner38490B SHA25674eb759eb660ea54a222a0fb8991345f3fd4882b7cf8d9fac6540abbd2d69b3e and corrected39595B SHA256dbadfd657d9759ba805263246c2878cca5688fb57140ebbe15f3fc354c1d64a1 by pinned recipe/replay/gzip/insertion/base hashes and CRLF anchors. First derivation attempt failed closed on variant-specific pending-title anchor, no remote mutation; corrected by selecting exact variant-bearing line, all four unique reversible replacements verified. New marker-only39034B SHA256cdd5fac87b14c17de3e7409f2809c6937ae66c82c2af90e1048bfca3407f9088. Excludes seven previously accepted feed cases, explicit EXT1131_FEED_REUSED_FROM_RUN_48993749974_NOT_RERUN (not PASS). Requires actual hidden legacy state, real right-click thumbnail → visible/enabled panel data-a=add → panel removed, no forced click or CSS injection. Retains all original hidden status/queue/blocked writes/recycled ID assertions; additionally records visible exact pending text or missing, requires visible_pending after all seam checks (cannot treat hidden DOM title as visible success). No product changes, no real data/receiver claims. Exact isolated workflow 7 reversible edits, original and previous runner read-only pins retained, marker-only compile before execution, exact new admission receipt. Candidate d76661dc9226dfc1c898683e9c258791a216a058 treeee2cc62f923e66cda9d4102d352c4b43504025b5 workflow blobccaca46aae328e5c8318991e301bad12c3dd734d SHA256218406170746b3df1febfcd68bfe4cc0b7ee3cf1f00bba9ed88cde2740428245 parent f3ca8c57e4b47f9ba954cc96ac7bc36f6555f249, exact detached readback sole file. New runner syntax compile on restoration; not independently executed yet. Existing hard-zero configuration, no extra charge authorized or observed charge readback. PENDING_EFFECT exactly one guarded expected-parent nonforce update of existing admitted isolated ref, inspect exact branch/PR/active runs first; no repeat launch if outcome unknown. Prior run completed/failure, no active other cards. FLOW SERIAL preserved, equivalent structural checks, no actual Python checker execution. P0/P2 remaining acceptance; C inputs manifest recovered §1273, next P3 once admitted. No new product-code reserve, rights, refs, real data, release.
+
+
+## 1275. MAIN — actual marker-only run receipt
+§1274 exact candidate d76661dc9226dfc1c898683e9c258791a216a058; actual guarded expected-parent nonforce update from f3ca8c57e4b47f9ba954cc96ac7bc36f6555f249 success, branch readback exact; previous run terminal and no preexisting candidate run or open PR. Actual run48994806918 job150697383398 completed/failure, created 2026-12-12T16:00:15Z, updated 2026-12-12T16:00:51Z, head and attempt1 verified. Step receipt [{"name":"Set up job","status":"completed","conclusion":"success","number":1},{"name":"Checkout exact original source without persisted credentials","status":"completed","conclusion":"success","number":2},{"name":"Restore exact artifacts, admit and run E only if safe","status":"completed","conclusion":"failure","number":3},{"name":"Post Checkout exact original source without persisted credentials","status":"completed","conclusion":"success","number":6},{"name":"Complete job","status":"completed","conclusion":"success","number":7}]. Terminal observed output:
+2026-12-12T16:00:23.4877802Z RESTORED_MARKER_E_RUNNER 39034 cdd5fac87b14c17de3e7409f2809c6937ae66c82c2af90e1048bfca3407f9088
+2026-12-12T16:00:23.8295537Z CONTROLLER_ADMITTED phase=build unit=xod-e-48994806918-build.service pid=1845 memory=3221225472 cpu=200000/100000 tasks=256 runtime=125s network=loopback-only
+2026-12-12T16:00:31.2164878Z TERMINAL unit=xod-e-48994806918-build.service state=active code=1 status=0
+2026-12-12T16:00:31.2165353Z GROUP_EMPTY xod-e-48994806918-build.service
+2026-12-12T16:00:31.2228055Z GROUP_EMPTY xod-e-48994806918-build.service
+2026-12-12T16:00:31.3659517Z EXACT_E1140_ARTIFACTS_PASS
+2026-12-12T16:00:39.9980783Z CONTROLLER_ADMITTED phase=probe unit=xod-e-48994806918-probe.service pid=2217 memory=3221225472 cpu=200000/100000 tasks=256 runtime=70s network=loopback-only
+2026-12-12T16:00:44.2784839Z ACTUAL_RENDERER_SANDBOX_PASS
+2026-12-12T16:00:44.6200701Z SANDBOX_REPORT 'Sandbox Status\nLayer 1 Sandbox\tNamespace\nPID namespaces\tYes\nNetwork namespaces\tYes\nSeccomp-BPF sandbox\tYes\nSeccomp-BPF sandbox supports TSYNC\tYes\nPtrace Protection with Yama LSM (Broker)\tYes\nPtrace Protection with Yama LSM (Non-broker)\tNo\n\nYou are adequately sandboxed.'
+2026-12-12T16:00:44.6201535Z SANDBOX_REPORT_FIELDS_PASS
+2026-12-12T16:00:44.6201673Z SANDBOX_PROBE_READY
+2026-12-12T16:00:44.6201793Z SANDBOX_PROBE_EXIT_0
+2026-12-12T16:00:44.6207854Z TERMINAL unit=xod-e-48994806918-probe.service state=active code=1 status=0
+2026-12-12T16:00:44.6208821Z GROUP_EMPTY xod-e-48994806918-probe.service
+2026-12-12T16:00:44.6267596Z GROUP_EMPTY xod-e-48994806918-probe.service
+2026-12-12T16:00:44.9024158Z CONTROLLER_ADMITTED phase=target unit=xod-e-48994806918-target.service pid=2806 memory=3221225472 cpu=200000/100000 tasks=256 runtime=480s network=loopback-only
+2026-12-12T16:00:46.1671359Z ACTUAL_TARGET_RENDERER_SANDBOX_PASS
+2026-12-12T16:00:49.0236617Z ACTUAL_XOD_E_TARGET_START
+2026-12-12T16:00:49.0236903Z EXT1131_FEED_REUSED_FROM_RUN_48993749974_NOT_RERUN
+2026-12-12T16:00:49.0237232Z E_CASE_BEGIN marker off226= 0 fill225= 0
+2026-12-12T16:00:49.0237544Z E_CASE_READY marker off226= 0 fill225= 0
+2026-12-12T16:00:49.0237843Z E_VISIBLE_PANEL_ACTION_DISPATCHED
+2026-12-12T16:00:49.0238129Z E_VISIBLE_PANEL_ACTION_DISPATCHED
+2026-12-12T16:00:49.0238414Z E_VISIBLE_PENDING_FEEDBACK_MISSING
+2026-12-12T16:00:49.0238698Z E_VISIBLE_PANEL_ACTION_DISPATCHED
+2026-12-12T16:00:49.0238979Z E_VISIBLE_PANEL_ACTION_DISPATCHED
+2026-12-12T16:00:49.0239260Z E_VISIBLE_PANEL_ACTION_DISPATCHED
+2026-12-12T16:00:49.0239595Z EXT1131_MARKER_PROJECTION_PASS; GENERIC_EXACT_RECEIPT_HOLD
+2026-12-12T16:00:49.0240231Z Traceback (most recent call last):
+2026-12-12T16:00:49.0246901Z AssertionError: real context-menu route has no visible truthful pending status; hidden projection is not UI acceptance
+2026-12-12T16:00:49.0249006Z TERMINAL unit=xod-e-48994806918-target.service state=failed code=1 status=1
+2026-12-12T16:00:49.0249429Z GROUP_EMPTY xod-e-48994806918-target.service
+2026-12-12T16:00:49.0292562Z FIRST_FAILURE line=388 rc=1 command=test "$state" = active
+2026-12-12T16:00:49.0292928Z GROUP_EMPTY xod-e-48994806918-target.service
+2026-12-12T16:00:49.0397011Z GROUP_EMPTY xod-e-48994806918-build.service
+2026-12-12T16:00:49.0438242Z SANDBOX_REPORT 'Sandbox Status\nLayer 1 Sandbox\tNamespace\nPID namespaces\tYes\nNetwork namespaces\tYes\nSeccomp-BPF sandbox\tYes\nSeccomp-BPF sandbox supports TSYNC\tYes\nPtrace Protection with Yama LSM (Broker)\tYes\nPtrace Protection with Yama LSM (Non-broker)\tNo\n\nYou are adequately sandboxed.'
+2026-12-12T16:00:49.0438974Z SANDBOX_REPORT_FIELDS_PASS
+2026-12-12T16:00:49.0439230Z SANDBOX_PROBE_READY
+2026-12-12T16:00:49.0439514Z SANDBOX_PROBE_EXIT_0
+2026-12-12T16:00:49.0499942Z GROUP_EMPTY xod-e-48994806918-probe.service
+2026-12-12T16:00:49.0540611Z ACTUAL_XOD_E_TARGET_START
+2026-12-12T16:00:49.0540848Z EXT1131_FEED_REUSED_FROM_RUN_48993749974_NOT_RERUN
+2026-12-12T16:00:49.0541118Z E_CASE_BEGIN marker off226= 0 fill225= 0
+2026-12-12T16:00:49.0541369Z E_CASE_READY marker off226= 0 fill225= 0
+2026-12-12T16:00:49.0541620Z E_VISIBLE_PANEL_ACTION_DISPATCHED
+2026-12-12T16:00:49.0541861Z E_VISIBLE_PANEL_ACTION_DISPATCHED
+2026-12-12T16:00:49.0542105Z E_VISIBLE_PENDING_FEEDBACK_MISSING
+2026-12-12T16:00:49.0542539Z E_VISIBLE_PANEL_ACTION_DISPATCHED
+2026-12-12T16:00:49.0542776Z E_VISIBLE_PANEL_ACTION_DISPATCHED
+2026-12-12T16:00:49.0543011Z E_VISIBLE_PANEL_ACTION_DISPATCHED
+2026-12-12T16:00:49.0543303Z EXT1131_MARKER_PROJECTION_PASS; GENERIC_EXACT_RECEIPT_HOLD
+2026-12-12T16:00:49.0543611Z Traceback (most recent call last):
+2026-12-12T16:00:49.0561217Z AssertionError: real context-menu route has no visible truthful pending status; hidden projection is not UI acceptance
+2026-12-12T16:00:49.0650641Z GROUP_EMPTY xod-e-48994806918-target.service
+2026-12-12T16:00:49.1230288Z CONTROLLER_CLEANUP_OK
+2026-12-12T16:00:49.1241291Z ##[error]Process completed with exit code 1.
+Prior seven feed cases remain accepted and excluded from this new driver. Existing exact original archives and both prior runner pins remain. Existing hard-zero configuration, actual charge not read. No further trigger. FLOW SERIAL and all cards unchanged, equivalent structure/transition check; Python checker not executed. No new rights, refs, product changes, real data or release.
