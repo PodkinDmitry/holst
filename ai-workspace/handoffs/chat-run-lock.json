@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ENV-1273-FEED",
-  "acquired_at": "2026-12-12T15:55:31.571Z",
-  "expires_at": "2026-12-12T15:57:31.571Z",
-  "heartbeat_at": "2026-12-12T15:55:31.571Z",
-  "last_completed_at": "2026-12-12T15:50:27.025Z",
-  "last_summary": "§1272 actual corrected E run48993749974 in_progress/none; trigger consumed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T15:55:39.264Z",
+  "last_summary": "§1273 seven actual feed cases PASS; marker route blocked, corrected FLOW split",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-ENV-1245 accept 7 actual feed cases, actual marker failure, prepare supported UI route"
+  "task": null
 }
