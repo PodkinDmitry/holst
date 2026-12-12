@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ENV-1270-RECEIPT",
+  "acquired_at": "2026-12-12T15:42:21.788Z",
+  "expires_at": "2026-12-12T15:44:21.788Z",
+  "heartbeat_at": "2026-12-12T15:42:21.788Z",
   "last_completed_at": "2026-12-12T15:41:08.522Z",
   "last_summary": "§1269 exact E1140 artifacts PASS; strict browser report parser correction pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-ENV-1245 actual corrected Chromium report and E run receipt"
 }
