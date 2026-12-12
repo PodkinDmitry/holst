@@ -1,11 +1,64 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1286 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1250-1278](archive/work-resume-1250-through-1278.md) exact blob `c1f6897797e7d646effcf9783263b6eca4d4907d`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903 audit/specialist. Other SOL_STATE/WORK_EXECUTION UNKNOWN. Mailbox disabled. No inferred starts.
+**CHECKPOINT_SECTION=1287 · SCHEMA=2 · 12.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1250-1278](archive/work-resume-1250-through-1278.md) exact blob `c1f6897797e7d646effcf9783263b6eca4d4907d`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903 audit/specialist. Other SOL_STATE/WORK_EXECUTION UNKNOWN. Mailbox disabled. No inferred starts.
 **§1278 · MAIN-ENV-1245/r1 · ACCEPTED/CLOSED for bounded L2; P0a/P0b/P1/P2 PASS. P3 C §1153 active MAIN.** Actual run [48995665941](https://github.com/PodkinDmitry/xod-private/actions/runs/48995665941) job150700130186 completed/success head40f1acca3a63c44ab71f15ad2aa15344f23f011d attempt1. Guarded trigger consumed, exact original archives, sole-yt.js derivative and runner pins verified; actual protected browser, visible reject/pending dwell/positive synthetic/recycled-ID PASS, generic exact receipt HOLD, actual target exit0 and all groups empty/cleanup PASS. Seven accepted feed cases §1273 NOT_RERUN. Feedback derivative accepted on exact isolated extension c49dc33ad8591d649c2eb54d3d7324db7a77c473b2501c9f4fdfec2d18f5ca3b, not integrated/repackaged into current candidate. No product release/L3/complete E matrix acceptance. Release reservation for exact §1276 scope. Next MAIN C §1153 R/T exact archived comparison; manifest recovered and SHA verified, R exact tree2ebcfad9f9937584f51f55b53935dd44f78d8add and T staged f184be0fe5906a169095b0e57e8036bf644077ba, original archive pairs not present; recover exact C runner and fixture pins, rebind manifest only after actual same-settings/runner/limits admission and exact artifact recovery, no blind rebuild or L3 promotion. No new rights/refs/payment/real data.
 **§1280 · MAIN P3 C-PERF-HARNESS-1101 · exact runner recovery PASS; §1279 independent POOL assignments preserved.** Exact C runner29060B SHA256fc67ed4c1d2d70934850f3a9851b7218a911744f07dc2d6292b611df13b3c4ad reconstructed from T base tests/board_perf1101.py blob645a5fab3f737afa4b979aa05e5dc933ae26442f + §1146/1147 four reversible anchors. Exact R/T trees available; private direct R commit GET404, but nine R source blobs fetched and all exact sizes/Git SHA1 verified before seeing new §1279. Evidence available to C-INPUT, not its requested test/acceptance. Original R/T archive pairs still absent in current runtime. Full workload 504s minimum motion > prior E480s cap; settings/refresh and C-specific bounded controller admission remain. MAIN next prepares exact transport/common-settings preflight and C-specific limits, exclusive CI; C-INPUT/C-PAIR independent returned checks integrate when available, not block MAIN. Linux private memory remains HOLD. No benchmark sample yet, no new rights/refs/payment/real data.
 **FLOW-1 · ASTRA §1279** [worker §0.10.4](../protocols/xod-autonomous-worker.md) и [проверка](../tools/xod_flow.py). До нового общего шага читать свежие HAO, AGENTS, live, CAS. Копировать весь блок при ротации. Брать одну READY под CAS и сразу освобождать lock. Полные задания §1279 по индексу. Прежние 13 DONE сохранены целиком в архиве выше. MAIN не ждёт команду и не берёт чужую область. ASTRA пересматривает общий порядок выдачи, без продуктовой работы.
 <!-- XOD_FLOW_V1 -->
 ```json
-{"main":"P3 MAIN C-PERF-HARNESS-1101 · §1280 exact runner and source availability verified, MAIN proceeds C-specific preflight; §1279 POOL independent","route":"CLOSE","flat":0,"split":"POOL","reason":"Один CI закреплён за MAIN. Параллельно идут независимые проверки на фиксированных входах. Раннее закрытие ветви не снимает остальных обязательств.","cards":[["E-TOAST-1279/r1","POOL","RETURN","POOL-dea5312149ae41e8","§1279 · E-TOAST","E · Два быстрых действия в одном окне","§1284 five synthetic clock groups; older response overwrites newer pending warning; raw Library readback libfile_0158850080b88191a8ac6dea37aa73a3 SHA2564f3b778880499904c0fcc080861aa2ca924af2e90ad5d5c73cc646a8715dd32e; target OPEN"],["C-INPUT-1279/r1","POOL","RUN","POOL-39092987181b4f07","§1279 · C-INPUT","C · Подготовить точную доставку исходной версии R","§1282 · exact §1279/W 7dfc447af62ae2d7e211ca6124499aac9203ca20; R/T map §§1151–52, §1280 nine blobs verified by MAIN"],["C-PAIR-1279/r1","POOL","RUN","POOL-LOAD-1204-8b29","§1279 · C-PAIR","C · Сопоставить условия двух измерений","§1283 · §1279/1153/1259/1269/1273 read; W7dfc447af62ae2d7e211ca6124499aac9203ca20; actual evidence ZIP SHA256039b21ad4e4067347ab1a7da592247d78b7a24e76cbf1a6912d95e39a3a7a893 CRC PASS, manifest exact22072B SHA256bcc98671acb6c90f0c5decba77715095a95be6e4eac8d7a063dedc23007ebc62"],["G-ORIGIN-1279/r1","POOL","RUN","POOL-20261212T1144Z-TREE","§1279 · G-ORIGIN","G · Проверить связь исходного описания с записью до импорта","§1285 §1279 exact, §1251/1255 read; T semantic acf7a2db5dc6b53171e8fafbda72331f03625319 reader af60def40308176f4f86bacc2d5f2819f9b2a8a7 fetched"],["LIFE-SAVE-1279/r1","POOL","RUN","POOL-dea5312149ae41e8","§1279 · LIFE-SAVE","Life · Проверить ручное сохранение после автоматического","§1286 §1249 B exact archive c5665bab337d3d3fe06d07af25a468ca4084a355, T m_data300.js 500ea002589c31f4fc45c532b82708ff7463ba4b fetched; new third-edit merge case only"]]}
+{
+  "main": "P3 MAIN C-PERF-HARNESS-1101 · §1280 exact runner and source availability verified, MAIN proceeds C-specific preflight; §1279 POOL independent",
+  "route": "CLOSE",
+  "flat": 0,
+  "split": "POOL",
+  "reason": "Один CI закреплён за MAIN. Параллельно идут независимые проверки на фиксированных входах. Раннее закрытие ветви не снимает остальных обязательств.",
+  "cards": [
+    [
+      "E-TOAST-1279/r1",
+      "POOL",
+      "RETURN",
+      "POOL-dea5312149ae41e8",
+      "§1279 · E-TOAST",
+      "E · Два быстрых действия в одном окне",
+      "§1284 five synthetic clock groups; older response overwrites newer pending warning; raw Library readback libfile_0158850080b88191a8ac6dea37aa73a3 SHA2564f3b778880499904c0fcc080861aa2ca924af2e90ad5d5c73cc646a8715dd32e; target OPEN"
+    ],
+    [
+      "C-INPUT-1279/r1",
+      "POOL",
+      "RETURN",
+      "POOL-39092987181b4f07",
+      "§1279 · C-INPUT",
+      "C · Подготовить точную доставку исходной версии R",
+      "§1287 · prebuild verifier, 9/9 synthetic control outcomes + independent Git tree oracle; exact R/T pins and transport mapped, no build/actual R PASS; libfile_330d3f862e9881918fe0d76f5b2ab92c"
+    ],
+    [
+      "C-PAIR-1279/r1",
+      "POOL",
+      "RUN",
+      "POOL-LOAD-1204-8b29",
+      "§1279 · C-PAIR",
+      "C · Сопоставить условия двух измерений",
+      "§1283 · §1279/1153/1259/1269/1273 read; W7dfc447af62ae2d7e211ca6124499aac9203ca20; actual evidence ZIP SHA256039b21ad4e4067347ab1a7da592247d78b7a24e76cbf1a6912d95e39a3a7a893 CRC PASS, manifest exact22072B SHA256bcc98671acb6c90f0c5decba77715095a95be6e4eac8d7a063dedc23007ebc62"
+    ],
+    [
+      "G-ORIGIN-1279/r1",
+      "POOL",
+      "RUN",
+      "POOL-20261212T1144Z-TREE",
+      "§1279 · G-ORIGIN",
+      "G · Проверить связь исходного описания с записью до импорта",
+      "§1285 §1279 exact, §1251/1255 read; T semantic acf7a2db5dc6b53171e8fafbda72331f03625319 reader af60def40308176f4f86bacc2d5f2819f9b2a8a7 fetched"
+    ],
+    [
+      "LIFE-SAVE-1279/r1",
+      "POOL",
+      "RUN",
+      "POOL-dea5312149ae41e8",
+      "§1279 · LIFE-SAVE",
+      "Life · Проверить ручное сохранение после автоматического",
+      "§1286 §1249 B exact archive c5665bab337d3d3fe06d07af25a468ca4084a355, T m_data300.js 500ea002589c31f4fc45c532b82708ff7463ba4b fetched; new third-edit merge case only"
+    ]
+  ]
+}
 ```
 <!-- /XOD_FLOW_V1 -->
 **ENV-REUSE-1245 §1252.** §§1142/1194/1248/49 failed routes unchanged. §§1253–58 owner evidence. GitHub Free personal. Actions/Codespaces/Packages/Git LFS/AI hard-zero usage blocked, included balance VOLATILE, actual charges UNKNOWN. Reuse scoped evidence §737/740. Each trigger recheck actual head/ref, identity, event, inputs, limits, scope, budget, side effects and receipt. Never retry uncertainty. No new rights, refs, payments, real data or release. CI historical3/3 does not grant new launches. §1259 P1 calibration PASS run48988539945 Ubuntu22 kernel6.8.0-1073-azure. §§1260–70 exact E transport/build, normal browser controls. §§1271–76 L2 real browser and cleanup, seven feeds PASS 48993749974, no replay. Run48994806918 marker projection PASS, visible warning FAIL. §1278 supersedes that failure for the bounded derivative. No full E/L3 or C admission. C §1153 raw manifest found §1273, R/T ZIPs absent there. Reuse only unchanged gates. Detailed settings and receipts §§1250–1278.
@@ -267,3 +320,6 @@ POOL-20261212T1144Z-TREE; direct USER ATR. Live HAO2.24.29 exact SHA256 c76399b7
 
 ## 1286. POOL — LIFE-SAVE-1279/r1 RUN
 POOL-dea5312149ae41e8, direct USER ATR, §1284 E return; G claim race observed §1285 other owner, no write; first remaining READY. Exact §1279 and §1249 B from archive c5665bab337d3d3fe06d07af25a468ca4084a355; T m_data300.js 500ea002589c31f4fc45c532b82708ff7463ba4b fetched. Live HAO/AGENTS/worker/response verified this activation. Third edit after confirmed automatic update before ordinary save; compare unrelated vs same field, no old Dot four cases replay. Source-only actual mergeLife300 synthetic test, no durable or crash-safe claim, no product/workflow changes/CI/Work/Codex/browser/PC/real data/new rights/spend/release. Equivalent addressed transition; Python checker not run. Work outside CAS.
+
+## 1287. POOL — C-INPUT-1279/r1 RETURN
+POOL-39092987181b4f07; own RUN §1282. HAO2.24.29 raw SHA256c76399b7fc2b166e71471c347d85911217d628104c8097069bffaa7d53c7618f. §1279 and §§1151–53/1260/1273/1280 exact evidence read. W blob7dfc447af62ae2d7e211ca6124499aac9203ca20 L16–23/37–38 checkout T and tree; L92 archive, L102–125 census/tree/restoration, L221 builder. Exact R map 633 unchanged (including build.py blob20c48c335ad9474c20a86a402e84f44bb82f5dd9), 9 differing with exact old blob/size, 24 T-only, no R-only. Reuse §1280 nine source-byte availability (not rerun). Before T staging, separate verified T copy for R, remove exactly24/prune empty dirs, install 9 pinned bytes; no merge-base diff/direct R checkout assumption. Separate roots, no shared mutable bytes. New isolated read-only verify_r.py gates 642 count, no T-only paths, 9 blob/size pins, build.py pin and exact R root2ebcfad9f9937584f51f55b53935dd44f78d8add before build; rejects executable/nonregular/symlink/empty dir, Git sorting and header hash. Synthetic fixture 642/666 paths including exact 24 and 9 names, synthetic content; independent local git write-tree agrees on both. 9/9 observed control outcomes exit0: exact fixture, immutable production pins reject synthetic, T substitution, T minus24 wrong nine, extra path, same-count wrong common bytes, executable bit, symlink, restored exact fixture. Actual R tree PASS not claimed; quiescent isolated root/safe extraction and read-only mount/postflight separately required, not admission. No real source/build/run, no repetition §1152/ZIP requests. Archive /LIFE OS/xod-c-input-1279-39092987.zip libfile_330d3f862e9881918fe0d76f5b2ab92c file_000000000dc881f4b1fd52e0ffbddf29 5243B SHA25634c84f66ea1aaa484c92d5a436e4fb7facd8f8aa180b56b9b6ee0bb835e30450; CRC PASS, raw Library cmp identical. verify_r.py SHA25689164766e894398e6af699c65a9e411956a380f3877a6b5e9f261273ec21ffaa, test_verify.py27ad3f7dff873a8427ca0e9633b9a0ad17399867203333625b4752c044917925, log eb063808cafb993f9bd1f438ef9aa024d41d076ea529aad32a7d3d043406b6aa. No private source published here; MAIN owns actual transport/recovery, build and admission. No next compatible READY claimed. Other cards unchanged, JS equivalent transition check, Python checker not transferred. No product/workflow/CI/Work/browser/PC/real data/extra spend. 
