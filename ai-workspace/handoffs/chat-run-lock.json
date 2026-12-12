@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-LOAD-1204-8b29",
+  "acquired_at": "2026-12-12T17:24:32.593Z",
+  "expires_at": "2026-12-12T17:27:32.593Z",
+  "heartbeat_at": "2026-12-12T17:24:32.593Z",
   "last_completed_at": "2026-12-12T17:23:30.430Z",
   "last_summary": "C-SEED-R return phase ended; see live",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-TOAST-UX-1309/r1"
 }
