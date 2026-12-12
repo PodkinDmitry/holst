@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-LOAD-1204-8b29",
-  "acquired_at": "2026-12-12T21:31:12.443Z",
-  "expires_at": "2026-12-12T21:34:12.443Z",
-  "heartbeat_at": "2026-12-12T21:31:12.443Z",
-  "last_completed_at": "2026-12-12T21:30:42.760Z",
-  "last_summary": "fix site claim ended",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-12T21:31:19.233Z",
+  "last_summary": "C-SAVE-BOUND-1389/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-SAVE-BOUND-1389/r1"
+  "task": null
 }
