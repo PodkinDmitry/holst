@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-large-claim",
+  "acquired_at": "2026-12-12T21:33:14.787Z",
+  "expires_at": "2026-12-12T21:38:14.787Z",
+  "heartbeat_at": "2026-12-12T21:33:14.787Z",
   "last_completed_at": "2026-12-12T21:32:09.149Z",
   "last_summary": "E-PREDECESSOR-SMALL-1389/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-PREDECESSOR-LARGE-1389/r1"
 }
