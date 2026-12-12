@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-C1367",
+  "acquired_at": "2026-12-12T20:47:43.037Z",
+  "expires_at": "2026-12-12T20:50:43.037Z",
+  "heartbeat_at": "2026-12-12T20:47:43.037Z",
   "last_completed_at": "2026-12-12T20:37:05.798Z",
   "last_summary": "MAIN §1366 four returns accepted and refill verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1367 exact site controller pending conditional preflight"
 }
