@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8",
+  "acquired_at": "2026-12-12T13:40:27.169Z",
+  "expires_at": "2026-12-12T13:43:27.169Z",
+  "heartbeat_at": "2026-12-12T13:40:27.169Z",
   "last_completed_at": "2026-12-12T13:38:24.859Z",
   "last_summary": "§1241 G/YT bounded source integration accepted; next independent tasks published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "BULK-REVIEW-1241/r1"
 }
