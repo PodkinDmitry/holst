@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2209Z-IDB",
-  "acquired_at": "2026-12-13T14:14:04.507Z",
-  "expires_at": "2026-12-13T14:17:04.507Z",
-  "heartbeat_at": "2026-12-13T14:14:04.507Z",
-  "last_completed_at": "2026-12-13T14:13:30.484Z",
-  "last_summary": "POOL composition RETURN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T14:14:14.898Z",
+  "last_summary": "POOL local slot gate return attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-SLOT-LOCAL-GATE-1721/r1"
+  "task": null
 }
