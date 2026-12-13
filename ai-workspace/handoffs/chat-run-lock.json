@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1937-RECEIPT",
-  "acquired_at": "2026-12-13T23:56:59.998Z",
-  "expires_at": "2026-12-13T23:58:59.998Z",
-  "heartbeat_at": "2026-12-13T23:56:59.998Z",
-  "last_completed_at": "2026-12-13T23:51:09.717Z",
-  "last_summary": "MAIN §1936 direct oracle receipt, pending bounded font census",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T23:57:09.869Z",
+  "last_summary": "MAIN §1937 terminal receipt, corrected guard saved offline",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1937 terminal font census receipt"
+  "task": null
 }
