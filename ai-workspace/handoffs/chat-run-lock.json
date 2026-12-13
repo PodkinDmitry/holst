@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-f9f766be98c1494a",
-  "acquired_at": "2026-12-13T02:17:17.538Z",
-  "expires_at": "2026-12-13T02:20:17.538Z",
-  "heartbeat_at": "2026-12-13T02:17:17.538Z",
-  "last_completed_at": "2026-12-13T02:17:08.348Z",
-  "last_summary": "POOL native codec claim; inspect journal receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T02:17:22.895Z",
+  "last_summary": "POOL typed effect RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-VM-TYPED-EFFECT-1631/r1"
+  "task": null
 }
