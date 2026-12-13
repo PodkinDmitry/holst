@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213190649-PASTE-ARM",
+  "acquired_at": "2026-12-13T19:06:49.305Z",
+  "expires_at": "2026-12-13T19:16:49.305Z",
+  "heartbeat_at": "2026-12-13T19:06:49.305Z",
   "last_completed_at": "2026-12-13T18:58:18.388Z",
   "last_summary": "MAIN corrected effect recorded; terminal OPEN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "record exact corrected-run terminal and new point arming candidate"
 }
