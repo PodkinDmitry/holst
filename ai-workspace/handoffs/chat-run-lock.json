@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-1541-vm-return",
+  "acquired_at": "2026-12-13T00:38:18.777Z",
+  "expires_at": "2026-12-13T00:43:18.777Z",
+  "heartbeat_at": "2026-12-13T00:38:18.777Z",
   "last_completed_at": "2026-12-13T00:37:48.982Z",
   "last_summary": "return not committed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-VM-IDENTITY-1541/r1"
 }
