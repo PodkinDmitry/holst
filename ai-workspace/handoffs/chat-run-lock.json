@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2209Z-IDB",
+  "acquired_at": "2026-12-13T18:10:25.360Z",
+  "expires_at": "2026-12-13T18:13:25.360Z",
+  "heartbeat_at": "2026-12-13T18:10:25.360Z",
   "last_completed_at": "2026-12-13T18:09:56.234Z",
   "last_summary": "POOL claim W-RUNTIME-QUEUE-MATCH-1826/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-RUNTIME-SEAL-1826/r1"
 }
