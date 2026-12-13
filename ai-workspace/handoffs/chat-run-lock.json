@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0055Z-FRESH-8D42",
-  "acquired_at": "2026-12-13T01:15:01.805Z",
-  "expires_at": "2026-12-13T01:20:01.805Z",
-  "heartbeat_at": "2026-12-13T01:15:01.805Z",
-  "last_completed_at": "2026-12-13T01:14:37.774Z",
-  "last_summary": "POOL startup census RETURN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T01:15:10.410Z",
+  "last_summary": "POOL receiver claim completed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-SHARE-RECEIVER-1575/r1"
+  "task": null
 }
