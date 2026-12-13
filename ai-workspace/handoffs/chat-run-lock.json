@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-7C21-1296",
-  "acquired_at": "2026-12-13T00:31:04.994Z",
-  "expires_at": "2026-12-13T00:34:04.994Z",
-  "heartbeat_at": "2026-12-13T00:31:04.994Z",
-  "last_completed_at": "2026-12-13T00:29:39.622Z",
-  "last_summary": "MAIN C/E joins published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:31:11.179Z",
+  "last_summary": "1541 claim ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-OUTER-TEMPORAL-1541/r1"
+  "task": null
 }
