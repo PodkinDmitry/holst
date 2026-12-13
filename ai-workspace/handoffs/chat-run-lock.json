@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T01:57:54.739Z",
-  "expires_at": "2026-12-13T02:02:54.739Z",
-  "heartbeat_at": "2026-12-13T01:57:54.739Z",
-  "last_completed_at": "2026-12-13T01:56:30.007Z",
-  "last_summary": "MAIN §1609 seams; inspect journal receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T01:58:00.071Z",
+  "last_summary": "POOL claim attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-VM-INPUT-BIND-1608/r1"
+  "task": null
 }
