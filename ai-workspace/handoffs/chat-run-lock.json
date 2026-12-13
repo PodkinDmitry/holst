@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2227Z-BINARY",
+  "acquired_at": "2026-12-13T22:45:43.104Z",
+  "expires_at": "2026-12-13T22:48:43.104Z",
+  "heartbeat_at": "2026-12-13T22:45:43.104Z",
   "last_completed_at": "2026-12-13T22:44:17.852Z",
   "last_summary": "MAIN mixed integration checked and published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-SHAPE-STYLE-1906/r1"
 }
