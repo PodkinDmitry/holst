@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T13:44:06.312Z",
-  "expires_at": "2026-12-13T13:47:06.312Z",
-  "heartbeat_at": "2026-12-13T13:44:06.312Z",
-  "last_completed_at": "2026-12-13T13:43:40.804Z",
-  "last_summary": "POOL W TEXT claim cycle complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T13:44:13.394Z",
+  "last_summary": "POOL W-OBJECT claim",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-OBJECT-1698/r1"
+  "task": null
 }
