@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-PASTE-20261213-1710Z",
+  "acquired_at": "2026-12-13T22:00:53.113Z",
+  "expires_at": "2026-12-13T22:02:53.113Z",
+  "heartbeat_at": "2026-12-13T22:00:53.113Z",
   "last_completed_at": "2026-12-13T21:59:08.637Z",
   "last_summary": "POOL return W-OBS-NET-1872/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-QUEUE-PATH-1872/r1"
 }
