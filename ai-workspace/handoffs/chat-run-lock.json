@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1862-terminal-20261213T2119Z",
+  "acquired_at": "2026-12-13T21:19:38.453Z",
+  "expires_at": "2026-12-13T21:24:38.453Z",
+  "heartbeat_at": "2026-12-13T21:19:38.453Z",
   "last_completed_at": "2026-12-13T21:17:01.355Z",
   "last_summary": "MAIN §1861 active trial evidence, terminal receipt pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1862 terminal outcome and bounded next diagnostic"
 }
