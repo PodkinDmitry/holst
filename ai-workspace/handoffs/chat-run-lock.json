@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ORACLE-RECOVERY-1936",
+  "acquired_at": "2026-12-13T23:51:02.631Z",
+  "expires_at": "2026-12-13T23:54:02.631Z",
+  "heartbeat_at": "2026-12-13T23:51:02.631Z",
   "last_completed_at": "2026-12-13T23:42:17.069Z",
   "last_summary": "MAIN §1935 strict JSON content correction verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN direct oracle receipt and one bounded provider inventory pending effect"
 }
