@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
-  "acquired_at": "2026-12-13T12:02:34.752Z",
-  "expires_at": "2026-12-13T12:05:34.752Z",
-  "heartbeat_at": "2026-12-13T12:02:34.752Z",
-  "last_completed_at": "2026-12-13T12:02:04.653Z",
-  "last_summary": "POOL late wire return attempt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T12:02:41.001Z",
+  "last_summary": "POOL gated settle return; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-TYPED-SETTLE-GATED-1657/r1"
+  "task": null
 }
