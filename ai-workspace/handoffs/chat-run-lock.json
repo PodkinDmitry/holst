@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
+  "acquired_at": "2026-12-13T12:13:18.964Z",
+  "expires_at": "2026-12-13T12:16:18.964Z",
+  "heartbeat_at": "2026-12-13T12:13:18.964Z",
   "last_completed_at": "2026-12-13T12:12:24.543Z",
   "last_summary": "POOL full correspondence return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-LATE-WIRE-SEMANTIC-1669/r1"
 }
