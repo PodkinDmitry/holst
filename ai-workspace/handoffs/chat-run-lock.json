@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2226Z-PROFILE-73B1",
-  "acquired_at": "2026-12-13T00:56:55.522Z",
-  "expires_at": "2026-12-13T00:59:55.522Z",
-  "heartbeat_at": "2026-12-13T00:56:55.522Z",
-  "last_completed_at": "2026-12-13T00:56:09.502Z",
-  "last_summary": "POOL VM ledger claim cycle complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:57:01.962Z",
+  "last_summary": "POOL fixture return attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-DELIVERY-FIXTURE-1558/r1"
+  "task": null
 }
