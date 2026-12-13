@@ -1,12 +1,12 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=1592 · SCHEMA=2 · 13.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1294-1295](archive/work-resume-1294-through-1295.md) exact `673fd125afa9c3772c01f0eb9021c447b38d81df`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903. Other SOL_STATE/WORK_EXECUTION UNKNOWN. No automatic trigger.
+**CHECKPOINT_SECTION=1593 · SCHEMA=2 · 13.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1294-1295](archive/work-resume-1294-through-1295.md) exact `673fd125afa9c3772c01f0eb9021c447b38d81df`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903. Other SOL_STATE/WORK_EXECUTION UNKNOWN. No automatic trigger.
 **§1278 P0 closed L2 only.** CI48995665941 protected browser/cleanup PASS; isolated yt feedback pending/reject/synthetic/recycled PASS, not integrated. Full E, real receiver, L3 OPEN. Exact pins in archived live.
 **§1280 C-PERF-HARNESS-1101.** MAIN owns CI/real transport/admission. Runner exact in archive; R/T trees/nine R blobs verified, ZIPs not recovered; §1153 admitted=false. Motion504s exceeds E480. §1309 seed mismatch, 0 rows; actual metrics OPEN. No Linux private memory claim.
 **FLOW-2 §§1289,1296 · [worker §0.10.4](../protocols/xod-autonomous-worker.md) и [проверка](../tools/xod_flow.py).** MAIN первым делом сводит готовое. Можно частями, при остатке JOIN=ID следующего RETURN. Не ждать всех. Параллельно свой шаг C и все полезные выдачи. Если READY < 2, пополнить либо доказать thin на этот ход. Без Python — числа и факты. Независимый подхват только по worker и gate, WIP1. Чужие строки не терять. Общая команда POOL × READY, затем MAIN. Мандаты §§1279,1289,1296 через индекс.
 **§1307 DOT AUTO** separate bounded pilot; schedule/model/quota/stop unproved; no launch/live writes. MAIN integrates; ASTRA/SOL unchanged.
 <!-- XOD_FLOW_V1 -->
 ```json
-{"main":"P3 MAIN · actual startup + provider admission; E r3 transition","route":"BUILD","flat":0,"split":"POOL","reason":"§1589 ACCEPT=C-ACTUAL-PRIOR-1567/r1 C-VM-FRAME-1567/r1 E-SHARE-RECEIVER-1575/r1 C-VM-GENERATION-1575/r1 E-ROLLBACK-CLIENTS-1575/r1 E-RAW-ROUTE-BIND-1582/r1; fenced VM join; provider HOLD.","cards":[["C-ACTUAL-PRIOR-1567/r1","POOL","DONE","POOL-20261212T2226Z-PROFILE-73B1","§1560/1567/1452","C · Эталон реальной базы","ACCEPT=C-ACTUAL-PRIOR-1567/r1 §1580 stock precut contract; actual capture HOLD."],["C-VM-FRAME-1567/r1","POOL","DONE","POOL-20261213T0107Z-SHARE-4C92","§1567/1550/1452","C · Доказательства среды","ACCEPT=C-VM-FRAME-1567/r1 §1578 typed frame; fenced settlement overlay."],["E-SHARE-RECEIVER-1575/r1","POOL","DONE","POOL-20261213T0055Z-FRESH-8D42","§1573/1575/1559","E · Приём импорта","ACCEPT=E-SHARE-RECEIVER-1575/r1 §1583 disabled receiver; no activation."],["C-VM-GENERATION-1575/r1","POOL","DONE","POOL-20261212T2207Z-OSTERM","§1575/1567/1566","C · История допуска","ACCEPT=C-VM-GENERATION-1575/r1 §1584 generation reference; actual anchor HOLD."],["E-ROLLBACK-CLIENTS-1575/r1","POOL","DONE","POOL-20261213T0107Z-SHARE-4C92","§1567/1540/1556","E · Откат вкладок","ACCEPT=E-ROLLBACK-CLIENTS-1575/r1 §1587 rollback verifier; real fence HOLD."],["E-RAW-ROUTE-BIND-1582/r1","POOL","DONE","POOL-20261213T0055Z-FRESH-8D42","§1582/1574/1567","E · Доказательства доставки","ACCEPT=E-RAW-ROUTE-BIND-1582/r1 §1588 strict route observer; caller migration OPEN."],["C-HISTORY-CONTENT-1582/r1","POOL","RUN","POOL-20261212T2207Z-OSTERM","§1582/1576/1560","C · Сохранность истории","Exact lifecycle v2: same ID/revision/count different content; derive fixed-source serialization projection; fail closed. No prior/frame edits or launch. | §1586 exact §1582 ZIP 86ba237b…/§1576 76e1fbb2… SHA/CRC."],["C-VM-WRITER-FENCE-1589/r1","POOL","RUN","POOL-20261213T0107Z-SHARE-4C92","§1589/1584/1575","C · Защита всех записей допуска","Exact joined VM overlay: fenced migrate/policy/reserve/consume, bind operation to pins, lost CAS/commit tests; no frame edits or launch. | §1590 §1589 ZIP 8eaa82960d8268d5eb80c9a77845715cc925c04e3d4f247c1182a7a33bda590c CRC verified."],["C-PRIOR-LIFETIME-LINK-1589/r1","POOL","RUN","POOL-20261212T2226Z-PROFILE-73B1","§1589/1580/1576","C · Связь исходных данных и операций","Exact actual prior + lifecycle v2: join same raw scope/ordinal/pre/expected/first read. No history-content, frame or product edits. | §1591 exact §1589 8eaa8296… SHA/CRC/member pins."],["E-OBSERVER-CALLER-1589/r1","POOL","RUN","POOL-f9f766be98c1494a","§1589/1588/1574","E · Проверка доставки при обновлении","Exact route observer + fixture-before: migrate callers without legacy verify; positive/negative raw requests; no network or rollback edits. | §1592 exact §1589 bundle 8eaa8296… SHA/CRC; offline independent scope."],["E-SHARE-RECOVERY-BOUND-1589/r1","POOL","READY","-","§1589/1583/1573","E · Восстановление импорта","Exact disabled share pair: bounded paginated orphan inspection and scope/fence at effect boundaries, fail closed. No activation, product or launch."]],"gate":{"at":1589,"mode":"DO","axes":{"@":"CX","C-HISTORY-CONTENT-1582/r1":"CT","C-VM-WRITER-FENCE-1589/r1":"CT","C-PRIOR-LIFETIME-LINK-1589/r1":"CI","E-OBSERVER-CALLER-1589/r1":"EX","E-SHARE-RECOVERY-BOUND-1589/r1":"ET"},"blocks":[["A","MAIN-A","§1090 нет полного внешнего наблюдателя","независимый учёт событий до старта"],["B","MAIN-B","§1099 нет среза до HTTP","независимый снимок и декодер хранилищ"],["D","MAIN-D","§1130 нет независимого источника полномочий","подтверждённая внешняя граница полномочий"],["F","MAIN-F","§1123 нет допуска физического сбоя","контролируемый обрыв и откат"],["G","MAIN-G","§1290 missing independent original cut authority","admitted original manifest/source/cut"]],"thin":[],"rescue":"-"}}
+{"main":"P3 MAIN · actual startup + provider admission; E r3 transition","route":"BUILD","flat":0,"split":"POOL","reason":"§1589 ACCEPT=C-ACTUAL-PRIOR-1567/r1 C-VM-FRAME-1567/r1 E-SHARE-RECEIVER-1575/r1 C-VM-GENERATION-1575/r1 E-ROLLBACK-CLIENTS-1575/r1 E-RAW-ROUTE-BIND-1582/r1; fenced VM join; provider HOLD.","cards":[["C-ACTUAL-PRIOR-1567/r1","POOL","DONE","POOL-20261212T2226Z-PROFILE-73B1","§1560/1567/1452","C · Эталон реальной базы","ACCEPT=C-ACTUAL-PRIOR-1567/r1 §1580 stock precut contract; actual capture HOLD."],["C-VM-FRAME-1567/r1","POOL","DONE","POOL-20261213T0107Z-SHARE-4C92","§1567/1550/1452","C · Доказательства среды","ACCEPT=C-VM-FRAME-1567/r1 §1578 typed frame; fenced settlement overlay."],["E-SHARE-RECEIVER-1575/r1","POOL","DONE","POOL-20261213T0055Z-FRESH-8D42","§1573/1575/1559","E · Приём импорта","ACCEPT=E-SHARE-RECEIVER-1575/r1 §1583 disabled receiver; no activation."],["C-VM-GENERATION-1575/r1","POOL","DONE","POOL-20261212T2207Z-OSTERM","§1575/1567/1566","C · История допуска","ACCEPT=C-VM-GENERATION-1575/r1 §1584 generation reference; actual anchor HOLD."],["E-ROLLBACK-CLIENTS-1575/r1","POOL","DONE","POOL-20261213T0107Z-SHARE-4C92","§1567/1540/1556","E · Откат вкладок","ACCEPT=E-ROLLBACK-CLIENTS-1575/r1 §1587 rollback verifier; real fence HOLD."],["E-RAW-ROUTE-BIND-1582/r1","POOL","DONE","POOL-20261213T0055Z-FRESH-8D42","§1582/1574/1567","E · Доказательства доставки","ACCEPT=E-RAW-ROUTE-BIND-1582/r1 §1588 strict route observer; caller migration OPEN."],["C-HISTORY-CONTENT-1582/r1","POOL","RUN","POOL-20261212T2207Z-OSTERM","§1582/1576/1560","C · Сохранность истории","Exact lifecycle v2: same ID/revision/count different content; derive fixed-source serialization projection; fail closed. No prior/frame edits or launch. | §1586 exact §1582 ZIP 86ba237b…/§1576 76e1fbb2… SHA/CRC."],["C-VM-WRITER-FENCE-1589/r1","POOL","RUN","POOL-20261213T0107Z-SHARE-4C92","§1589/1584/1575","C · Защита всех записей допуска","Exact joined VM overlay: fenced migrate/policy/reserve/consume, bind operation to pins, lost CAS/commit tests; no frame edits or launch. | §1590 §1589 ZIP 8eaa82960d8268d5eb80c9a77845715cc925c04e3d4f247c1182a7a33bda590c CRC verified."],["C-PRIOR-LIFETIME-LINK-1589/r1","POOL","RUN","POOL-20261212T2226Z-PROFILE-73B1","§1589/1580/1576","C · Связь исходных данных и операций","Exact actual prior + lifecycle v2: join same raw scope/ordinal/pre/expected/first read. No history-content, frame or product edits. | §1591 exact §1589 8eaa8296… SHA/CRC/member pins."],["E-OBSERVER-CALLER-1589/r1","POOL","RUN","POOL-f9f766be98c1494a","§1589/1588/1574","E · Проверка доставки при обновлении","Exact route observer + fixture-before: migrate callers without legacy verify; positive/negative raw requests; no network or rollback edits. | §1592 exact §1589 bundle 8eaa8296… SHA/CRC; offline independent scope."],["E-SHARE-RECOVERY-BOUND-1589/r1","POOL","RUN","POOL-20261213T0055Z-FRESH-8D42","§1589/1583/1573","E · Восстановление импорта","Exact disabled share pair: bounded paginated orphan inspection and scope/fence at effect boundaries, fail closed. No activation, product or launch. | exact §1589/1582/1567 ZIP SHA checked."]],"gate":{"at":1589,"mode":"DO","axes":{"@":"CX","C-HISTORY-CONTENT-1582/r1":"CT","C-VM-WRITER-FENCE-1589/r1":"CT","C-PRIOR-LIFETIME-LINK-1589/r1":"CI","E-OBSERVER-CALLER-1589/r1":"EX","E-SHARE-RECOVERY-BOUND-1589/r1":"ET"},"blocks":[["A","MAIN-A","§1090 нет полного внешнего наблюдателя","независимый учёт событий до старта"],["B","MAIN-B","§1099 нет среза до HTTP","независимый снимок и декодер хранилищ"],["D","MAIN-D","§1130 нет независимого источника полномочий","подтверждённая внешняя граница полномочий"],["F","MAIN-F","§1123 нет допуска физического сбоя","контролируемый обрыв и откат"],["G","MAIN-G","§1290 missing independent original cut authority","admitted original manifest/source/cut"]],"thin":[],"rescue":"-"}}
 ```
 <!-- /XOD_FLOW_V1 -->
 **ENV-REUSE-1245 §1252.** §§1253–58 hard-zero блокировка доплат подтверждена в прежней области, баланс и фактическое списание UNKNOWN. Для каждого запуска свежие HEAD/identity/budget/trigger/side effects/limits и terminal receipt. Не повторять эффект. §1259 P1 PASS 48988539945. Feed PASS 48993749974, marker 48994806918. C отдельно.
@@ -25,7 +25,7 @@
 <!-- XOD_LIVE_END -->
 
 ## Archive index — complete compact range map
-Each listed A-B is the exact archive range `archive/work-resume-A-through-B.md`; singleton A means A-through-A. Exceptions: 1-225 = work-resume-through-225.md; 372 = work-resume-372.md; 476 = work-resume-476.md; 477 = work-resume-477.md. Special exact pre-rollover snapshots: [work-resume-1034-1035-and-1038-through-1044.md](archive/work-resume-1034-1035-and-1038-through-1044.md) preserves numbered sections 1034–1035 and 1038–1044; [work-resume-1045-through-1048.md](archive/work-resume-1045-through-1048.md) preserves the immediately preceding hot file byte-for-byte and contains §§1045–1048 (blob `959a34c0f5664bcc287781046059fe70d4247ecc`); §§1036–1037 remain separately archived. All original exact archive SHA/annotations through §748 retained in verified [§749 archive](archive/work-resume-749-through-749.md) `154ecbb52add1525d622a3a552425c76d158d391`; exact SHA rows for §§699–1005 retained in verified [§1006 archive](archive/work-resume-1006-through-1006.md) `01c7bb8b1ef0229a2de92386e83d2472a58f986f` (second index fence). Historical live markers are not current. Ranges below are disjoint and gapless; recent exact pins inline. For older exact pins use preserved index, not guessed hashes.
+Each listed A-B is the exact archive range `archive/work-resume-A-through-B.md`; singleton A means A-through-A. Exceptions: 1-225 = work-resume-through-225.md; 372 = work-resume-372.md; 476 = work-resume-476.md; 477 = work-resume-477.md. Special exact pre-rollover snapshots: [work-resume-1034-1035-and-1038-through-1044.md](archive/work-resume-1034-1035-and-1038-through-1044.md) preserves numbered sections 1034–1035 and 1038–1044; [work-resume-1045-through-1048.md](archive/work-resume-1045-through-1048.md) preserves the immediately preceding hot file byte-for-byte and contains §§1045–1048 (blob `959a34c0f5664bcc287781046059fe70d4247ecc`); §§1036–1037 remain separately archived. All original exact archive SHA/annotations through §748 retained in verified [§749 archive](archive/work-resume-749-through-749.md) `154ecbb52add1525d622a3a552425c76d158d391`; exact SHA rows for §§699–1005 retained in verified [§1006 archive](archive/work-resume-1006-through-1006.md) `01c7bb8b1ef0229a2de92386e83d2472a58f986f` (second index fence). Historical live markers are not current. Exact prior SHA index preserved in [§§1590–1592 archive](archive/work-resume-1590-through-1592.md) `68370086bab8c3dd8262c73e9ed550134d86dcd7` (second fence). Ranges below are disjoint and gapless; recent exact pins inline. For older exact pins use preserved index, not guessed hashes.
 ```text
 1-225 226-232 233-244 245-246 247-251 252-256 257-260 261-263 264-271 272-276 277-279 280-281 282-284 285 286 287 288 289 290 291
 292 293 294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311
@@ -59,201 +59,9 @@ Each listed A-B is the exact archive range `archive/work-resume-A-through-B.md`;
 937 938 939 940 941 942 943 944 945 946 947 948 949 950 951 952 953 954 955 956 957 958
 959 960 961 962 963 964 965 966 967 968 969 970 971 972 973 974 975 976 977 978 979 980
 981 982 983 984 985 986 987 988 989 990 991 992 993
+994 995 996 997 998 999 1000 1001 1002 1003 1004 1005 1006 1007 1008 1009 1010 1011 1012 1013 1014 1015 1016 1017 1018 1019 1020 1021 1022 1023 1024 1025 1026 1027 1028 1029 1030 1031 1032 1033 1036 1037 1034-1035 1038-1044 1045-1048 1049-1053 1054-1057 1058-1060 1061-1062 1063-1064 1065-1066 1067-1069 1070-1072 1073-1074 1075-1076 1077 1078-1078 1079-1079 1080-1082 1083-1083 1084-1084 1085-1085 1086-1086 1087-1087 1088-1088 1089-1090 1091-1091 1092-1093 1094-1094 1095-1095 1096-1096 1097-1097 1098-1099 1100-1100 1101-1101 1102-1102 1103-1103 1104-1104 1105-1105 1106-1106 1107-1107 1108-1109 1110-1112 1113-1114 1115-1116 1117-1117 1118-1118 1119-1119 1120-1120 1121-1121 1122-1122 1123-1123 1124-1125 1126-1126 1127-1127 1128-1128 1129-1129 1130-1130 1131-1131 1132-1132 1133-1133 1134-1134 1135-1135 1136-1136 1137-1137 1138-1138 1139-1141 1142-1144 1145-1146 1147 1148 1149 1150 1151 1152 1153 1154 1155 1156 1157 1158 1159 1160 1161 1162 1163 1164 1165 1166 1167 1168 1169 1170 1171 1172 1173 1174 1175 1176 1177 1178 1179 1180 1181 1182 1183 1184 1185 1186 1187 1188 1189 1190 1191 1192 1193 1194 1195 1196 1197 1198 1199 1200 1201 1202 1203 1204 1205 1206 1207-1211 1212-1216 1217-1219 1220-1222 1223-1225 1226-1228 1229-1230 1231-1231 1232-1233 1234-1236 1237-1237 1238-1238 1239-1240 1241-1241 1242-1244 1245-1247 1248-1249 1250-1278 1279-1281 1282-1287 1288-1288 1291-1293 1289-1290 1294-1295 1296-1300
 ```
 ```text
-994 591395624bf0c0cbe125350e6149ac8d6f9bda75
-995 16d5560416859955f152ad7845097bf50b4fb660
-996 4f314b9902c0d1c1a20b858abd7b98bdb221237f
-997 fa96d04de6ebf7a2cf2503fa6cd384512228c768
-998 176430dfeb5ce55909b7f6a9e49039711037f917
-999 80e773cafa5657c6674ddaa2825c313afa58d177
-1000 7283db768c094f8ddfa95dffacf8b423f79820f7
-1001 29f3a7da6d3d1f7710aee574b6d629cc012535a4
-1002 f49862d697ad2129f9a2799d150fa96428bd0377
-1003 0e5bb5c37eabb1244128ff261a10254e196cfbcb
-1004 21965ef3b224e6101abcc77beeb30cfd4d8237d4
-1005 e7a55ff1466c9b081b6ab8379f02fcbac7644beb
-1006 01c7bb8b1ef0229a2de92386e83d2472a58f986f
-1007 4107e2d31ce42be1c76684100c27646f5a60b850
-1008 996f7ee075b56f932ecdb4c1bbc1eaf16dad4fd6
-1009 7a3df7fd75fcd91af6faff0908f2f279d5eb4169
-1010 7feb48344023e5d7a5e53242c45c56c67f4bdcc5
-1011 66850a8abc30137bb169402f5339b4861697d818
-1012 d14df15cb33a946cf14c111eebb4e8a4275c6f54
-1013 dc90b579cbde1b365657c4bae6594b2e9f7e05de
-1014 eb3eb2d63acf6205ef251c60c6ad78d100e3fb4f
-1015 07d37920c1010e81ff2a8845531e5ffe184755f0
-1016 e4a5f6ebd040f4243b9a7becbdffca37885fb292
-1017 c331a964d112b91782b079d7b430513581310d03
-1018 3f70175829213b31d21af9ebd3aeeb2c8a615082
-1019 02c072a0eaca443d66673152799e03ca91dc88c3
-1020 96cf7aee8348a700a8c4e417b3a696091a2342c8
-1021 9a02a64e27add319c5f31de38d7924f2c5042534
-1022 f2f131efbea7a0946b05b75a14140052a7733d39
-1023 f747b399d3a884b4356b9be20c75455f09ef2a23
-1024 4d07970d8bedb2b153adc7f5accc844a7e0c6ac8
-1025 2f3a3261b7a207c39231d7b41b0b6ce00363dfaa
-1026 44d690f4f8c3e546938ce989c4ae6c701a3b6afa
-1027 9ae5fced0db3f0dcd53952300ae69ee1ba6b1a55
-1028 69b3be74f4df1c1877ac3fa91f3758449c540166
-1029 b1fe9179e8bac00a2a9581bc7c4c7be437a21de4
-1030 b93305573be09e5175066cb81f3772801a15dcda
-1031 8588715725b1e901bfe6378a61db279ebb1a0501
-1032 52ba46caf42c65b0a788ccb1454f462b335a864e
-1033 7a86f844dfa5922c1c7ecb9e373dfb1651c8ad73
-1036 1604541d40ef571e29f36c3448c1310f5d1a664a
-1037 0c49ffe5c47da963372a9124cf04e741b20cebd7
-1034-1035,1038-1044 90a83a2ebe7173a2c35e04b8ba6fc7aa0925f3bb
-1045-1048 959a34c0f5664bcc287781046059fe70d4247ecc
-1049-1053 2e3a019321f6d69ad39bbb782a66cb40ce950fac
-1054-1057 bbc7eff1b5417097e49334047cc9516f5ceb3ebf
-1058-1060 b4edb74ab7792f10e000e91c1e96c5a226f17241
-1061-1062 db558a9157d33a65dce36adb2484af99a60a7cba
-1063-1064 e1673c36e5ca87ba7acc357731fc6de8b40ce296
-1065-1066 09f05a0d26fa0688dea5f4c0a905f02d53dd1c72
-1067-1069 a4509d891cbe1b7d19ab27a913e7edf360a80e55
-1070-1072 2f70af354feb5d9674f3b969a312787fd80d5f6b
-1073-1074 3b8ac9d9ab4c076fe37597588089a87c45d0b50c
-1075-1076 14349306d5a99adde5335190c3f1e162d0dd2359
-1077 c09b88ff2221ac09133ecc7db44c18afdb785627
-1078-1078 c9c40138a582d68ecd6728e3fca35ff6a6fc0bd2
-1079-1079 fd9f933370440e1f95ecb72b099feb4f5054a7a0
-1080-1082 374aeacadbe1700b5e6dbb9aaa5349bd5e050581
-1083-1083 ed4fe86832fcca86d23810ff8b5aca9d97ccfcdb
-1084-1084 e541b04124123f465b33f5f0c290d6430ea0fbf8
-1085-1085 ac24e784167a04c48f4fb0d5dd793f5b8d0203d7
-1086-1086 a511e8b3930e28b8d59b64b7e7180f8ff0a36ec1
-1087-1087 1426f5c4404dd720305bc1bd1a7a27f658417ef8
-1088-1088 41765c6819b207097d6ec55351595c15233ca2ab
-1089-1090 8c54df668e2bef82d2edfa473c0abaf5f11086fd
-1091-1091 a841de2c6e6568179492ce30b6145f396dee051d
-1092-1093 fe4c3647dd2e3ac1e475f110dcf1f27662576445
-1094-1094 72281c4585d270e4855d5a0cd756e315a334b37c
-1095-1095 44040e8a1eb8ed528f7a14d1d7757643dad03574
-1096-1096 77d6cff99ac0b4421238e11197ba63d378c49cf2
-1097-1097 1663c9947c487dfe92bd783705b65db7aab0d2a7
-1098-1099 3b807bc55184cfe429b1e0185054c8b7a511b3f0
-1100-1100 b2aaf6356875fc06dd9658cdeda1be974a1f61ba
-1101-1101 2a323c64a0e563fc324514a3fac2d87c1a95948b
-1102-1102 85ff1abc23bc1922f817c42d6da0c77ead5e2018
-1103-1103 151b8c9d5c7b295f7c0be24f18e191016ef9097b
-1104-1104 07112c328f83113dc6ebbb9040172963446dbcf5
-1105-1105 cbdb317b8688c1853d607c272052ea9eab8326f3
-1106-1106 ad38f1d1b5147d1a97919c2b1117bad881d34a7e
-1107-1107 b5e29acb05049671470c374ba68255d50f50179e
-1108-1109 56e6f922c7d2a4ed8ccf205bce627ec7668d5a84
-1110-1112 891990dea3cdd3844e0be271bd8ccdce8f33551a
-1113-1114 f6cfc26cfc4e9f4624f8d5a6642a01718689da4b
-1115-1116 3d284efd294d65d9484932d752064ef0448f3841
-1117-1117 baa8c33304d5c12f5a195ca2f2196e3dfea8ee3a
-1118-1118 db3d896eae688703754f735ce47f3485973e9273
-1119-1119 7e93abdd30799418e6d5266ee37df7ee5213a15a
-1120-1120 51f9ee83bdfbf973f68193c6445530a8f557a003
-1121-1121 40c0524d8635e647d60b648c5441c3c6dc688573
-1122-1122 e685c12297b666008cae4d88c3437e2f391645b6
-1123-1123 e95a3e634aba9a502436e86e56380a31934fd4c2
-1124-1125 ce30442d33c078d4490033a9880cb547bc2ccb65
-1126-1126 b73024d66c42a78c03fae92e2da3fb2816c001a4
-1127-1127 92c51b372006b2b297e3ad10b0642d10cd290f75
-1128-1128 6bbed6847d072797a70cee95b80732fa160237b1
-1129-1129 87f6f9ab65fd52f0d93124c5ff749602aa933160
-1130-1130 de66e70f99693285fab2e32db5fd374ae5e964ae
-1131-1131 0ae632f146791cdbdec76dca6bf5344440333477
-1132-1132 a8e4ef27da54fcae35fcbe58ee2ee0972d1ff8e8
-1133-1133 bfd5a5888df8d47dcf6edcb2faade9a949f50d7e
-1134-1134 d8a6321f26cfdd5cdb22b2d2d71b157f03027150
-1135-1135 a51c3bf87c13dc002496fc95a6ada63bc1327be2
-1136-1136 00f9d1ef00142f7fdea752b9bd4f40b722ce0f8a
-1137-1137 49d9a4ef4d7bbe517e8a36900ebd2dc935ac4981
-1138-1138 ed9f9fb525e8821c32254f0ba4cf5ce0b55b259c
-1139-1141 42290fbaed937a352e034281659be010a2ae8ab1
-1142-1144 456a9e3883abd53a8fbcba310bfb9fe321940595
-1145-1146 e2f7dcc3713e2490157e9f8785471e7f1101684d
-1147 a95ba0705e7ab9c1a011b18729bbcad23553be12
-1148 2a36845795a160baac1147f071071295ff95d1a9
-1149 30d1b710031820edcf977e745c3870c4be6a66d2
-1150 fb38e38660ebb425e1c78182691d6e756d39a75b
-1151 19149aea634ff68ce11d6871cc50acd3df6779c5
-1152 add46d529752aad19aa121713c69becfbc1082c2
-1153 7e8a304ab277b1d87bff6f25c42f172a9413e047
-1154 7c9ba4228992c08b024e51b054564178977b70dc
-1155 98c37ff36011c3ee2ce2312876c3d64c7ab0c179
-1156 0a5273f807e9b51bfe483371cd1daf6edde03136
-1157 0d79c0083037d7efd38d57dfdf6f900c96d38726
-1158 e89eb40ea6c89825dceaca9892e93fba7feed5bb
-1159 1379627a8e53df07387331427c523ebb55db233a
-1160 925d2d30174dc36d18a5733b97e25bcd137a057a
-1161 5285458e2c13f107f82b24ea1304199cb6358546
-1162 1334a750a30e63ec1bdfd083a9b653a4208a9d11
-1163 54907b8e889102bcab250b30597996410cdeccb7
-1164 8cd26ea10151159c05a6cce1a9257060ca1dc169
-1165 614d74e29bcfaa1e4f0e71b184ac7f3138fd4ebc
-1166 eee8422ed8363018ba51ebc0b09e8406bfbdcb68
-1167 9369020f8cccd040a17d7c269635c06831221a61
-1168 a97cd29a7be4251820c9e0ed72e5d0f23c995cf1
-1169 86a64d5d4ade9d736f46208dc351f5586c463986
-1170 28c88c5b491eb538e3df3a5bd40ceb0f9b0c1203
-1171 85279a9a5fc76e3c9a8bb49a80967e98beb634f9
-1172 15d871199b454a1a12d2506ac500586fdd6b5c43
-1173 02a325ce16a5620d3cd100d570f7467c00a6112a
-1174 4d314f45f611a55bca4c62a7d91e94fe0fe99e21
-1175 6d65df1171b8a2f5b0b261c8471ecde87aecf92b
-1176 3b3f4e47610960b2f932731a90aefab86f5f00d3
-1177 1777c4383bbb64c2b8895a7f4ec0d376e096bf26
-1178 4d602ce39a86c43611d81ddcb38003f94a185086
-1179 2f9828adf8de27a21891416d9f5b2c8ea97f8442
-1180 4cdd03e6a6ee48805620e51a743ebb850788a379
-1181 2a423f705fb94d57eb0d68c018f446d8e4c408be
-1182 55d60fd1aec53599a6668c11b060be5d055e5dca
-1183 bf301aed4616b31ea0d4ff86aeaf8b4bf8ea092c
-1184 9e05b756c7553e297522727cda197fac50668d19
-1185 8239d137264fbbe021d1c11fda47493e96c574d3
-1186 2fba3d5913adca37d4a41690f79f26193945499e
-1187 f412d44a5c4d31fa86d12bb36fbdc68d7c13595a
-1188 7b9058e11ad59a07b19fe5c5e96a17a042f603b0
-1189 fdcc27ed488fcbcce6054900d6ac47e79d82024e
-1190 d4315531e3c55a2b4b77dd3ca6157008f1dc50eb
-1191 8283c60ae6c0c81e1dab196303b313e38fef3a37
-1192 35a6604aba9c1f49120a54595f23935e465b1744
-1193 8c90eee7a70cf4927266b76ba5b453b103317b35
-1194 2b30315e005b726e33b2f39fe60ee7ad287ff6bd
-1195 c3e9967ebbab4a4ee364cab5571d360555e4cc10
-1196 fc4ed2ff2232864a5645fec045b6c7f166edbc9a
-1197 431d440d8cc1089d3e725b34dda79b7af176e93c
-1198 029d17360ecc4309d9eca0c33e04364bd371edf6
-1199 4dad1ea4b9868f285612a08d417cf16b8bd93b26
-1200 27aa3bc49f2bb8484cd853a43a7c27b9f7825b83
-1201 f137c7267dce04dee81efe282adee8b49123a425
-1202 2ec8eb55d7494fe47e12c9733e31ad92a6767c37
-1203 c190787bc619ee87caf6efb8074c4e6364bbca37
-1204 04638e1cc0cc8a37c259a6a42e9256ce7d55a55c
-1205 4138f6dc9e69d3642e7e945ac7e4870d38897f11
-1206 043444208accf951b579938d5d3bb9dd90761caf
-1207-1211 7c1a615e305c475c762418a6060c0428fc4a381f
-1212-1216 fe348d5465f033a36fa1b41dddb307154d7ff8a0
-1217-1219 d8a3e08a2893fd0a0838eb56f33476d319e14d94
-1220-1222 7fb90873d44650dc1ef53a1c1d69712d910d622b
-1223-1225 268e80c7becfe1aa46ec41b2ce85f7f2b8a8ea61
-1226-1228 b571af3a49a025620df14f36749faca63b96607c
-1229-1230 032e406cd23f17d7aaca536fee72c4248ca005f6
-1231-1231 3b721d7866ba9696f24df255a01cca4ce640a4b7
-1232-1233 3bf12bf4ad54842a3049c2b3e703599ac9c85bd5
-1234-1236 67fc8e7a996a3e2d30fdad5104be0445689112a5
-1237-1237 4d9f90236545e153389f27938c98248f501cd66b
-1238-1238 0c8e06a1cff58cb6bfd15a52b3c761dcfa1010eb
-1239-1240 99b05ab893b60ca725461e49fe3198b59438c4e0
-1241-1241 0927f949e554d18e8dd52fc795800878322e89e7
-1242-1244 46952eb1523f818763d7f240f6840c49bb266ad8
-1245-1247 cddb0ecca5247b95c1eb124b259f62ff3b7d2da7
-1248-1249 c5665bab337d3d3fe06d07af25a468ca4084a355
-1250-1278 c1f6897797e7d646effcf9783263b6eca4d4907d
-1279-1281 e150a5b4bde3c0fd8ff6d6a64d54e4afbe082f67
-1282-1287 db33a72fdb469e59e61ed5473d4654493a737c66
-1288-1288 9251dfe58f4f5f3c24722810f9332320719de1e1
-1291-1293 52b1834b1805b9e8438963a3ff5692f3facb6f6a
-1289-1290 bde0b23f63206d96f9aebaca0fdf1005b7be458e
-1294-1295 673fd125afa9c3772c01f0eb9021c447b38d81df
-1296-1300 9667d9c35d88ac91fbe13d8f650efcf52cd32bd8
 1301-1303 96ae029a23064e11840f8e43e9a13785d4490f60
 1304-1305 cef1d438886c3cc83714c7fe9d1b85c671d7cf0e
 1306-1307 3263c7077fe2aba6e82e39af2891b97cbf7b4bb8
@@ -434,14 +242,9 @@ Each listed A-B is the exact archive range `archive/work-resume-A-through-B.md`;
 1585-1586 a7f19e7b175405a96ea4159a5509d5b7e1bdb7c8
 1587-1588 625c6b4720ef2674491ad01a13b5ee55be09af01
 1589-1589 492494ff879417832c7c28fb152b150c8c12b715
+1590-1592 68370086bab8c3dd8262c73e9ed550134d86dcd7
 ```
 Retrieve only named section/bounded lines by filter before emitting to model; no full archived journal/log/JSON/source dumps. If connector range unavailable use safe authorized extraction or report blocker.
-## 1590. POOL — C-VM-WRITER-FENCE-1589/r1 RUN
-POOL-20261213T0107Z-SHARE-4C92; exact §1589 ZIP SHA/CRC verified. HAO2.24.29 raw MD5 matched. Offline only. checker NOT_RUN.
 
-## 1591. POOL — C-PRIOR-LIFETIME-LINK-1589/r1 RUN
-POOL-20261212T2226Z-PROFILE-73B1; HAO2.24.29 exact; §1589 SHA/CRC/member pins. Prior/lifetime link only, no history/frame/product/launch/replay.
-
-
-## 1592. POOL — E-OBSERVER-CALLER-1589/r1 RUN
-POOL-f9f766be98c1494a; HAO2.24.29 c76399b7…; exact §1589 ZIP 8eaa8296… SHA/CRC. Assigned scope only, offline source/synthetic; no launch/product/rights/spend/replay. Checker NOT_RUN.
+## 1593. POOL — share recovery RUN
+E-SHARE-RECOVERY-BOUND-1589/r1; §1589/1582/1567 ZIP SHA verified. HAO2.24.29. No activation/external launch.
