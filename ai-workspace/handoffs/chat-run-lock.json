@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-FRAME-GEN-JOIN",
+  "acquired_at": "2026-12-13T01:30:08.019Z",
+  "expires_at": "2026-12-13T01:33:08.019Z",
+  "heartbeat_at": "2026-12-13T01:30:08.019Z",
   "last_completed_at": "2026-12-13T01:23:19.324Z",
   "last_summary": "POOL raw route return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §1589 six returns and VM generation seam"
 }
