@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-MANDATE-1762",
+  "acquired_at": "2026-12-13T17:24:42.901Z",
+  "expires_at": "2026-12-13T17:26:42.901Z",
+  "heartbeat_at": "2026-12-13T17:24:42.901Z",
   "last_completed_at": "2026-12-13T17:23:11.670Z",
   "last_summary": "MAIN ordinary receipt and four staged source returns accepted",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1818 exact sidebar run reservation"
 }
