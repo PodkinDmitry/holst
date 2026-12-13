@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-f9f766be98c1494a",
-  "acquired_at": "2026-12-13T12:50:51.607Z",
-  "expires_at": "2026-12-13T12:53:51.607Z",
-  "heartbeat_at": "2026-12-13T12:50:51.607Z",
-  "last_completed_at": "2026-12-13T12:47:45.876Z",
-  "last_summary": "POOL cache capture return attempt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T12:51:00.802Z",
+  "last_summary": "POOL pre/post exact join RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-PRE-POST-EXACT-JOIN-1685/r1"
+  "task": null
 }
