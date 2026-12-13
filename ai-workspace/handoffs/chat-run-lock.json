@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2227Z-BINARY",
+  "acquired_at": "2026-12-13T14:23:11.241Z",
+  "expires_at": "2026-12-13T14:26:11.241Z",
+  "heartbeat_at": "2026-12-13T14:23:11.241Z",
   "last_completed_at": "2026-12-13T14:22:31.360Z",
   "last_summary": "POOL file types claim",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-LOCAL-CONTROLLER-1734/r1"
 }
