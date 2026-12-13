@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213192018-SAVE-DIAG",
-  "acquired_at": "2026-12-13T19:20:18.793Z",
-  "expires_at": "2026-12-13T19:30:18.793Z",
-  "heartbeat_at": "2026-12-13T19:20:18.793Z",
-  "last_completed_at": "2026-12-13T19:18:48.151Z",
-  "last_summary": "MAIN §1846 actual save timeout; diagnostic candidate staged",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T19:20:36.953Z",
+  "last_summary": "MAIN diagnostic effect attempted=true; inspect original receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1846 one new bounded save diagnostic effect"
+  "task": null
 }
