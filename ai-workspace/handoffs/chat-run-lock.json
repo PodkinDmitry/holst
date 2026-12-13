@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-7C21-1296",
-  "acquired_at": "2026-12-12T23:59:51.879Z",
-  "expires_at": "2026-12-13T00:02:51.879Z",
-  "heartbeat_at": "2026-12-12T23:59:51.879Z",
-  "last_completed_at": "2026-12-12T23:59:07.923Z",
-  "last_summary": "§1525 C-OUTER-LIFETIME-1518/r1 RETURN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:00:00.668Z",
+  "last_summary": "child pins claim ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-CHILD-EXEC-PINS-1523/r1"
+  "task": null
 }
