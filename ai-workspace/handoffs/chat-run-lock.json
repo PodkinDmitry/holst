@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-NO3-TRANSPORT-PHASE-1760",
-  "acquired_at": "2026-12-13T15:18:09.355Z",
-  "expires_at": "2026-12-13T15:21:09.355Z",
-  "heartbeat_at": "2026-12-13T15:18:09.355Z",
-  "last_completed_at": "2026-12-13T15:13:26.061Z",
-  "last_summary": "POOL library local return attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T15:18:19.784Z",
+  "last_summary": "MAIN Git transport receipt and phase/library accepted",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-NO3-TRANSPORT-RECEIPT-1761"
+  "task": null
 }
