@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-MANDATE-1762",
+  "acquired_at": "2026-12-13T17:16:51.872Z",
+  "expires_at": "2026-12-13T17:18:51.872Z",
+  "heartbeat_at": "2026-12-13T17:16:51.872Z",
   "last_completed_at": "2026-12-13T17:15:17.379Z",
   "last_summary": "W-LAYERS-IN-1803/r1 return verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1814 readiness sync reservation"
 }
