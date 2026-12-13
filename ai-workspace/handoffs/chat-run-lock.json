@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-STRICT-JSON-1935",
+  "acquired_at": "2026-12-13T23:42:08.529Z",
+  "expires_at": "2026-12-13T23:45:08.529Z",
+  "heartbeat_at": "2026-12-13T23:42:08.529Z",
   "last_completed_at": "2026-12-13T23:37:41.748Z",
   "last_summary": "MAIN §1934 current included Actions allowance evidence",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN strict JSON content comparison and exact four-module repin"
 }
