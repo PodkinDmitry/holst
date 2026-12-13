@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-NO3-TRANSPORT-1748",
-  "acquired_at": "2026-12-13T14:50:46.884Z",
-  "expires_at": "2026-12-13T14:53:46.884Z",
-  "heartbeat_at": "2026-12-13T14:50:46.884Z",
-  "last_completed_at": "2026-12-13T14:48:06.642Z",
-  "last_summary": "POOL startup return attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T14:50:55.967Z",
+  "last_summary": "MAIN startup/source/host merge published; inspect receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-NO3-MERGE-1749"
+  "task": null
 }
