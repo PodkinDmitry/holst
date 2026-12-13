@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-PASTE-20261213-1710Z",
-  "acquired_at": "2026-12-13T23:17:43.977Z",
-  "expires_at": "2026-12-13T23:19:43.977Z",
-  "heartbeat_at": "2026-12-13T23:17:43.977Z",
-  "last_completed_at": "2026-12-13T23:13:27.027Z",
-  "last_summary": "MAIN §1924 exact full mixed compile and four accepted returns",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T23:17:50.519Z",
+  "last_summary": "POOL claim W-MIX-DOM-ORACLE-1924/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-MIX-DOM-ORACLE-1924/r1"
+  "task": null
 }
