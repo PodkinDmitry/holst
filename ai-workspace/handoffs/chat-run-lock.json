@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-MANDATE-1762",
-  "acquired_at": "2026-12-13T17:13:58.427Z",
-  "expires_at": "2026-12-13T17:15:58.427Z",
-  "heartbeat_at": "2026-12-13T17:13:58.427Z",
-  "last_completed_at": "2026-12-13T17:12:20.206Z",
-  "last_summary": "W-LAYERS-IN-1803/r1 claim attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T17:14:10.090Z",
+  "last_summary": "MAIN camera no-op repair reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1810 camera no-op repair reservation"
+  "task": null
 }
