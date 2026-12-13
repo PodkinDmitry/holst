@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-f9f766be98c1494a",
+  "acquired_at": "2026-12-13T13:43:34.952Z",
+  "expires_at": "2026-12-13T13:46:34.952Z",
+  "heartbeat_at": "2026-12-13T13:43:34.952Z",
   "last_completed_at": "2026-12-13T13:43:15.598Z",
   "last_summary": "POOL paste claim",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-TEXT-1698/r1"
 }
