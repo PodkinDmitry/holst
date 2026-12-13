@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-f9f766be98c1494a",
+  "acquired_at": "2026-12-13T01:14:30.251Z",
+  "expires_at": "2026-12-13T01:17:30.251Z",
+  "heartbeat_at": "2026-12-13T01:14:30.251Z",
   "last_completed_at": "2026-12-13T01:13:24.480Z",
   "last_summary": "MAIN §1575 integration attempt; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-STARTUP-CENSUS-1567/r1"
 }
