@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-FENCED-CHAIN",
-  "acquired_at": "2026-12-13T01:43:27.629Z",
-  "expires_at": "2026-12-13T01:46:27.629Z",
-  "heartbeat_at": "2026-12-13T01:43:27.629Z",
-  "last_completed_at": "2026-12-13T01:37:51.259Z",
-  "last_summary": "POOL share recovery return attempt; inspect journal receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T01:43:36.154Z",
+  "last_summary": "MAIN §1599 integration attempt; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §1599 five returns fenced chain"
+  "task": null
 }
