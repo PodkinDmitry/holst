@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2209Z-IDB",
+  "acquired_at": "2026-12-13T15:28:06.956Z",
+  "expires_at": "2026-12-13T15:31:06.956Z",
+  "heartbeat_at": "2026-12-13T15:28:06.956Z",
   "last_completed_at": "2026-12-13T15:23:20.202Z",
   "last_summary": "MAIN §1763 mandate receipt verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-ROOT-LIFECYCLE-1761/r1"
 }
