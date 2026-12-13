@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-FONT-1938",
+  "acquired_at": "2026-12-13T23:59:44.710Z",
+  "expires_at": "2026-12-14T00:01:44.710Z",
+  "heartbeat_at": "2026-12-13T23:59:44.710Z",
   "last_completed_at": "2026-12-13T23:57:09.869Z",
   "last_summary": "MAIN §1937 terminal receipt, corrected guard saved offline",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "reserve corrected bounded provider census §1938"
 }
