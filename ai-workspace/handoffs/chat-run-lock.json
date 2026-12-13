@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T15:43:27.240Z",
-  "expires_at": "2026-12-13T15:46:27.240Z",
-  "heartbeat_at": "2026-12-13T15:43:27.240Z",
-  "last_completed_at": "2026-12-13T15:41:46.634Z",
-  "last_summary": "MAIN §1770 named inputs verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T15:43:36.731Z",
+  "last_summary": "POOL W-NESTED-EDIT return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-NESTED-EDIT-1765/r1"
+  "task": null
 }
