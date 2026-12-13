@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-f9f766be98c1494a",
-  "acquired_at": "2026-12-13T02:14:20.925Z",
-  "expires_at": "2026-12-13T02:17:20.925Z",
-  "heartbeat_at": "2026-12-13T02:14:20.925Z",
-  "last_completed_at": "2026-12-13T02:13:52.833Z",
-  "last_summary": "POOL late prior return complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T02:14:27.242Z",
+  "last_summary": "POOL 1631 claim cycle complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-VM-TYPED-EFFECT-1631/r1"
+  "task": null
 }
