@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2207Z-OSTERM",
-  "acquired_at": "2026-12-13T00:35:11.061Z",
-  "expires_at": "2026-12-13T00:38:11.061Z",
-  "heartbeat_at": "2026-12-13T00:35:11.061Z",
-  "last_completed_at": "2026-12-13T00:34:07.971Z",
-  "last_summary": "MAIN legacy delivery accepted; guard published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:35:19.345Z",
+  "last_summary": "POOL precut RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-EXPECTED-PRECUT-1541/r1"
+  "task": null
 }
