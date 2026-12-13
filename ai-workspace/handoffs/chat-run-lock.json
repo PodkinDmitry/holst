@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-f9f766be98c1494a",
-  "acquired_at": "2026-12-13T01:37:21.236Z",
-  "expires_at": "2026-12-13T01:40:21.236Z",
-  "heartbeat_at": "2026-12-13T01:37:21.236Z",
-  "last_completed_at": "2026-12-13T01:37:17.320Z",
-  "last_summary": "POOL prior lifetime return attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T01:37:26.759Z",
+  "last_summary": "POOL observer caller RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-OBSERVER-CALLER-1589/r1"
+  "task": null
 }
