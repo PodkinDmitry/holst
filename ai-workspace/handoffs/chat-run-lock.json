@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-f9f766be98c1494a",
-  "acquired_at": "2026-12-13T22:29:14.088Z",
-  "expires_at": "2026-12-13T22:32:14.088Z",
-  "heartbeat_at": "2026-12-13T22:29:14.088Z",
-  "last_completed_at": "2026-12-13T22:29:11.980Z",
-  "last_summary": "POOL return W-DIAG-DEPS-1880/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T22:29:21.092Z",
+  "last_summary": "POOL W-FRAME-1882/r1 claim verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-FRAME-1882/r1"
+  "task": null
 }
