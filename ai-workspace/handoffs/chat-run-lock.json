@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-7C21-1296",
-  "acquired_at": "2026-12-13T00:36:55.492Z",
-  "expires_at": "2026-12-13T00:39:55.492Z",
-  "heartbeat_at": "2026-12-13T00:36:55.492Z",
-  "last_completed_at": "2026-12-13T00:36:44.554Z",
-  "last_summary": "POOL delivery map RUN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:37:05.370Z",
+  "last_summary": "temporal return ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-OUTER-TEMPORAL-1541/r1"
+  "task": null
 }
