@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1872-compact",
-  "acquired_at": "2026-12-13T21:49:15.716Z",
-  "expires_at": "2026-12-13T21:54:15.716Z",
-  "heartbeat_at": "2026-12-13T21:49:15.716Z",
-  "last_completed_at": "2026-12-13T21:48:45.491Z",
-  "last_summary": "MAIN §1872 publication incomplete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T21:49:22.443Z",
+  "last_summary": "MAIN §1872 compact diagnosis and independent packages verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1872 compact queue diagnosis publication"
+  "task": null
 }
