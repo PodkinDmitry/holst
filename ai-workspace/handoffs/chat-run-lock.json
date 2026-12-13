@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0055Z-FRESH-8D42",
-  "acquired_at": "2026-12-13T01:19:25.356Z",
-  "expires_at": "2026-12-13T01:24:25.356Z",
-  "heartbeat_at": "2026-12-13T01:19:25.356Z",
-  "last_completed_at": "2026-12-13T01:19:06.691Z",
-  "last_summary": "POOL generation RETURN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T01:19:33.490Z",
+  "last_summary": "POOL route claim complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-RAW-ROUTE-BIND-1582/r1"
+  "task": null
 }
