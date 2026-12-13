@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-f9f766be98c1494a",
-  "acquired_at": "2026-12-13T01:59:01.395Z",
-  "expires_at": "2026-12-13T02:02:01.395Z",
-  "heartbeat_at": "2026-12-13T01:59:01.395Z",
-  "last_completed_at": "2026-12-13T01:58:00.071Z",
-  "last_summary": "POOL claim attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T01:59:06.730Z",
+  "last_summary": "POOL rollback receipt claim cycle complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-ROLLBACK-POST-RECEIPT-1608/r1"
+  "task": null
 }
