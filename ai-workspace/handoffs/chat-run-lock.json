@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2227Z-BINARY",
-  "acquired_at": "2026-12-13T17:15:10.012Z",
-  "expires_at": "2026-12-13T17:18:10.012Z",
-  "heartbeat_at": "2026-12-13T17:15:10.012Z",
-  "last_completed_at": "2026-12-13T17:15:06.372Z",
-  "last_summary": "POOL W-QUEUE-UI-1803 RETURN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T17:15:17.379Z",
+  "last_summary": "W-LAYERS-IN-1803/r1 return verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-LAYERS-IN-1803/r1"
+  "task": null
 }
