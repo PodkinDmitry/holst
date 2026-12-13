@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-ASSEMBLY",
+  "acquired_at": "2026-12-13T12:11:20.862Z",
+  "expires_at": "2026-12-13T12:14:20.862Z",
+  "heartbeat_at": "2026-12-13T12:11:20.862Z",
   "last_completed_at": "2026-12-13T12:08:21.474Z",
   "last_summary": "POOL correspondence claim attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §1669 exact assembly"
 }
