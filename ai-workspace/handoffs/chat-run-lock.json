@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-7C21-1296",
+  "acquired_at": "2026-12-13T00:23:11.736Z",
+  "expires_at": "2026-12-13T00:26:11.736Z",
+  "heartbeat_at": "2026-12-13T00:23:11.736Z",
   "last_completed_at": "2026-12-13T00:22:32.498Z",
   "last_summary": "POOL legacy delivery claim complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-EXPECTED-PLAN-1530/r1"
 }
