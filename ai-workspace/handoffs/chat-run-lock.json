@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-E-legacy-compact",
+  "acquired_at": "2026-12-13T00:34:00.131Z",
+  "expires_at": "2026-12-13T00:37:00.131Z",
+  "heartbeat_at": "2026-12-13T00:34:00.131Z",
   "last_completed_at": "2026-12-13T00:33:29.673Z",
   "last_summary": "MAIN publication unsuccessful",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Compact E acceptance and guard"
 }
