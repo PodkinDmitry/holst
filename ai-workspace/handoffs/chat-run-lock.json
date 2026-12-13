@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
-  "acquired_at": "2026-12-13T12:46:16.552Z",
-  "expires_at": "2026-12-13T12:49:16.552Z",
-  "heartbeat_at": "2026-12-13T12:46:16.552Z",
-  "last_completed_at": "2026-12-13T12:45:51.482Z",
-  "last_summary": "POOL pre-post claim cycle complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T12:46:22.974Z",
+  "last_summary": "POOL identity return; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-EXECUTION-IDENTITY-CLOSURE-1685/r1"
+  "task": null
 }
