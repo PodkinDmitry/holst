@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-7C21-1296",
-  "acquired_at": "2026-12-13T00:06:51.021Z",
-  "expires_at": "2026-12-13T00:09:51.021Z",
-  "heartbeat_at": "2026-12-13T00:06:51.021Z",
-  "last_completed_at": "2026-12-13T00:06:38.573Z",
-  "last_summary": "MAIN publication unsuccessful",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:06:58.125Z",
+  "last_summary": "child pins return ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-CHILD-EXEC-PINS-1523/r1"
+  "task": null
 }
