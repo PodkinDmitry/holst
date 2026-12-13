@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-PASTE-20261213-1710Z",
+  "acquired_at": "2026-12-13T21:28:02.227Z",
+  "expires_at": "2026-12-13T21:30:02.227Z",
+  "heartbeat_at": "2026-12-13T21:28:02.227Z",
   "last_completed_at": "2026-12-13T21:24:43.666Z",
   "last_summary": "MAIN §1863 source-only fix and two READY published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-QUEUE-TIME-1863/r1"
 }
