@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-E-legacy-vcheck",
+  "acquired_at": "2026-12-13T00:33:22.470Z",
+  "expires_at": "2026-12-13T00:36:22.470Z",
+  "heartbeat_at": "2026-12-13T00:33:22.470Z",
   "last_completed_at": "2026-12-13T00:33:06.043Z",
   "last_summary": "§1544 C-VM-IDENTITY-1541/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Accept legacy delivery and publish vcheck guard"
 }
