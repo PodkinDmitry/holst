@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-VM-ROTATION-B06E",
-  "acquired_at": "2026-12-13T00:51:59.206Z",
-  "expires_at": "2026-12-13T00:56:59.206Z",
-  "heartbeat_at": "2026-12-13T00:51:59.206Z",
-  "last_completed_at": "2026-12-13T00:51:00.907Z",
-  "last_summary": "joined fixture return ended",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:52:07.636Z",
+  "last_summary": "MAIN §1558 integration publication attempt; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN integrate §1558"
+  "task": null
 }
