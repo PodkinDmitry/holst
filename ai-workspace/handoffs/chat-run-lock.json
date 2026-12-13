@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-7C21-1296",
+  "acquired_at": "2026-12-13T00:18:36.347Z",
+  "expires_at": "2026-12-13T00:21:36.347Z",
+  "heartbeat_at": "2026-12-13T00:18:36.347Z",
   "last_completed_at": "2026-12-13T00:17:47.550Z",
   "last_summary": "§1532 C-OUTER-TRANSPORT-1530/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-EXPECTED-PLAN-1530/r1"
 }
