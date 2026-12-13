@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0055Z-FRESH-8D42",
+  "acquired_at": "2026-12-13T02:26:51.368Z",
+  "expires_at": "2026-12-13T02:29:51.368Z",
+  "heartbeat_at": "2026-12-13T02:26:51.368Z",
   "last_completed_at": "2026-12-13T02:25:16.906Z",
   "last_summary": "E-HISTORICAL-CACHE-CUT-1646/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-TYPED-EFFECT-TERMINAL-BIND-1646/r1"
 }
