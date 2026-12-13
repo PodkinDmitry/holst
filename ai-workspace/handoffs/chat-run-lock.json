@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213T1800Z-W1826",
+  "acquired_at": "2026-12-13T18:00:05Z",
+  "expires_at": "2026-12-13T18:30:05Z",
+  "heartbeat_at": "2026-12-13T18:00:05Z",
   "last_completed_at": "2026-12-13T17:54:00Z",
   "last_summary": "MAIN §1825 ordinary PASS and integrated W artifact",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "integrated Whimsical controller acceptance, exact transport and runtime test preparation"
 }
