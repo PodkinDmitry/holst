@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T1408Z-COMP-7D3C",
-  "acquired_at": "2026-12-13T14:08:54.561Z",
-  "expires_at": "2026-12-13T14:11:54.561Z",
-  "heartbeat_at": "2026-12-13T14:08:54.561Z",
-  "last_completed_at": "2026-12-13T14:08:40.354Z",
-  "last_summary": "POOL native match claim",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T14:09:01.177Z",
+  "last_summary": "POOL composition claim",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-COMPOSITION-1721/r1"
+  "task": null
 }
