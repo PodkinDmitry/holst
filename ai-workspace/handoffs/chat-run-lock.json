@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OBS-NET-20261213T2157Z",
+  "acquired_at": "2026-12-13T21:57:54.311Z",
+  "expires_at": "2026-12-13T22:02:54.311Z",
+  "heartbeat_at": "2026-12-13T21:57:54.311Z",
   "last_completed_at": "2026-12-13T21:57:47.066Z",
   "last_summary": "MAIN bounded diagnostic source scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-OBS-NET-1872/r1"
 }
