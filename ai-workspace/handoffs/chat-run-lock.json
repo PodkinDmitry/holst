@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0055Z-FRESH-8D42",
-  "acquired_at": "2026-12-13T01:34:08.070Z",
-  "expires_at": "2026-12-13T01:39:08.070Z",
-  "heartbeat_at": "2026-12-13T01:34:08.070Z",
-  "last_completed_at": "2026-12-13T01:33:41.556Z",
-  "last_summary": "POOL conditional 1589 claim cycle complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T01:34:15.690Z",
+  "last_summary": "POOL claim attempt; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-SHARE-RECOVERY-BOUND-1589/r1"
+  "task": null
 }
