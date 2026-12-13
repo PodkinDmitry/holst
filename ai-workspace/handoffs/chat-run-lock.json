@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
+  "acquired_at": "2026-12-13T22:40:20.357Z",
+  "expires_at": "2026-12-13T22:42:20.357Z",
+  "heartbeat_at": "2026-12-13T22:40:20.357Z",
   "last_completed_at": "2026-12-13T22:36:41.535Z",
   "last_summary": "MAIN terminal diagnostic/source result archive and mixed path",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-QUEUE-NAV-1898/r1"
 }
