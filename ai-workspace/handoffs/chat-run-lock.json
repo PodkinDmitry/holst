@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2209Z-IDB",
-  "acquired_at": "2026-12-13T14:55:04.407Z",
-  "expires_at": "2026-12-13T14:58:04.407Z",
-  "heartbeat_at": "2026-12-13T14:55:04.407Z",
-  "last_completed_at": "2026-12-13T14:50:55.967Z",
-  "last_summary": "MAIN startup/source/host merge published; inspect receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T14:55:11.871Z",
+  "last_summary": "POOL file open claim attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-FILE-OPEN-1749/r1"
+  "task": null
 }
