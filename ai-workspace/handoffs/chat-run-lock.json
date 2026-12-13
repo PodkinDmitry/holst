@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
+  "acquired_at": "2026-12-13T14:07:05.242Z",
+  "expires_at": "2026-12-13T14:10:05.242Z",
+  "heartbeat_at": "2026-12-13T14:07:05.242Z",
   "last_completed_at": "2026-12-13T14:06:50.027Z",
   "last_summary": "POOL W-SCOPED-PASTE-1721/r1 claim verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-QUEUE-NATIVE-1721/r1"
 }
