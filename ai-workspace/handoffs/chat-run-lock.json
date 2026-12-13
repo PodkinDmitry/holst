@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2207Z-OSTERM",
+  "acquired_at": "2026-12-13T01:08:12.621Z",
+  "expires_at": "2026-12-13T01:11:12.621Z",
+  "heartbeat_at": "2026-12-13T01:08:12.621Z",
   "last_completed_at": "2026-12-13T01:07:42.053Z",
   "last_summary": "POOL share claim cycle complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-R3-ROUTE-1567/r1"
 }
