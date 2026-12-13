@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
-  "acquired_at": "2026-12-13T18:38:43.499Z",
-  "expires_at": "2026-12-13T18:43:43.499Z",
-  "heartbeat_at": "2026-12-13T18:38:43.499Z",
-  "last_completed_at": "2026-12-13T18:28:40.095Z",
-  "last_summary": "MAIN three-lifetime integration staged; anchored controls PASS, queue return pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T18:38:49.366Z",
+  "last_summary": "POOL own RUN interruption observation; no RETURN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "OWN RUN status/HAO-OBS checkpoint"
+  "task": null
 }
