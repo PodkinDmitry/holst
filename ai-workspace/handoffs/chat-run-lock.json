@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-PASTE-20261213-1710Z",
-  "acquired_at": "2026-12-13T23:11:30.880Z",
-  "expires_at": "2026-12-13T23:13:30.880Z",
-  "heartbeat_at": "2026-12-13T23:11:30.880Z",
-  "last_completed_at": "2026-12-13T23:09:01.019Z",
-  "last_summary": "POOL group order RETURN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T23:11:39.118Z",
+  "last_summary": "POOL return W-MIX-RENDER-1917/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-MIX-RENDER-1917/r1"
+  "task": null
 }
