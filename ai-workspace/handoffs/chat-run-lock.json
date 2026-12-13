@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T14:43:09.706Z",
-  "expires_at": "2026-12-13T14:46:09.706Z",
-  "heartbeat_at": "2026-12-13T14:43:09.706Z",
-  "last_completed_at": "2026-12-13T14:42:53.172Z",
-  "last_summary": "POOL startup claim attempt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T14:43:17.167Z",
+  "last_summary": "POOL claim W-SOURCE-STAGE-1744/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-SOURCE-STAGE-1744/r1"
+  "task": null
 }
