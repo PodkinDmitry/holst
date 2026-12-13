@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T12:32:58.769Z",
-  "expires_at": "2026-12-13T12:37:58.769Z",
-  "heartbeat_at": "2026-12-13T12:32:58.769Z",
-  "last_completed_at": "2026-12-13T12:31:25.681Z",
-  "last_summary": "MAIN §1680 all-cache join and causal separation receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T12:33:05.677Z",
+  "last_summary": "POOL §1680 claim attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-PAIR-WIRE-FULL-JOIN-1680/r1"
+  "task": null
 }
