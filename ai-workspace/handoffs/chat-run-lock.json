@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213200403-1857",
+  "acquired_at": "2026-12-13T20:04:03.436Z",
+  "expires_at": "2026-12-13T20:14:03.436Z",
+  "heartbeat_at": "2026-12-13T20:04:03.436Z",
   "last_completed_at": "2026-12-13T19:56:15.840Z",
   "last_summary": "MAIN §1856 geometry trial attempted=true; reconcile original effect",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1857 actual corrected geometry and next queue-match seam"
 }
