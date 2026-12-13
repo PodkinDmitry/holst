@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-MANDATE-1762",
-  "acquired_at": "2026-12-13T16:23:00.035Z",
-  "expires_at": "2026-12-13T16:25:00.035Z",
-  "heartbeat_at": "2026-12-13T16:23:00.035Z",
-  "last_completed_at": "2026-12-13T16:14:20.112Z",
-  "last_summary": "MAIN §1782 runner and owner usage receipt accepted",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T16:23:10.001Z",
+  "last_summary": "MAIN §1783 one launch reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1783 exact ordinary launch reservation"
+  "task": null
 }
