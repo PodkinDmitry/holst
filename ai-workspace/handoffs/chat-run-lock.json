@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-MANDATE-1762",
+  "acquired_at": "2026-12-13T17:32:50.224Z",
+  "expires_at": "2026-12-13T17:34:50.224Z",
+  "heartbeat_at": "2026-12-13T17:32:50.224Z",
   "last_completed_at": "2026-12-13T17:30:04.305Z",
   "last_summary": "MAIN actual attachment run receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1822 actual attachment and movement correction"
 }
