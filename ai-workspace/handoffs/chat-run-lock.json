@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-1754-WHIMSICAL-1825",
-  "acquired_at": "2026-12-13T17:54:00Z",
-  "expires_at": "2026-12-13T18:24:00Z",
-  "heartbeat_at": "2026-12-13T17:54:00Z",
-  "last_completed_at": "2026-12-13T17:48:00Z",
-  "last_summary": "MAIN actual §1824 run receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T17:54:00Z",
+  "last_summary": "MAIN §1825 ordinary PASS and integrated W artifact",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "ordinary PASS and integrated scratch artifact"
+  "task": null
 }
