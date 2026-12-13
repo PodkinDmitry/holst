@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2226Z-PROFILE-73B1",
+  "acquired_at": "2026-12-13T00:01:10.811Z",
+  "expires_at": "2026-12-13T00:04:10.811Z",
+  "heartbeat_at": "2026-12-13T00:01:10.811Z",
   "last_completed_at": "2026-12-13T00:00:00.668Z",
   "last_summary": "child pins claim ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-RAW-DELIVERY-1518/r1"
 }
