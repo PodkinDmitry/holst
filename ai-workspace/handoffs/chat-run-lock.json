@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8-1552-caller-return",
-  "acquired_at": "2026-12-13T00:53:30.157Z",
-  "expires_at": "2026-12-13T00:58:30.157Z",
-  "heartbeat_at": "2026-12-13T00:53:30.157Z",
-  "last_completed_at": "2026-12-13T00:52:41.100Z",
-  "last_summary": "POOL share return attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:53:37.152Z",
+  "last_summary": "return not committed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-PRECUT-CALLER-1552/r1"
+  "task": null
 }
