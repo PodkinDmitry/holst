@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1859-20261213T2013Z",
-  "acquired_at": "2026-12-13T20:16:19.871Z",
-  "expires_at": "2026-12-13T20:21:19.871Z",
-  "heartbeat_at": "2026-12-13T20:16:19.871Z",
-  "last_completed_at": "2026-12-13T20:09:20.270Z",
-  "last_summary": "MAIN §1858 actual run49157570719 started; persistent pins recovered",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T20:16:30.397Z",
+  "last_summary": "MAIN §1859 exact cause, fix and next reservation verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1859 archive, exact terminal and corrected one-shot reservation"
+  "task": null
 }
