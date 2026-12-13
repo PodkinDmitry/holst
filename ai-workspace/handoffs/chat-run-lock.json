@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-COMPOSITE",
-  "acquired_at": "2026-12-13T02:15:14.852Z",
-  "expires_at": "2026-12-13T02:18:14.852Z",
-  "heartbeat_at": "2026-12-13T02:15:14.852Z",
-  "last_completed_at": "2026-12-13T02:14:58.296Z",
-  "last_summary": "POOL typed settle claim attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T02:15:23.980Z",
+  "last_summary": "MAIN §1637 composite; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §1637 composite and three returns"
+  "task": null
 }
