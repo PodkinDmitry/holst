@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0107Z-SHARE-4C92",
+  "acquired_at": "2026-12-13T14:25:43.812Z",
+  "expires_at": "2026-12-13T14:28:43.812Z",
+  "heartbeat_at": "2026-12-13T14:25:43.812Z",
   "last_completed_at": "2026-12-13T14:25:11.953Z",
   "last_summary": "POOL session bridge return attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-COPY-UI-MOUNT-1734/r1"
 }
