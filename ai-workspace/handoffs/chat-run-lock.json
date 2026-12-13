@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-PASTE-20261213-1710Z",
-  "acquired_at": "2026-12-13T22:56:44.671Z",
-  "expires_at": "2026-12-13T22:58:44.671Z",
-  "heartbeat_at": "2026-12-13T22:56:44.671Z",
-  "last_completed_at": "2026-12-13T22:51:23.738Z",
-  "last_summary": "MAIN mixed UI fixture and accepted four source returns",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T22:56:53.482Z",
+  "last_summary": "POOL claim W-MIX-ROOT-1911/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-MIX-ROOT-1911/r1"
+  "task": null
 }
