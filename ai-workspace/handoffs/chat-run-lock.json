@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-f9f766be98c1494a",
+  "acquired_at": "2026-12-13T22:32:30.682Z",
+  "expires_at": "2026-12-13T22:35:30.682Z",
+  "heartbeat_at": "2026-12-13T22:32:30.682Z",
   "last_completed_at": "2026-12-13T22:32:21.636Z",
   "last_summary": "POOL W-EDGE return attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-FRAME-1882/r1"
 }
