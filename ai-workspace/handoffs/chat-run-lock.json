@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-f9f766be98c1494a",
+  "acquired_at": "2026-12-13T02:10:03.037Z",
+  "expires_at": "2026-12-13T02:13:03.037Z",
+  "heartbeat_at": "2026-12-13T02:10:03.037Z",
   "last_completed_at": "2026-12-13T02:09:16.862Z",
   "last_summary": "POOL late prior claim attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-EXT-ACK-FENCE-1624/r1"
 }
