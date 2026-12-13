@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T14:12:38.894Z",
-  "expires_at": "2026-12-13T14:15:38.894Z",
-  "heartbeat_at": "2026-12-13T14:12:38.894Z",
-  "last_completed_at": "2026-12-13T14:12:10.572Z",
-  "last_summary": "POOL queue native return; inspect journal receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T14:12:45.560Z",
+  "last_summary": "POOL W-OBJECT-NATIVE return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-OBJECT-NATIVE-1721/r1"
+  "task": null
 }
