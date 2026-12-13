@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1872-queue-readonly-window",
+  "acquired_at": "2026-12-13T21:48:39.351Z",
+  "expires_at": "2026-12-13T21:53:39.351Z",
+  "heartbeat_at": "2026-12-13T21:48:39.351Z",
   "last_completed_at": "2026-12-13T21:43:32.194Z",
   "last_summary": "MAIN §1871 rule and terminal receipt verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1872 terminal fault localization, bounded read-only queue wait correction and two independent packages"
 }
