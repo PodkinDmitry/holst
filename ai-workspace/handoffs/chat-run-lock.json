@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-MAIN-ASTRA-PLAN-1698-1797168494848",
+  "acquired_at": "2026-12-13T13:28:14.848Z",
+  "expires_at": "2026-12-13T13:33:14.848Z",
+  "heartbeat_at": "2026-12-13T13:28:14.848Z",
   "last_completed_at": "2026-12-13T13:03:25.805Z",
   "last_summary": "MAIN §1697 stable settings standard",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "USER daily board + Whimsical interim plan only §1698"
 }
