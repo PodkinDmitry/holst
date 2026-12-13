@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213192727-VIEW-TRIAL",
+  "acquired_at": "2026-12-13T19:27:27.975Z",
+  "expires_at": "2026-12-13T19:37:27.975Z",
+  "heartbeat_at": "2026-12-13T19:27:27.975Z",
   "last_completed_at": "2026-12-13T19:25:53.085Z",
   "last_summary": "MAIN §1849 actual diagnostic trace, exact coalescence candidate staged",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1849 one corrected candidate trial"
 }
