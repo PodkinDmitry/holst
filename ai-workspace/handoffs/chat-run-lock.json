@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-f9f766be98c1494a",
+  "acquired_at": "2026-12-13T14:11:32.327Z",
+  "expires_at": "2026-12-13T14:14:32.327Z",
+  "heartbeat_at": "2026-12-13T14:11:32.327Z",
   "last_completed_at": "2026-12-13T14:09:01.177Z",
   "last_summary": "POOL composition claim",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-SCOPED-PASTE-1721/r1"
 }
