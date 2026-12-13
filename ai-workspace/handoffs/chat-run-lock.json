@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ASTRA-PLAN-1803-1797181665892",
+  "acquired_at": "2026-12-13T17:07:45.892Z",
+  "expires_at": "2026-12-13T17:12:45.892Z",
+  "heartbeat_at": "2026-12-13T17:07:45.892Z",
   "last_completed_at": "2026-12-13T17:07:28.180Z",
   "last_summary": "XOD ASTRA §1803 no verified journal write",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1803 USER board order / bounded W tasks, journal only"
 }
