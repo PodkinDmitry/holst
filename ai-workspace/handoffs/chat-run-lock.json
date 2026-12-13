@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0107Z-SHARE-4C92",
+  "acquired_at": "2026-12-13T01:15:16.326Z",
+  "expires_at": "2026-12-13T01:20:16.326Z",
+  "heartbeat_at": "2026-12-13T01:15:16.326Z",
   "last_completed_at": "2026-12-13T01:15:10.410Z",
   "last_summary": "POOL receiver claim completed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-VM-FRAME-1567/r1"
 }
