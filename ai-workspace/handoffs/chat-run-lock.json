@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-TERMINAL-MIX-49171811220",
-  "acquired_at": "2026-12-13T22:36:31.126Z",
-  "expires_at": "2026-12-13T22:41:31.126Z",
-  "heartbeat_at": "2026-12-13T22:36:31.126Z",
-  "last_completed_at": "2026-12-13T22:35:06.812Z",
-  "last_summary": "POOL return W-RICH-1882/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T22:36:41.535Z",
+  "last_summary": "MAIN terminal diagnostic/source result archive and mixed path",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN exact archive and accept terminal diagnostic/source returns"
+  "task": null
 }
