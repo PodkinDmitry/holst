@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
-  "acquired_at": "2026-12-13T22:48:35.607Z",
-  "expires_at": "2026-12-13T22:50:35.607Z",
-  "heartbeat_at": "2026-12-13T22:48:35.607Z",
-  "last_completed_at": "2026-12-13T22:46:46.870Z",
-  "last_summary": "POOL return W-MIX-DRIVER-1898/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T22:48:41.688Z",
+  "last_summary": "POOL queue nav RETURN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-QUEUE-NAV-1898/r1"
+  "task": null
 }
