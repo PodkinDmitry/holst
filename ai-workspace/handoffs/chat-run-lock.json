@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T13:54:23.527Z",
-  "expires_at": "2026-12-13T13:57:23.527Z",
-  "heartbeat_at": "2026-12-13T13:54:23.527Z",
-  "last_completed_at": "2026-12-13T13:51:43.268Z",
-  "last_summary": "MAIN §1716 daily copy",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T13:54:29.666Z",
+  "last_summary": "POOL raw adapter claim",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-RAW-ADAPTER-1716/r1"
+  "task": null
 }
