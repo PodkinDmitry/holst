@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213190918-POINT-RUN",
+  "acquired_at": "2026-12-13T19:09:18.206Z",
+  "expires_at": "2026-12-13T19:19:18.206Z",
+  "heartbeat_at": "2026-12-13T19:09:18.206Z",
   "last_completed_at": "2026-12-13T19:06:58.603Z",
   "last_summary": "MAIN §1843 actual layout confirmation, paste arming candidate staged",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1843 exact corrected point candidate; pending one admitted ref effect"
 }
