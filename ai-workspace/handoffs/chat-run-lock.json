@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0055Z-FRESH-8D42",
-  "acquired_at": "2026-12-13T01:59:43.607Z",
-  "expires_at": "2026-12-13T02:04:43.607Z",
-  "heartbeat_at": "2026-12-13T01:59:43.607Z",
-  "last_completed_at": "2026-12-13T01:59:06.730Z",
-  "last_summary": "POOL rollback receipt claim cycle complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T01:59:48.963Z",
+  "last_summary": "POOL extension claim attempt; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-EXT-TRANSITION-1608/r1"
+  "task": null
 }
