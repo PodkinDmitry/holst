@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2226Z-PROFILE-73B1",
+  "acquired_at": "2026-12-13T13:47:55.817Z",
+  "expires_at": "2026-12-13T13:50:55.817Z",
+  "heartbeat_at": "2026-12-13T13:47:55.817Z",
   "last_completed_at": "2026-12-13T13:47:21.014Z",
   "last_summary": "POOL W match return attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-QUEUE-1698/r1"
 }
