@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0055Z-FRESH-8D42",
-  "acquired_at": "2026-12-13T02:24:27.701Z",
-  "expires_at": "2026-12-13T02:27:27.701Z",
-  "heartbeat_at": "2026-12-13T02:24:27.701Z",
-  "last_completed_at": "2026-12-13T02:24:17.556Z",
-  "last_summary": "C-LATE-PRIOR-CONSUMER-1637/r1 return verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T02:24:33.249Z",
+  "last_summary": "POOL typed terminal claim attempt; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-TYPED-EFFECT-TERMINAL-BIND-1646/r1"
+  "task": null
 }
