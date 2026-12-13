@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2209Z-IDB",
-  "acquired_at": "2026-12-13T15:40:34.153Z",
-  "expires_at": "2026-12-13T15:43:34.153Z",
-  "heartbeat_at": "2026-12-13T15:40:34.153Z",
-  "last_completed_at": "2026-12-13T15:39:10.580Z",
-  "last_summary": "POOL claim W-NESTED-EDIT-1765/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T15:40:42.739Z",
+  "last_summary": "POOL receiver return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-RECEIVER-1765/r1"
+  "task": null
 }
