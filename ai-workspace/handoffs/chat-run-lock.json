@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213193459-POINT-SAVE",
-  "acquired_at": "2026-12-13T19:34:59.247Z",
-  "expires_at": "2026-12-13T19:44:59.247Z",
-  "heartbeat_at": "2026-12-13T19:34:59.247Z",
-  "last_completed_at": "2026-12-13T19:27:40.902Z",
-  "last_summary": "MAIN corrected trial attempted=true; inspect original effect",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T19:35:06.785Z",
+  "last_summary": "MAIN receipt unresolved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1850 terminal result, observed coalescence and point save race correction"
+  "task": null
 }
