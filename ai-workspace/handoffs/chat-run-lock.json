@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "active",
-  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
-  "acquired_at": "2026-12-13T02:04:29.124Z",
-  "expires_at": "2026-12-13T02:07:29.124Z",
-  "heartbeat_at": "2026-12-13T02:04:29.124Z",
-  "last_completed_at": "2026-12-13T02:04:27.027Z",
-  "last_summary": "POOL share schema return attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T02:04:31.927Z",
+  "last_summary": "POOL welcome return; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-WELCOME-ELIGIBILITY-1609/r1"
+  "task": null
 }
