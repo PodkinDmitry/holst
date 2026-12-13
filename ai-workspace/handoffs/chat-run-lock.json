@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-BUDGET-1934",
+  "acquired_at": "2026-12-13T23:37:35.303Z",
+  "expires_at": "2026-12-13T23:40:35.303Z",
+  "heartbeat_at": "2026-12-13T23:37:35.303Z",
   "last_completed_at": "2026-12-13T23:34:52.948Z",
   "last_summary": "MAIN §1933 accepted table conditional remedy, resource evidence gap",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN receive current included usage evidence, preserve oracle and technical admission"
 }
