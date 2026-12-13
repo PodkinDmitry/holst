@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
-  "acquired_at": "2026-12-13T14:26:19.986Z",
-  "expires_at": "2026-12-13T14:29:19.986Z",
-  "heartbeat_at": "2026-12-13T14:26:19.986Z",
-  "last_completed_at": "2026-12-13T14:25:51.146Z",
-  "last_summary": "POOL W-COPY-UI-MOUNT return complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T14:26:31.929Z",
+  "last_summary": "POOL daily save return; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-DAILY-SAVE-1734/r1"
+  "task": null
 }
