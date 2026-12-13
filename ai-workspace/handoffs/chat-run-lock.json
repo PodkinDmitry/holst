@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-OLD-READER",
+  "acquired_at": "2026-12-13T12:06:32.771Z",
+  "expires_at": "2026-12-13T12:09:32.771Z",
+  "heartbeat_at": "2026-12-13T12:06:32.771Z",
   "last_completed_at": "2026-12-13T12:05:09.569Z",
   "last_summary": "MAIN §1665 Windows and wire receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §1666 old reader"
 }
