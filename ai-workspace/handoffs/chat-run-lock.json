@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1861-observation-20261213T2116Z",
+  "acquired_at": "2026-12-13T21:16:54.942Z",
+  "expires_at": "2026-12-13T21:21:54.942Z",
+  "heartbeat_at": "2026-12-13T21:16:54.942Z",
   "last_completed_at": "2026-12-13T21:13:56.050Z",
   "last_summary": "MAIN §1860 corrected save trial49164624710 started; NO_CTA recorded",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1861 current actual runtime observation"
 }
