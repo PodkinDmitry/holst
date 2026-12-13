@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-DOT-intake-1530",
-  "acquired_at": "2026-12-13T00:11:02.798Z",
-  "expires_at": "2026-12-13T00:14:02.798Z",
-  "heartbeat_at": "2026-12-13T00:11:02.798Z",
-  "last_completed_at": "2026-12-13T00:06:58.125Z",
-  "last_summary": "child pins return ended",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:11:13.480Z",
+  "last_summary": "MAIN DOT C accepted, staged intake and DOT OFFER published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Accept DOT C, recover staged returns, reserve independent E upgrade"
+  "task": null
 }
