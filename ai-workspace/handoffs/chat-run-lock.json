@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2207Z-OSTERM",
+  "acquired_at": "2026-12-13T00:47:37.009Z",
+  "expires_at": "2026-12-13T00:50:37.009Z",
+  "heartbeat_at": "2026-12-13T00:47:37.009Z",
   "last_completed_at": "2026-12-13T00:46:47.911Z",
   "last_summary": "joined fixture claim ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-DELIVERY-MAP-1545/r1"
 }
