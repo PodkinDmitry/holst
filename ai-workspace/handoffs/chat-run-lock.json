@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
-  "acquired_at": "2026-12-13T22:34:54.570Z",
-  "expires_at": "2026-12-13T22:37:54.570Z",
-  "heartbeat_at": "2026-12-13T22:34:54.570Z",
-  "last_completed_at": "2026-12-13T22:34:25.154Z",
-  "last_summary": "MAIN terminal diagnostic readback, source return acceptance and mixed path",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T22:35:06.812Z",
+  "last_summary": "POOL return W-RICH-1882/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-RICH-1882/r1"
+  "task": null
 }
