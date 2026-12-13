@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213185559-LAYOUT-FIX",
+  "acquired_at": "2026-12-13T18:55:59.723Z",
+  "expires_at": "2026-12-13T19:05:59.723Z",
+  "heartbeat_at": "2026-12-13T18:55:59.723Z",
   "last_completed_at": "2026-12-13T18:51:58.614Z",
   "last_summary": "MAIN actual combined CI run observed; terminal receipt pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "record terminal failure and exact layout repair candidate, no second launch this turn"
 }
