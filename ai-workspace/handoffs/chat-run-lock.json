@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-QDIAG-20261213T2156Z",
-  "acquired_at": "2026-12-13T21:57:41.461Z",
-  "expires_at": "2026-12-13T22:02:41.461Z",
-  "heartbeat_at": "2026-12-13T21:57:41.461Z",
-  "last_completed_at": "2026-12-13T21:57:36.171Z",
-  "last_summary": "POOL claim W-QUEUE-PATH-1872/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T21:57:47.066Z",
+  "last_summary": "MAIN bounded diagnostic source scope reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN bounded diagnostic preparation, source only"
+  "task": null
 }
