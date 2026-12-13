@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2207Z-OSTERM",
+  "acquired_at": "2026-12-13T00:48:10.056Z",
+  "expires_at": "2026-12-13T00:51:10.056Z",
+  "heartbeat_at": "2026-12-13T00:48:10.056Z",
   "last_completed_at": "2026-12-13T00:47:43.036Z",
   "last_summary": "POOL attempt stopped",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-DELIVERY-MAP-1545/r1"
 }
