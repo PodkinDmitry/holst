@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
+  "acquired_at": "2026-12-13T02:04:58.339Z",
+  "expires_at": "2026-12-13T02:07:58.339Z",
+  "heartbeat_at": "2026-12-13T02:04:58.339Z",
   "last_completed_at": "2026-12-13T02:04:31.927Z",
   "last_summary": "POOL welcome return; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-WELCOME-ELIGIBILITY-1609/r1"
 }
