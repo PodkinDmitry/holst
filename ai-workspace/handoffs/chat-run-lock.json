@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T12:57:24.726Z",
-  "expires_at": "2026-12-13T13:02:24.726Z",
-  "heartbeat_at": "2026-12-13T12:57:24.726Z",
-  "last_completed_at": "2026-12-13T12:54:25.862Z",
-  "last_summary": "MAIN §1693 exact pre/post",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T12:57:31.307Z",
+  "last_summary": "POOL mandatory settlement claim attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-SETTLEMENT-REQUIRED-SEAMS-1692/r1"
+  "task": null
 }
