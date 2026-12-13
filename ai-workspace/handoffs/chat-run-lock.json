@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-C-E-compact-1540",
-  "acquired_at": "2026-12-13T00:29:32.506Z",
-  "expires_at": "2026-12-13T00:32:32.506Z",
-  "heartbeat_at": "2026-12-13T00:29:32.506Z",
-  "last_completed_at": "2026-12-13T00:28:59.329Z",
-  "last_summary": "MAIN publication unsuccessful",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:29:39.622Z",
+  "last_summary": "MAIN C/E joins published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Compact verified C/E join publication"
+  "task": null
 }
