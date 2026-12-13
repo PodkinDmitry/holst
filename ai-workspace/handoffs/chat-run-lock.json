@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2209Z-IDB",
-  "acquired_at": "2026-12-13T16:04:54.336Z",
-  "expires_at": "2026-12-13T16:07:54.336Z",
-  "heartbeat_at": "2026-12-13T16:04:54.336Z",
-  "last_completed_at": "2026-12-13T16:04:42.697Z",
-  "last_summary": "MAIN §1778 preview transport verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T16:05:07.998Z",
+  "last_summary": "POOL scratch app return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-SCRATCH-APP-1775/r1"
+  "task": null
 }
