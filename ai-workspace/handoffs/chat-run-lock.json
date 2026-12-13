@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0055Z-FRESH-8D42",
-  "acquired_at": "2026-12-13T02:05:10.529Z",
-  "expires_at": "2026-12-13T02:10:10.529Z",
-  "heartbeat_at": "2026-12-13T02:05:10.529Z",
-  "last_completed_at": "2026-12-13T02:05:03.965Z",
-  "last_summary": "POOL welcome return; inspect journal receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T02:05:16.688Z",
+  "last_summary": "POOL share writer fence claim attempt; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-SHARE-WRITER-FENCE-1617/r1"
+  "task": null
 }
