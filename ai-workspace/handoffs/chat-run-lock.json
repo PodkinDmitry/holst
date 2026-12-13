@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-1748-ORDINARY-RECEIPT",
+  "acquired_at": "2026-12-13T17:48:00Z",
+  "expires_at": "2026-12-13T18:18:00Z",
+  "heartbeat_at": "2026-12-13T17:48:00Z",
   "last_completed_at": "2026-12-13T17:46:00Z",
   "last_summary": "§1823 exact ordinary candidate ref updated",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1823 actual run receipt"
 }
