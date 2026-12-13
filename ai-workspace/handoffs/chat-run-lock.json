@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-NIGHT-INTAKE-1656",
-  "acquired_at": "2026-12-13T11:55:28.713Z",
-  "expires_at": "2026-12-13T11:58:28.713Z",
-  "heartbeat_at": "2026-12-13T11:55:28.713Z",
-  "last_completed_at": "2026-12-13T02:38:27.737Z",
-  "last_summary": "E-SHARE-OP-BROWSER-PORT-1646/r1 return verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T11:55:39.705Z",
+  "last_summary": "MAIN §1657 night handoff intake",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §1657 night handoff intake"
+  "task": null
 }
