@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T1604Z-SCRATCH-RUN-7B1D",
+  "acquired_at": "2026-12-13T16:10:54.683Z",
+  "expires_at": "2026-12-13T16:13:54.683Z",
+  "heartbeat_at": "2026-12-13T16:10:54.683Z",
   "last_completed_at": "2026-12-13T16:10:02.002Z",
   "last_summary": "MAIN §1780 scratch app accepted",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-SCRATCH-RUN-1775/r1"
 }
