@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-f9f766be98c1494a",
-  "acquired_at": "2026-12-13T02:02:23.291Z",
-  "expires_at": "2026-12-13T02:05:23.291Z",
-  "heartbeat_at": "2026-12-13T02:02:23.291Z",
-  "last_completed_at": "2026-12-13T02:01:21.846Z",
-  "last_summary": "POOL welcome claim attempt; inspect journal receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T02:02:28.504Z",
+  "last_summary": "POOL rollback post receipt RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-ROLLBACK-POST-RECEIPT-1608/r1"
+  "task": null
 }
