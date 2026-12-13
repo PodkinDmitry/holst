@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0055Z-FRESH-8D42",
+  "acquired_at": "2026-12-13T12:18:37.216Z",
+  "expires_at": "2026-12-13T12:21:37.216Z",
+  "heartbeat_at": "2026-12-13T12:18:37.216Z",
   "last_completed_at": "2026-12-13T12:17:58.769Z",
   "last_summary": "POOL late pair return attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-SELECTOR-PRECONDITIONS-1673/r1"
 }
