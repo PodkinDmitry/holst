@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0055Z-FRESH-8D42",
+  "acquired_at": "2026-12-13T02:27:56.724Z",
+  "expires_at": "2026-12-13T02:30:56.724Z",
+  "heartbeat_at": "2026-12-13T02:27:56.724Z",
   "last_completed_at": "2026-12-13T02:26:56.924Z",
   "last_summary": "POOL typed terminal correspondence return attempt; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-HISTORICAL-OLD-READER-1646/r1"
 }
