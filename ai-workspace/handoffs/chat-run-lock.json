@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0107Z-SHARE-4C92",
+  "acquired_at": "2026-12-13T01:34:37.649Z",
+  "expires_at": "2026-12-13T01:39:37.649Z",
+  "heartbeat_at": "2026-12-13T01:34:37.649Z",
   "last_completed_at": "2026-12-13T01:34:15.690Z",
   "last_summary": "POOL claim attempt; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-VM-WRITER-FENCE-1589/r1"
 }
