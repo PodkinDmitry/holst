@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-PASTE-20261213-1710Z",
-  "acquired_at": "2026-12-13T18:09:33.930Z",
-  "expires_at": "2026-12-13T18:11:33.930Z",
-  "heartbeat_at": "2026-12-13T18:09:33.930Z",
-  "last_completed_at": "2026-12-13T18:00:05Z",
-  "last_summary": "MAIN §1826 integrated controller PASS, exact transport, runtime READY",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T18:09:40.505Z",
+  "last_summary": "POOL claim W-RUNTIME-PASTE-1826/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-RUNTIME-PASTE-1826/r1"
+  "task": null
 }
