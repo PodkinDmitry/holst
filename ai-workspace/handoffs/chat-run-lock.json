@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2209Z-IDB",
-  "acquired_at": "2026-12-13T02:14:31.638Z",
-  "expires_at": "2026-12-13T02:17:31.638Z",
-  "heartbeat_at": "2026-12-13T02:14:31.638Z",
-  "last_completed_at": "2026-12-13T02:14:27.242Z",
-  "last_summary": "POOL 1631 claim cycle complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T02:14:37.257Z",
+  "last_summary": "POOL historical disposition return attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-SHARE-HISTORICAL-DISPOSITION-1624/r1"
+  "task": null
 }
