@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-C-E-integrate-1529",
+  "acquired_at": "2026-12-13T00:06:30.313Z",
+  "expires_at": "2026-12-13T00:09:30.313Z",
+  "heartbeat_at": "2026-12-13T00:06:30.313Z",
   "last_completed_at": "2026-12-13T00:01:54.331Z",
   "last_summary": "POOL packed fields RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Accept four returns, publish verified staged E/C integration"
 }
