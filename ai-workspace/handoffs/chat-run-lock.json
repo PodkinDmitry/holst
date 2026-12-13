@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213194246-1853",
+  "acquired_at": "2026-12-13T19:42:46.964Z",
+  "expires_at": "2026-12-13T19:52:46.964Z",
+  "heartbeat_at": "2026-12-13T19:42:46.964Z",
   "last_completed_at": "2026-12-13T19:37:17.061Z",
   "last_summary": "MAIN point-save trial attempted=true; reconcile original effect",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1853 actual point/paste result and persistent source package, native field diagnostic"
 }
