@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-MIX-INTEGRATION-1902",
-  "acquired_at": "2026-12-13T22:44:11.989Z",
-  "expires_at": "2026-12-13T22:49:11.989Z",
-  "heartbeat_at": "2026-12-13T22:44:11.989Z",
-  "last_completed_at": "2026-12-13T22:42:46.179Z",
-  "last_summary": "POOL claim W-MIX-NATIVE-1901/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T22:44:17.852Z",
+  "last_summary": "MAIN mixed integration checked and published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN mixed integration tested source and rich return"
+  "task": null
 }
