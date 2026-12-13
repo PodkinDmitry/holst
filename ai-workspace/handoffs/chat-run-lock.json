@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
-  "acquired_at": "2026-12-13T12:18:56.175Z",
-  "expires_at": "2026-12-13T12:21:56.175Z",
-  "heartbeat_at": "2026-12-13T12:18:56.175Z",
-  "last_completed_at": "2026-12-13T12:18:46.699Z",
-  "last_summary": "POOL selector claim attempt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T12:19:07.359Z",
+  "last_summary": "POOL semantic seam return; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-LATE-WIRE-SEMANTIC-1669/r1"
+  "task": null
 }
