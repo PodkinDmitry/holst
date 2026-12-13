@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-MANDATE-1762",
+  "acquired_at": "2026-12-13T17:14:48.778Z",
+  "expires_at": "2026-12-13T17:16:48.778Z",
+  "heartbeat_at": "2026-12-13T17:14:48.778Z",
   "last_completed_at": "2026-12-13T17:14:10.090Z",
   "last_summary": "MAIN camera no-op repair reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1811 camera run receipt"
 }
