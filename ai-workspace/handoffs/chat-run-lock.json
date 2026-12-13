@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2226Z-PROFILE-73B1",
-  "acquired_at": "2026-12-13T00:52:29.570Z",
-  "expires_at": "2026-12-13T00:55:29.570Z",
-  "heartbeat_at": "2026-12-13T00:52:29.570Z",
-  "last_completed_at": "2026-12-13T00:52:07.636Z",
-  "last_summary": "MAIN §1558 integration publication attempt; inspect journal receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:52:41.100Z",
+  "last_summary": "POOL share return attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-SHARE-RETAIN-1552/r1"
+  "task": null
 }
