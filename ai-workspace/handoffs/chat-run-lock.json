@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-MANDATE-1762",
+  "acquired_at": "2026-12-13T16:09:52.479Z",
+  "expires_at": "2026-12-13T16:11:52.479Z",
+  "heartbeat_at": "2026-12-13T16:09:52.479Z",
   "last_completed_at": "2026-12-13T16:05:07.998Z",
   "last_summary": "POOL scratch app return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1780 accept app return"
 }
