@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213185149-CI-RECEIPT",
-  "acquired_at": "2026-12-13T18:51:49.610Z",
-  "expires_at": "2026-12-13T19:01:49.610Z",
-  "heartbeat_at": "2026-12-13T18:51:49.610Z",
-  "last_completed_at": "2026-12-13T18:50:47.483Z",
-  "last_summary": "MAIN combined CI ref effect checkpointed; terminal OPEN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T18:51:58.614Z",
+  "last_summary": "MAIN actual combined CI run observed; terminal receipt pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "record actual combined CI run identity and state; no duplicate effect"
+  "task": null
 }
