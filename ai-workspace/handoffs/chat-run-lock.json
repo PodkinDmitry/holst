@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OBS-NET-20261213T2157Z",
+  "acquired_at": "2026-12-13T23:18:17.721Z",
+  "expires_at": "2026-12-13T23:20:17.721Z",
+  "heartbeat_at": "2026-12-13T23:18:17.721Z",
   "last_completed_at": "2026-12-13T23:17:50.519Z",
   "last_summary": "POOL claim W-MIX-DOM-ORACLE-1924/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-MIX-OUTER-FULL-1924/r1"
 }
