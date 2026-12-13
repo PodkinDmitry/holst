@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-ASTRA-READ-1699-1797168907232",
+  "acquired_at": "2026-12-13T13:35:07.232Z",
+  "expires_at": "2026-12-13T13:40:07.232Z",
+  "heartbeat_at": "2026-12-13T13:35:07.232Z",
   "last_completed_at": "2026-12-13T13:28:24.670Z",
   "last_summary": "ASTRA §1698 daily board plan, 8 POOL openings, no release",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Whimsical read evidence, Sol 6.1 route §1699"
 }
