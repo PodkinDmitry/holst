@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T12:36:28.973Z",
-  "expires_at": "2026-12-13T12:41:28.973Z",
-  "heartbeat_at": "2026-12-13T12:36:28.973Z",
-  "last_completed_at": "2026-12-13T12:33:44.633Z",
-  "last_summary": "POOL pre split claim attempt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T12:36:38.871Z",
+  "last_summary": "POOL full pair wire return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-PAIR-WIRE-FULL-JOIN-1680/r1"
+  "task": null
 }
