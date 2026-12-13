@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-WRITER-SESSION",
-  "acquired_at": "2026-12-13T02:12:22.715Z",
-  "expires_at": "2026-12-13T02:15:22.715Z",
-  "heartbeat_at": "2026-12-13T02:12:22.715Z",
-  "last_completed_at": "2026-12-13T02:11:21.291Z",
-  "last_summary": "POOL native join return attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T02:12:32.321Z",
+  "last_summary": "MAIN §1631 writer session typed ledger; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §1631 writer session typed ledger"
+  "task": null
 }
