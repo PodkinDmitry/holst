@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
+  "acquired_at": "2026-12-13T23:29:58.021Z",
+  "expires_at": "2026-12-13T23:31:58.021Z",
+  "heartbeat_at": "2026-12-13T23:29:58.021Z",
   "last_completed_at": "2026-12-13T23:29:00.141Z",
   "last_summary": "MAIN §1931 corrected full outer and two accepted returns",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-MIX-TABLE-BOX-1927/r1"
 }
