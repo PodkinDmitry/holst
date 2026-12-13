@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213182011-WHIM-ACCEPT",
-  "acquired_at": "2026-12-13T18:20:11.228Z",
-  "expires_at": "2026-12-13T18:30:11.228Z",
-  "heartbeat_at": "2026-12-13T18:20:11.228Z",
-  "last_completed_at": "2026-12-13T18:16:03.356Z",
-  "last_summary": "POOL runtime seal return complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T18:20:21.368Z",
+  "last_summary": "MAIN accepted paste/seal, integrated seam PASS, queue return remaining",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "accept exact paste and seal returns; publish fixture join and seam integration"
+  "task": null
 }
