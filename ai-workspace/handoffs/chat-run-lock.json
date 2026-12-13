@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-SHAPE-GROUP-1917",
-  "acquired_at": "2026-12-13T23:02:40.779Z",
-  "expires_at": "2026-12-13T23:05:40.779Z",
-  "heartbeat_at": "2026-12-13T23:02:40.779Z",
-  "last_completed_at": "2026-12-13T22:57:56.682Z",
-  "last_summary": "POOL claim W-MIX-OUTER-1911/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T23:02:46.781Z",
+  "last_summary": "MAIN §1917 checked integration and native return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN exact checked shape/group integration and native return"
+  "task": null
 }
