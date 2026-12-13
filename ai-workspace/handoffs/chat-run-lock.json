@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OBS-NET-20261213T2157Z",
+  "acquired_at": "2026-12-13T22:50:57.730Z",
+  "expires_at": "2026-12-13T22:52:57.730Z",
+  "heartbeat_at": "2026-12-13T22:50:57.730Z",
   "last_completed_at": "2026-12-13T22:50:04.006Z",
   "last_summary": "POOL return W-GROUP-REP-1906/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-MIX-NATIVE-1901/r1"
 }
