@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2209Z-IDB",
+  "acquired_at": "2026-12-13T15:21:30.785Z",
+  "expires_at": "2026-12-13T15:24:30.785Z",
+  "heartbeat_at": "2026-12-13T15:21:30.785Z",
   "last_completed_at": "2026-12-13T15:18:19.784Z",
   "last_summary": "MAIN Git transport receipt and phase/library accepted",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-ROOT-LIFECYCLE-1761/r1"
 }
