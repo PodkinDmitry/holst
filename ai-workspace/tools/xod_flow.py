@@ -4,6 +4,8 @@
   python xod_flow.py live.md --pick POOL    # first candidate. Claim via journal CAS
   python xod_flow.py live.md --pick POOL --claim p42 --evidence "§N1 verified input"
   python xod_flow.py before.md --next draft.md --actor MAIN --answer reply.txt
+  python xod_flow.py before.md --next draft.md --actor MAIN --prepare > checked.md
+  Only publish on exit 0, after verifying current CAS and archive.
 Use worker §0.10.4 for event semantics and conflicts. Only the live journal owns state.
 """
 import argparse
@@ -381,6 +383,40 @@ def answer(d,s):
     norm=lambda t:' '.join(t.split())
     need(norm(body)==norm('\n\n'.join(invites(d))), 'DISPATCH_MISMATCH')
 
+def shape(d, actor):
+    """Derive mechanical fields on an untrusted draft. Does not assert evidence."""
+    need(isinstance(d,dict) and isinstance(d.get('cards'),list),'DRAFT')
+    rows=d['cards']
+    need(all(isinstance(r,list) and len(r)==7 for r in rows),'ROW')
+    live={r[0] for r in rows if r[2] not in FINAL}
+    d['split']='POOL' if any(r[2] in PENDING for r in rows) else 'SERIAL'
+    if pending(d) and d['route']=='BUILD':
+        d['route']='CLOSE'
+    if actor in MANAGERS:
+        g=d['gate']
+        need(isinstance(g,dict) and isinstance(g.get('axes'),dict),'GATE')
+        g['axes']={k:v for k,v in g['axes'].items() if k=='@' or k in live}
+    return d
+
+def prepare(old, raw, actor, small=False):
+    """Return only a valid proposal. Never infer owners, decisions, evidence or work."""
+    need(actor and actor!='-','IDENTITY')
+    if small:
+        n,d=json.loads(raw,object_pairs_hook=unique)
+        out=json.dumps([n,shape(d,actor)],ensure_ascii=False,separators=(',',':'))
+        new=compact(out)
+    else:
+        need(raw.count(BEGIN)==1 and raw.count(END)==1,'MISSING_FLOW')
+        prefix,part=raw.split(BEGIN)
+        obj,suffix=part.split(END)
+        d=shape(json.loads(obj,object_pairs_hook=unique),actor)
+        out=prefix+BEGIN+json.dumps(d,ensure_ascii=False,separators=(',',':'))+END+suffix
+        need(len(out)<=32000,'ARCHIVE_FIRST')
+        new=parse(out)
+    validate_change(old,new,actor)
+    return out
+
+
 def cli():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('live',type=Path)
@@ -394,9 +430,15 @@ def cli():
     p.add_argument('--compact',action='store_true',help='both inputs are [section,flow], no remote SHA assertion')
     p.add_argument('--rescue',metavar='GOAL')
     p.add_argument('--axis',choices=['T','V'],default='T')
+    p.add_argument('--prepare',action='store_true',help='validated next proposal to stdout; supports --compact')
     a=p.parse_args()
     raw=a.live.read_bytes()
     old=compact(raw.decode()) if a.compact else parse(raw.decode(),legacy=bool(a.next and a.actor=='ASTRA'))
+    if a.prepare:
+        need(a.next and a.actor and not any((a.pick,a.answer,a.claim,a.rescue,a.key,a.evidence)),'PREPARE_ARGS')
+        out=prepare(old,a.next.read_bytes().decode('utf-8'),a.actor,a.compact)
+        sys.stdout.buffer.write(out.encode('utf-8'))
+        return
     new=old
     if a.next:
         new=(compact if a.compact else parse)(a.next.read_text(encoding='utf-8'))
