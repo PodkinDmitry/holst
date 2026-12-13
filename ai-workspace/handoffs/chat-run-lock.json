@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-MANDATE-1762",
-  "acquired_at": "2026-12-13T16:28:24.562Z",
-  "expires_at": "2026-12-13T16:30:24.562Z",
-  "heartbeat_at": "2026-12-13T16:28:24.562Z",
-  "last_completed_at": "2026-12-13T16:24:06.307Z",
-  "last_summary": "MAIN §1784 actual CI receipt recorded",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T16:28:34.195Z",
+  "last_summary": "MAIN §1785 corrected run reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1785 corrected launch reservation"
+  "task": null
 }
