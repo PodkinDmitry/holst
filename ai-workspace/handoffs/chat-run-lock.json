@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213194500-1854",
-  "acquired_at": "2026-12-13T19:45:00.660Z",
-  "expires_at": "2026-12-13T19:55:00.660Z",
-  "heartbeat_at": "2026-12-13T19:45:00.660Z",
-  "last_completed_at": "2026-12-13T19:42:58.366Z",
-  "last_summary": "MAIN §1853 native paste partial proof, new diagnostic staged",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T19:45:13.925Z",
+  "last_summary": "MAIN §1854 diagnostic attempted=true; reconcile original effect",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1853 one diagnostic trial"
+  "task": null
 }
