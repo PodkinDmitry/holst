@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0055Z-FRESH-8D42",
+  "acquired_at": "2026-12-13T13:43:08.132Z",
+  "expires_at": "2026-12-13T13:46:08.132Z",
+  "heartbeat_at": "2026-12-13T13:43:08.132Z",
   "last_completed_at": "2026-12-13T13:42:40.383Z",
   "last_summary": "POOL W-SOURCE claim; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-PASTE-1698/r1"
 }
