@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-HISTORICAL-CUT",
+  "acquired_at": "2026-12-13T02:22:31.230Z",
+  "expires_at": "2026-12-13T02:25:31.230Z",
+  "heartbeat_at": "2026-12-13T02:22:31.230Z",
   "last_completed_at": "2026-12-13T02:22:20.068Z",
   "last_summary": "POOL native codec return; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §1646 historical cut and typed overlay"
 }
