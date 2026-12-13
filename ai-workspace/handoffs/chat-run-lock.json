@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-DAILY-COPY-1700",
-  "acquired_at": "2026-12-13T13:51:36.861Z",
-  "expires_at": "2026-12-13T13:54:36.861Z",
-  "heartbeat_at": "2026-12-13T13:51:36.861Z",
-  "last_completed_at": "2026-12-13T13:50:40.760Z",
-  "last_summary": "POOL W-TEXT RETURN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T13:51:43.268Z",
+  "last_summary": "MAIN §1716 daily copy",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §1716 daily copy integration"
+  "task": null
 }
