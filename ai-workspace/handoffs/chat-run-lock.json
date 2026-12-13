@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1858-20261213T2005Z",
-  "acquired_at": "2026-12-13T20:07:27.373Z",
-  "expires_at": "2026-12-13T20:12:27.373Z",
-  "heartbeat_at": "2026-12-13T20:07:27.373Z",
-  "last_completed_at": "2026-12-13T20:04:17.432Z",
-  "last_summary": "MAIN §1857 exact paste geometry; next diagnostic and persistent transport staged",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T20:07:33.404Z",
+  "last_summary": "MAIN §1858 exact pending diagnostic reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1858 reserve exact one-shot candidate"
+  "task": null
 }
