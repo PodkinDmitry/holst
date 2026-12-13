@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213185036-COMBINED-LAUNCH",
+  "acquired_at": "2026-12-13T18:50:36.574Z",
+  "expires_at": "2026-12-13T19:00:36.574Z",
+  "heartbeat_at": "2026-12-13T18:50:36.574Z",
   "last_completed_at": "2026-12-13T18:50:05.647Z",
   "last_summary": "MAIN §1837 source ACCEPT and one PENDING_EFFECT exact target",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "execute only the exact §1837 PENDING_EFFECT; inspect branch and run receipt, never replay"
 }
