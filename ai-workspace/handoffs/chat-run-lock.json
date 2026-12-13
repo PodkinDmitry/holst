@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-7C21-1296",
-  "acquired_at": "2026-12-13T00:50:54.253Z",
-  "expires_at": "2026-12-13T00:53:54.253Z",
-  "heartbeat_at": "2026-12-13T00:50:54.253Z",
-  "last_completed_at": "2026-12-13T00:50:32.202Z",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:51:00.907Z",
   "last_summary": "joined fixture return ended",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-JOINED-FIXTURE-1552/r1"
+  "task": null
 }
