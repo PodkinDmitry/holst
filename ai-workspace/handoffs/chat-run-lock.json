@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-FREEZE-ACCEPT",
+  "acquired_at": "2026-12-13T01:53:05.565Z",
+  "expires_at": "2026-12-13T01:56:05.565Z",
+  "heartbeat_at": "2026-12-13T01:53:05.565Z",
   "last_completed_at": "2026-12-13T01:52:39.425Z",
   "last_summary": "POOL stock preplan return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §1608 freeze and returns"
 }
