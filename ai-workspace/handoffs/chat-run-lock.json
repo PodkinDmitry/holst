@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-f9f766be98c1494a",
+  "acquired_at": "2026-12-13T13:50:31.602Z",
+  "expires_at": "2026-12-13T13:53:31.602Z",
+  "heartbeat_at": "2026-12-13T13:50:31.602Z",
   "last_completed_at": "2026-12-13T13:49:57.065Z",
   "last_summary": "POOL W-OBJECT return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-TEXT-1698/r1"
 }
