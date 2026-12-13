@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T12:04:24.219Z",
-  "expires_at": "2026-12-13T12:09:24.219Z",
-  "heartbeat_at": "2026-12-13T12:04:24.219Z",
-  "last_completed_at": "2026-12-13T12:02:41.001Z",
-  "last_summary": "POOL gated settle return; inspect journal receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T12:04:33.990Z",
+  "last_summary": "POOL full old reader return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-OLD-READER-FULL-1657/r1"
+  "task": null
 }
