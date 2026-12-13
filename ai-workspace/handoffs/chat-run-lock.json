@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-f9f766be98c1494a",
+  "acquired_at": "2026-12-13T02:12:58.242Z",
+  "expires_at": "2026-12-13T02:15:58.242Z",
+  "heartbeat_at": "2026-12-13T02:12:58.242Z",
   "last_completed_at": "2026-12-13T02:12:32.321Z",
   "last_summary": "MAIN §1631 writer session typed ledger; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-EXT-ACK-FENCE-1624/r1"
 }
