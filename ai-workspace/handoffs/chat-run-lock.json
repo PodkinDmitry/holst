@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-DOT-compact-1533",
-  "acquired_at": "2026-12-13T00:20:05.076Z",
-  "expires_at": "2026-12-13T00:23:05.076Z",
-  "heartbeat_at": "2026-12-13T00:20:05.076Z",
-  "last_completed_at": "2026-12-13T00:19:27.598Z",
-  "last_summary": "MAIN publication unsuccessful",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:20:12.299Z",
+  "last_summary": "MAIN DOT audit accepted",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Compact DOT review acceptance"
+  "task": null
 }
