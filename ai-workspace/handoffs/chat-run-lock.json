@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-f9f766be98c1494a",
-  "acquired_at": "2026-12-13T12:45:44.635Z",
-  "expires_at": "2026-12-13T12:48:44.635Z",
-  "heartbeat_at": "2026-12-13T12:45:44.635Z",
-  "last_completed_at": "2026-12-13T12:44:44.599Z",
-  "last_summary": "POOL 1685 claim attempt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T12:45:51.482Z",
+  "last_summary": "POOL pre-post claim cycle complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-PRE-POST-EXACT-JOIN-1685/r1"
+  "task": null
 }
