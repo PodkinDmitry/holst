@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-MANDATE-1762",
-  "acquired_at": "2026-12-13T17:09:39.619Z",
-  "expires_at": "2026-12-13T17:11:39.619Z",
-  "heartbeat_at": "2026-12-13T17:09:39.619Z",
-  "last_completed_at": "2026-12-13T17:08:50.631Z",
-  "last_summary": "MAIN §1804 exact menu candidate reserved",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T17:09:46.662Z",
+  "last_summary": "MAIN §1805 actual menu run receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1805 menu run receipt"
+  "task": null
 }
