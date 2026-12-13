@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1869-observe-statfs",
-  "acquired_at": "2026-12-13T21:38:09.849Z",
-  "expires_at": "2026-12-13T21:43:09.849Z",
-  "heartbeat_at": "2026-12-13T21:38:09.849Z",
-  "last_completed_at": "2026-12-13T21:33:23.229Z",
-  "last_summary": "MAIN §1868 both returns accepted, exact candidate prepared",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T21:38:18.845Z",
+  "last_summary": "MAIN §1869 bounded corrected trial reservation verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1869 exact fresh observer optimization and bounded trial reservation"
+  "task": null
 }
