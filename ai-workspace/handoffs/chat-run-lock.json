@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2209Z-IDB",
-  "acquired_at": "2026-12-13T15:13:15.213Z",
-  "expires_at": "2026-12-13T15:16:15.213Z",
-  "heartbeat_at": "2026-12-13T15:13:15.213Z",
-  "last_completed_at": "2026-12-13T15:12:54.584Z",
-  "last_summary": "POOL W-PHASE-DRIVER return complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T15:13:26.061Z",
+  "last_summary": "POOL library local return attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-LIBRARY-LOCAL-1754/r1"
+  "task": null
 }
