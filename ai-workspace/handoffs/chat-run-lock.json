@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "MAIN-20261213-MANDATE-1762",
+  "acquired_at": "2026-12-13T15:30:49.286Z",
+  "expires_at": "2026-12-13T15:32:49.286Z",
+  "heartbeat_at": "2026-12-13T15:30:49.286Z",
   "last_completed_at": "2026-12-13T15:28:18.716Z",
   "last_summary": "POOL root lifecycle return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1765 transport receipt/root acceptance/READY"
 }
