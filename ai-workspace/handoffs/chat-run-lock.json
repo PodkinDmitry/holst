@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-R3-CENSUS-JOIN",
+  "acquired_at": "2026-12-13T01:18:12.554Z",
+  "expires_at": "2026-12-13T01:21:12.554Z",
+  "heartbeat_at": "2026-12-13T01:18:12.554Z",
   "last_completed_at": "2026-12-13T01:16:28.238Z",
   "last_summary": "POOL E rollback clients claim cycle; inspect journal",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §1582 r3 and census join"
 }
