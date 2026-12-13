@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
+  "acquired_at": "2026-12-13T13:42:34.370Z",
+  "expires_at": "2026-12-13T13:45:34.370Z",
+  "heartbeat_at": "2026-12-13T13:42:34.370Z",
   "last_completed_at": "2026-12-13T13:35:12.168Z",
   "last_summary": "§1699 read evidence and owner Sol 6.1 preference, no product changes",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-SOURCE-1698/r1"
 }
