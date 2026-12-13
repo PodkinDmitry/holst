@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213195603-1856",
+  "acquired_at": "2026-12-13T19:56:03.267Z",
+  "expires_at": "2026-12-13T20:06:03.267Z",
+  "heartbeat_at": "2026-12-13T19:56:03.267Z",
   "last_completed_at": "2026-12-13T19:53:20.053Z",
   "last_summary": "MAIN §1855 actual height20→156; corrected candidate and persistent package staged",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1855 one corrected geometry trial"
 }
