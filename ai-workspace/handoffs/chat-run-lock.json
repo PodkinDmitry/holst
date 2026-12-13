@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2209Z-IDB",
+  "acquired_at": "2026-12-13T16:01:23.703Z",
+  "expires_at": "2026-12-13T16:04:23.703Z",
+  "heartbeat_at": "2026-12-13T16:01:23.703Z",
   "last_completed_at": "2026-12-13T15:58:13.851Z",
   "last_summary": "MAIN §1775 four accepted and ordinary route split",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-SCRATCH-APP-1775/r1"
 }
