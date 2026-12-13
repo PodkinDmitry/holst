@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2226Z-PROFILE-73B1",
-  "acquired_at": "2026-12-13T11:59:22.069Z",
-  "expires_at": "2026-12-13T12:02:22.069Z",
-  "heartbeat_at": "2026-12-13T11:59:22.069Z",
-  "last_completed_at": "2026-12-13T11:58:52.156Z",
-  "last_summary": "POOL gated settle claim; inspect journal receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T11:59:31.804Z",
+  "last_summary": "POOL late semantic claim attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-LATE-SEMANTIC-1657/r1"
+  "task": null
 }
