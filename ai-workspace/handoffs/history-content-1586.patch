@@ -1,0 +1,41 @@
+--- a/startup_lifecycle.py
++++ b/startup_lifecycle.py
+@@ -27,0 +28,36 @@
++
++# §1586: stock non-file, non-data-URL JSON subset; full snapshot projection.
++# Existing independent raw pins and lifecycle remain mandatory.
++def history_content(source,doc):
++    import datetime,math
++    props=('whim','mk222','ly222','font213','fsm','rt221','bf','ctx216','paths223','po223')
++    allowed={'id','name','items','assets','view','createdAt','updatedAt','revision300',*props}
++    N(type(source) is dict and set(source)<=allowed and {'id','name','items','updatedAt','revision300'}<=set(source),'history source fields')
++    N(type(source['name']) is str and type(source['revision300']) is str and bool(source['revision300']) and type(source['updatedAt']) in (int,float) and math.isfinite(source['updatedAt']),'history source metadata')
++    N(type(source['items']) is list and bool(source['items']),'history source items')
++    assets=source.get('assets'); assets={} if assets is None else assets
++    N(type(assets) is dict and all(type(v) is str and not v.lower().startswith('data:') for v in assets.values()),'history asset domain HOLD')
++    # backupSnapshot306 copies all assets, nests nonnull BP223, preserves optional view/metadata.
++    want={k:source[k] for k in ('id','name','items')};want['assets']=assets
++    if 'view' in source:want['view']=source['view']
++    want['props']={k:source[k] for k in props if source.get(k) is not None}
++    for k in ('createdAt','updatedAt','revision300'):
++        if k in source:want[k]=source[k]
++    # External file hydration or data URL validation needs independent raw file evidence.
++    def refs(v,depth=0):
++        N(depth<=64,'history depth')
++        if type(v) is dict:
++            N(not (v.get('type')=='embed' and v.get('kind')=='file'),'history file domain HOLD')
++            if 'asset' in v:
++                N(v['asset'] is None or type(v['asset']) is str,'history asset reference domain HOLD')
++                if v['asset']:N(v['asset'] in assets,'history missing inline asset')
++            for x in v.values():refs(x,depth+1)
++        elif type(v) is list:
++            for x in v:refs(x,depth+1)
++    refs(want['items']);refs(want['props'])
++    N(rc.exact(doc,('format','version','exportedAt','board')) and doc['format']=='holst-board' and type(doc['version']) is int and doc['version']==2,'history export envelope')
++    stamp=doc['exportedAt'];N(type(stamp) is str and bool(re.fullmatch(r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z',stamp)),'history export time')
++    try:datetime.datetime.fromisoformat(stamp[:-1]+'+00:00')
++    except ValueError:raise rc.Reject('history export time') from None
++    N(digest({'present':True,'value':want})==digest({'present':True,'value':doc['board']}),'history full source projection differs')
++
+@@ -122,0 +159 @@
++        history_content(welcome['value'],j)
