@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2209Z-IDB",
-  "acquired_at": "2026-12-13T14:21:15.279Z",
-  "expires_at": "2026-12-13T14:24:15.279Z",
-  "heartbeat_at": "2026-12-13T14:21:15.279Z",
-  "last_completed_at": "2026-12-13T14:19:10.598Z",
-  "last_summary": "MAIN §1734 guarded integration",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T14:21:22.185Z",
+  "last_summary": "POOL session bridge claim attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-SESSION-BRIDGE-1734/r1"
+  "task": null
 }
