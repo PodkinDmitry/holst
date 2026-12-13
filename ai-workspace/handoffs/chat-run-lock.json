@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T02:00:59.301Z",
-  "expires_at": "2026-12-13T02:05:59.301Z",
-  "heartbeat_at": "2026-12-13T02:00:59.301Z",
-  "last_completed_at": "2026-12-13T02:00:34.239Z",
-  "last_summary": "POOL share schema claim attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T02:01:04.884Z",
+  "last_summary": "POOL typed binding return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-VM-INPUT-BIND-1608/r1"
+  "task": null
 }
