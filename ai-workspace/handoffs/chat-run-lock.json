@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-MANDATE-1762",
-  "acquired_at": "2026-12-13T17:01:25.954Z",
-  "expires_at": "2026-12-13T17:03:25.954Z",
-  "heartbeat_at": "2026-12-13T17:01:25.954Z",
-  "last_completed_at": "2026-12-13T16:57:31.318Z",
-  "last_summary": "MAIN §1799 lexical repair run receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T17:01:37.407Z",
+  "last_summary": "MAIN §1800 first-save correction reserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1800 first save correction reserve"
+  "task": null
 }
