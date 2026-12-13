@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-SEAMS",
+  "acquired_at": "2026-12-13T01:56:24.214Z",
+  "expires_at": "2026-12-13T01:59:24.214Z",
+  "heartbeat_at": "2026-12-13T01:56:24.214Z",
   "last_completed_at": "2026-12-13T01:53:14.903Z",
   "last_summary": "MAIN §1608 freeze and returns; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §1609 conditional seams"
 }
