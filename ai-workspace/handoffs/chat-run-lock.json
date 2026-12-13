@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213T1428Z-BRIDGE",
-  "acquired_at": "2026-12-13T14:29:18.981Z",
-  "expires_at": "2026-12-13T14:32:18.981Z",
-  "heartbeat_at": "2026-12-13T14:29:18.981Z",
-  "last_completed_at": "2026-12-13T14:27:54.132Z",
-  "last_summary": "W-LOCAL-CONTROLLER-1734/r1 return verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T14:29:22.242Z",
+  "last_summary": "MAIN merge attempt stopped; inspect journal",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN-W-MERGE-1743"
+  "task": null
 }
