@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-1860-resume-20261213T2111Z",
-  "acquired_at": "2026-12-13T21:13:16.270Z",
-  "expires_at": "2026-12-13T21:18:16.270Z",
-  "heartbeat_at": "2026-12-13T21:13:16.270Z",
-  "last_completed_at": "2026-12-13T20:17:08.042Z",
-  "last_summary": "MAIN §1859 corrected match trial49158521384 started",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T21:13:24.766Z",
+  "last_summary": "MAIN §1860 save fix + NO_CTA incident and next reservation verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1860 resume publication, actual terminal, ATR regression and exact one-shot reservation"
+  "task": null
 }
