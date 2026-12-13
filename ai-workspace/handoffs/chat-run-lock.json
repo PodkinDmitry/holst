@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-QDIAG-1884",
-  "acquired_at": "2026-12-13T22:20:39.272Z",
-  "expires_at": "2026-12-13T22:25:39.272Z",
-  "heartbeat_at": "2026-12-13T22:20:39.272Z",
-  "last_completed_at": "2026-12-13T22:19:09.743Z",
-  "last_summary": "MAIN reserved exact bounded diagnostic effect; no dispatch yet",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T22:20:49.038Z",
+  "last_summary": "MAIN diagnostic effect HEAD_VERIFIED; inspect target before any retry",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN exact one diagnostic ref trigger and FLOW repair"
+  "task": null
 }
