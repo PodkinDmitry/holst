@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2209Z-IDB",
-  "acquired_at": "2026-12-13T15:08:39.502Z",
-  "expires_at": "2026-12-13T15:11:39.502Z",
-  "heartbeat_at": "2026-12-13T15:08:39.502Z",
-  "last_completed_at": "2026-12-13T15:08:12.823Z",
-  "last_summary": "POOL file types return attempt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T15:08:46.405Z",
+  "last_summary": "POOL library local claim attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-LIBRARY-LOCAL-1754/r1"
+  "task": null
 }
