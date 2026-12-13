@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-TABLE-ACCEPT-1933",
+  "acquired_at": "2026-12-13T23:34:44.225Z",
+  "expires_at": "2026-12-13T23:37:44.225Z",
+  "heartbeat_at": "2026-12-13T23:34:44.225Z",
   "last_completed_at": "2026-12-13T23:30:04.336Z",
   "last_summary": "POOL table geometry RETURN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN accept verified conditional table return; preserve actual oracle and resource gate"
 }
