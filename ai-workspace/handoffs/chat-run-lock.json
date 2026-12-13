@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1870-active-receipt",
+  "acquired_at": "2026-12-13T21:40:26.430Z",
+  "expires_at": "2026-12-13T21:45:26.430Z",
+  "heartbeat_at": "2026-12-13T21:40:26.430Z",
   "last_completed_at": "2026-12-13T21:38:50.201Z",
   "last_summary": "MAIN §1869 trial49167303110/job151249715752 started",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1870 active trial observation"
 }
