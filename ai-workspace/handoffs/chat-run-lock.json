@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-DAILY-JOIN-1721",
-  "acquired_at": "2026-12-13T14:03:40.001Z",
-  "expires_at": "2026-12-13T14:06:40.001Z",
-  "heartbeat_at": "2026-12-13T14:03:40.001Z",
-  "last_completed_at": "2026-12-13T14:00:37.800Z",
-  "last_summary": "POOL copy entry return attempt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T14:03:52.430Z",
+  "last_summary": "MAIN §1721 daily candidate",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §1721 daily candidate"
+  "task": null
 }
