@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
+  "acquired_at": "2026-12-13T23:08:55.294Z",
+  "expires_at": "2026-12-13T23:10:55.294Z",
+  "heartbeat_at": "2026-12-13T23:08:55.294Z",
   "last_completed_at": "2026-12-13T23:07:08.200Z",
   "last_summary": "POOL return W-MIX-OUTER-1911/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-ORDER-1917/r1"
 }
