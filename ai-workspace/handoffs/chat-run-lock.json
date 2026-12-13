@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-PASTE-20261213-1710Z",
+  "acquired_at": "2026-12-13T22:41:15.293Z",
+  "expires_at": "2026-12-13T22:43:15.293Z",
+  "heartbeat_at": "2026-12-13T22:41:15.293Z",
   "last_completed_at": "2026-12-13T22:40:28.245Z",
   "last_summary": "POOL claim W-QUEUE-NAV-1898/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-MIX-DRIVER-1898/r1"
 }
