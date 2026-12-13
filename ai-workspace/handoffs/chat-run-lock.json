@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-dea5312149ae41e8-1530-claim",
-  "acquired_at": "2026-12-13T00:17:40.527Z",
-  "expires_at": "2026-12-13T00:22:40.527Z",
-  "heartbeat_at": "2026-12-13T00:17:40.527Z",
-  "last_completed_at": "2026-12-13T00:16:09.221Z",
-  "last_summary": "MAIN child trust integration published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:17:47.550Z",
+  "last_summary": "§1532 C-OUTER-TRANSPORT-1530/r1 RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-OUTER-TRANSPORT-1530/r1"
+  "task": null
 }
