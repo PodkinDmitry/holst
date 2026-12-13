@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2209Z-IDB",
+  "acquired_at": "2026-12-13T02:10:42.139Z",
+  "expires_at": "2026-12-13T02:13:42.139Z",
+  "heartbeat_at": "2026-12-13T02:10:42.139Z",
   "last_completed_at": "2026-12-13T02:10:26.890Z",
   "last_summary": "POOL typed ledger return; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-SHARE-HISTORICAL-DISPOSITION-1624/r1"
 }
