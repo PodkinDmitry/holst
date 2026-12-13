@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0055Z-FRESH-8D42",
-  "acquired_at": "2026-12-13T12:01:58.098Z",
-  "expires_at": "2026-12-13T12:04:58.098Z",
-  "heartbeat_at": "2026-12-13T12:01:58.098Z",
-  "last_completed_at": "2026-12-13T12:00:16.429Z",
-  "last_summary": "POOL old reader claim attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T12:02:04.653Z",
+  "last_summary": "POOL late wire return attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-LATE-WIRE-1657/r1"
+  "task": null
 }
