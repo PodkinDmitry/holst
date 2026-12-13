@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0107Z-SHARE-4C92",
+  "acquired_at": "2026-12-13T01:22:07.018Z",
+  "expires_at": "2026-12-13T01:27:07.018Z",
+  "heartbeat_at": "2026-12-13T01:22:07.018Z",
   "last_completed_at": "2026-12-13T01:20:03.622Z",
   "last_summary": "POOL RUN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-ROLLBACK-CLIENTS-1575/r1"
 }
