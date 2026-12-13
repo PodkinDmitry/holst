@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2209Z-IDB",
-  "acquired_at": "2026-12-13T14:47:55.801Z",
-  "expires_at": "2026-12-13T14:50:55.801Z",
-  "heartbeat_at": "2026-12-13T14:47:55.801Z",
-  "last_completed_at": "2026-12-13T14:47:18.200Z",
-  "last_summary": "POOL W-SOURCE-STAGE return complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T14:48:06.642Z",
+  "last_summary": "POOL startup return attempt complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-STARTUP-IDB-1744/r1"
+  "task": null
 }
