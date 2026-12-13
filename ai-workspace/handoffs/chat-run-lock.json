@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213184956-COMBINED-ADMISSION",
-  "acquired_at": "2026-12-13T18:49:56.444Z",
-  "expires_at": "2026-12-13T18:59:56.444Z",
-  "heartbeat_at": "2026-12-13T18:49:56.444Z",
-  "last_completed_at": "2026-12-13T18:44:09.243Z",
-  "last_summary": "POOL queue-match source-only RETURN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T18:50:05.647Z",
+  "last_summary": "MAIN §1837 source ACCEPT and one PENDING_EFFECT exact target",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "accept exact queue RETURN; publish combined CI pending effect; no launch until verified readback"
+  "task": null
 }
