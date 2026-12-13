@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213192542-VIEW-COALESCE",
-  "acquired_at": "2026-12-13T19:25:42.623Z",
-  "expires_at": "2026-12-13T19:35:42.623Z",
-  "heartbeat_at": "2026-12-13T19:25:42.623Z",
-  "last_completed_at": "2026-12-13T19:20:36.953Z",
-  "last_summary": "MAIN diagnostic effect attempted=true; inspect original receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T19:25:53.085Z",
+  "last_summary": "MAIN §1849 actual diagnostic trace, exact coalescence candidate staged",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1848 terminal trace and exact camera save coalescence candidate"
+  "task": null
 }
