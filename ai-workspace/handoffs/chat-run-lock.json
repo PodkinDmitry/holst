@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0107Z-SHARE-4C92",
+  "acquired_at": "2026-12-13T15:45:33.219Z",
+  "expires_at": "2026-12-13T15:48:33.219Z",
+  "heartbeat_at": "2026-12-13T15:45:33.219Z",
   "last_completed_at": "2026-12-13T15:45:06.936Z",
   "last_summary": "POOL ordinary L2 return attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-EXT-FEEDBACK-1770/r1"
 }
