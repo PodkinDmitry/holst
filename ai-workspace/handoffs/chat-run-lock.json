@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0055Z-FRESH-8D42",
+  "acquired_at": "2026-12-13T01:22:41.488Z",
+  "expires_at": "2026-12-13T01:27:41.488Z",
+  "heartbeat_at": "2026-12-13T01:22:41.488Z",
   "last_completed_at": "2026-12-13T01:22:15.394Z",
   "last_summary": "POOL E rollback client return cycle; inspect journal",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "E-RAW-ROUTE-BIND-1582/r1"
 }
