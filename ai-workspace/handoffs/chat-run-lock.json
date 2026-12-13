@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T15:00:19.554Z",
-  "expires_at": "2026-12-13T15:03:19.554Z",
-  "heartbeat_at": "2026-12-13T15:00:19.554Z",
-  "last_completed_at": "2026-12-13T14:59:43.468Z",
-  "last_summary": "POOL file open return attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T15:00:27.204Z",
+  "last_summary": "POOL W-DAILY-UI-DRIVER return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-DAILY-UI-DRIVER-1749/r1"
+  "task": null
 }
