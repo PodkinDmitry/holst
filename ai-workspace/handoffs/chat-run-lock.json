@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T01:16:20.843Z",
-  "expires_at": "2026-12-13T01:21:20.843Z",
-  "heartbeat_at": "2026-12-13T01:16:20.843Z",
-  "last_completed_at": "2026-12-13T01:16:14.219Z",
-  "last_summary": "POOL actual prior return attempt complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T01:16:28.238Z",
+  "last_summary": "POOL E rollback clients claim cycle; inspect journal",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-ROLLBACK-CLIENTS-1575/r1"
+  "task": null
 }
