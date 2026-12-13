@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1872-compact",
+  "acquired_at": "2026-12-13T21:49:15.716Z",
+  "expires_at": "2026-12-13T21:54:15.716Z",
+  "heartbeat_at": "2026-12-13T21:49:15.716Z",
   "last_completed_at": "2026-12-13T21:48:45.491Z",
   "last_summary": "MAIN §1872 publication incomplete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1872 compact queue diagnosis publication"
 }
