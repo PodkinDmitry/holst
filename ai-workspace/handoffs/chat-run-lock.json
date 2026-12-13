@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261213-VM-WIRE",
-  "acquired_at": "2026-12-13T12:04:58.957Z",
-  "expires_at": "2026-12-13T12:07:58.957Z",
-  "heartbeat_at": "2026-12-13T12:04:58.957Z",
-  "last_completed_at": "2026-12-13T12:04:33.990Z",
-  "last_summary": "POOL full old reader return complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T12:05:09.569Z",
+  "last_summary": "MAIN §1665 Windows and wire receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN §1665 Windows qualification and two returns"
+  "task": null
 }
