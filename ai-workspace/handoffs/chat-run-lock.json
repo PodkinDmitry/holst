@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0055Z-FRESH-8D42",
-  "acquired_at": "2026-12-13T01:23:13.843Z",
-  "expires_at": "2026-12-13T01:28:13.843Z",
-  "heartbeat_at": "2026-12-13T01:23:13.843Z",
-  "last_completed_at": "2026-12-13T01:22:46.860Z",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T01:23:19.324Z",
   "last_summary": "POOL raw route return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-RAW-ROUTE-BIND-1582/r1"
+  "task": null
 }
