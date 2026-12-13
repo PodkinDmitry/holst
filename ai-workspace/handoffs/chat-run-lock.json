@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-OBS-NET-20261213T2157Z",
-  "acquired_at": "2026-12-13T23:23:22.726Z",
-  "expires_at": "2026-12-13T23:25:22.726Z",
-  "heartbeat_at": "2026-12-13T23:23:22.726Z",
-  "last_completed_at": "2026-12-13T23:21:20.868Z",
-  "last_summary": "MAIN §1927 exact fixture-binding guard and conditional geometry work",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T23:23:28.145Z",
+  "last_summary": "POOL return W-MIX-OUTER-FULL-1924/r1 and claim W-MIX-TEXT-BOX-1927/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-MIX-OUTER-FULL-1924/r1"
+  "task": null
 }
