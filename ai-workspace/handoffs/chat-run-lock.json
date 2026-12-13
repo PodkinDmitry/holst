@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0055Z-FRESH-8D42",
-  "acquired_at": "2026-12-13T00:56:04.047Z",
-  "expires_at": "2026-12-13T01:01:04.047Z",
-  "heartbeat_at": "2026-12-13T00:56:04.047Z",
-  "last_completed_at": "2026-12-13T00:55:20.693Z",
-  "last_summary": "§1562 C-FRESH-PRIOR-1558/r1 RUN verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T00:56:09.502Z",
+  "last_summary": "POOL VM ledger claim cycle complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-VM-LEDGER-1558/r1"
+  "task": null
 }
