@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213183946-FINAL-SEAL",
+  "acquired_at": "2026-12-13T18:39:46.382Z",
+  "expires_at": "2026-12-13T18:49:46.382Z",
+  "heartbeat_at": "2026-12-13T18:39:46.382Z",
   "last_completed_at": "2026-12-13T18:38:49.366Z",
   "last_summary": "POOL own RUN interruption observation; no RETURN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "publish outer final receipt validation and ACK actual worker interruption"
 }
