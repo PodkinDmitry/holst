@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0055Z-FRESH-8D42",
-  "acquired_at": "2026-12-13T12:37:09.563Z",
-  "expires_at": "2026-12-13T12:40:09.563Z",
-  "heartbeat_at": "2026-12-13T12:37:09.563Z",
-  "last_completed_at": "2026-12-13T12:36:38.871Z",
-  "last_summary": "POOL full pair wire return complete",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T12:37:16.196Z",
+  "last_summary": "POOL pre effect return attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-PRE-EFFECT-SPLIT-1680/r1"
+  "task": null
 }
