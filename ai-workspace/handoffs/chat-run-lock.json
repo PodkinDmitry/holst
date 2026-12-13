@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0055Z-FRESH-8D42",
+  "acquired_at": "2026-12-13T11:57:55.736Z",
+  "expires_at": "2026-12-13T12:00:55.736Z",
+  "heartbeat_at": "2026-12-13T11:57:55.736Z",
   "last_completed_at": "2026-12-13T11:55:39.705Z",
   "last_summary": "MAIN §1657 night handoff intake",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-LATE-WIRE-1657/r1"
 }
