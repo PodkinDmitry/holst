@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-NO3-1753-MERGE",
+  "acquired_at": "2026-12-13T15:04:41.956Z",
+  "expires_at": "2026-12-13T15:07:41.956Z",
+  "heartbeat_at": "2026-12-13T15:04:41.956Z",
   "last_completed_at": "2026-12-13T15:00:27.204Z",
   "last_summary": "POOL W-DAILY-UI-DRIVER return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN-NO3-MERGE-1754"
 }
