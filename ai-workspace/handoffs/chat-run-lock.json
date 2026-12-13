@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2209Z-IDB",
+  "acquired_at": "2026-12-13T18:15:50.973Z",
+  "expires_at": "2026-12-13T18:18:50.973Z",
+  "heartbeat_at": "2026-12-13T18:15:50.973Z",
   "last_completed_at": "2026-12-13T18:13:40.511Z",
   "last_summary": "POOL return W-RUNTIME-PASTE-1826/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-RUNTIME-SEAL-1826/r1"
 }
