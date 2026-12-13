@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-PASTE-20261213-1710Z",
-  "acquired_at": "2026-12-13T21:57:26.321Z",
-  "expires_at": "2026-12-13T21:59:26.321Z",
-  "heartbeat_at": "2026-12-13T21:57:26.321Z",
-  "last_completed_at": "2026-12-13T21:55:57.979Z",
-  "last_summary": "MAIN exact detached source and outer pin integration verified; no launch",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T21:57:36.171Z",
+  "last_summary": "POOL claim W-QUEUE-PATH-1872/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-QUEUE-PATH-1872/r1"
+  "task": null
 }
