@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-OUTER-BOUND-1931",
+  "acquired_at": "2026-12-13T23:28:51.136Z",
+  "expires_at": "2026-12-13T23:31:51.136Z",
+  "heartbeat_at": "2026-12-13T23:28:51.136Z",
   "last_completed_at": "2026-12-13T23:27:03.884Z",
   "last_summary": "POOL return W-MIX-TEXT-BOX-1927/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN integrate exact corrected outer and accept bounded text/outer returns"
 }
