@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2209Z-IDB",
+  "acquired_at": "2026-12-13T14:25:04.112Z",
+  "expires_at": "2026-12-13T14:28:04.112Z",
+  "heartbeat_at": "2026-12-13T14:25:04.112Z",
   "last_completed_at": "2026-12-13T14:23:21.124Z",
   "last_summary": "W-LOCAL-CONTROLLER-1734/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-SESSION-BRIDGE-1734/r1"
 }
