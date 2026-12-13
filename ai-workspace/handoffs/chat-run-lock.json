@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1863-queue-dispatch",
+  "acquired_at": "2026-12-13T21:24:37.221Z",
+  "expires_at": "2026-12-13T21:29:37.221Z",
+  "heartbeat_at": "2026-12-13T21:24:37.221Z",
   "last_completed_at": "2026-12-13T21:19:48.936Z",
   "last_summary": "MAIN §1862 actual queue click timeout preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1863 exact source correction and two nonoverlapping READY"
 }
