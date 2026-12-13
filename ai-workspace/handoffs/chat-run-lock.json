@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261213-EFFECT-TERMINAL",
+  "acquired_at": "2026-12-13T02:02:34.828Z",
+  "expires_at": "2026-12-13T02:05:34.828Z",
+  "heartbeat_at": "2026-12-13T02:02:34.828Z",
   "last_completed_at": "2026-12-13T02:02:28.504Z",
   "last_summary": "POOL rollback post receipt RETURN verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §1617 effect terminal and typed inputs"
 }
