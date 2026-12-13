@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-dea5312149ae41e8-1558-fresh-return",
+  "acquired_at": "2026-12-13T00:58:04.044Z",
+  "expires_at": "2026-12-13T01:03:04.044Z",
+  "heartbeat_at": "2026-12-13T00:58:04.044Z",
   "last_completed_at": "2026-12-13T00:57:29.248Z",
   "last_summary": "POOL compact fixture return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "C-FRESH-PRIOR-1558/r1"
 }
