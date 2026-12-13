@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0055Z-FRESH-8D42",
-  "acquired_at": "2026-12-13T02:34:38.968Z",
-  "expires_at": "2026-12-13T02:37:38.968Z",
-  "heartbeat_at": "2026-12-13T02:34:38.968Z",
-  "last_completed_at": "2026-12-13T02:34:19.338Z",
-  "last_summary": "E-SHARE-OP-BROWSER-PORT-1646/r1 claim attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T02:34:45.094Z",
+  "last_summary": "POOL old reader return attempt; inspect journal receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "E-HISTORICAL-OLD-READER-1646/r1"
+  "task": null
 }
