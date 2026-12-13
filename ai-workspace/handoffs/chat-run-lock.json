@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0055Z-FRESH-8D42",
+  "acquired_at": "2026-12-13T15:44:59.899Z",
+  "expires_at": "2026-12-13T15:47:59.899Z",
+  "heartbeat_at": "2026-12-13T15:44:59.899Z",
   "last_completed_at": "2026-12-13T15:44:29.778Z",
   "last_summary": "POOL ordinary L2 return attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-ORDINARY-L2-1765/r1"
 }
