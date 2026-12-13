@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0107Z-SHARE-4C92",
-  "acquired_at": "2026-12-13T13:02:31.621Z",
-  "expires_at": "2026-12-13T13:07:31.621Z",
-  "heartbeat_at": "2026-12-13T13:02:31.621Z",
-  "last_completed_at": "2026-12-13T12:57:55.767Z",
-  "last_summary": "MAIN §1695 budget evidence",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-13T13:02:38.782Z",
+  "last_summary": "POOL required settlement return complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "C-SETTLEMENT-REQUIRED-SEAMS-1692/r1"
+  "task": null
 }
