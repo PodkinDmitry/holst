@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-MIX-JOIN-2102",
+  "acquired_at": "2026-12-14T23:36:40.482Z",
+  "expires_at": "2026-12-14T23:38:40.482Z",
+  "heartbeat_at": "2026-12-14T23:36:40.482Z",
   "last_completed_at": "2026-12-14T23:34:57.587Z",
   "last_summary": "§2101 CHECK-W-MIX-READ-2087/r1 RETURN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2102 source join and supply receipt"
 }
