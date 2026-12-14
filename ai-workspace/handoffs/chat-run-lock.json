@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
-  "acquired_at": "2026-12-14T18:29:58.503Z",
-  "expires_at": "2026-12-14T18:31:58.503Z",
-  "heartbeat_at": "2026-12-14T18:29:58.503Z",
-  "last_completed_at": "2026-12-14T18:26:05.561Z",
-  "last_summary": "MAIN accepted destination fence, composed extension source, two READY",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T18:30:06.254Z",
+  "last_summary": "POOL claim W-EXT-QUEUE-FENCE-1999/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-EXT-QUEUE-FENCE-1999/r1"
+  "task": null
 }
