@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261214-CHROME-RESULT-2006",
-  "acquired_at": "2026-12-14T18:43:51.549Z",
-  "expires_at": "2026-12-14T18:46:51.549Z",
-  "heartbeat_at": "2026-12-14T18:43:51.549Z",
-  "last_completed_at": "2026-12-14T18:39:49.036Z",
-  "last_summary": "MAIN reserve metadata-only CI and accept cache",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T18:44:02.346Z",
+  "last_summary": "MAIN actual Chrome /opt blocker and composed extension review",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish actual Chrome path result and integrated queue/cache review"
+  "task": null
 }
