@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-f9f766be98c1494a",
+  "acquired_at": "2026-12-14T00:39:46.091Z",
+  "expires_at": "2026-12-14T00:42:46.091Z",
+  "heartbeat_at": "2026-12-14T00:39:46.091Z",
   "last_completed_at": "2026-12-14T00:39:19.997Z",
   "last_summary": "POOL claim CHECK-W-FILE-IN-1941/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-Z-1941/r1"
 }
