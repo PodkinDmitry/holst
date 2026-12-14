@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T1408Z-COMP-7D3C",
-  "acquired_at": "2026-12-14T00:36:15.243Z",
-  "expires_at": "2026-12-14T00:38:15.243Z",
-  "heartbeat_at": "2026-12-14T00:36:15.243Z",
-  "last_completed_at": "2026-12-14T00:35:58.441Z",
-  "last_summary": "MAIN ordinary candidate publication attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T00:36:21.076Z",
+  "last_summary": "POOL nested file RETURN",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-FILE-IN-1941/r1"
+  "task": null
 }
