@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-OBS-NET-20261213T2157Z",
-  "acquired_at": "2026-12-14T18:01:33.676Z",
-  "expires_at": "2026-12-14T18:03:33.676Z",
-  "heartbeat_at": "2026-12-14T18:01:33.676Z",
-  "last_completed_at": "2026-12-14T17:52:24.038Z",
-  "last_summary": "MAIN seven-root rebind and Chrome metadata review, two returns accepted",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T18:01:41.961Z",
+  "last_summary": "POOL claim W-EXT-INSTALL-FENCE-1993/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-EXT-INSTALL-FENCE-1993/r1"
+  "task": null
 }
