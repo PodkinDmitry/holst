@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "XOD-ASTRA-1979",
-  "acquired_at": "2026-12-14T16:28:24.474Z",
-  "expires_at": "2026-12-14T16:31:24.474Z",
-  "heartbeat_at": "2026-12-14T16:28:24.474Z",
-  "last_completed_at": "2026-12-14T10:08:50.033Z",
-  "last_summary": "§1978 ASTRA · verified exact TO-QUEUE return, 3 READY, DOT DAY 1414 delivery prepared only, no launch or acceptance",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T16:28:29.466Z",
+  "last_summary": "§1979 ASTRA · accepted 3 detached returns, verified dot and combined offline path. 3 independent READY. No product change, runtime acceptance or new launch.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§1979 ASTRA · detached source review, day result and next assignments"
+  "task": null
 }
