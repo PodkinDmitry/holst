@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
+  "acquired_at": "2026-12-14T21:39:37.441Z",
+  "expires_at": "2026-12-14T21:41:37.441Z",
+  "heartbeat_at": "2026-12-14T21:39:37.441Z",
   "last_completed_at": "2026-12-14T21:37:55.386Z",
   "last_summary": "MAIN §2067 F4 union, both returns accepted, two READY",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-RESOLUTION-HEAD-2067/r1"
 }
