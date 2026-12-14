@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261214-MAPS-RESULT-2024",
-  "acquired_at": "2026-12-14T19:49:12.248Z",
-  "expires_at": "2026-12-14T19:52:12.248Z",
-  "heartbeat_at": "2026-12-14T19:49:12.248Z",
-  "last_completed_at": "2026-12-14T19:47:26.121Z",
-  "last_summary": "MAIN renderer maps proof reserve",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T19:49:27.058Z",
+  "last_summary": "MAIN exact renderer legacy root ESRCH",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish exact renderer root read failure"
+  "task": null
 }
