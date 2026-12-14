@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261214-CHROME-METADATA-2003",
+  "acquired_at": "2026-12-14T18:38:05.151Z",
+  "expires_at": "2026-12-14T18:41:05.151Z",
+  "heartbeat_at": "2026-12-14T18:38:05.151Z",
   "last_completed_at": "2026-12-14T18:37:38.043Z",
   "last_summary": "POOL return W-EXT-CACHE-READ-1999/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Reserve one exact metadata-only CI observation before effect"
 }
