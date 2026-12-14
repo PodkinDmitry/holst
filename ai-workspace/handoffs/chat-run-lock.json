@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-OBS-NET-20261213T2157Z",
-  "acquired_at": "2026-12-14T23:49:42.477Z",
-  "expires_at": "2026-12-14T23:51:42.477Z",
-  "heartbeat_at": "2026-12-14T23:49:42.477Z",
-  "last_completed_at": "2026-12-14T23:47:55.750Z",
-  "last_summary": "MAIN §2108 profile source bound",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T23:49:50.947Z",
+  "last_summary": "POOL return W-MIX-DOC-2105/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-MIX-DOC-2105/r1"
+  "task": null
 }
