@@ -93,6 +93,17 @@ def tagged(x,tags):
     parts=[x.split(t+'=',1)[-1].split('|',1)[0] if x.count(t+'=')==1 else '' for t in tags]
     return all(fact(s) for s in parts) and len(set(parts))==len(parts)
 
+def restored_delivery(r,t):
+    # Previously delivered ZIP was inaccessible. This checks the receipt's
+    # structure and its original pin only. MAIN still examines the bytes.
+    if not (r[2]=='HOLD' and t[2]=='RETURN' and t[3]==r[3] and
+            t[3]!='-' and t[3] not in MANAGERS and tagged(t[6],('REOPEN','RECEIPT','CHECK'))):
+        return False
+    why=r[6].split('|',1)[0]
+    pins=re.findall(r'(?i)\bZIP\s+SHA-?256[=: ]*([a-f0-9]{64})\b',why)
+    m=re.fullmatch(r'REOPEN=([a-f0-9]{64}) *\| *RECEIPT=[^|\n]+ *\| *CHECK=[^|\n]+',t[6])
+    return bool(why.startswith('WHY=') and len(pins)==1 and m and m[1]==pins[0].lower())
+
 def free(d):
     return sum(r[2]=='READY' for r in d['cards'])
 
@@ -295,7 +306,8 @@ def validate_change(old, new, actor):
         pull=(main and before in {'OFFER','RUN'} and after=='DONE' and
               tagged(t[6],('RECEIPT','CHECK')) and t[3]!='-' and t[3] not in MANAGERS and
               (before!='RUN' or t[3]==r[3]))
-        need(after in EDGES[before] or pull,'BAD_TRANSITION '+k)
+        recovered=(main and a['route']=='CLOSE' and restored_delivery(r,t))
+        need(after in EDGES[before] or pull or recovered,'BAD_TRANSITION '+k)
         need(t[6]!='-' and t[6]!=r[6], 'FRESH_EVIDENCE '+k)
         if after=='DONE':
             ev=t[6]
