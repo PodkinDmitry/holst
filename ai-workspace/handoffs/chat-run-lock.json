@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
-  "acquired_at": "2026-12-14T21:34:44.856Z",
-  "expires_at": "2026-12-14T21:36:44.856Z",
-  "heartbeat_at": "2026-12-14T21:34:44.856Z",
-  "last_completed_at": "2026-12-14T21:33:52.695Z",
-  "last_summary": "MAIN §2064 F4 continuation, two POOL RUN retained",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T21:34:51.361Z",
+  "last_summary": "POOL return W-FRAME-COPY-2061/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-FRAME-COPY-2061/r1"
+  "task": null
 }
