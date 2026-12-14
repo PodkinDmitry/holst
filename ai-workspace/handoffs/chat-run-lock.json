@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261214-SUPPLY-RESULT-2012",
+  "acquired_at": "2026-12-14T19:07:00.063Z",
+  "expires_at": "2026-12-14T19:10:00.063Z",
+  "heartbeat_at": "2026-12-14T19:07:00.063Z",
   "last_completed_at": "2026-12-14T19:05:23.417Z",
   "last_summary": "MAIN corrected signed supply reserve",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish signed Chrome actual package and tree receipt"
 }
