@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-OBS-NET-20261213T2157Z",
-  "acquired_at": "2026-12-14T00:46:00.491Z",
-  "expires_at": "2026-12-14T00:48:00.491Z",
-  "heartbeat_at": "2026-12-14T00:46:00.491Z",
-  "last_completed_at": "2026-12-14T00:43:39.486Z",
-  "last_summary": "MAIN ordinary route and projector acceptance finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T00:46:09.792Z",
+  "last_summary": "POOL return CHECK-W-READ-MIX-1942/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "CHECK-W-READ-MIX-1942/r1"
+  "task": null
 }
