@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
-  "acquired_at": "2026-12-14T21:31:29.263Z",
-  "expires_at": "2026-12-14T21:33:29.263Z",
-  "heartbeat_at": "2026-12-14T21:31:29.263Z",
-  "last_completed_at": "2026-12-14T21:28:26.822Z",
-  "last_summary": "MAIN §2061 F3 exact file chain, five returns accepted, two READY",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T21:31:36.727Z",
+  "last_summary": "POOL claim W-FRAME-COPY-2061/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-FRAME-COPY-2061/r1"
+  "task": null
 }
