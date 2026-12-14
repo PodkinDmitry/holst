@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
+  "acquired_at": "2026-12-14T22:39:28.139Z",
+  "expires_at": "2026-12-14T22:41:28.139Z",
+  "heartbeat_at": "2026-12-14T22:39:28.139Z",
   "last_completed_at": "2026-12-14T22:38:46.029Z",
   "last_summary": "W-DOC-BIND-2074/r1 return attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-PROFILE-2074/r1"
 }
