@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261214-SEVEN-TRANSPORT-1996",
+  "acquired_at": "2026-12-14T18:10:58.124Z",
+  "expires_at": "2026-12-14T18:13:58.124Z",
+  "heartbeat_at": "2026-12-14T18:10:58.124Z",
   "last_completed_at": "2026-12-14T18:07:44.544Z",
   "last_summary": "POOL return W-EXT-INSTALL-FENCE-1993/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish exact detached transport and accept bounded install-fence return"
 }
