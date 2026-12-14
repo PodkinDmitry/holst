@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-2039-JOIN-20261214",
+  "acquired_at": "2026-12-14T20:29:18.408Z",
+  "expires_at": "2026-12-14T20:34:18.408Z",
+  "heartbeat_at": "2026-12-14T20:29:18.408Z",
   "last_completed_at": "2026-12-14T20:26:45.089Z",
   "last_summary": "POOL return W-ORD-DRIVER-2034/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2039 exact source join and two independent residuals"
 }
