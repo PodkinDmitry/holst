@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-PASTE-20261213-1710Z",
-  "acquired_at": "2026-12-14T00:39:13.422Z",
-  "expires_at": "2026-12-14T00:41:13.422Z",
-  "heartbeat_at": "2026-12-14T00:39:13.422Z",
-  "last_completed_at": "2026-12-14T00:39:07.318Z",
-  "last_summary": "POOL losses RETURN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T00:39:19.997Z",
+  "last_summary": "POOL claim CHECK-W-FILE-IN-1941/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "CHECK-W-FILE-IN-1941/r1"
+  "task": null
 }
