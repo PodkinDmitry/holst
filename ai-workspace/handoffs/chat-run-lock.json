@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261214-SUPPLY-2007",
+  "acquired_at": "2026-12-14T18:52:31.609Z",
+  "expires_at": "2026-12-14T18:55:31.609Z",
+  "heartbeat_at": "2026-12-14T18:52:31.609Z",
   "last_completed_at": "2026-12-14T18:44:02.346Z",
   "last_summary": "MAIN actual Chrome /opt blocker and composed extension review",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Reserve exact signed Chrome public supply observation"
 }
