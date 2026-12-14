@@ -1,13 +1,12 @@
 {
   "schema": 1,
-  "state": "held",
-  "owner": "MAIN-20261214-ORD-JOIN-2034",
+  "state": "idle",
+  "owner": null,
   "acquired_at": null,
-  "expires_at": "2026-12-14T20:22:23.360Z",
+  "expires_at": null,
   "heartbeat_at": null,
-  "last_completed_at": "2026-12-14T20:13:30.182Z",
-  "last_summary": "POOL return W-ORD-RUNNER-2029/r1",
+  "last_completed_at": "2026-12-14T20:19:40.432Z",
+  "last_summary": "MAIN §2034 source join publication attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "2034 exact joined source publication",
-  "started_at": "2026-12-14T20:19:23.360Z"
+  "task": null
 }
