@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-F4-CONSUMER-2064",
-  "acquired_at": "2026-12-14T21:33:46.312Z",
-  "expires_at": "2026-12-14T21:38:46.312Z",
-  "heartbeat_at": "2026-12-14T21:33:46.312Z",
-  "last_completed_at": "2026-12-14T21:32:01.095Z",
-  "last_summary": "POOL claim W-CONFLICT-CHOICE-2061/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T21:33:52.695Z",
+  "last_summary": "MAIN §2064 F4 continuation, two POOL RUN retained",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2064 F4 actual continuation and integration seam"
+  "task": null
 }
