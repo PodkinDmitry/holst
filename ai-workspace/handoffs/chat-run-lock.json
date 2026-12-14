@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
+  "acquired_at": "2026-12-14T22:36:58.940Z",
+  "expires_at": "2026-12-14T22:38:58.940Z",
+  "heartbeat_at": "2026-12-14T22:36:58.940Z",
   "last_completed_at": "2026-12-14T22:36:51.806Z",
   "last_summary": "POOL return W-FX-SUPPLY-2074/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-DESK-2074/r1"
 }
