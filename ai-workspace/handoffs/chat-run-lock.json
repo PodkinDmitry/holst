@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
-  "acquired_at": "2026-12-14T21:21:27.373Z",
-  "expires_at": "2026-12-14T21:23:27.373Z",
-  "heartbeat_at": "2026-12-14T21:21:27.373Z",
-  "last_completed_at": "2026-12-14T21:15:11.101Z",
-  "last_summary": "ASTRA §2050 · recovered FLOW, verified synthetic file round trip, MAIN + 5 READY. App 0/2, no Chrome, R separate.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T21:21:34.149Z",
+  "last_summary": "POOL claim W-RESUME-2050/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-RESUME-2050/r1"
+  "task": null
 }
