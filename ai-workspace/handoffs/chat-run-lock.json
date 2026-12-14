@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
+  "acquired_at": "2026-12-14T20:38:29.028Z",
+  "expires_at": "2026-12-14T20:40:29.028Z",
+  "heartbeat_at": "2026-12-14T20:38:29.028Z",
   "last_completed_at": "2026-12-14T20:38:25.311Z",
   "last_summary": "POOL return W-ORD-LOADER-CUT-2039/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-ORD-LOADER-FENCE-2039/r1"
 }
