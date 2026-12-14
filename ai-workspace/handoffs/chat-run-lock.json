@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-MIX-PROFILE-2108",
+  "acquired_at": "2026-12-14T23:47:49.150Z",
+  "expires_at": "2026-12-14T23:49:49.150Z",
+  "heartbeat_at": "2026-12-14T23:47:49.150Z",
   "last_completed_at": "2026-12-14T23:46:24.864Z",
   "last_summary": "POOL claim W-MIX-DOC-2105/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2108 mixed profile source binding"
 }
