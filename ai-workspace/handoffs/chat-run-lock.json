@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-2039-JOIN-RETRY-20261214",
-  "acquired_at": "2026-12-14T20:31:30.589Z",
-  "expires_at": "2026-12-14T20:36:30.589Z",
-  "heartbeat_at": "2026-12-14T20:31:30.589Z",
-  "last_completed_at": "2026-12-14T20:29:25.951Z",
-  "last_summary": "MAIN §2039 not published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T20:31:37.635Z",
+  "last_summary": "MAIN §2039 source join, 2 READY",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2039 source join and residuals"
+  "task": null
 }
