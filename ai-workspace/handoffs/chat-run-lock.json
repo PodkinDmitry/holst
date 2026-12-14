@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261214-QT-SOURCE-2015",
+  "acquired_at": "2026-12-14T19:14:29.900Z",
+  "expires_at": "2026-12-14T19:17:29.900Z",
+  "heartbeat_at": "2026-12-14T19:14:29.900Z",
   "last_completed_at": "2026-12-14T19:12:36.264Z",
   "last_summary": "MAIN actual system dependency census Qt HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish release-matched Qt optionality source evidence"
 }
