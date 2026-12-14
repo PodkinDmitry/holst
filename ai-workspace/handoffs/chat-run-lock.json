@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
+  "acquired_at": "2026-12-14T20:48:23.176Z",
+  "expires_at": "2026-12-14T20:50:23.176Z",
+  "heartbeat_at": "2026-12-14T20:48:23.176Z",
   "last_completed_at": "2026-12-14T20:46:06.287Z",
   "last_summary": "MAIN §2044 exact detached delivery, 2 READY",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-ORD-LOADER-EQUIV-2044/r1"
 }
