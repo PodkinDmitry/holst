@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
-  "acquired_at": "2026-12-14T18:12:41.062Z",
-  "expires_at": "2026-12-14T18:14:41.062Z",
-  "heartbeat_at": "2026-12-14T18:12:41.062Z",
-  "last_completed_at": "2026-12-14T18:11:04.285Z",
-  "last_summary": "MAIN exact detached seven transport and source-only install fence",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T18:12:48.395Z",
+  "last_summary": "POOL return W-EXT-DEST-FENCE-1993/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-EXT-DEST-FENCE-1993/r1"
+  "task": null
 }
