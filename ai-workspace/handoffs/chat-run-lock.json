@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1943-UNIFIED",
+  "acquired_at": "2026-12-14T00:24:12.221Z",
+  "expires_at": "2026-12-14T00:26:12.221Z",
+  "heartbeat_at": "2026-12-14T00:24:12.221Z",
   "last_completed_at": "2026-12-14T00:23:19.105Z",
   "last_summary": "MAIN §1942 exact delivery and unified trial reservation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1943 reserve unified oracle trial"
 }
