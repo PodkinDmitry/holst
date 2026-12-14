@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261214-ORDINARY-1945",
-  "acquired_at": "2026-12-14T00:35:52.498Z",
-  "expires_at": "2026-12-14T00:39:52.498Z",
-  "heartbeat_at": "2026-12-14T00:35:52.498Z",
-  "last_completed_at": "2026-12-14T00:35:28.706Z",
-  "last_summary": "POOL W-GROUP-Z-1941/r1 claim verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T00:35:58.441Z",
+  "last_summary": "MAIN ordinary candidate publication attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish verified detached mixed ordinary candidate from §1945; preserve POOL assignments"
+  "task": null
 }
