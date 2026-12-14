@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
-  "acquired_at": "2026-12-14T17:43:04.489Z",
-  "expires_at": "2026-12-14T17:45:04.489Z",
-  "heartbeat_at": "2026-12-14T17:43:04.489Z",
-  "last_completed_at": "2026-12-14T17:22:38.291Z",
-  "last_summary": "MAIN detached R merge and scoped return acceptance",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T17:43:11.637Z",
+  "last_summary": "POOL claim W-ORDINARY-TWOASSET-1988/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-ORDINARY-TWOASSET-1988/r1"
+  "task": null
 }
