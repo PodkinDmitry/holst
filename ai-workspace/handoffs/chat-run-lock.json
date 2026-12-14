@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-CENTER-20261214T2356Z",
-  "acquired_at": "2026-12-14T23:58:52.942Z",
-  "expires_at": "2026-12-15T00:00:52.942Z",
-  "heartbeat_at": "2026-12-14T23:58:52.942Z",
-  "last_completed_at": "2026-12-14T23:58:41.213Z",
-  "last_summary": "W-PASTE-CENTER-2110/r1 return attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T23:58:58.441Z",
+  "last_summary": "W-PACK-NEXT-2110/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-PACK-NEXT-2110/r1"
+  "task": null
 }
