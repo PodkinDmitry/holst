@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-JS-2095",
-  "acquired_at": "2026-12-14T23:31:36.626Z",
-  "expires_at": "2026-12-14T23:33:36.626Z",
-  "heartbeat_at": "2026-12-14T23:31:36.626Z",
-  "last_completed_at": "2026-12-14T23:30:43.617Z",
-  "last_summary": "POOL return W-MIX-JS-2087/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T23:31:49.858Z",
+  "last_summary": "MAIN §2095 lexical return accepted",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2095 lexical return"
+  "task": null
 }
