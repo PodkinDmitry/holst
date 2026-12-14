@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-PASTE-20261213-1710Z",
-  "acquired_at": "2026-12-14T22:35:07.634Z",
-  "expires_at": "2026-12-14T22:37:07.634Z",
-  "heartbeat_at": "2026-12-14T22:35:07.634Z",
-  "last_completed_at": "2026-12-14T22:30:15.747Z",
-  "last_summary": "ASTRA §2074 · R host and first save path, §2073 archived, five READY, 0/2. No launch.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T22:35:16.386Z",
+  "last_summary": "POOL claim W-FX-SUPPLY-2074/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-FX-SUPPLY-2074/r1"
+  "task": null
 }
