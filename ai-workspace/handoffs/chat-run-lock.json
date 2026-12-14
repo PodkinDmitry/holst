@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-PASTE-20261213-1710Z",
+  "acquired_at": "2026-12-14T17:03:22.067Z",
+  "expires_at": "2026-12-14T17:05:22.067Z",
+  "heartbeat_at": "2026-12-14T17:03:22.067Z",
   "last_completed_at": "2026-12-14T17:02:13.385Z",
   "last_summary": "POOL return W-EXT-BIND-1978/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "CHECK-W-R-BUNDLE-1978/r1"
 }
