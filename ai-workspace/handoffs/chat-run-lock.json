@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-OPENID-20261214T2329Z",
-  "acquired_at": "2026-12-14T23:58:07.356Z",
-  "expires_at": "2026-12-15T00:00:07.356Z",
-  "heartbeat_at": "2026-12-14T23:58:07.356Z",
-  "last_completed_at": "2026-12-14T23:56:34.735Z",
-  "last_summary": "W-PASTE-CENTER-2110/r1 claim attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T23:58:32.479Z",
+  "last_summary": "§2116 W-MATCH-SOURCE-2110/r1 RETURN + next RUN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-MATCH-SOURCE-2110/r1"
+  "task": null
 }
