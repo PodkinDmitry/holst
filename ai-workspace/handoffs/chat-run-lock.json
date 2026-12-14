@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261214-ZYGOTE-RESULT-2022",
-  "acquired_at": "2026-12-14T19:41:45.846Z",
-  "expires_at": "2026-12-14T19:44:45.846Z",
-  "heartbeat_at": "2026-12-14T19:41:45.846Z",
-  "last_completed_at": "2026-12-14T19:39:27.359Z",
-  "last_summary": "MAIN native zygote scope observer reserve",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T19:41:58.525Z",
+  "last_summary": "MAIN actual zygote scope PASS renderer witness HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish verified native zygote and renderer witness collection HOLD"
+  "task": null
 }
