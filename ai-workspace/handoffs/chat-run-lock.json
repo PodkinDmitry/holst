@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-OBS-NET-20261213T2157Z",
-  "acquired_at": "2026-12-14T21:21:42.037Z",
-  "expires_at": "2026-12-14T21:23:42.037Z",
-  "heartbeat_at": "2026-12-14T21:21:42.037Z",
-  "last_completed_at": "2026-12-14T21:21:34.149Z",
-  "last_summary": "POOL claim W-RESUME-2050/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T21:21:49.144Z",
+  "last_summary": "POOL claim W-FRAME-2050/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-FRAME-2050/r1"
+  "task": null
 }
