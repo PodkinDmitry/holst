@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261214-EXT-COMPOSE-1998",
-  "acquired_at": "2026-12-14T18:25:54.793Z",
-  "expires_at": "2026-12-14T18:28:54.793Z",
-  "heartbeat_at": "2026-12-14T18:25:54.793Z",
-  "last_completed_at": "2026-12-14T18:12:48.395Z",
-  "last_summary": "POOL return W-EXT-DEST-FENCE-1993/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T18:26:05.561Z",
+  "last_summary": "MAIN accepted destination fence, composed extension source, two READY",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Accept DEST-FENCE, publish exact composition and two independent residuals"
+  "task": null
 }
