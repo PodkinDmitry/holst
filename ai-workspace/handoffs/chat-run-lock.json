@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261212T2227Z-BINARY",
+  "acquired_at": "2026-12-14T22:38:36.005Z",
+  "expires_at": "2026-12-14T22:40:36.005Z",
+  "heartbeat_at": "2026-12-14T22:38:36.005Z",
   "last_completed_at": "2026-12-14T22:38:28.647Z",
   "last_summary": "MAIN §2081 R exact source verified; supply HOLD, other tasks retained",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-DOC-BIND-2074/r1"
 }
