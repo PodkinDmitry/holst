@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OBS-NET-20261213T2157Z",
+  "acquired_at": "2026-12-14T20:33:53.788Z",
+  "expires_at": "2026-12-14T20:35:53.788Z",
+  "heartbeat_at": "2026-12-14T20:33:53.788Z",
   "last_completed_at": "2026-12-14T20:33:31.079Z",
   "last_summary": "POOL claim W-ORD-LOADER-FENCE-2039/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-ORD-LOADER-CUT-2039/r1"
 }
