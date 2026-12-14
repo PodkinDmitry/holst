@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261214-INERT-PASS-2028",
-  "acquired_at": "2026-12-14T19:57:44.703Z",
-  "expires_at": "2026-12-14T20:00:44.703Z",
-  "heartbeat_at": "2026-12-14T19:57:44.703Z",
-  "last_completed_at": "2026-12-14T19:56:02.093Z",
-  "last_summary": "MAIN diagnostic log correction reserve",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T19:57:58.088Z",
+  "last_summary": "MAIN actual full inert protected Chrome witness PASS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish actual inert sandbox witness and advance ordinary transport"
+  "task": null
 }
