@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2227Z-BINARY",
-  "acquired_at": "2026-12-14T23:59:34.794Z",
-  "expires_at": "2026-12-15T00:01:34.794Z",
-  "heartbeat_at": "2026-12-14T23:59:34.794Z",
-  "last_completed_at": "2026-12-14T23:59:09.206Z",
-  "last_summary": "MAIN mixed controller joined",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T23:59:45.124Z",
+  "last_summary": "W-PASTE-PICK-2110/r1 return attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-PASTE-PICK-2110/r1"
+  "task": null
 }
