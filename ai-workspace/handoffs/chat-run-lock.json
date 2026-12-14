@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-OBS-NET-20261213T2157Z",
-  "acquired_at": "2026-12-14T18:30:35.677Z",
-  "expires_at": "2026-12-14T18:32:35.677Z",
-  "heartbeat_at": "2026-12-14T18:30:35.677Z",
-  "last_completed_at": "2026-12-14T18:30:31.639Z",
-  "last_summary": "MAIN USER budget frequency change and receipt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T18:30:42.805Z",
+  "last_summary": "POOL claim W-EXT-CACHE-READ-1999/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-EXT-CACHE-READ-1999/r1"
+  "task": null
 }
