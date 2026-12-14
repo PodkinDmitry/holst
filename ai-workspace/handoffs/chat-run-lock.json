@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T1408Z-COMP-7D3C",
+  "acquired_at": "2026-12-14T00:41:39.399Z",
+  "expires_at": "2026-12-14T00:43:39.399Z",
+  "heartbeat_at": "2026-12-14T00:41:39.399Z",
   "last_completed_at": "2026-12-14T00:41:19.376Z",
   "last_summary": "POOL claim CHECK-W-READ-MIX-1942/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "CHECK-W-PNG-1941/r1"
 }
