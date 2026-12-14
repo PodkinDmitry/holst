@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "XOD-ASTRA-NIGHT-14-1942",
-  "acquired_at": "2026-12-14T00:22:22.889Z",
-  "expires_at": "2026-12-14T00:25:22.889Z",
-  "heartbeat_at": "2026-12-14T00:22:22.889Z",
-  "last_completed_at": "2026-12-14T00:20:12.204Z",
-  "last_summary": "ASTRA §1941 POOL eight ready; dot plan only, no activation",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T00:22:22.889Z",
+  "last_summary": "ASTRA §1942 mixed connector receipt mismatch, protect ordinary path",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Reopen independent daily work & prepare DOT NIGHT §1942; canon only"
+  "task": null
 }
