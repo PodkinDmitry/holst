@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-DUAL-LIFECYCLE-2073",
+  "acquired_at": "2026-12-14T21:46:50.589Z",
+  "expires_at": "2026-12-14T21:51:50.589Z",
+  "heartbeat_at": "2026-12-14T21:46:50.589Z",
   "last_completed_at": "2026-12-14T21:43:18.064Z",
   "last_summary": "POOL return W-COPY-RESUME-2067/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2073 accept both file lifecycles and archive"
 }
