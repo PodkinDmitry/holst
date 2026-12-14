@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-OPENID-20261214T2329Z",
-  "acquired_at": "2026-12-14T23:33:52.602Z",
-  "expires_at": "2026-12-14T23:35:52.602Z",
-  "heartbeat_at": "2026-12-14T23:33:52.602Z",
-  "last_completed_at": "2026-12-14T23:33:18.374Z",
-  "last_summary": "W-QUEUE-STATE-2087/r1 return attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T23:33:58.068Z",
+  "last_summary": "§2100 CHECK-W-MIX-READ-2087/r1 RUN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "CHECK-W-MIX-READ-2087/r1"
+  "task": null
 }
