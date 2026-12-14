@@ -6,7 +6,7 @@
   "expires_at": null,
   "heartbeat_at": null,
   "last_completed_at": "2026-12-14T21:42:33.257Z",
-  "last_summary": "MAIN §2070 not published",
+  "last_summary": "MAIN §2070 published; subsequent journal readback confirms section and retained RUNs; initial exact write receipt mismatch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
   "task": null
 }
