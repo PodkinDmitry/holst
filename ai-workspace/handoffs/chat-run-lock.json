@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261214-LIBRARY-2013",
+  "acquired_at": "2026-12-14T19:10:54.906Z",
+  "expires_at": "2026-12-14T19:13:54.906Z",
+  "heartbeat_at": "2026-12-14T19:10:54.906Z",
   "last_completed_at": "2026-12-14T19:07:11.357Z",
   "last_summary": "MAIN actual signed Chrome package and protected tree PASS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Reserve read-only exact system library census"
 }
