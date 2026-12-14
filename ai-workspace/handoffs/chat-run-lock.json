@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261214-R-MERGE-1987",
+  "acquired_at": "2026-12-14T17:22:31.407Z",
+  "expires_at": "2026-12-14T17:25:31.407Z",
+  "heartbeat_at": "2026-12-14T17:22:31.407Z",
   "last_completed_at": "2026-12-14T17:06:10.721Z",
   "last_summary": "POOL return CHECK-W-R-BUNDLE-1978/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Accept verified returns and publish detached R merge, two independent daily-path slices"
 }
