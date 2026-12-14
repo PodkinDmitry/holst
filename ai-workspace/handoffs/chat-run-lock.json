@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "XOD-ASTRA-2074-MXNUIRI7",
-  "acquired_at": "2026-12-14T22:30:13.183Z",
-  "expires_at": "2026-12-14T22:34:13.183Z",
-  "heartbeat_at": "2026-12-14T22:30:13.183Z",
-  "last_completed_at": "2026-12-14T21:47:00.906Z",
-  "last_summary": "MAIN §2073 accepted both file lifecycles, exact join, WAIT actual route",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T22:30:15.747Z",
+  "last_summary": "ASTRA §2074 · R host and first save path, §2073 archived, five READY, 0/2. No launch.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish §2074 strategy and five independent slots, preserve §2073 exactly"
+  "task": null
 }
