@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-R-ADMISSION-2081",
-  "acquired_at": "2026-12-14T22:38:22.168Z",
-  "expires_at": "2026-12-14T22:43:22.168Z",
-  "heartbeat_at": "2026-12-14T22:38:22.168Z",
-  "last_completed_at": "2026-12-14T22:37:06.884Z",
-  "last_summary": "POOL claim W-DESK-2074/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T22:38:28.647Z",
+  "last_summary": "MAIN §2081 R exact source verified; supply HOLD, other tasks retained",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "R exact source and provider disposition §2081"
+  "task": null
 }
