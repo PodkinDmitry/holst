@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-PASTE-20261213-1710Z",
+  "acquired_at": "2026-12-14T23:28:36.955Z",
+  "expires_at": "2026-12-14T23:30:36.955Z",
+  "heartbeat_at": "2026-12-14T23:28:36.955Z",
   "last_completed_at": "2026-12-14T23:24:37.163Z",
   "last_summary": "ASTRA §2087 · supply HOLD isolated, 5 READY for Whimsical and opening. No launch.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-MIX-JS-2087/r1"
 }
