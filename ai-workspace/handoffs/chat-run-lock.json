@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261214-CHILD-2019",
-  "acquired_at": "2026-12-14T19:33:54.229Z",
-  "expires_at": "2026-12-14T19:36:54.229Z",
-  "heartbeat_at": "2026-12-14T19:33:54.229Z",
-  "last_completed_at": "2026-12-14T19:29:33.352Z",
-  "last_summary": "MAIN actual protected Chrome boot and child isolation HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T19:34:02.630Z",
+  "last_summary": "MAIN child isolation observation reserve",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Reserve exact child isolation observation"
+  "task": null
 }
