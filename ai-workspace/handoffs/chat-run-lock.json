@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261214-INERT-RESULT-2018",
+  "acquired_at": "2026-12-14T19:29:22.866Z",
+  "expires_at": "2026-12-14T19:32:22.866Z",
+  "heartbeat_at": "2026-12-14T19:29:22.866Z",
   "last_completed_at": "2026-12-14T19:26:14.604Z",
   "last_summary": "MAIN exact Qt per-ELF proof and corrected inert reserve",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Publish actual protected Chrome startup and child observation HOLD"
 }
