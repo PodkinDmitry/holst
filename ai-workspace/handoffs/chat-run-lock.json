@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-PASTE-20261213-1710Z",
+  "acquired_at": "2026-12-14T00:37:04.925Z",
+  "expires_at": "2026-12-14T00:39:04.925Z",
+  "heartbeat_at": "2026-12-14T00:37:04.925Z",
   "last_completed_at": "2026-12-14T00:36:53.954Z",
   "last_summary": "POOL claim W-LOSSES",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-PNG-1941/r1"
 }
