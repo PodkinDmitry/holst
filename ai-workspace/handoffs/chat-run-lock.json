@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261214-RENDERER-MAPS-2023",
+  "acquired_at": "2026-12-14T19:47:16.406Z",
+  "expires_at": "2026-12-14T19:50:16.406Z",
+  "heartbeat_at": "2026-12-14T19:47:16.406Z",
   "last_completed_at": "2026-12-14T19:41:58.525Z",
   "last_summary": "MAIN actual zygote scope PASS renderer witness HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Reserve kernel backed renderer maps proof"
 }
