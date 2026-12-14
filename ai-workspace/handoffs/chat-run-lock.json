@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "XOD-ASTRA-2050-MXNRU1VP",
-  "acquired_at": "2026-12-14T21:15:00.997Z",
-  "expires_at": "2026-12-14T21:19:00.997Z",
-  "heartbeat_at": "2026-12-14T21:15:00.997Z",
-  "last_completed_at": "2026-12-14T20:54:42.197Z",
-  "last_summary": "MAIN §2049 both reviews accepted, ASTRA decision required",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T21:15:11.101Z",
+  "last_summary": "ASTRA §2050 · recovered FLOW, verified synthetic file round trip, MAIN + 5 READY. App 0/2, no Chrome, R separate.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD §2050 · recover exact FLOW, deliver file route and release to MAIN"
+  "task": null
 }
