@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-20261214-BUDGET-CADENCE",
+  "acquired_at": "2026-12-14T18:30:27.469Z",
+  "expires_at": "2026-12-14T18:33:27.469Z",
+  "heartbeat_at": "2026-12-14T18:30:27.469Z",
   "last_completed_at": "2026-12-14T18:30:06.254Z",
   "last_summary": "POOL claim W-EXT-QUEUE-FENCE-1999/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "USER budget verification cadence x10 and actual Overview receipt"
 }
