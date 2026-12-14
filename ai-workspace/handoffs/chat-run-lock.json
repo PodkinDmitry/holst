@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-2044-DETACHED-RETRY-20261214",
+  "acquired_at": "2026-12-14T20:45:57.941Z",
+  "expires_at": "2026-12-14T20:50:57.941Z",
+  "heartbeat_at": "2026-12-14T20:45:57.941Z",
   "last_completed_at": "2026-12-14T20:45:31.299Z",
   "last_summary": "MAIN §2044 not published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2044 verified detached delivery and acceptance"
 }
