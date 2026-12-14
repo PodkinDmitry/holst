@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
+  "acquired_at": "2026-12-14T22:41:00.973Z",
+  "expires_at": "2026-12-14T22:43:00.973Z",
+  "heartbeat_at": "2026-12-14T22:41:00.973Z",
   "last_completed_at": "2026-12-14T22:40:45.515Z",
   "last_summary": "POOL §2084 FX-OBS numbering correction verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-DESK-2074/r1"
 }
