@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OBS-NET-20261213T2157Z",
+  "acquired_at": "2026-12-14T18:37:27.420Z",
+  "expires_at": "2026-12-14T18:39:27.420Z",
+  "heartbeat_at": "2026-12-14T18:37:27.420Z",
   "last_completed_at": "2026-12-14T18:31:40.731Z",
   "last_summary": "MAIN USER budget cadence and receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-EXT-CACHE-READ-1999/r1"
 }
