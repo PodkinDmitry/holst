@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-PASTE-20261213-1710Z",
+  "acquired_at": "2026-12-14T16:57:37.247Z",
+  "expires_at": "2026-12-14T16:59:37.247Z",
+  "heartbeat_at": "2026-12-14T16:57:37.247Z",
   "last_completed_at": "2026-12-14T16:28:29.466Z",
   "last_summary": "§1979 ASTRA · accepted 3 detached returns, verified dot and combined offline path. 3 independent READY. No product change, runtime acceptance or new launch.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-EXT-BIND-1978/r1"
 }
