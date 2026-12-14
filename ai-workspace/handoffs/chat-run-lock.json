@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-DERIVED-BIND-2105",
-  "acquired_at": "2026-12-14T23:43:25.674Z",
-  "expires_at": "2026-12-14T23:45:25.674Z",
-  "heartbeat_at": "2026-12-14T23:43:25.674Z",
-  "last_completed_at": "2026-12-14T23:40:14.644Z",
-  "last_summary": "§2104 W-UI-PACK-2102/r1 RETURN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T23:43:36.802Z",
+  "last_summary": "MAIN §2105 derivative bound",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2105 derivative bind"
+  "task": null
 }
