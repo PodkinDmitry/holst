@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OBS-NET-20261213T2157Z",
+  "acquired_at": "2026-12-14T22:40:37.699Z",
+  "expires_at": "2026-12-14T22:42:37.699Z",
+  "heartbeat_at": "2026-12-14T22:40:37.699Z",
   "last_completed_at": "2026-12-14T22:40:09.732Z",
   "last_summary": "POOL return W-FX-OBS-2074/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-FX-OBS-2074/r1"
 }
