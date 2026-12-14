@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
-  "acquired_at": "2026-12-14T21:22:18.253Z",
-  "expires_at": "2026-12-14T21:25:18.253Z",
-  "heartbeat_at": "2026-12-14T21:22:18.253Z",
-  "last_completed_at": "2026-12-14T21:22:15.772Z",
-  "last_summary": "W-DIFF-2050/r1 claim attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T21:22:25.216Z",
+  "last_summary": "POOL claim W-LINK-2050/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-LINK-2050/r1"
+  "task": null
 }
