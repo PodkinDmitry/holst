@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "XOD-ASTRA-NIGHT-14-1941",
-  "acquired_at": "2026-12-14T00:20:12.204Z",
-  "expires_at": "2026-12-14T00:23:12.205Z",
-  "heartbeat_at": "2026-12-14T00:20:12.204Z",
-  "last_completed_at": "2026-12-14T00:14:32.887Z",
-  "last_summary": "MAIN §1940 unified pretrial and oracle source package",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T00:20:12.204Z",
+  "last_summary": "ASTRA §1941 POOL eight ready; dot plan only, no activation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Reopen independent daily work & prepare DOT NIGHT §1941; canon only"
+  "task": null
 }

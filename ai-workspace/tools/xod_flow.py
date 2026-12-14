@@ -191,6 +191,19 @@ def manager_change(i,b,j,a,actor):
             audit(j,a,True)
         return
     audit(j,a,True)
+    # §1941. One local blocker must not make every deliverable serial.
+    # Preserve historical reads and worker returns. This is a presence check,
+    # not a judgment about the evidence. Never manufacture a READY or proof.
+    if j>=1941 and a['split']=='SERIAL' and a['gate']['mode']!='END':
+        fields=('IN=', 'EDIT=', 'SAVE=', 'BUILD=')
+        proof={}
+        for line in a['gate']['thin']:
+            k,sep,body=line.strip().partition('=')
+            if sep and k+'=' in fields:
+                proof[k]=body
+        need(len(proof)==4 and all(fact(v) for v in proof.values()) and
+             len({sober([v]) for v in proof.values()})==4,
+             'SERIAL_SCOPE: thin IN= EDIT= SAVE= BUILD=; each independent result or blocker, see AGENTS')
     if pending(a):
         # Do not force one very large merge. Each decision must reduce the intake
         # queue or record a distinct actual effect. A policy-only edit preserves it.
