@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261214-CHROME-METADATA-RESERVE",
-  "acquired_at": "2026-12-14T18:39:41.863Z",
-  "expires_at": "2026-12-14T18:42:41.863Z",
-  "heartbeat_at": "2026-12-14T18:39:41.863Z",
-  "last_completed_at": "2026-12-14T18:38:51.809Z",
-  "last_summary": "POOL return W-EXT-QUEUE-FENCE-1999/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T18:39:49.036Z",
+  "last_summary": "MAIN reserve metadata-only CI and accept cache",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Reserve exact one-minute metadata observation and accept cache return"
+  "task": null
 }
