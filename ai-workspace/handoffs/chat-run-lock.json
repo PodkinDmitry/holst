@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-OBS-NET-20261213T2157Z",
-  "acquired_at": "2026-12-14T20:52:40.265Z",
-  "expires_at": "2026-12-14T20:54:40.265Z",
-  "heartbeat_at": "2026-12-14T20:52:40.265Z",
-  "last_completed_at": "2026-12-14T20:51:52.682Z",
-  "last_summary": "POOL return W-ORD-LOADER-EQUIV-2044/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T20:52:51.866Z",
+  "last_summary": "POOL return W-ORD-GRANT-BIND-2044/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-ORD-GRANT-BIND-2044/r1"
+  "task": null
 }
