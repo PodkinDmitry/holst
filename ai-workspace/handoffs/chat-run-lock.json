@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-R-JOIN-2086",
+  "acquired_at": "2026-12-14T22:45:05.594Z",
+  "expires_at": "2026-12-14T22:50:05.594Z",
+  "heartbeat_at": "2026-12-14T22:45:05.594Z",
   "last_completed_at": "2026-12-14T22:41:08.628Z",
   "last_summary": "POOL return W-DESK-2074/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2086 four return acceptances and exact R source join"
 }
