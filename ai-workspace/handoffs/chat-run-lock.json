@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-SUPPLY-2087",
-  "acquired_at": "2026-12-14T23:30:23.019Z",
-  "expires_at": "2026-12-14T23:32:23.019Z",
-  "heartbeat_at": "2026-12-14T23:30:23.019Z",
-  "last_completed_at": "2026-12-14T23:30:15.294Z",
-  "last_summary": "W-QUEUE-STATE-2087/r1 claim attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T23:30:29.604Z",
+  "last_summary": "MAIN supply intent recorded",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2093 supply intent"
+  "task": null
 }
