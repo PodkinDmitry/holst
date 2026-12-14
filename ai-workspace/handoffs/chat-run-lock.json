@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
+  "acquired_at": "2026-12-14T20:51:45.482Z",
+  "expires_at": "2026-12-14T20:53:45.482Z",
+  "heartbeat_at": "2026-12-14T20:51:45.482Z",
   "last_completed_at": "2026-12-14T20:48:44.374Z",
   "last_summary": "POOL claim W-ORD-GRANT-BIND-2044/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-ORD-LOADER-EQUIV-2044/r1"
 }
