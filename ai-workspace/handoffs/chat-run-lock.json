@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-PASTE-20261213-1710Z",
-  "acquired_at": "2026-12-14T00:41:51.195Z",
-  "expires_at": "2026-12-14T00:43:51.195Z",
-  "heartbeat_at": "2026-12-14T00:41:51.195Z",
-  "last_completed_at": "2026-12-14T00:41:45.078Z",
-  "last_summary": "POOL independent PNG RETURN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T00:41:57.660Z",
+  "last_summary": "POOL return CHECK-W-FILE-IN-1941/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "CHECK-W-FILE-IN-1941/r1"
+  "task": null
 }
