@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261214-MIXED-1971",
-  "acquired_at": "2026-12-14T00:49:57.466Z",
-  "expires_at": "2026-12-14T00:52:57.466Z",
-  "heartbeat_at": "2026-12-14T00:49:57.466Z",
-  "last_completed_at": "2026-12-14T00:46:09.792Z",
-  "last_summary": "POOL return CHECK-W-READ-MIX-1942/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T00:50:04.004Z",
+  "last_summary": "MAIN mixed projectors/guard acceptance complete",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Integrate checked mixed projectors and guarded consumer; accept scoped returns"
+  "task": null
 }
