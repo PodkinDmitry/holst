@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-ASTRA-1414",
+  "acquired_at": "2026-12-14T10:08:47.425Z",
+  "expires_at": "2026-12-14T10:11:47.425Z",
+  "heartbeat_at": "2026-12-14T10:08:47.425Z",
   "last_completed_at": "2026-12-14T01:02:27.393Z",
   "last_summary": "POOL return W-MIX-PERSIST-1973/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1978 ASTRA · verified receipt, independent daily work and dot handoff"
 }
