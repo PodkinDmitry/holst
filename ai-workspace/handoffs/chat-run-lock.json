@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-1940-UNIFIED-ORACLE",
+  "acquired_at": "2026-12-14T00:14:23.464Z",
+  "expires_at": "2026-12-14T00:16:23.464Z",
+  "heartbeat_at": "2026-12-14T00:14:23.464Z",
   "last_completed_at": "2026-12-14T00:04:02.526Z",
   "last_summary": "MAIN §1939 terminal census receipt, strict containment integrated",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§1940 concrete argv defect and unified oracle preparation"
 }
