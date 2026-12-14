@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261214-ORDINARY-JOIN-2029",
-  "acquired_at": "2026-12-14T20:01:43.682Z",
-  "expires_at": "2026-12-14T20:04:43.682Z",
-  "heartbeat_at": "2026-12-14T20:01:43.682Z",
-  "last_completed_at": "2026-12-14T19:57:58.088Z",
-  "last_summary": "MAIN actual full inert protected Chrome witness PASS",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T20:01:52.180Z",
+  "last_summary": "MAIN ordinary split",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Reserve independent ordinary browser integration slices"
+  "task": null
 }
