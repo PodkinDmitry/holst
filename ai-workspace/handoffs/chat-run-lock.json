@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OBS-NET-20261213T2157Z",
+  "acquired_at": "2026-12-14T17:04:11.476Z",
+  "expires_at": "2026-12-14T17:06:11.476Z",
+  "heartbeat_at": "2026-12-14T17:04:11.476Z",
   "last_completed_at": "2026-12-14T17:03:30.667Z",
   "last_summary": "POOL claim CHECK-W-R-BUNDLE-1978/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-MATCH-UX-1978/r1"
 }
