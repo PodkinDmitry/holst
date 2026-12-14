@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-FILE-CONTINUATION-2061",
+  "acquired_at": "2026-12-14T21:28:21.179Z",
+  "expires_at": "2026-12-14T21:33:21.179Z",
+  "heartbeat_at": "2026-12-14T21:28:21.179Z",
   "last_completed_at": "2026-12-14T21:25:48.678Z",
   "last_summary": "W-DIFF-2050/r1 return attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2061 five returns and F3"
 }
