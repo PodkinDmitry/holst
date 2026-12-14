@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-2049-COMPACT-20261214",
-  "acquired_at": "2026-12-14T20:54:36.618Z",
-  "expires_at": "2026-12-14T20:59:36.618Z",
-  "heartbeat_at": "2026-12-14T20:54:36.618Z",
-  "last_completed_at": "2026-12-14T20:54:11.814Z",
-  "last_summary": "MAIN §2049 not published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T20:54:42.197Z",
+  "last_summary": "MAIN §2049 both reviews accepted, ASTRA decision required",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2049 compact acceptance"
+  "task": null
 }
