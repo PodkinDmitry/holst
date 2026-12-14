@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-PASTE-20261213-1710Z",
+  "acquired_at": "2026-12-14T23:46:02.138Z",
+  "expires_at": "2026-12-14T23:48:02.138Z",
+  "heartbeat_at": "2026-12-14T23:46:02.138Z",
   "last_completed_at": "2026-12-14T23:43:36.802Z",
   "last_summary": "MAIN §2105 derivative bound",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-MIX-ENTRY-2105/r1"
 }
