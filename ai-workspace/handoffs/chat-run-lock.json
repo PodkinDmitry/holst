@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-20261214-SUPPLY-RESULT-2008",
-  "acquired_at": "2026-12-14T18:54:31.347Z",
-  "expires_at": "2026-12-14T18:57:31.347Z",
-  "heartbeat_at": "2026-12-14T18:54:31.347Z",
-  "last_completed_at": "2026-12-14T18:52:38.887Z",
-  "last_summary": "MAIN exact signed Chrome supply reserve",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T18:54:41.875Z",
+  "last_summary": "MAIN actual protected staging, signature HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish actual signed supply partial result"
+  "task": null
 }
