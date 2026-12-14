@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-MIX-JOIN-2117",
+  "acquired_at": "2026-12-14T23:59:02.780Z",
+  "expires_at": "2026-12-15T00:01:02.780Z",
+  "heartbeat_at": "2026-12-14T23:59:02.780Z",
   "last_completed_at": "2026-12-14T23:58:58.441Z",
   "last_summary": "W-PACK-NEXT-2110/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "mixed entry/doc exact integration"
 }
