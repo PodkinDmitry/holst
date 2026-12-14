@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T1809Z-RUNTIME-6B41",
-  "acquired_at": "2026-12-14T18:38:44.587Z",
-  "expires_at": "2026-12-14T18:40:44.587Z",
-  "heartbeat_at": "2026-12-14T18:38:44.587Z",
-  "last_completed_at": "2026-12-14T18:38:09.634Z",
-  "last_summary": "MAIN reserve exact metadata-only CI",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T18:38:51.809Z",
+  "last_summary": "POOL return W-EXT-QUEUE-FENCE-1999/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-EXT-QUEUE-FENCE-1999/r1"
+  "task": null
 }
