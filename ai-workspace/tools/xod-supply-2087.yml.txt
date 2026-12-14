@@ -1,0 +1,132 @@
+# INACTIVE REVIEW COPY. MAIN only after fresh CAS and all scoped preconditions.
+# At the exact parent only, replace the literal "false && " once in the job condition.
+name: XOD supply observation only
+'on':
+  push:
+    branches: [chat/main-restore-duplicate-json-1046-20261211]
+    paths: [.github/workflows/xod-deterministic-1070.yml]
+permissions: {}
+concurrency:
+  group: xod-deterministic-1070
+  cancel-in-progress: false
+jobs:
+  supply:
+    if: false && github.repository == 'PodkinDmitry/xod-private' && github.run_attempt == 1 && github.event.before == 'f061925fe0065f1894cf5961dabb544f0dbeee08' && github.event.after == github.sha && github.event.forced == false && github.event.created == false && github.event.deleted == false
+    runs-on: ubuntu-22.04
+    timeout-minutes: 3
+    steps:
+      - name: Read public distribution bytes without execution
+        shell: bash
+        run: |
+          set -euo pipefail
+          ulimit -c 0
+          ulimit -v 1048576
+          timeout -k 3s 100s python3 -I -B - <<'XOD_PY'
+          """Public artifacts only. Download to memory, inspect publisher-pinned wheel only.
+          Never install, unpack the browser, import packages, run a browser or issue admission.
+          No input from repository files, secrets or user data.
+          """
+          import subprocess, urllib.error, hashlib, io, json, os, platform, re, ssl, sys, urllib.request, urllib.parse, zipfile
+          from email.parser import BytesParser
+
+
+          WHEEL = 'playwright-1.66.0-py3-none-manylinux1_x86_64.whl'
+          PIN = '1c761e39d5b665e38d99abf939781ea41d4d23a18c161683816c353d9726a143'
+          PYPI = 'https://pypi.org/pypi/playwright/1.66.0/json'
+          BROWSER = '/builds/firefox/1586/firefox-ubuntu-22.04.zip'
+          CDN = ('cdn.playwright.dev','playwright.download.prss.microsoft.com')
+          MiB = 1024 ** 2
+
+          def require(ok):
+              if not ok:
+                  raise ValueError('unconfirmed source or incompatible input')
+
+          class Direct(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs):
+                  return None
+
+          def receive(url,kind,limit):
+              client=urllib.request.build_opener(urllib.request.ProxyHandler({}),Direct(),
+                  urllib.request.HTTPSHandler(context=ssl.create_default_context()))
+              for jump in range(3):
+                  p=urllib.parse.urlsplit(url)
+                  require(p.scheme=='https' and not p.fragment and not p.query and p.netloc==p.hostname)
+                  if kind=='wheel':
+                      require(p.netloc=='files.pythonhosted.org' and
+                          re.fullmatch(r'/packages/[0-9a-f]{2}/[0-9a-f]{2}/[0-9a-f]{60}/'+re.escape(WHEEL),p.path))
+                  elif kind=='browser':
+                      require(p.netloc in CDN and p.path in (BROWSER,'/dbazure/download/playwright'+BROWSER))
+                  else:
+                      require(kind=='metadata' and url==PYPI)
+                  try:
+                      response=client.open(urllib.request.Request(url,headers={'Accept-Encoding':'identity'}),timeout=24)
+                  except urllib.error.HTTPError as e:
+                      if kind!='browser' or e.code not in (301,302,303,307,308):raise
+                      with e:
+                          url=urllib.parse.urljoin(url,e.headers['Location'])
+                      continue
+                  with response:
+                      require(response.status==200 and response.geturl()==url and
+                              response.headers.get('Content-Encoding','identity')=='identity')
+                      n=response.headers.get('Content-Length')
+                      if n is not None: require(0<int(n)<=limit)
+                      data=response.read(limit+1)
+                      require(0<len(data)<=limit and (n is None or len(data)==int(n)))
+                      return data,p.netloc
+              raise ValueError('redirect limit')
+
+          def wheel():
+              meta=json.loads(receive(PYPI,'metadata',2*MiB)[0])
+              rows=[r for r in meta['urls'] if r['filename']==WHEEL]
+              require(len(rows)==1 and rows[0]['digests']['sha256']==PIN and rows[0]['yanked'] is False)
+              data,source=receive(rows[0]['url'],'wheel',80*MiB)
+              require(len(data)==rows[0]['size'] and hashlib.sha256(data).hexdigest()==PIN)
+              with zipfile.ZipFile(io.BytesIO(data)) as z:
+                  def member(n):
+                      require(z.namelist().count(n)==1 and z.getinfo(n).file_size<MiB)
+                      return z.read(n)
+                  choices=[b for b in json.loads(member('playwright/driver/package/browsers.json'))['browsers'] if b['name']=='firefox']
+                  require(len(choices)==1 and choices[0]['revision']=='1586' and choices[0]['browserVersion']=='162.0')
+                  req=BytesParser().parsebytes(member('playwright-1.66.0.dist-info/METADATA')).get_all('Requires-Dist',[])
+                  require(0<len(req)<=24 and all(len(x)<256 for x in req))
+              return dict(source=source,sha256=PIN,size=len(data),dependencies=req,registry='162.0/1586',verified='wheel-only')
+
+          def firefox():
+              data,source=receive('https://'+CDN[0]+'/dbazure/download/playwright'+BROWSER,'browser',192*MiB)
+              require(data.startswith(b'PK\x03\x04'))
+              return dict(source=source,observedSha256=hashlib.sha256(data).hexdigest(),size=len(data),
+                          verified=False,independentExpectedDigest='missing',retained=False)
+
+          # microsoft/playwright DRIVER_VERSION 3c14ce78 nativeDeps.ts e02d6478 Ubuntu 22 x64
+          REQUESTED = {'firefox': ['ffmpeg', 'libasound2', 'libatk1.0-0', 'libcairo-gobject2', 'libcairo2', 'libdbus-1-3', 'libdbus-glib-1-2', 'libfontconfig1', 'libfreetype6', 'libgdk-pixbuf-2.0-0', 'libglib2.0-0', 'libgtk-3-0', 'libpango-1.0-0', 'libpangocairo-1.0-0', 'libx11-6', 'libx11-xcb1', 'libxcb-shm0', 'libxcb1', 'libxcomposite1', 'libxcursor1', 'libxdamage1', 'libxext6', 'libxfixes3', 'libxi6', 'libxrandr2', 'libxrender1', 'libxtst6'], 'tools': ['xvfb', 'fonts-noto-color-emoji', 'fonts-unifont', 'libfontconfig1', 'libfreetype6', 'xfonts-cyrillic', 'xfonts-scalable', 'fonts-liberation', 'fonts-ipafont-gothic', 'fonts-wqy-zenhei', 'fonts-tlwg-loma-otf', 'fonts-freefont-ttf']}
+
+          def native():
+              names=sorted(set(REQUESTED['tools']+REQUESTED['firefox']))
+              p=subprocess.run(['/usr/bin/dpkg-query','-W','-f=${Package} ${Status} ${Version}\n',*names],
+                               env={'LC_ALL':'C'},capture_output=True,text=True,timeout=8)
+              require(p.returncode in (0,1))
+              found={}
+              for row in p.stdout.splitlines():
+                  parts=row.split()
+                  if len(parts)==5 and parts[1:4]==['install','ok','installed'] and parts[0] in names:
+                      found[parts[0]]=parts[4]
+              return dict(installed=found,unconfirmed=sorted(set(names)-set(found)),scope='declared package names only')
+
+          def main():
+              require(os.environ.get('RUNNER_ENVIRONMENT')=='github-hosted' and os.environ.get('ImageOS')=='ubuntu22'
+                      and os.environ.get('GITHUB_RUN_ATTEMPT')=='1' and platform.machine()=='x86_64')
+              receipt=dict(image=os.environ['ImageVersion'],python=platform.python_version(),
+                  allowedToLaunch=False,appRun=False,installed=False,scope='observations only',supportAndClosure='unproved')
+              failed=False
+              for k,operation in [('native',native),('wheel',wheel),('firefox',firefox)]:
+                  try: receipt[k]=operation()
+                  except Exception as e:
+                      failed=True
+                      receipt[k]=dict(error=type(e).__name__,httpCode=getattr(e,'code',None))
+                  print('XOD_SUPPLY_'+k+' '+json.dumps(receipt[k],ensure_ascii=True,sort_keys=True),flush=True)
+              print('XOD_SUPPLY_RECEIPT '+json.dumps(receipt,ensure_ascii=True,sort_keys=True),flush=True)
+              return 1 if failed else 0
+
+          if __name__=='__main__':
+              sys.exit(main())
+          XOD_PY

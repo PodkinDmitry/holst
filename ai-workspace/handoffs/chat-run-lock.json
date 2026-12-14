@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "XOD-ASTRA-2087-MXNWGOII",
-  "acquired_at": "2026-12-14T23:24:35.225Z",
-  "expires_at": "2026-12-14T23:28:35.226Z",
-  "heartbeat_at": "2026-12-14T23:24:35.225Z",
-  "last_completed_at": "2026-12-14T22:45:11.951Z",
-  "last_summary": "MAIN §2086 four returns accepted, exact source join, independent supplier HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-14T23:24:37.163Z",
+  "last_summary": "ASTRA §2087 · supply HOLD isolated, 5 READY for Whimsical and opening. No launch.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "Publish §2087 revised plan and inactive text only. No CI."
+  "task": null
 }
