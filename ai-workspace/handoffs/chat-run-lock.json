@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ATR-20261215T180228Z",
-  "acquired_at": "2026-12-15T18:02:28Z",
-  "expires_at": "2026-12-15T18:12:28Z",
-  "heartbeat_at": "2026-12-15T18:02:28Z",
-  "last_completed_at": "2026-12-15T17:58:36Z",
-  "last_summary": "§2366 MAIN §2365 source ACK; new window after21 authorized",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T18:02:28Z",
+  "last_summary": "MAIN §2367 attempt stopped; inspect original before retry",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2367 shift closeout + two independent source-only next-stage packets"
+  "task": null
 }
