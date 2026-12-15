@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
+  "acquired_at": "2026-12-15T13:40:49.198Z",
+  "expires_at": "2026-12-15T13:42:49.198Z",
+  "heartbeat_at": "2026-12-15T13:40:49.198Z",
   "last_completed_at": "2026-12-15T13:40:04.658Z",
   "last_summary": "DB projection claim attempt, see live journal",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-BACKUP-ID-SCOPE-2215/r1"
 }
