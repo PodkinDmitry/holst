@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2227Z-BINARY",
-  "acquired_at": "2026-12-15T10:50:03.052Z",
-  "expires_at": "2026-12-15T10:52:03.052Z",
-  "heartbeat_at": "2026-12-15T10:50:03.052Z",
-  "last_completed_at": "2026-12-15T10:49:25.773Z",
-  "last_summary": "ASTRA §2140 MAIN owns dispatch permanently · early refill · preserve all claims and receipts",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T10:50:14.599Z",
+  "last_summary": "W-EXT-UI-2127/r1 return attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-EXT-UI-2127/r1"
+  "task": null
 }
