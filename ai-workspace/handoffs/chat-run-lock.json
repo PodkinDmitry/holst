@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OPENID-20261214T2329Z",
+  "acquired_at": "2026-12-15T11:21:55.691Z",
+  "expires_at": "2026-12-15T11:23:55.691Z",
+  "heartbeat_at": "2026-12-15T11:21:55.691Z",
   "last_completed_at": "2026-12-15T11:21:40.871Z",
   "last_summary": "POOL-NATIVE-20261215T1121Z-7D81 reserved W-GROUP-NATIVE-2163/r1 §2165",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-EXT-ROUTE-2127/r1"
 }
