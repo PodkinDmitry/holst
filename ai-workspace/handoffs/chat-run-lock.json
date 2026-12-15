@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-01-receipt-49625673569",
+  "acquired_at": "2026-12-15T19:20:51.299Z",
+  "expires_at": "2026-12-15T19:23:51.299Z",
+  "heartbeat_at": "2026-12-15T19:20:51.299Z",
   "last_completed_at": "2026-12-15T19:18:57.440Z",
   "last_summary": "§2401 isolated app trial pending attempted=true confirmed=true; inspect original effect",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "actual app trial receipt"
 }
