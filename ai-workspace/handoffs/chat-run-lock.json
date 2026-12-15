@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-DB-20261215T1339Z-A73C",
-  "acquired_at": "2026-12-15T14:02:59.751Z",
-  "expires_at": "2026-12-15T14:04:59.751Z",
-  "heartbeat_at": "2026-12-15T14:02:59.751Z",
-  "last_completed_at": "2026-12-15T14:02:33.657Z",
-  "last_summary": "cache scope return attempt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:03:06.019Z",
+  "last_summary": "cache scope return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-CACHE-SCOPE-2231/r1"
+  "task": null
 }
