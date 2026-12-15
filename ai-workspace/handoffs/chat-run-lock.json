@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-01-20261215T1548Z",
+  "acquired_at": "2026-12-15T15:48:23.592Z",
+  "expires_at": "2026-12-15T15:58:23.592Z",
+  "heartbeat_at": "2026-12-15T15:48:23.592Z",
   "last_completed_at": "2026-12-15T15:47:35.986Z",
   "last_summary": "§2329 MAIN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "BLOCKER-FX-SYSTEMD-2317-r3 corrected exact candidate bounded observation"
 }
