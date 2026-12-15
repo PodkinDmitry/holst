@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OPENID-20261214T2329Z",
+  "acquired_at": "2026-12-15T13:13:57.655Z",
+  "expires_at": "2026-12-15T13:15:57.655Z",
+  "heartbeat_at": "2026-12-15T13:13:57.655Z",
   "last_completed_at": "2026-12-15T13:13:40.512Z",
   "last_summary": "BLOCKER verified OCI §2208",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-BACKUP-2198/r1"
 }
