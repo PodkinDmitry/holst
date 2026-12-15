@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-20261215T193720Z-PVRJ",
-  "acquired_at": "2026-12-15T19:37:20Z",
-  "expires_at": "2026-12-15T19:42:20Z",
-  "heartbeat_at": "2026-12-15T19:37:20Z",
-  "last_completed_at": "2026-12-15T19:32:05.944Z",
-  "last_summary": "§2411 both reviews accepted, sampled correction acknowledged, WAIT",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T19:38:15Z",
+  "last_summary": "§2412 BLOCKER PVRJ source correction verified; actual admission HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "P/V/R/J source integration verified, no effect"
+  "task": null
 }
