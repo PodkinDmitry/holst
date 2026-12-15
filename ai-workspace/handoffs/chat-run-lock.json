@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-DB-20261215T1339Z-A73C",
+  "acquired_at": "2026-12-15T13:49:36.442Z",
+  "expires_at": "2026-12-15T13:51:36.442Z",
+  "heartbeat_at": "2026-12-15T13:49:36.442Z",
   "last_completed_at": "2026-12-15T13:49:26.366Z",
   "last_summary": "W-GROUP-HISTORY-ASSETS-2215/r1 return attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-DB-PROJECTION-2215/r1"
 }
