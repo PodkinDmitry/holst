@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-2315-SIDEBAR-DELIVERY",
-  "acquired_at": "2026-12-15T15:25:26.308Z",
-  "expires_at": "2026-12-15T15:27:26.308Z",
-  "heartbeat_at": "2026-12-15T15:25:26.308Z",
-  "last_completed_at": "2026-12-15T15:23:28.998Z",
-  "last_summary": "§2314 MAIN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T15:25:34.228Z",
+  "last_summary": "§2315 MAIN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2315 MAIN delivery"
+  "task": null
 }
