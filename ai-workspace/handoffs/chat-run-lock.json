@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-20261215T200840Z-PREP",
-  "acquired_at": "2026-12-15T20:08:40Z",
-  "expires_at": "2026-12-15T20:13:40Z",
-  "heartbeat_at": "2026-12-15T20:08:40Z",
-  "last_completed_at": "2026-12-15T19:58:10Z",
-  "last_summary": "BLOCKER native joined source receipt verified; actual admission HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T20:09:05Z",
+  "last_summary": "§2415 pre-P aggregate source candidate verified; runtime HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "pre-P aggregate source receipt and exact rollover"
+  "task": null
 }
