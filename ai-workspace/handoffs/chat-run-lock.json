@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-2311-ORGANIZER-DELIVERY",
-  "acquired_at": "2026-12-15T15:20:18.842Z",
-  "expires_at": "2026-12-15T15:22:48.842Z",
-  "heartbeat_at": "2026-12-15T15:20:18.842Z",
-  "last_completed_at": "2026-12-15T15:19:30.284Z",
-  "last_summary": "BLOCKER-FX-RUNTIME-2300-r2 START §2310",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T15:20:32.161Z",
+  "last_summary": "§2311 MAIN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2311 MAIN delivery"
+  "task": null
 }
