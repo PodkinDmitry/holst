@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OPENID-20261214T2329Z",
+  "acquired_at": "2026-12-15T13:09:07.042Z",
+  "expires_at": "2026-12-15T13:11:07.042Z",
+  "heartbeat_at": "2026-12-15T13:09:07.042Z",
   "last_completed_at": "2026-12-15T13:08:39.248Z",
   "last_summary": "POOL-NATIVE-20261215T1121Z-7D81 allocation §2202",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-BACKUP-2198/r1"
 }
