@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-20261215",
-  "acquired_at": "2026-12-15T15:18:16.982Z",
-  "expires_at": "2026-12-15T15:20:16.982Z",
-  "heartbeat_at": "2026-12-15T15:18:16.982Z",
-  "last_completed_at": "2026-12-15T15:18:03.201Z",
-  "last_summary": "§2307 W-GROUP-EXPECTED-MODE-EXISTING-PROOF-2298/r1 RETURN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T15:18:24.963Z",
+  "last_summary": "BLOCKER-FX-RUNTIME-2300-r2 pending §2308",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "BLOCKER-FX-RUNTIME-2300-r2 failure/correction"
+  "task": null
 }
