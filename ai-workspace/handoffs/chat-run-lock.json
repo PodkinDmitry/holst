@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-NATIVE-20261215T1121Z-7D81",
-  "acquired_at": "2026-12-15T18:58:10.733Z",
-  "expires_at": "2026-12-15T19:01:10.733Z",
-  "heartbeat_at": "2026-12-15T18:58:10.733Z",
-  "last_completed_at": "2026-12-15T18:51:41Z",
-  "last_summary": "§2389 separate slot2 route READY",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T18:58:17.659Z",
+  "last_summary": "§2390 W-SLOT2-ALT-ROUTE-2389/r1 claimed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-SLOT2-ALT-ROUTE-2389/r1"
+  "task": null
 }
