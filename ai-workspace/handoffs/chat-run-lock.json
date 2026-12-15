@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OPENID-20261214T2329Z",
+  "acquired_at": "2026-12-15T18:17:57.562Z",
+  "expires_at": "2026-12-15T18:19:57.562Z",
+  "heartbeat_at": "2026-12-15T18:17:57.562Z",
   "last_completed_at": "2026-12-15T18:17:12.456Z",
   "last_summary": "§2373 W-NEXT-NAV-OPEN-RECEIPT-2372/r1 claimed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-NEXT-TREE-BOUNDS-2372/r1"
 }
