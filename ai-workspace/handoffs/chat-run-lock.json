@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-native-proof-gap",
-  "acquired_at": "2026-12-15T16:17:45.004Z",
-  "expires_at": "2026-12-15T16:21:45.004Z",
-  "heartbeat_at": "2026-12-15T16:17:45.004Z",
-  "last_completed_at": "2026-12-15T16:17:01.133Z",
-  "last_summary": "§2348 MAIN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T16:17:52.674Z",
+  "last_summary": "§2349 BLOCKER native proof gap; no dispatch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "native proof source-only return"
+  "task": null
 }
