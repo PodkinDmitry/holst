@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-DB-20261215T1339Z-A73C",
-  "acquired_at": "2026-12-15T14:51:49.492Z",
-  "expires_at": "2026-12-15T14:53:49.492Z",
-  "heartbeat_at": "2026-12-15T14:51:49.492Z",
-  "last_completed_at": "2026-12-15T14:51:31.419Z",
-  "last_summary": "§2294 W-GROUP-NEW-BOARD-TRANSITION-FENCE-2281/r1 RETURN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:51:56.104Z",
+  "last_summary": "delete-fallback return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-DELETE-FALLBACK-FENCE-2281/r1"
+  "task": null
 }
