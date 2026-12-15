@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-provider-evidence-2388",
-  "acquired_at": "2026-12-15T18:51:11.305Z",
-  "expires_at": "2026-12-15T18:54:11.305Z",
-  "heartbeat_at": "2026-12-15T18:51:11.305Z",
-  "last_completed_at": "2026-12-15T18:45:20Z",
-  "last_summary": "§2387 MAIN gesture bounded ACK and WAIT",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T18:51:20.294Z",
+  "last_summary": "§2388 provider access boundary; operator receipt WAIT",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "actual provider access boundary receipt"
+  "task": null
 }
