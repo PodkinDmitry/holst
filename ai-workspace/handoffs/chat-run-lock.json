@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-REVIEW-USER-20261215",
-  "acquired_at": "2026-12-15T12:50:45.279Z",
-  "expires_at": "2026-12-15T12:52:45.279Z",
-  "heartbeat_at": "2026-12-15T12:50:45.279Z",
-  "last_completed_at": "2026-12-15T12:49:18.585Z",
-  "last_summary": "§2186 W-GROUP-SELECT-2183/r1 RETURN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T12:50:51.515Z",
+  "last_summary": "DAILY-GATE-01 readback unverified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "USER DAILY-GATE-01 scoped normative review"
+  "task": null
 }
