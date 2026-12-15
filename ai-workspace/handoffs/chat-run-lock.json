@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-bounded-cap-dispatch",
-  "acquired_at": "2026-12-15T16:36:32.251Z",
-  "expires_at": "2026-12-15T16:40:32.251Z",
-  "heartbeat_at": "2026-12-15T16:36:32.251Z",
-  "last_completed_at": "2026-12-15T16:35:58.067Z",
-  "last_summary": "§2355 broker EAGAIN receipt and bounded candidate verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T16:36:43.486Z",
+  "last_summary": "§2356 pending trial attempted=true confirmed=true; inspect effect, no replay",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "bounded resource trial pending effect"
+  "task": null
 }
