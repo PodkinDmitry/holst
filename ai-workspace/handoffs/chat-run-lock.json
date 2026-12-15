@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-ASTRA-2328-MXOVJNC8",
+  "acquired_at": "2026-12-15T15:46:40.232Z",
+  "expires_at": "2026-12-15T15:50:40.232Z",
+  "heartbeat_at": "2026-12-15T15:46:40.232Z",
   "last_completed_at": "2026-12-15T15:45:08.105Z",
   "last_summary": "BLOCKER §2327 no journal mutation",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "BLOCKER §2323 authoritative run 49578389387 terminal failure, zero jobs. MAIN separate gates"
 }
