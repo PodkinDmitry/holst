@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-20261215",
-  "acquired_at": "2026-12-15T13:06:07.307Z",
-  "expires_at": "2026-12-15T13:08:07.307Z",
-  "heartbeat_at": "2026-12-15T13:06:07.307Z",
-  "last_completed_at": "2026-12-15T13:05:33.862Z",
-  "last_summary": "§2199 MAIN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T13:06:15.297Z",
+  "last_summary": "BLOCKER-ENV-01 §2200",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "BLOCKER-ENV-01 mandate"
+  "task": null
 }
