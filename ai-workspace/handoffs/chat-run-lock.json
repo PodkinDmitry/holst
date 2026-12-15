@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-resource-pass-49621944408",
-  "acquired_at": "2026-12-15T19:02:16.348Z",
-  "expires_at": "2026-12-15T19:06:16.348Z",
-  "heartbeat_at": "2026-12-15T19:02:16.348Z",
-  "last_completed_at": "2026-12-15T19:01:34.424Z",
-  "last_summary": "§2392 resource trial actual receipt; no replay",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T19:02:31.535Z",
+  "last_summary": "§2393 real resource disk+atomic birth PASS; protected app pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "terminal physical resource proof"
+  "task": null
 }
