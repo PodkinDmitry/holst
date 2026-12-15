@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-49590220092-start",
-  "acquired_at": "2026-12-15T16:32:26.973Z",
-  "expires_at": "2026-12-15T16:36:26.973Z",
-  "heartbeat_at": "2026-12-15T16:32:26.973Z",
-  "last_completed_at": "2026-12-15T16:31:33.395Z",
-  "last_summary": "§2353 BLOCKER actual queue 49590220092; no replay",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T16:32:35.213Z",
+  "last_summary": "§2354 BLOCKER actual START 49590220092; no replay",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "actual start receipt"
+  "task": null
 }
