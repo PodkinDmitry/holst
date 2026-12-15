@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-CENTER-20261214T2356Z",
-  "acquired_at": "2026-12-15T19:27:24.886Z",
-  "expires_at": "2026-12-15T19:29:24.886Z",
-  "heartbeat_at": "2026-12-15T19:27:24.886Z",
-  "last_completed_at": "2026-12-15T19:27:20.515Z",
-  "last_summary": "§2407 terminal124 accepted, exact detached correction, preserve two RUN",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T19:27:32.592Z",
+  "last_summary": "W-P3-TRIAL-CUSTODY-2403/r1 return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-P3-TRIAL-CUSTODY-2403/r1"
+  "task": null
 }
