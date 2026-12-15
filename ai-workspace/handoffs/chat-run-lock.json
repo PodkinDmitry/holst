@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-01-run49580793681-receipt",
+  "acquired_at": "2026-12-15T15:49:08.176Z",
+  "expires_at": "2026-12-15T15:59:08.176Z",
+  "heartbeat_at": "2026-12-15T15:49:08.176Z",
   "last_completed_at": "2026-12-15T15:48:39.465Z",
   "last_summary": "§2331 corrected trigger receipt; no replay",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "record exact actual START only"
 }
