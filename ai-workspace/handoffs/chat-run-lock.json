@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-R8-ACK-2126",
-  "acquired_at": "2026-12-15T10:40:27.201Z",
-  "expires_at": "2026-12-15T10:42:27.201Z",
-  "heartbeat_at": "2026-12-15T10:40:27.201Z",
-  "last_completed_at": "2026-12-15T00:49:27.505Z",
-  "last_summary": "MAIN §2125 wave2 joined",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T10:40:35.334Z",
+  "last_summary": "MAIN exact R8 receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "R8 actual receipt"
+  "task": null
 }
