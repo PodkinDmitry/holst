@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-2329-TERMINAL-ACK",
-  "acquired_at": "2026-12-15T15:47:26.741Z",
-  "expires_at": "2026-12-15T15:49:26.741Z",
-  "heartbeat_at": "2026-12-15T15:47:26.741Z",
-  "last_completed_at": "2026-12-15T15:46:42.549Z",
-  "last_summary": "ASTRA §2328 BLOCKER §2323 authoritative run 49578389387 terminal failure, zero jobs. MAIN separate gates",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T15:47:35.986Z",
+  "last_summary": "§2329 MAIN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2329 MAIN terminal receipt"
+  "task": null
 }
