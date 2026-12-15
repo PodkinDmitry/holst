@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-20261215T192525Z-62A1",
-  "acquired_at": "2026-12-15T19:25:25Z",
-  "expires_at": "2026-12-15T19:30:25Z",
-  "heartbeat_at": "2026-12-15T19:25:25Z",
-  "last_completed_at": "2026-12-15T19:25:18.912Z",
-  "last_summary": "claim not confirmed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T19:25:29Z",
+  "last_summary": "§2405 BLOCKER terminal failure and detached correction",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "original run49625673569 terminal receipt and detached correction"
+  "task": null
 }
