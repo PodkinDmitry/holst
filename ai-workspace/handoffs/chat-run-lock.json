@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-native-dispatch",
-  "acquired_at": "2026-12-15T16:30:39.148Z",
-  "expires_at": "2026-12-15T16:35:39.148Z",
-  "heartbeat_at": "2026-12-15T16:30:39.148Z",
-  "last_completed_at": "2026-12-15T16:29:47.181Z",
-  "last_summary": "§2351 native diagnostic candidate verified, user scope; no dispatch yet",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T16:30:59.878Z",
+  "last_summary": "§2352 pending native trial; attempted=true confirmed=true; inspect actual effect, no replay",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "one native Firefox trial; archive and pending effect"
+  "task": null
 }
