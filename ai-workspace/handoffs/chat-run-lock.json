@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-CENTER-20261214T2356Z",
+  "acquired_at": "2026-12-15T11:12:11.612Z",
+  "expires_at": "2026-12-15T11:14:11.612Z",
+  "heartbeat_at": "2026-12-15T11:12:11.612Z",
   "last_completed_at": "2026-12-15T11:10:43.109Z",
   "last_summary": "W-SLOT2-START-2156/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-PRODUCER-2156/r1"
 }
