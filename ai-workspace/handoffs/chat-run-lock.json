@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-CENTER-20261214T2356Z",
-  "acquired_at": "2026-12-15T14:49:31.043Z",
-  "expires_at": "2026-12-15T14:51:31.043Z",
-  "heartbeat_at": "2026-12-15T14:49:31.043Z",
-  "last_completed_at": "2026-12-15T14:49:06.216Z",
-  "last_summary": "W-GROUP-LOCAL-GOTO-ENTRY-FENCE-2282/r1 return",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:49:38.756Z",
+  "last_summary": "W-GROUP-DUPLICATE-BOARD-FENCE-2281/r1 return attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-DUPLICATE-BOARD-FENCE-2281/r1"
+  "task": null
 }
