@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OPENID-20261214T2329Z",
+  "acquired_at": "2026-12-15T11:23:11.669Z",
+  "expires_at": "2026-12-15T11:25:11.669Z",
+  "heartbeat_at": "2026-12-15T11:23:11.669Z",
   "last_completed_at": "2026-12-15T11:22:29.474Z",
   "last_summary": "W-EXT-MAINT-2163/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-SLOT2-CONTRACT-2163/r1"
 }
