@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ATR-20261215T182125Z",
-  "acquired_at": "2026-12-15T18:21:25Z",
-  "expires_at": "2026-12-15T18:31:25Z",
-  "heartbeat_at": "2026-12-15T18:21:25Z",
-  "last_completed_at": "2026-12-15T18:21:17.157Z",
-  "last_summary": "§2378 W-NEXT-SECTOR-HISTORY-2375/r1 claimed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T18:21:25Z",
+  "last_summary": "§2379 MAIN two source ACKs and layer READY",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2379 MAIN navigation/tree receipt and layer relay"
+  "task": null
 }
