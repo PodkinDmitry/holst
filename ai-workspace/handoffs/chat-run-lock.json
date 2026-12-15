@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-20261215",
-  "acquired_at": "2026-12-15T15:37:33.877Z",
-  "expires_at": "2026-12-15T15:39:33.877Z",
-  "heartbeat_at": "2026-12-15T15:37:33.877Z",
-  "last_completed_at": "2026-12-15T15:37:16.959Z",
-  "last_summary": "BLOCKER-FX-SYSTEMD-2317-r3 pending §2322",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T15:37:45.802Z",
+  "last_summary": "BLOCKER-FX-SYSTEMD-2317-r3 attempted; reconcile original target; never repeat",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "BLOCKER-FX-SYSTEMD-2317-r3 one expected-parent trigger"
+  "task": null
 }
