@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
+  "acquired_at": "2026-12-15T14:25:20.587Z",
+  "expires_at": "2026-12-15T14:27:20.587Z",
+  "heartbeat_at": "2026-12-15T14:25:20.587Z",
   "last_completed_at": "2026-12-15T14:24:54.847Z",
   "last_summary": "§2262 W-GROUP-OVERLAY-PROJECTION-2257/r1 RUN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-RAW-READER-BIND-2257/r1"
 }
