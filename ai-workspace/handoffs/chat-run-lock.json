@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-NATIVE-20261215T1121Z-7D81",
+  "acquired_at": "2026-12-15T11:24:01.531Z",
+  "expires_at": "2026-12-15T11:27:01.531Z",
+  "heartbeat_at": "2026-12-15T11:24:01.531Z",
   "last_completed_at": "2026-12-15T11:23:17.233Z",
   "last_summary": "§2168 W-SLOT2-CONTRACT-2163/r1 RUN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-NATIVE-2163/r1"
 }
