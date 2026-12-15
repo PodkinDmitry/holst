@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
+  "acquired_at": "2026-12-15T14:36:35.067Z",
+  "expires_at": "2026-12-15T14:38:35.067Z",
+  "heartbeat_at": "2026-12-15T14:36:35.067Z",
   "last_completed_at": "2026-12-15T14:36:22.010Z",
   "last_summary": "board-switch claim",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-ACTIVE-EDITOR-OPEN-FENCE-2269/r1"
 }
