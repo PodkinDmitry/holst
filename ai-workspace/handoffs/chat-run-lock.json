@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-2314-SIDEBAR-INTAKE",
-  "acquired_at": "2026-12-15T15:23:16.004Z",
-  "expires_at": "2026-12-15T15:25:46.004Z",
-  "heartbeat_at": "2026-12-15T15:23:16.004Z",
-  "last_completed_at": "2026-12-15T15:21:53.840Z",
-  "last_summary": "§2313 W-GROUP-SIDEBAR-NEWIN-RESULT-FENCE-2306/r1 RETURN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T15:23:28.998Z",
+  "last_summary": "§2314 MAIN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2314 MAIN intake"
+  "task": null
 }
