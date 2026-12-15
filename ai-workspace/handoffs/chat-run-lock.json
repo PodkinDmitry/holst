@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-01-49583105894-start",
+  "acquired_at": "2026-12-15T15:59:22.582Z",
+  "expires_at": "2026-12-15T16:03:22.582Z",
+  "heartbeat_at": "2026-12-15T15:59:22.582Z",
   "last_completed_at": "2026-12-15T15:59:03.184Z",
   "last_summary": "§2340 pending effect; ref update attempted=true; verify actual effect, no replay",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "actual START receipt"
 }
