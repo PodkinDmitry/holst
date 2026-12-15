@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-DB-20261215T1339Z-A73C",
-  "acquired_at": "2026-12-15T14:36:51.158Z",
-  "expires_at": "2026-12-15T14:38:51.158Z",
-  "heartbeat_at": "2026-12-15T14:36:51.158Z",
-  "last_completed_at": "2026-12-15T14:36:45.356Z",
-  "last_summary": "W-GROUP-ACTIVE-EDITOR-OPEN-FENCE-2269/r1 claim",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:36:57.381Z",
+  "last_summary": "split claim",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-SPLIT-EXIT-FENCE-2269/r1"
+  "task": null
 }
