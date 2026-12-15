@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OPENID-20261214T2329Z",
+  "acquired_at": "2026-12-15T13:38:58.901Z",
+  "expires_at": "2026-12-15T13:40:58.901Z",
+  "heartbeat_at": "2026-12-15T13:38:58.901Z",
   "last_completed_at": "2026-12-15T13:38:31.256Z",
   "last_summary": "W-GROUP-HISTORY-ASSETS-2215/r1 claim attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-MATCH-CALLER-IMPL-2215/r1"
 }
