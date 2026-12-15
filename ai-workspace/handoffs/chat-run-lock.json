@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OPENID-20261214T2329Z",
+  "acquired_at": "2026-12-15T13:44:35.330Z",
+  "expires_at": "2026-12-15T13:46:35.330Z",
+  "heartbeat_at": "2026-12-15T13:44:35.330Z",
   "last_completed_at": "2026-12-15T13:43:47.657Z",
   "last_summary": "§2222 MAIN aborted safely",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-MATCH-CALLER-IMPL-2215/r1"
 }
