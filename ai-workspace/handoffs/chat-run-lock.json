@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-2215-GROUP-PAIR-SUPPLY",
-  "acquired_at": "2026-12-15T13:34:41.718Z",
-  "expires_at": "2026-12-15T13:36:41.718Z",
-  "heartbeat_at": "2026-12-15T13:34:41.718Z",
-  "last_completed_at": "2026-12-15T13:19:52.629Z",
-  "last_summary": "§2214 W-GROUP-MATCH-TARGET-2205/r1 RETURN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T13:34:54.162Z",
+  "last_summary": "§2215 MAIN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2215 MAIN intake"
+  "task": null
 }
