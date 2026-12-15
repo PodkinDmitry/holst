@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-2306-NEWIN-INTAKE",
+  "acquired_at": "2026-12-15T15:17:00.291Z",
+  "expires_at": "2026-12-15T15:19:30.291Z",
+  "heartbeat_at": "2026-12-15T15:17:00.291Z",
   "last_completed_at": "2026-12-15T15:16:55.067Z",
   "last_summary": "BLOCKER-FX-RUNTIME-2300 START §2305",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2306 MAIN intake"
 }
