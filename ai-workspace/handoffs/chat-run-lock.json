@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-ASTRA-2127-MXOKN4JY",
+  "acquired_at": "2026-12-15T10:41:26.733Z",
+  "expires_at": "2026-12-15T10:45:26.734Z",
+  "heartbeat_at": "2026-12-15T10:41:26.733Z",
   "last_completed_at": "2026-12-15T10:40:35.334Z",
   "last_summary": "MAIN exact R8 receipt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN receipt §2126 · 8 independent delivery tasks · slot 2 remains closed"
 }
