@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-DB-20261215T1339Z-A73C",
+  "acquired_at": "2026-12-15T14:45:37.219Z",
+  "expires_at": "2026-12-15T14:47:37.219Z",
+  "heartbeat_at": "2026-12-15T14:45:37.219Z",
   "last_completed_at": "2026-12-15T14:45:28.855Z",
   "last_summary": "§2283 W-GROUP-LOCAL-OPEN-ENTRY-FENCE-2282/r1 claimed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-DELETE-FALLBACK-FENCE-2281/r1"
 }
