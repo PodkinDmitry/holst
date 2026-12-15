@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-20261215T192941Z-7C31",
-  "acquired_at": "2026-12-15T19:29:41Z",
-  "expires_at": "2026-12-15T19:34:41Z",
-  "heartbeat_at": "2026-12-15T19:29:41Z",
-  "last_completed_at": "2026-12-15T19:29:05.088Z",
-  "last_summary": "§2409 W-P3-TRIAL-APP-EVIDENCE-2403/r1 returned",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T19:29:49Z",
+  "last_summary": "§2410 BLOCKER independent reviews held launch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "corrected trial preflight and independent returns"
+  "task": null
 }
