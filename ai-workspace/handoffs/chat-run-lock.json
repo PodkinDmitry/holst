@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-ATOMIC-1421-f83a",
+  "acquired_at": "2026-12-15T10:57:05.038Z",
+  "expires_at": "2026-12-15T10:59:05.038Z",
+  "heartbeat_at": "2026-12-15T10:57:05.038Z",
   "last_completed_at": "2026-12-15T10:56:44.130Z",
   "last_summary": "MAIN pair intake partial with repair",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-EXT-AUX-2147/r1"
 }
