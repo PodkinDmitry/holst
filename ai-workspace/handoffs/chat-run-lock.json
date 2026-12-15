@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-01-49583105894-terminal",
+  "acquired_at": "2026-12-15T16:01:39.505Z",
+  "expires_at": "2026-12-15T16:05:39.505Z",
+  "heartbeat_at": "2026-12-15T16:01:39.505Z",
   "last_completed_at": "2026-12-15T15:59:28.939Z",
   "last_summary": "§2341 BLOCKER actual START 49583105894; no replay",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "terminal receipt and exact CONTEXT-226 rollover"
 }
