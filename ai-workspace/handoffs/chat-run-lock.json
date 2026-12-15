@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-LATE-DOT-2163",
+  "acquired_at": "2026-12-15T11:18:24.079Z",
+  "expires_at": "2026-12-15T11:20:24.079Z",
+  "heartbeat_at": "2026-12-15T11:18:24.079Z",
   "last_completed_at": "2026-12-15T11:15:26.213Z",
   "last_summary": "MAIN source pair §2163",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "LATE caller and DOT final HOLD intake"
 }
