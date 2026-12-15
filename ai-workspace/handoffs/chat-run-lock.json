@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-2270-LOAD-POINTER",
-  "acquired_at": "2026-12-15T14:32:40.546Z",
-  "expires_at": "2026-12-15T14:35:10.546Z",
-  "heartbeat_at": "2026-12-15T14:32:40.546Z",
-  "last_completed_at": "2026-12-15T14:30:32.014Z",
-  "last_summary": "§2269 MAIN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:32:48.486Z",
+  "last_summary": "§2270 MAIN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2270 MAIN delivery"
+  "task": null
 }
