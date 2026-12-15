@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ATR-20261215-2407",
+  "acquired_at": "2026-12-15T19:27:08.792Z",
+  "expires_at": "2026-12-15T19:30:08.792Z",
+  "heartbeat_at": "2026-12-15T19:27:08.792Z",
   "last_completed_at": "2026-12-15T19:26:22.381Z",
   "last_summary": "W-P3-TRIAL-CUSTODY-2403/r1 claim",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2407 terminal receipt and exact detached correction acceptance"
 }
