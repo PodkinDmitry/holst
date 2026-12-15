@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-app-trial-2401",
-  "acquired_at": "2026-12-15T19:18:38.974Z",
-  "expires_at": "2026-12-15T19:22:38.974Z",
-  "heartbeat_at": "2026-12-15T19:18:38.974Z",
-  "last_completed_at": "2026-12-15T19:16:50Z",
-  "last_summary": "§2400 two reviews accepted; joined contract WAIT",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T19:18:57.440Z",
+  "last_summary": "§2401 isolated app trial pending attempted=true confirmed=true; inspect original effect",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "exact app qualification pending effect"
+  "task": null
 }
