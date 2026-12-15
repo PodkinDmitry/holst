@@ -3,6 +3,9 @@
   python xod_flow.py before.json --compact --next after.json --actor MAIN  # [number,flow]
   python xod_flow.py live.md --pick POOL    # first candidate. Claim via journal CAS
   python xod_flow.py live.md --pick POOL --claim p42 --evidence "§N1 verified input"
+  python xod_flow.py live.md --claim p42 --return-key OLD/r1 --receipt "§N2 actual return"
+    Add --pick POOL --key NEW/r1 --evidence "§N2 verified input" for a single return + claim CAS.
+    On a race re-read live. If the next key is taken, return alone or verify a new key first.
   python xod_flow.py before.md --next draft.md --actor MAIN --answer reply.txt
   python xod_flow.py before.md --next draft.md --actor MAIN --prepare > checked.md
   Only publish on exit 0, after verifying current CAS and archive.
@@ -84,6 +87,7 @@ ALL = CUTS | LANES
 PENDING = OPEN | {'RUN','RETURN','HANDOFF'}
 MANAGERS = {'MAIN','ASTRA'}
 LOW = 2  # review trigger, never a quota
+RELAY_FROM = 2130  # first manager decision under the new rules, never a read/claim barrier
 
 def fact(x):
     return (isinstance(x,str) and len(x.strip())>=6 and
@@ -110,6 +114,20 @@ def free(d):
 def review(d):
     # Empty READY is not proof of serial work. RUNs and OFFERs are not spare capacity.
     return free(d)<LOW or d['gate']['mode']!='DO'
+
+def reserve(d):
+    # Soft warning, not proof of simultaneous work. Count a worker only once
+    # across returns and the next RUN. Exclude historical closed assignments.
+    current=str(d['gate']['at'])
+    words=set(d['reason'].split())
+    seen=set()
+    for key,_,state,who,_,_,evidence in d['cards']:
+        if state in {'RUN','RETURN','HANDOFF'} or (
+            state=='DONE' and ('§'+current in evidence.split()[:2] or
+                               any(tag+'='+key in words for tag in ('ACCEPT','PARTIAL','REJECT')))):
+            if who!='-' and who not in MANAGERS:
+                seen.add(who)
+    return max(LOW,len(seen))
 
 def tags(s):
     need(isinstance(s,str) and s and set(s)<=ALL and len(s)==len(set(s)), 'BAD_AXIS')
@@ -191,6 +209,27 @@ def audit(n,d,turn=False):
 def sober(t):
     return re.sub(r'§\d+|\s+', ' ', ' '.join(t)).strip().lower()
 
+def observations(lines):
+    # Preserve old comparisons on replay. For new reviews, section numbers,
+    # optional labels, whitespace and row order alone do not describe a change.
+    return sorted(' '.join(sober([re.sub(r'^(IN|EDIT|SAVE|BUILD)=','',line.strip())]).split())
+                  for line in lines)
+
+def scope_review(d):
+    # §1941 requires labels only for SERIAL. Keep POOL's four facts and
+    # suggest the labels without making their spelling a new prerequisite.
+    j=d['gate']['at']
+    if j<1941 or d['split']!='SERIAL' or d['gate']['mode']=='END':
+        return
+    proof={}
+    for line in d['gate']['thin']:
+        k,sep,body=line.strip().partition('=')
+        if sep and k in ('IN','EDIT','SAVE','BUILD'):
+            proof[k]=body
+    normalized=(observations(proof.values()) if j>=RELAY_FROM else [sober([v]) for v in proof.values()])
+    need(len(proof)==4 and all(fact(v) for v in proof.values()) and len(set(normalized))==4,
+         'SERIAL_SCOPE: thin IN= EDIT= SAVE= BUILD=; each independent result or blocker, see AGENTS')
+
 def manager_change(i,b,j,a,actor):
     if 'gate' not in b:
         need(actor=='ASTRA','MIGRATION_ONLY')
@@ -205,16 +244,7 @@ def manager_change(i,b,j,a,actor):
     # §1941. One local blocker must not make every deliverable serial.
     # Preserve historical reads and worker returns. This is a presence check,
     # not a judgment about the evidence. Never manufacture a READY or proof.
-    if j>=1941 and a['split']=='SERIAL' and a['gate']['mode']!='END':
-        fields=('IN=', 'EDIT=', 'SAVE=', 'BUILD=')
-        proof={}
-        for line in a['gate']['thin']:
-            k,sep,body=line.strip().partition('=')
-            if sep and k+'=' in fields:
-                proof[k]=body
-        need(len(proof)==4 and all(fact(v) for v in proof.values()) and
-             len({sober([v]) for v in proof.values()})==4,
-             'SERIAL_SCOPE: thin IN= EDIT= SAVE= BUILD=; each independent result or blocker, see AGENTS')
+    scope_review(a)
     if pending(a):
         # Do not force one very large merge. Each decision must reduce the intake
         # queue or record a distinct actual effect. A policy-only edit preserves it.
@@ -229,8 +259,16 @@ def manager_change(i,b,j,a,actor):
              (a['flat']==0 and re.search(r'\bACCEPT=[^\s|]+',a['reason'])) or
              (a['flat']==b['flat'] and re.search(r'\bEVENT=[^\s|]+',a['reason'])), 'NO_DELTA_OR_COUNT')
     if review(a) and a['gate']['mode']!='END' and b['gate']['thin']:
-        # A new section number by itself is not a new observation.
-        need(sober(a['gate']['thin'])!=sober(b['gate']['thin']) or
+        facts=observations if j>=RELAY_FROM else sober
+        # A disposition, a new assignment or an actual reopening is fresh even if the other
+        # four product constraints are unchanged. State transitions, ownership
+        # and receipt requirements are still checked by validate_change().
+        prior={r[0]:r[2] for r in b['cards']}
+        arrived=bool(pending(b)-pending(a)) or any(
+            (r[0] not in prior and r[2] in OPEN) or
+            (prior.get(r[0])=='HOLD' and r[2] in OPEN|{'RETURN'}) or
+            (prior.get(r[0]) in {'OFFER','RUN'} and r[2]=='DONE') for r in a['cards'])
+        need((j>=RELAY_FROM and arrived) or facts(a['gate']['thin'])!=facts(b['gate']['thin']) or
              (a['gate']['blocks']!=b['gate']['blocks'] and sober([a['reason']])!=sober([b['reason']])),
              'STALE_EXCEPTION')
     need(sober([a['reason']])!=sober([b['reason']]) or
@@ -268,11 +306,25 @@ def compact(s):
         BEGIN+json.dumps(d,ensure_ascii=False)+END+'\n<!-- XOD_LIVE_END -->\n## '+str(n)+'.')
 
 def advice(d):
-    p=project(d)
+    mode=d['gate']['mode']
+    if mode=='END':
+        return 'ЗАВЕРШЕНО'
+    ready=free(d)
+    waiting=pending(d)
     todo=[]
-    if pending(d): todo.append('СВЕСТИ '+str(len(pending(d)))+' · можно частями с JOIN=ID')
-    if review(d) and d['gate']['mode']!='END': todo.append('ПОПОЛНИТЬ ИЛИ ДОКАЗАТЬ')
-    if not free(d) and d['gate']['rescue']!='-' and (not pending(d) or ' VERIFY ' in d['gate']['rescue']):
+    if mode=='DO':
+        target=reserve(d)
+        todo.append('READY '+str(ready)+' · ориентир запаса '+str(target)+' без потолка и без квоты')
+    if waiting: todo.append('СВЕСТИ '+str(len(waiting))+' · можно частями с JOIN=ID')
+    if mode=='WAIT' and not waiting:
+        todo.append('ТОЛЬКО ПРИ НОВОМ СОБЫТИИ · проверить условия возврата')
+    elif review(d):
+        label='thin' if d['split']=='SERIAL' else 'подсказка для thin'
+        todo.append('ПОПОЛНИТЬ ИЛИ ДОКАЗАТЬ · '+label+' IN= EDIT= SAVE= BUILD=')
+    elif mode=='DO' and ready<=target:
+        # Early signal only. Never infer actual starts, promise availability or demand filler.
+        todo.append('ДО ДЛИННОГО ШАГА · выдать доступные независимые части сейчас, не ждать исчерпания READY')
+    if not ready and d['gate']['rescue']!='-' and (not waiting or ' VERIFY ' in d['gate']['rescue']):
         todo.append('ДОПУЩЕН УЗКИЙ КОНТРОЛЬ '+d['gate']['rescue'])
     return ' · '.join(todo) or 'ПРОДОЛЖАТЬ'
 
@@ -345,10 +397,7 @@ def validate_change(old, new, actor):
     if main and a['flat']<b['flat']:
         need(a['reason']!=b['reason'] and 'ACCEPT=' in a['reason'],'NO_ACCEPTANCE')
 
-def preview(old,lane,actor,evidence,preferred=None):
-    # A proposal carries no ownership until the current journal CAS and readback.
-    n,b = old
-    a = json.loads(json.dumps(b))
+def claim_ready(a,lane,actor,evidence,preferred):
     need(not any(r[2]=='RUN' and r[3]==actor for r in a['cards']),'ALREADY_RUNNING')
     pool = [r for r in a['cards'] if r[1]==lane and r[2] in OPEN]
     if preferred:
@@ -358,10 +407,29 @@ def preview(old,lane,actor,evidence,preferred=None):
     row=pool[0]
     row[2:4]=['RUN',actor]
     row[6]=evidence
-    validate_change(old,(n+1,a),actor)
-    raw=BEGIN+json.dumps(a,ensure_ascii=False,separators=(',',':'))+END
-    parse('<!-- XOD_LIVE_START -->CHECKPOINT_SECTION='+str(n+1)+'\n'+raw+'\n<!-- XOD_LIVE_END -->\n## '+str(n+1)+'.')
-    return raw
+
+def preview(old,lane,actor,evidence,preferred=None,return_key=None,receipt=None):
+    # A proposal carries no ownership until the current journal CAS and readback.
+    n,b = old
+    a = json.loads(json.dumps(b))
+    if return_key is not None:
+        need(actor not in MANAGERS and fact(receipt),'RETURN_EVIDENCE_REQUIRED')
+        own=[r for r in a['cards'] if r[0]==return_key and r[2:4]==['RUN',actor]]
+        need(len(own)==1,'OWN_RUN_REQUIRED')
+        own[0][2],own[0][6]='RETURN',receipt
+        if a['route']=='BUILD': a['route']='CLOSE'
+        # Never attach the verified input for a lost race to a different task.
+        if lane is not None:
+            need(lane=='POOL' and preferred and preferred!=return_key,'NEXT_POOL_KEY_REQUIRED')
+            claim_ready(a,lane,actor,evidence,preferred)
+        else:
+            need(preferred is None and evidence is None,'RETURN_ONLY_ARGS')
+    else:
+        need(lane and receipt is None,'USE_PICK_ONLY')
+        claim_ready(a,lane,actor,evidence,preferred)
+    new=compact(json.dumps([n+1,a]))
+    validate_change(old,new,actor)
+    return BEGIN+json.dumps(a,ensure_ascii=False,separators=(',',':'))+END
 
 def recovery(old,actor,key,goal,evidence,axis='T'):
     n,b=old
@@ -450,6 +518,8 @@ def cli():
     p.add_argument('--pick')
     p.add_argument('--answer',type=Path)
     p.add_argument('--claim')
+    p.add_argument('--return-key',help='return your own exact RUN with --claim ID --receipt TEXT')
+    p.add_argument('--receipt',help='actual worker evidence for --return-key')
     p.add_argument('--evidence')
     p.add_argument('--key')
     p.add_argument('--compact',action='store_true',help='both inputs are [section,flow], no remote SHA assertion')
@@ -457,11 +527,18 @@ def cli():
     p.add_argument('--axis',choices=['T','V'],default='T')
     p.add_argument('--prepare',action='store_true',help='validated next proposal to stdout; supports --compact')
     a=p.parse_args()
+    if a.return_key is not None or a.receipt is not None:
+        need(a.claim and a.return_key and a.receipt and a.actor in (None,a.claim)
+             and a.rescue is None and not any((a.next,a.answer,a.prepare)),'RETURN_ARGS')
     raw=a.live.read_bytes()
     old=compact(raw.decode()) if a.compact else parse(raw.decode(),legacy=bool(a.next and a.actor=='ASTRA'))
     if a.prepare:
         need(a.next and a.actor and not any((a.pick,a.answer,a.claim,a.rescue,a.key,a.evidence)),'PREPARE_ARGS')
         out=prepare(old,a.next.read_bytes().decode('utf-8'),a.actor,a.compact)
+        if a.actor in MANAGERS:
+            # Keep the proposed journal alone on stdout, identical to --compact rules.
+            _,draft=(compact if a.compact else parse)(out)
+            print('MAIN',advice(draft),file=sys.stderr)
         sys.stdout.buffer.write(out.encode('utf-8'))
         return
     new=old
@@ -474,13 +551,15 @@ def cli():
             need(n==d['gate']['at'],'REVIEW_SINCE_WORKER')
         answer(d,a.answer.read_text(encoding='utf-8'))
     need(not a.rescue or (a.claim and a.pick=='POOL' and a.key and a.evidence),'RESCUE_FIELDS')
+    if a.claim:
+        need((a.pick or a.return_key) and not a.next and not a.answer,'USE_PICK_ONLY')
+        proposal=(recovery(old,a.claim,a.key,a.rescue,a.evidence,a.axis) if a.rescue else
+                  preview(old,a.pick,a.claim,a.evidence,a.key,a.return_key,a.receipt))
     if a.compact: print('selected data only | verify live SHA separately')
     else: print('read only | base blob',hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest())
     if a.claim:
-        need(a.pick and not a.next and not a.answer,'USE_PICK_ONLY')
         print('PROPOSAL ONLY')
-        if a.rescue: print(recovery(old,a.claim,a.key,a.rescue,a.evidence,a.axis))
-        else: print(preview(old,a.pick,a.claim,a.evidence,a.key))
+        print(proposal)
         return
     if a.pick:
         print('CANDIDATE ONLY',candidate(d,a.pick) or 'NONE')

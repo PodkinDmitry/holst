@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "XOD-ASTRA-2130-MXOKR0MX",
-  "acquired_at": "2026-12-15T10:44:28.281Z",
-  "expires_at": "2026-12-15T10:48:28.281Z",
-  "heartbeat_at": "2026-12-15T10:44:28.281Z",
-  "last_completed_at": "2026-12-15T10:44:11.866Z",
-  "last_summary": "§2129 W-EXT-ROUTE-2127/r1 RUN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T10:44:30.295Z",
+  "last_summary": "ASTRA §2130 FLOW-2 · return and claim · R8 five-input review stays HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "FLOW-2 · return and claim · R8 five-input review stays HOLD"
+  "task": null
 }
