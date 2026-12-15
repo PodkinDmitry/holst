@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-20261215",
-  "acquired_at": "2026-12-15T13:13:32.931Z",
-  "expires_at": "2026-12-15T13:15:32.931Z",
-  "heartbeat_at": "2026-12-15T13:13:32.931Z",
-  "last_completed_at": "2026-12-15T13:12:59.800Z",
-  "last_summary": "POOL-NATIVE-20261215T1121Z-7D81 reserved W-GROUP-MATCH-SOURCE-2205/r1 §2207",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T13:13:40.512Z",
+  "last_summary": "BLOCKER verified OCI §2208",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "BLOCKER-OCI-2200 verified receipt"
+  "task": null
 }
