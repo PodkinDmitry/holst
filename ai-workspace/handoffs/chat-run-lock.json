@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-DB-20261215T1339Z-A73C",
-  "acquired_at": "2026-12-15T13:58:17.517Z",
-  "expires_at": "2026-12-15T14:00:17.517Z",
-  "heartbeat_at": "2026-12-15T13:58:17.517Z",
-  "last_completed_at": "2026-12-15T13:58:13.605Z",
-  "last_summary": "POOL-NATIVE-20261215T1121Z-7D81 reserved W-GROUP-DB-HISTORY-JOIN-2231/r1 §2233",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T13:58:20.743Z",
+  "last_summary": "DB-history claim attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-DB-HISTORY-JOIN-2231/r1"
+  "task": null
 }
