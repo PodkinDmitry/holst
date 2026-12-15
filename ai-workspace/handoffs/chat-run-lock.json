@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-2298-GATE-INTAKE",
+  "acquired_at": "2026-12-15T15:06:42.751Z",
+  "expires_at": "2026-12-15T15:09:12.751Z",
+  "heartbeat_at": "2026-12-15T15:06:42.751Z",
   "last_completed_at": "2026-12-15T14:53:21.022Z",
   "last_summary": "W-GROUP-LOCAL-LOAD-BASE-FENCE-2288/r1 return attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2298 MAIN gate and intake"
 }
