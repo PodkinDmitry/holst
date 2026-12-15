@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
+  "acquired_at": "2026-12-15T12:59:43.322Z",
+  "expires_at": "2026-12-15T13:01:43.322Z",
+  "heartbeat_at": "2026-12-15T12:59:43.322Z",
   "last_completed_at": "2026-12-15T12:59:34.458Z",
   "last_summary": "DAILY-GATE-01 §2193 verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-HOST-LATE-2190/r1"
 }
