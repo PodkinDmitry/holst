@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-ASTRA-2343-MXOW50VW",
+  "acquired_at": "2026-12-15T16:03:17.564Z",
+  "expires_at": "2026-12-15T16:07:17.564Z",
+  "heartbeat_at": "2026-12-15T16:03:17.564Z",
   "last_completed_at": "2026-12-15T16:01:49.965Z",
   "last_summary": "§2342 BLOCKER 49583105894 CHDIR cleared; Firefox about:support timeout; cleanup PASS",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2342 Firefox 162 reading contract and 19MSK no activation. No CI"
 }
