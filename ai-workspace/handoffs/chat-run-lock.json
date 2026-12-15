@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ATR-20261215T191650Z",
+  "acquired_at": "2026-12-15T19:16:50Z",
+  "expires_at": "2026-12-15T19:21:50Z",
+  "heartbeat_at": "2026-12-15T19:16:50Z",
   "last_completed_at": "2026-12-15T19:16:13Z",
   "last_summary": "§2400 uncertain/no mutation; read original",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2400 two reviews and joined provider contract"
 }
