@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-20261215T201719Z-R2",
-  "acquired_at": "2026-12-15T20:17:19Z",
-  "expires_at": "2026-12-15T20:22:19Z",
-  "heartbeat_at": "2026-12-15T20:17:19Z",
-  "last_completed_at": "2026-12-15T20:13:08Z",
-  "last_summary": "§2416 pending preflight effect verified",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T20:17:19Z",
+  "last_summary": "§2417 failure reconciled and corrected preflight pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "reconcile preflight and corrected systemd identity gate"
+  "task": null
 }
