@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OPENID-20261214T2329Z",
+  "acquired_at": "2026-12-15T14:04:10.276Z",
+  "expires_at": "2026-12-15T14:06:10.276Z",
+  "heartbeat_at": "2026-12-15T14:04:10.276Z",
   "last_completed_at": "2026-12-15T14:03:06.019Z",
   "last_summary": "cache scope return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-MATCH-READ-PROOF-2231/r1"
 }
