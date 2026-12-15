@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OPENID-20261214T2329Z",
+  "acquired_at": "2026-12-15T14:51:18.025Z",
+  "expires_at": "2026-12-15T14:53:18.025Z",
+  "heartbeat_at": "2026-12-15T14:51:18.025Z",
   "last_completed_at": "2026-12-15T14:50:51.300Z",
   "last_summary": "W-GROUP-LOCAL-LOAD-BASE-FENCE-2288/r1 claim",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-NEW-BOARD-TRANSITION-FENCE-2281/r1"
 }
