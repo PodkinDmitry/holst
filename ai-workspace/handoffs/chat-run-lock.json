@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ROUTE-MAINT-GROUP",
-  "acquired_at": "2026-12-15T12:33:21.471Z",
-  "expires_at": "2026-12-15T12:35:21.471Z",
-  "heartbeat_at": "2026-12-15T12:33:21.471Z",
-  "last_completed_at": "2026-12-15T12:30:58.772Z",
-  "last_summary": "return not published",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T12:33:34.432Z",
+  "last_summary": "MAIN source join §2183",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "join ROUTE/MAINT/LATE + group model"
+  "task": null
 }
