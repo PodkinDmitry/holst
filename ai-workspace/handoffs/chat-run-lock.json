@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-01-49585023001-terminal",
+  "acquired_at": "2026-12-15T16:13:04.559Z",
+  "expires_at": "2026-12-15T16:17:04.559Z",
+  "heartbeat_at": "2026-12-15T16:13:04.559Z",
   "last_completed_at": "2026-12-15T16:07:59.642Z",
   "last_summary": "START receipt unconfirmed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "terminal receipt 49585023001"
 }
