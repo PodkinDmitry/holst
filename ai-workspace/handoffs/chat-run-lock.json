@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-2242-NATIVE-SEAM",
-  "acquired_at": "2026-12-15T14:05:26.102Z",
-  "expires_at": "2026-12-15T14:08:26.102Z",
-  "heartbeat_at": "2026-12-15T14:05:26.102Z",
-  "last_completed_at": "2026-12-15T14:04:21.926Z",
-  "last_summary": "§2241 W-GROUP-MATCH-READ-PROOF-2231/r1 RETURN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:05:38.659Z",
+  "last_summary": "§2242 MAIN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2242 MAIN native source intake"
+  "task": null
 }
