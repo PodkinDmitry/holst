@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-CENTER-20261214T2356Z",
+  "acquired_at": "2026-12-15T10:47:49.411Z",
+  "expires_at": "2026-12-15T10:49:49.411Z",
+  "heartbeat_at": "2026-12-15T10:47:49.411Z",
   "last_completed_at": "2026-12-15T10:47:22.878Z",
   "last_summary": "POOL claim W-GROUP-SAVE-2127/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-HOST-JOB-2127/r1"
 }
