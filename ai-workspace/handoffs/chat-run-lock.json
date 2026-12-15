@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-20261215",
+  "acquired_at": "2026-12-15T15:15:30.272Z",
+  "expires_at": "2026-12-15T15:17:30.272Z",
+  "heartbeat_at": "2026-12-15T15:15:30.272Z",
   "last_completed_at": "2026-12-15T15:15:10.076Z",
   "last_summary": "§2303 W-GROUP-ORGANIZER-NEWIN-RESULT-FENCE-2298/r1 returned",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "BLOCKER-FX-RUNTIME-2300 intent"
 }
