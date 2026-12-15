@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-ATOMIC-1421-f83a",
+  "acquired_at": "2026-12-15T10:52:19.238Z",
+  "expires_at": "2026-12-15T10:54:19.238Z",
+  "heartbeat_at": "2026-12-15T10:52:19.238Z",
   "last_completed_at": "2026-12-15T10:52:05.798Z",
   "last_summary": "POOL return W-SLOT-PACK-2127/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-U1-INPUT-2127/r1"
 }
