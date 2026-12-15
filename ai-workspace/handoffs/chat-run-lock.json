@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-PASTE-20261213-1710Z",
-  "acquired_at": "2026-12-15T11:14:05.660Z",
-  "expires_at": "2026-12-15T11:16:05.660Z",
-  "heartbeat_at": "2026-12-15T11:14:05.660Z",
-  "last_completed_at": "2026-12-15T11:14:02.440Z",
-  "last_summary": "W-SLOT2-START-2156/r1 return attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T11:14:17.509Z",
+  "last_summary": "POOL return W-LATE-CALLER-2156/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-LATE-CALLER-2156/r1"
+  "task": null
 }
