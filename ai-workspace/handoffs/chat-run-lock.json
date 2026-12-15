@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-STD-WV1-2174-20261215",
+  "acquired_at": "2026-12-15T11:48:32.656Z",
+  "expires_at": "2026-12-15T11:58:32.656Z",
+  "heartbeat_at": "2026-12-15T11:48:32.656Z",
   "last_completed_at": "2026-12-15T11:29:10.126Z",
   "last_summary": "§2173 W-SLOT2-CONTRACT-2163/r1 RETURN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "USER WV1 standards-only"
 }
