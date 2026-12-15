@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-2288-CALLER-DELIVERY",
+  "acquired_at": "2026-12-15T14:47:40.342Z",
+  "expires_at": "2026-12-15T14:50:10.342Z",
+  "heartbeat_at": "2026-12-15T14:47:40.342Z",
   "last_completed_at": "2026-12-15T14:46:26.229Z",
   "last_summary": "§2287 W-GROUP-NEW-BOARD-TRANSITION-FENCE-2281/r1 RUN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2288 MAIN delivery"
 }
