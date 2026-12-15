@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "BLOCKER-ENV-01-2430",
+  "acquired_at": "2026-12-15T21:08:27.121Z",
+  "expires_at": "2026-12-15T21:11:27.121Z",
+  "heartbeat_at": "2026-12-15T21:08:27.121Z",
   "last_completed_at": "2026-12-15T21:05:16.567Z",
   "last_summary": "§2429 exact full effect published; reconcile no replay",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "reconcile and corrected exact effect"
 }
