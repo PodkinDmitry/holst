@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-2199-HOST-ACCEPT",
-  "acquired_at": "2026-12-15T13:05:23.616Z",
-  "expires_at": "2026-12-15T13:07:23.616Z",
-  "heartbeat_at": "2026-12-15T13:05:23.616Z",
-  "last_completed_at": "2026-12-15T13:04:06.261Z",
-  "last_summary": "§2198 MAIN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T13:05:33.862Z",
+  "last_summary": "§2199 MAIN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2199 MAIN host acceptance"
+  "task": null
 }
