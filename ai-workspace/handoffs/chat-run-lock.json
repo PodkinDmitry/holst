@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "BLOCKER-ENV-01-CUSTODY2422",
+  "acquired_at": "2026-12-15T20:36:33.709Z",
+  "expires_at": "2026-12-15T20:39:33.709Z",
+  "heartbeat_at": "2026-12-15T20:36:33.709Z",
   "last_completed_at": "2026-12-15T20:32:17.801Z",
   "last_summary": "§2421 exact full trial effect published; reconcile by commit, no replay",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "reconcile full trial and one path correction"
 }
