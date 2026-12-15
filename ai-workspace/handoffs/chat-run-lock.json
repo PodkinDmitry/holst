@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-20261215",
-  "acquired_at": "2026-12-15T13:10:05.118Z",
-  "expires_at": "2026-12-15T13:12:05.118Z",
-  "heartbeat_at": "2026-12-15T13:10:05.118Z",
-  "last_completed_at": "2026-12-15T13:09:47.824Z",
-  "last_summary": "BLOCKER-OCI-2200 pending §2204",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T13:10:41.683Z",
+  "last_summary": "BLOCKER-OCI-2200 trigger attempted; reconcile original target; never repeat",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "BLOCKER-OCI-2200 one expected-parent trigger"
+  "task": null
 }
