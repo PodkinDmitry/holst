@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-NATIVE-20261215T1121Z-7D81",
-  "acquired_at": "2026-12-15T14:50:01.361Z",
-  "expires_at": "2026-12-15T14:53:01.361Z",
-  "heartbeat_at": "2026-12-15T14:50:01.361Z",
-  "last_completed_at": "2026-12-15T14:49:38.756Z",
-  "last_summary": "W-GROUP-DUPLICATE-BOARD-FENCE-2281/r1 return attempt",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:50:08.250Z",
+  "last_summary": "§2292 W-GROUP-DB-LOAD-MARKER-FENCE-2288/r1 claimed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-DB-LOAD-MARKER-FENCE-2288/r1"
+  "task": null
 }
