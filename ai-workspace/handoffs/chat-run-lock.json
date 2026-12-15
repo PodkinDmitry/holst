@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-20261215",
-  "acquired_at": "2026-12-15T15:30:12.701Z",
-  "expires_at": "2026-12-15T15:32:12.701Z",
-  "heartbeat_at": "2026-12-15T15:30:12.701Z",
-  "last_completed_at": "2026-12-15T15:28:21.879Z",
-  "last_summary": "terminal receipt uncertain",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T15:30:20.569Z",
+  "last_summary": "BLOCKER-FX-SYSTEMD-2317 pending §2318",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "BLOCKER-FX-SYSTEMD-2317 intent"
+  "task": null
 }
