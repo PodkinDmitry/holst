@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ATR-20261215T173058Z",
-  "acquired_at": "2026-12-15T17:30:58Z",
-  "expires_at": "2026-12-15T17:40:58Z",
-  "heartbeat_at": "2026-12-15T17:30:58Z",
-  "last_completed_at": "2026-12-15T16:45:02.960Z",
-  "last_summary": "§2360 MAIN native PASS ACK",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T17:31:00Z",
+  "last_summary": "§2361 MAIN DOT/Astra v8 receipt; protected hour",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2361 receipt DOT/Astra v8 and protected-hour checkpoint"
+  "task": null
 }
