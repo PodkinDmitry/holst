@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-ATR-20261215T185141Z",
+  "acquired_at": "2026-12-15T18:51:41Z",
+  "expires_at": "2026-12-15T19:01:41Z",
+  "heartbeat_at": "2026-12-15T18:51:41Z",
   "last_completed_at": "2026-12-15T18:51:20.294Z",
   "last_summary": "§2388 provider access boundary; operator receipt WAIT",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2389 correct resource parallelism"
 }
