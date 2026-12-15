@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-CENTER-20261214T2356Z",
-  "acquired_at": "2026-12-15T12:24:32.002Z",
-  "expires_at": "2026-12-15T12:26:32.002Z",
-  "heartbeat_at": "2026-12-15T12:24:32.002Z",
-  "last_completed_at": "2026-12-15T12:23:55.581Z",
-  "last_summary": "POOL-NATIVE-20261215T1121Z-7D81 reserved W-EXT-ROUTE-2127/r2 §2176",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T12:24:39.165Z",
+  "last_summary": "W-SLOT2-MAINT-PACK-2174/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-SLOT2-MAINT-PACK-2174/r1"
+  "task": null
 }
