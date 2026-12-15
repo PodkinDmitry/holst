@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-rpc-integration-receipt",
-  "acquired_at": "2026-12-15T17:55:46.786Z",
-  "expires_at": "2026-12-15T17:58:46.786Z",
-  "heartbeat_at": "2026-12-15T17:55:46.786Z",
-  "last_completed_at": "2026-12-15T17:53:29Z",
-  "last_summary": "§2364 MAIN source ACK, resource-first strategy; protected stop",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T17:55:58.242Z",
+  "last_summary": "§2365 RPC/launch orchestration source verified; native provider HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "exact archive rollover and RPC integration receipt"
+  "task": null
 }
