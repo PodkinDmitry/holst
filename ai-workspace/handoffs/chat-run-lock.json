@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-ASTRA-2325-MXOVECGO",
+  "acquired_at": "2026-12-15T15:42:32.856Z",
+  "expires_at": "2026-12-15T15:46:32.856Z",
+  "heartbeat_at": "2026-12-15T15:42:32.856Z",
   "last_completed_at": "2026-12-15T15:40:26.791Z",
   "last_summary": "ASTRA §2324 Резерв №2 без публикации · раздельная проверка допусков · FLOW после WAIT",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "Проверена точная поправка источника §2323 · без запуска CI"
 }
