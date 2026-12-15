@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-DB-20261215T1339Z-A73C",
-  "acquired_at": "2026-12-15T14:25:45.159Z",
-  "expires_at": "2026-12-15T14:27:45.159Z",
-  "heartbeat_at": "2026-12-15T14:25:45.159Z",
-  "last_completed_at": "2026-12-15T14:25:27.508Z",
-  "last_summary": "W-GROUP-RAW-READER-BIND-2257/r1 claim",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:25:51.553Z",
+  "last_summary": "tree-load return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-TREE-LOAD-PATH-2257/r1"
+  "task": null
 }
