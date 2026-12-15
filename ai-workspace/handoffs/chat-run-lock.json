@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OPENID-20261214T2329Z",
+  "acquired_at": "2026-12-15T13:48:57.124Z",
+  "expires_at": "2026-12-15T13:50:57.124Z",
+  "heartbeat_at": "2026-12-15T13:48:57.124Z",
   "last_completed_at": "2026-12-15T13:47:46.478Z",
   "last_summary": "POOL claim W-SLOT2-PACK-TEXT-BIND-2222/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-PAIR-PIN-REFRESH-2222/r1"
 }
