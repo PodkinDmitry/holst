@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-2222-TEXT-BOUND",
-  "acquired_at": "2026-12-15T13:42:34.375Z",
-  "expires_at": "2026-12-15T13:44:34.375Z",
-  "heartbeat_at": "2026-12-15T13:42:34.375Z",
-  "last_completed_at": "2026-12-15T13:41:39.359Z",
-  "last_summary": "POOL-NATIVE-20261215T1121Z-7D81 returned W-GROUP-MATCH-COMPARE-2215/r1 §2221",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T13:43:47.657Z",
+  "last_summary": "§2222 MAIN aborted safely",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2222 MAIN text-bound intake"
+  "task": null
 }
