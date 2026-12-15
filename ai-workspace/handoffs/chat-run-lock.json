@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-DB-20261215T1339Z-A73C",
+  "acquired_at": "2026-12-15T13:59:31.042Z",
+  "expires_at": "2026-12-15T14:01:31.042Z",
+  "heartbeat_at": "2026-12-15T13:59:31.042Z",
   "last_completed_at": "2026-12-15T13:59:15.000Z",
   "last_summary": "restore-ID race; foreign RUN preserved",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-CACHE-SCOPE-2231/r1"
 }
