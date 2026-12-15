@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-01-CHDIR-candidate",
+  "acquired_at": "2026-12-15T15:54:34.010Z",
+  "expires_at": "2026-12-15T15:58:34.010Z",
+  "heartbeat_at": "2026-12-15T15:54:34.010Z",
   "last_completed_at": "2026-12-15T15:52:04.222Z",
   "last_summary": "ASTRA §2336 §2335 CHDIR diagnostic evidence and profile class. No launch or promotion",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "prepare CHDIR detached only and report; no CI"
 }
