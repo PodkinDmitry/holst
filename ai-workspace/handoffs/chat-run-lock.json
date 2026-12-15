@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-CENTER-20261214T2356Z",
+  "acquired_at": "2026-12-15T19:09:30.059Z",
+  "expires_at": "2026-12-15T19:11:30.059Z",
+  "heartbeat_at": "2026-12-15T19:09:30.059Z",
   "last_completed_at": "2026-12-15T19:06:20Z",
   "last_summary": "§2394 resource accepted, route DONE, review READY",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-P3-PROFILE-BINDING-2394/r1"
 }
