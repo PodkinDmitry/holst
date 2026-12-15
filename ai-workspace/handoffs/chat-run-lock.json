@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261212T2227Z-BINARY",
-  "acquired_at": "2026-12-15T11:10:35.676Z",
-  "expires_at": "2026-12-15T11:12:35.676Z",
-  "heartbeat_at": "2026-12-15T11:10:35.676Z",
-  "last_completed_at": "2026-12-15T11:10:06.129Z",
-  "last_summary": "POOL claim W-LATE-CALLER-2156/r1",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T11:10:43.109Z",
+  "last_summary": "W-SLOT2-START-2156/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-SLOT2-START-2156/r1"
+  "task": null
 }
