@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-PAIR-JOIN-2161",
+  "acquired_at": "2026-12-15T11:15:12.677Z",
+  "expires_at": "2026-12-15T11:17:12.677Z",
+  "heartbeat_at": "2026-12-15T11:15:12.677Z",
   "last_completed_at": "2026-12-15T11:14:17.509Z",
   "last_summary": "POOL return W-LATE-CALLER-2156/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "UI/AUX/PACK + GROUP + START intake"
 }
