@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-ASTRA-2333-MXOVN7X2",
+  "acquired_at": "2026-12-15T15:49:26.870Z",
+  "expires_at": "2026-12-15T15:53:26.870Z",
+  "heartbeat_at": "2026-12-15T15:49:26.870Z",
   "last_completed_at": "2026-12-15T15:49:14.532Z",
   "last_summary": "§2332 actual CI START 49580793681",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "MAIN §2329 direct reserved provider evidence. No placement or host grant. BLOCKER active ID confirmed"
 }
