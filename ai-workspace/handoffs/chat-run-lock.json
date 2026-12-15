@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-NATIVE-20261215T1121Z-7D81",
-  "acquired_at": "2026-12-15T14:01:06.786Z",
-  "expires_at": "2026-12-15T14:04:06.786Z",
-  "heartbeat_at": "2026-12-15T14:01:06.786Z",
-  "last_completed_at": "2026-12-15T14:00:52.642Z",
-  "last_summary": "W-GROUP-MATCH-LOCK-SEAM-2231/r1 claim",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:01:11.668Z",
+  "last_summary": "return not published",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-DB-HISTORY-JOIN-2231/r1"
+  "task": null
 }
