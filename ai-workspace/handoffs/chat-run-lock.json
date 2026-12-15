@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ATR-20261215T191033Z",
-  "acquired_at": "2026-12-15T19:10:33Z",
-  "expires_at": "2026-12-15T19:15:33Z",
-  "heartbeat_at": "2026-12-15T19:10:33Z",
-  "last_completed_at": "2026-12-15T19:09:56.879Z",
-  "last_summary": "W-P3-PROFILE-BINDING-2394/r1 claim",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T19:10:33Z",
+  "last_summary": "§2396 bootstrap gap, independent review READY",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2396 independent bootstrap review and assignment"
+  "task": null
 }
