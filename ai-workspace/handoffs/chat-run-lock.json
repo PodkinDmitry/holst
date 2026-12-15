@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T1408Z-COMP-7D3C",
-  "acquired_at": "2026-12-15T14:40:05.396Z",
-  "expires_at": "2026-12-15T14:42:05.396Z",
-  "heartbeat_at": "2026-12-15T14:40:05.396Z",
-  "last_completed_at": "2026-12-15T14:39:55.606Z",
-  "last_summary": "W-GROUP-ACTIVE-EDITOR-OPEN-FENCE-2269/r1 return",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:40:08.946Z",
+  "last_summary": "POOL return W-GROUP-STARTUP-TREE-FENCE-2269/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-STARTUP-TREE-FENCE-2269/r1"
+  "task": null
 }
