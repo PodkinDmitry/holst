@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ATR-20261215T175836Z",
-  "acquired_at": "2026-12-15T17:58:36Z",
-  "expires_at": "2026-12-15T18:08:36Z",
-  "heartbeat_at": "2026-12-15T17:58:36Z",
-  "last_completed_at": "2026-12-15T17:55:58.242Z",
-  "last_summary": "§2365 RPC/launch orchestration source verified; native provider HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T17:58:36Z",
+  "last_summary": "§2366 MAIN §2365 source ACK; new window after21 authorized",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2366 MAIN accept §2365 and record pre-stop snapshot/new-window authorization"
+  "task": null
 }
