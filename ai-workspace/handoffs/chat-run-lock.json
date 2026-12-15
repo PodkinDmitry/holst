@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-UI-PARTIAL-2120",
-  "acquired_at": "2026-12-15T00:02:57.386Z",
-  "expires_at": "2026-12-15T00:04:57.386Z",
-  "heartbeat_at": "2026-12-15T00:02:57.386Z",
-  "last_completed_at": "2026-12-15T00:02:33.107Z",
-  "last_summary": "W-PACK-NEXT-2110/r1 return attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T00:03:04.726Z",
+  "last_summary": "MAIN partial UI join",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "partial UI join"
+  "task": null
 }
