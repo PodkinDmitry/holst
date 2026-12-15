@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-20261213T1408Z-COMP-7D3C",
+  "acquired_at": "2026-12-15T10:43:40.203Z",
+  "expires_at": "2026-12-15T10:45:40.203Z",
+  "heartbeat_at": "2026-12-15T10:43:40.203Z",
   "last_completed_at": "2026-12-15T10:41:29.081Z",
   "last_summary": "ASTRA §2127 MAIN receipt §2126 · 8 independent delivery tasks · slot 2 remains closed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-FX-META-2127/r1"
 }
