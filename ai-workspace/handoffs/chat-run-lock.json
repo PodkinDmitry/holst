@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-exact-app-trial",
-  "acquired_at": "2026-12-15T19:16:21.695Z",
-  "expires_at": "2026-12-15T19:20:21.695Z",
-  "heartbeat_at": "2026-12-15T19:16:21.695Z",
-  "last_completed_at": "2026-12-15T19:15:40.626Z",
-  "last_summary": "P3 bootstrap return",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T19:16:28.735Z",
+  "last_summary": "receipt unconfirmed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "exact app qualification pending effect"
+  "task": null
 }
