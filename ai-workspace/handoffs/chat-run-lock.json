@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-2334-PROVIDER-ACK",
+  "acquired_at": "2026-12-15T15:50:48.693Z",
+  "expires_at": "2026-12-15T15:52:48.693Z",
+  "heartbeat_at": "2026-12-15T15:50:48.693Z",
   "last_completed_at": "2026-12-15T15:49:48.530Z",
   "last_summary": "ASTRA §2333 MAIN §2329 direct reserved provider evidence. No placement or host grant. BLOCKER active ID confirmed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2334 MAIN separate receipts"
 }
