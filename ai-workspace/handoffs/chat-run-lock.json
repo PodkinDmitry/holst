@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-NATIVE-20261215T1121Z-7D81",
+  "acquired_at": "2026-12-15T14:40:23.693Z",
+  "expires_at": "2026-12-15T14:43:23.693Z",
+  "heartbeat_at": "2026-12-15T14:40:23.693Z",
   "last_completed_at": "2026-12-15T14:40:08.946Z",
   "last_summary": "POOL return W-GROUP-STARTUP-TREE-FENCE-2269/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-BOARD-SWITCH-FENCE-2269/r1"
 }
