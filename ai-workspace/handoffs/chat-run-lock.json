@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-2348-RECONCILE",
-  "acquired_at": "2026-12-15T16:16:45.062Z",
-  "expires_at": "2026-12-15T16:18:45.062Z",
-  "heartbeat_at": "2026-12-15T16:16:45.062Z",
-  "last_completed_at": "2026-12-15T16:13:13.195Z",
-  "last_summary": "§2347 BLOCKER loopback PASS support FAIL cleanup PASS; no replay",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T16:17:01.133Z",
+  "last_summary": "§2348 MAIN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2348 terminal reconciliation"
+  "task": null
 }
