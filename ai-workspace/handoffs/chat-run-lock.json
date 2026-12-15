@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-20261215",
-  "acquired_at": "2026-12-15T13:09:38.857Z",
-  "expires_at": "2026-12-15T13:11:38.857Z",
-  "heartbeat_at": "2026-12-15T13:09:38.857Z",
-  "last_completed_at": "2026-12-15T13:09:14.701Z",
-  "last_summary": "§2203 W-GROUP-BACKUP-2198/r1 RUN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T13:09:47.824Z",
+  "last_summary": "BLOCKER-OCI-2200 pending §2204",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "BLOCKER-OCI-2200 pending effect"
+  "task": null
 }
