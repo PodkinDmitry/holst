@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-20261215T194706Z-CENSUS",
-  "acquired_at": "2026-12-15T19:47:06Z",
-  "expires_at": "2026-12-15T19:52:06Z",
-  "heartbeat_at": "2026-12-15T19:47:06Z",
-  "last_completed_at": "2026-12-15T19:38:15Z",
-  "last_summary": "§2412 BLOCKER PVRJ source correction verified; actual admission HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T19:47:30Z",
+  "last_summary": "§2413 physical census source result; actual admission HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "physical census source result and exact rollover"
+  "task": null
 }
