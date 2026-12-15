@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-JOIN-2143-HOST-UI-ASSET-GROUP",
+  "acquired_at": "2026-12-15T10:53:40.406Z",
+  "expires_at": "2026-12-15T10:55:40.406Z",
+  "heartbeat_at": "2026-12-15T10:53:40.406Z",
   "last_completed_at": "2026-12-15T10:53:19.365Z",
   "last_summary": "POOL slot seam claim",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "four returns + DOT read receipt"
 }
