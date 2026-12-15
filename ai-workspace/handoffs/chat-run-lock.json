@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ATR-20261215T190436Z",
-  "acquired_at": "2026-12-15T19:04:36Z",
-  "expires_at": "2026-12-15T19:14:36Z",
-  "heartbeat_at": "2026-12-15T19:04:36Z",
-  "last_completed_at": "2026-12-15T19:02:31.535Z",
-  "last_summary": "§2393 real resource disk+atomic birth PASS; protected app pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T19:04:36Z",
+  "last_summary": "§2394 uncertain/no mutation; read original",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2394 bounded resource and POOL acceptance, profile continuity"
+  "task": null
 }
