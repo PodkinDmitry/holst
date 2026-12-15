@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-2244-READ-PROOF",
+  "acquired_at": "2026-12-15T14:07:06.845Z",
+  "expires_at": "2026-12-15T14:09:36.845Z",
+  "heartbeat_at": "2026-12-15T14:07:06.845Z",
   "last_completed_at": "2026-12-15T14:06:29.667Z",
   "last_summary": "W-GROUP-MATCH-LOCK-SEAM-2231/r1 return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2244 MAIN late proof intake"
 }
