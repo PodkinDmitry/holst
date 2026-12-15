@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-01-real-resource-probe",
+  "acquired_at": "2026-12-15T19:00:18.789Z",
+  "expires_at": "2026-12-15T19:04:18.789Z",
+  "heartbeat_at": "2026-12-15T19:00:18.789Z",
   "last_completed_at": "2026-12-15T18:58:17.659Z",
   "last_summary": "§2390 W-SLOT2-ALT-ROUTE-2389/r1 claimed",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "physical resource probe pending effect"
 }
