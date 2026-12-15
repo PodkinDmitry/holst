@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-20261213T0200Z-SCHEMA-B69E",
-  "acquired_at": "2026-12-15T14:06:19.143Z",
-  "expires_at": "2026-12-15T14:08:19.143Z",
-  "heartbeat_at": "2026-12-15T14:06:19.143Z",
-  "last_completed_at": "2026-12-15T14:05:38.659Z",
-  "last_summary": "§2242 MAIN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:06:29.667Z",
+  "last_summary": "W-GROUP-MATCH-LOCK-SEAM-2231/r1 return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-MATCH-LOCK-SEAM-2231/r1"
+  "task": null
 }
