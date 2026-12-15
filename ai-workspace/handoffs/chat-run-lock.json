@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-49591469885-receipt",
-  "acquired_at": "2026-12-15T16:37:06.892Z",
-  "expires_at": "2026-12-15T16:41:06.892Z",
-  "heartbeat_at": "2026-12-15T16:37:06.892Z",
-  "last_completed_at": "2026-12-15T16:36:43.486Z",
-  "last_summary": "§2356 pending trial attempted=true confirmed=true; inspect effect, no replay",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T16:37:14.936Z",
+  "last_summary": "§2357 bounded trial actual receipt 49591469885; no replay",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "bounded trial actual receipt"
+  "task": null
 }
