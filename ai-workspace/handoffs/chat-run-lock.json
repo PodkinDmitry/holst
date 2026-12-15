@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-DB-20261215T1339Z-A73C",
-  "acquired_at": "2026-12-15T14:36:18.448Z",
-  "expires_at": "2026-12-15T14:38:18.448Z",
-  "heartbeat_at": "2026-12-15T14:36:18.448Z",
-  "last_completed_at": "2026-12-15T14:36:10.341Z",
-  "last_summary": "claim not confirmed",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:36:22.010Z",
+  "last_summary": "board-switch claim",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-BOARD-SWITCH-FENCE-2269/r1"
+  "task": null
 }
