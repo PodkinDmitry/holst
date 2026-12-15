@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-01-49590220092-start",
+  "acquired_at": "2026-12-15T16:31:25.128Z",
+  "expires_at": "2026-12-15T16:35:25.128Z",
+  "heartbeat_at": "2026-12-15T16:31:25.128Z",
   "last_completed_at": "2026-12-15T16:30:59.878Z",
   "last_summary": "§2352 pending native trial; attempted=true confirmed=true; inspect actual effect, no replay",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "actual queue receipt"
 }
