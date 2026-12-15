@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OPENID-20261214T2329Z",
+  "acquired_at": "2026-12-15T12:29:08.087Z",
+  "expires_at": "2026-12-15T12:31:08.087Z",
+  "heartbeat_at": "2026-12-15T12:29:08.087Z",
   "last_completed_at": "2026-12-15T12:28:55.434Z",
   "last_summary": "POOL-NATIVE-20261215T1121Z-7D81 reserved CHECK-W-SLOT2-MAINT-PACK-2174/r1 §2181",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-MODEL-2174/r1"
 }
