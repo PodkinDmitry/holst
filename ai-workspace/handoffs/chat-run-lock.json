@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "active",
+  "owner": "BLOCKER-ENV-01-PRE-P-NRI",
+  "acquired_at": "2026-12-15T20:25:27.660Z",
+  "expires_at": "2026-12-15T20:30:27.660Z",
+  "heartbeat_at": "2026-12-15T20:25:27.660Z",
   "last_completed_at": "2026-12-15T20:22:53Z",
   "last_summary": "§2418 PRE-P-IDENTITY-2417 FAIL reconciled, detached fix HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "2419 bounded offline NRI verification"
 }
