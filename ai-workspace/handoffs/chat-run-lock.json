@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-ASTRA-2338-MXOVVYXU",
+  "acquired_at": "2026-12-15T15:56:15.138Z",
+  "expires_at": "2026-12-15T16:00:15.138Z",
+  "heartbeat_at": "2026-12-15T15:56:15.138Z",
   "last_completed_at": "2026-12-15T15:54:46.396Z",
   "last_summary": "§2337 BLOCKER detached CHDIR candidate verified; no dispatch",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2337 timing alignment for existing diagnostic. Separate 19 MSK nonactivation"
 }
