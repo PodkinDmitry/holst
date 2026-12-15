@@ -179,6 +179,56 @@ def calibration_summary(payload):
     return out
 
 
+def work_volume_summary(payload):
+    """Weighted earned work, independent of release acceptance; explicit evidence only."""
+    v = payload.get('work_volume')
+    if v is None:
+        return {'state': 'UNKNOWN', 'pct': None, 'delta_pct': None}
+    if not isinstance(v, dict) or not isinstance(v.get('basis'), str) or not v['basis'].strip() or not isinstance(v.get('scope'), str) or not v['scope'].strip():
+        raise InvalidEvidence('work_volume requires basis and scope')
+    units = v.get('units')
+    if not isinstance(units, list) or not units:
+        raise InvalidEvidence('work_volume requires nonempty planned units')
+    seen, prior_seen = {}, {}
+    groups = {}
+    def collect(rows, dest):
+        for u in rows:
+            if not isinstance(u, dict) or not isinstance(u.get('id'), str) or not u['id'].strip() or u['id'] in dest:
+                raise InvalidEvidence('work_volume duplicate/invalid unit ID')
+            group = u.get('group')
+            if not isinstance(group, str) or not group.strip():
+                raise InvalidEvidence('work_volume group required')
+            w = number(u.get('weight'), 'work_volume weight', .01, 1e6)
+            s = u.get('status')
+            if s not in {'EARNED', 'OPEN', 'UNKNOWN'} or s == 'EARNED' and not evidence(u, u['id']):
+                raise InvalidEvidence('work_volume status/evidence invalid')
+            dest[u['id']] = (group, w, s)
+    collect(units, seen)
+    def score(rows):
+        total = math.fsum(r[1] for r in rows)
+        earned = math.fsum(r[1] for r in rows if r[2] == 'EARNED')
+        unknown = math.fsum(r[1] for r in rows if r[2] == 'UNKNOWN')
+        return {'earned': earned, 'planned': total, 'unknown': unknown,
+                'pct': 100*earned/total, 'upper_pct': 100*(earned+unknown)/total}
+    overall = score(list(seen.values()))
+    for group in sorted({r[0] for r in seen.values()}):
+        groups[group] = score([r for r in seen.values() if r[0] == group])
+    delta = None
+    prev = v.get('previous')
+    if prev is not None:
+        if not isinstance(prev, dict) or not isinstance(prev.get('units'), list):
+            raise InvalidEvidence('work_volume previous units required')
+        collect(prev['units'], prior_seen)
+        if prev.get('basis') == v['basis'] and prev.get('scope') == v['scope'] and {k:r[:2] for k,r in prior_seen.items()} == {k:r[:2] for k,r in seen.items()}:
+            # UNKNOWN->EARNED is evidence recovery, not necessarily new work.
+            if all(prior_seen[k][2] != 'UNKNOWN' and r[2] != 'UNKNOWN' for k,r in seen.items()):
+                delta = overall['pct'] - score(list(prior_seen.values()))['pct']
+    return {'state': 'MEASURED_ON_DECLARED_BASIS', 'basis': v['basis'], 'scope': v['scope'],
+            'scope_complete': v.get('scope_complete') is True, **overall,
+            'delta_pct': delta, 'groups': groups,
+            'caution': 'Earned estimated work, not release readiness; evidence references not externally verified by calculator'}
+
+
 def analyze(payload):
     if not isinstance(payload, dict) or payload.get('schema') != SCHEMA:
         raise InvalidEvidence('schema: expected 1')
@@ -209,7 +259,7 @@ def analyze(payload):
             'target_progress_upper_bound_pct': g['progress_upper_bound_pct'],
             'gates_total': g['required_total'], 'mandatory_gates_open': g['mandatory_open'],
             'release_gates_all_pass': accepted,
-            'work_usage': u, 'calibration': c,
+            'work_usage': u, 'calibration': c, 'work_volume': work_volume_summary(payload),
             'accuracy_evidence_index_pct': idx, 'accuracy_factors': evidence_weights,
             'accuracy_interpretation': 'evidence coverage, NOT empirical forecast probability',
             'cautions': ['No data in a field means UNKNOWN, not 0% spend or 100% ready',
@@ -265,6 +315,16 @@ def self_test():
     try: analyze(b)
     except InvalidEvidence: pass
     else: raise AssertionError('evidence-free PASS was accepted')
+    wv = {'basis':'synthetic','scope':'wave','units':[{'id':'a','group':'E','weight':3,'status':'EARNED','evidence_ref':'synthetic:a'},{'id':'b','group':'G','weight':2,'status':'OPEN'}]}
+    assert work_volume_summary({'work_volume': wv})['pct'] == 60
+    assert analyze({'schema':1,'scope_version':'synthetic','work_volume':wv})['work_volume']['pct'] == 60
+    later = dict(wv, units=[wv['units'][0], dict(wv['units'][1], status='EARNED', evidence_ref='synthetic:b')], previous=wv)
+    assert work_volume_summary({'work_volume':later})['delta_pct'] == 40
+    later = dict(wv, units=wv['units'] + [{'id':'c','group':'E','weight':1,'status':'OPEN'}], previous=wv)
+    assert work_volume_summary({'work_volume':later})['delta_pct'] is None
+    try: work_volume_summary({'work_volume':dict(wv, units=wv['units']+[wv['units'][0]])})
+    except InvalidEvidence: pass
+    else: raise AssertionError('duplicate work volume leaf accepted')
     print('SELF_TEST_PASS: no-data, weighted acceptance, simulated exclusion, quota delta, reset exclusion, bad-increase, missing-evidence')
 
 

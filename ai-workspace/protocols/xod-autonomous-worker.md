@@ -1,5 +1,7 @@
 # XOD · действующий протокол исполнения и преемственности
 
+**WV1 (§2174, owner mandate).** Fix planned leaf IDs/weights before work; each actual ATR reports own new EARNED/invalidated evidence, net units/% or observed 0/unknown with cause, before MAIN acceptance. Compact WV1 receipt in existing return/checkpoint only; no extra CAS/turn/WIP. New assignment prospectively weighted; revisions/rework restore same credit, independent checks credit only their own assigned proof. MAIN deduplicates/reconciles on ordinary consumption, preserves baseline/aggregate across archive and displays both bars per response WV1. If full milestone baseline incomplete, named measured scope and own numeric Δ, not false whole-goal percent. No changes to FLOW, product or admission.
+
 ## 0.10. GOVERNANCE-146 · 24.11.2026 · роли, память, Work, CI
 
 **Активация:** GOVERNANCE-146 ACTIVE и CONTEXT-226 ACTIVE в корневом AGENTS.md ветки ai-workspace. Полномочия, безопасность, CAS, критерии приёмки и АТР v4.3 сохраняются. Схема физической памяти и фильтрации CONTEXT-226 (§226 текущего журнала) имеет приоритет над историческими указаниями о полном чтении/единственном растущем файле. Актуальный источник — короткий `ai-workspace/handoffs/work-resume-latest.md`, архивы только по его индексу.
