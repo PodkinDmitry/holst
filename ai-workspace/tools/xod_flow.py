@@ -317,7 +317,47 @@ def compact(s):
     return parse('<!-- XOD_LIVE_START -->CHECKPOINT_SECTION='+str(n)+'\n'+
         BEGIN+json.dumps(d,ensure_ascii=False)+END+'\n<!-- XOD_LIVE_END -->\n## '+str(n)+'.')
 
-def advice(d):
+def retire_rescue(d):
+    # Expire only a previous checkpoint's valid, unused rescue. Never activate
+    # work on WAIT, rewrite claims/returns or infer a manager's decision.
+    if not isinstance(d,dict) or d.get('route')!='STOP':
+        return False
+    gate=d.get('gate')
+    if not isinstance(gate,dict) or gate.get('mode')!='WAIT' or type(gate.get('at')) is not int:
+        return False
+    rescue=gate.get('rescue')
+    m=re.match(r'^§([1-9][0-9]*) ',rescue) if isinstance(rescue,str) else None
+    if not m or not fact(rescue) or int(m[1])>=gate['at']:
+        return False
+    rows=d.get('cards')
+    if not isinstance(rows,list) or any(not isinstance(r,list) or len(r)!=7 or r[2] in OPEN|{'RETURN','HANDOFF'} for r in rows):
+        return False
+    gate['rescue']='-'
+    return True
+
+def read_base(raw, small=False, legacy=False):
+    # Only the read base can carry an obsolete rescue after a manual WAIT.
+    # A proposed --next without --prepare still goes through strict parse.
+    if not small:
+        raw=normalize_fence(raw)
+    try:
+        return compact(raw) if small else parse(raw,legacy=legacy)
+    except ValueError as exc:
+        if str(exc)!='NO_EXPANSION':
+            raise
+        if small:
+            n,d=json.loads(raw,object_pairs_hook=unique)
+        else:
+            head,part=raw.split(BEGIN)
+            body,tail=part.split(END)
+            d=json.loads(body,object_pairs_hook=unique)
+        if not retire_rescue(d):
+            raise
+        clean=compact(json.dumps([n,d])) if small else parse(head+BEGIN+json.dumps(d,ensure_ascii=False)+END+tail)
+        print('FLOW: истёк прежний rescue на WAIT. Сохранить rescue=- в следующей CAS. Право подхвата отсутствует.',file=sys.stderr)
+        return clean
+
+def advice(d,checkpoint=None):
     mode=d['gate']['mode']
     if mode=='END':
         return 'ЗАВЕРШЕНО'
@@ -329,14 +369,17 @@ def advice(d):
         todo.append('READY '+str(ready)+' · ориентир запаса '+str(target)+' без потолка и без квоты')
     if waiting: todo.append('СВЕСТИ '+str(len(waiting))+' · можно частями с JOIN=ID')
     if mode=='WAIT' and not waiting:
-        todo.append('ТОЛЬКО ПРИ НОВОМ СОБЫТИИ · проверить условия возврата')
+        if checkpoint is not None and checkpoint>d['gate']['at']:
+            todo.append('После решения §'+str(d['gate']['at'])+' появились записи. Сверь новый факт с условием WAIT до следующей остановки. Запись сама по себе не даёт допуска.')
+        else:
+            todo.append('ТОЛЬКО ПРИ НОВОМ СОБЫТИИ · проверить условия возврата')
     elif review(d):
         label='thin' if d['split']=='SERIAL' else 'подсказка для thin'
         todo.append('ПОПОЛНИТЬ ИЛИ ДОКАЗАТЬ · '+label+' IN= EDIT= SAVE= BUILD=')
     elif mode=='DO' and ready<=target:
         # Early signal only. Never infer actual starts, promise availability or demand filler.
         todo.append('ДО ДЛИННОГО ШАГА · MAIN сам пополняет POOL и планирует следующий участок dot, не ждёт исчерпания READY или ASTRA')
-    if not ready and d['gate']['rescue']!='-' and (not waiting or ' VERIFY ' in d['gate']['rescue']):
+    if mode=='DO' and not ready and d['gate']['rescue']!='-' and (not waiting or ' VERIFY ' in d['gate']['rescue']):
         todo.append('ДОПУЩЕН УЗКИЙ КОНТРОЛЬ '+d['gate']['rescue'])
     return ' · '.join(todo) or 'ПРОДОЛЖАТЬ'
 
@@ -501,6 +544,8 @@ def shape(d, actor):
         g=d['gate']
         need(isinstance(g,dict) and isinstance(g.get('axes'),dict),'GATE')
         g['axes']={k:v for k,v in g['axes'].items() if k=='@' or k in live}
+        if retire_rescue(d):
+            print('FLOW: снят прежний rescue при переходе в WAIT.',file=sys.stderr)
     return d
 
 def prepare(old, raw, actor, small=False):
@@ -544,7 +589,7 @@ def cli():
         need(a.claim and a.return_key and a.receipt and a.actor in (None,a.claim)
              and a.rescue is None and not any((a.next,a.answer,a.prepare)),'RETURN_ARGS')
     raw=a.live.read_bytes()
-    old=compact(raw.decode()) if a.compact else parse(normalize_fence(raw.decode()),legacy=bool(a.next and a.actor=='ASTRA'))
+    old=read_base(raw.decode(),small=a.compact,legacy=bool(a.next and a.actor=='ASTRA'))
     if a.prepare:
         need(a.next and a.actor and not any((a.pick,a.answer,a.claim,a.rescue,a.key,a.evidence)),'PREPARE_ARGS')
         out=prepare(old,a.next.read_bytes().decode('utf-8'),a.actor,a.compact)
@@ -578,7 +623,7 @@ def cli():
         print('CANDIDATE ONLY',candidate(d,a.pick) or 'NONE')
         return
     print(n,d['route'],d['main'])
-    print('MAIN',advice(d))
+    print('MAIN',advice(d,n))
     for phase,rows in project(d).items():
         if rows: print(phase,', '.join(r[0] for r in rows))
     if a.answer:

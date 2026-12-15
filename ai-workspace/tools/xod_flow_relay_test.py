@@ -64,6 +64,57 @@ def run_cli(files,*args):
             raise
     return buf.getvalue().decode(),err.getvalue()
 
+class StopGate(unittest.TestCase):
+    def setUp(self):
+        n,d=original(2315)
+        d.update(cards=[],route='STOP',split='SERIAL',reason='§2315 WAIT=resource',main='Ресурс до §2315 не подтверждён')
+        d['gate'].update(mode='WAIT',axes={},rescue='§2187 exact source VERIFY only',
+          thin=['IN=нет нового входа','EDIT=ожидается решение о ресурсе','SAVE=нет реальной проверки','BUILD=нет подписанной поставки'])
+        d['gate']['blocks'].append(['CX','MAIN','§2315 реальный ресурс не доступен','подтверждение доступа к ресурсу'])
+        self.pair=(2316,d)
+
+    def test_read_stale_rescue_strict_proposal(self):
+        n,d=self.pair
+        for small in (False,True):
+            base=json.dumps(self.pair) if small else journal(self.pair)
+            with self.assertRaisesRegex(ValueError,'NO_EXPANSION'):
+                (f.compact if small else f.parse)(base)
+            got=f.read_base(base,small)
+            expected=deepcopy(d)
+            expected['gate']['rescue']='-'
+            self.assertEqual(got,(n,expected))
+            self.assertFalse(f.invites(got[1]))
+            self.assertIn('появились записи',f.advice(got[1],n))
+            self.assertNotIn('появились записи',f.advice(got[1],2315))
+
+    def test_manager_only_preparation(self):
+        n,d=self.pair
+        self.assertNotEqual(f.shape(deepcopy(d),'peer')['gate']['rescue'],'-')
+        self.assertEqual(f.shape(deepcopy(d),'MAIN')['gate']['rescue'],'-')
+        self.assertEqual(f.shape(deepcopy(d),'ASTRA')['gate']['rescue'],'-')
+        a,b=original(2314)
+        new=deepcopy(d)
+        new['gate']['at']=2315
+        # No claim should be dropped just to make a WAIT valid.
+        with self.assertRaises(ValueError):f.prepare((a,b),journal((2315,new)),'MAIN')
+
+    def test_refuse_ambiguous_wait(self):
+        for val in ('§2315 same event','§2317 future','broken','§0 bad input'):
+            n,d=deepcopy(self.pair)
+            d['gate']['rescue']=val
+            with self.assertRaises(ValueError):f.read_base(journal((n,d)))
+        n,d=deepcopy(self.pair)
+        d['route']='CLOSE'
+        with self.assertRaisesRegex(ValueError,'ROUTE_ACTION'):f.read_base(journal((n,d)))
+        for kind in ('RETURN','HANDOFF','READY','OFFER'):
+            n,d=deepcopy(self.pair)
+            d['cards'].append(['KEY/r1','POOL',kind,'agent','§2315 actual','actual work','§2316 evidence'])
+            self.assertFalse(f.retire_rescue(d))
+        n,d=deepcopy(self.pair)
+        d['gate']['blocks'].pop()
+        with self.assertRaisesRegex(ValueError,'UNCOVERED'):f.read_base(journal((n,d)))
+        self.assertFalse(f.retire_rescue(original()[1]))
+
 class Flow(unittest.TestCase):
     def test_fence_recovery(self):
         pair=original()
