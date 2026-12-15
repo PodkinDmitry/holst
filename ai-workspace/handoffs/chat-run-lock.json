@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-20261215",
+  "acquired_at": "2026-12-15T15:37:07.645Z",
+  "expires_at": "2026-12-15T15:39:07.645Z",
+  "heartbeat_at": "2026-12-15T15:37:07.645Z",
   "last_completed_at": "2026-12-15T15:35:28.027Z",
   "last_summary": "BLOCKER-FX-SYSTEMD-2317-r2 queued §2321",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "BLOCKER-FX-SYSTEMD-2317-r3 changed image intent"
 }
