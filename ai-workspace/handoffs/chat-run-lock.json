@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-CENTER-20261214T2356Z",
+  "acquired_at": "2026-12-15T13:14:33.738Z",
+  "expires_at": "2026-12-15T13:16:33.738Z",
+  "heartbeat_at": "2026-12-15T13:14:33.738Z",
   "last_completed_at": "2026-12-15T13:14:09.879Z",
   "last_summary": "§2209 W-GROUP-BACKUP-2198/r1 RETURN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-HISTORY-2198/r1"
 }
