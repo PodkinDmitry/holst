@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-OPENID-20261214T2329Z",
-  "acquired_at": "2026-12-15T15:19:09.497Z",
-  "expires_at": "2026-12-15T15:21:09.497Z",
-  "heartbeat_at": "2026-12-15T15:19:09.497Z",
-  "last_completed_at": "2026-12-15T15:18:58.419Z",
-  "last_summary": "BLOCKER-FX-RUNTIME-2300-r2 attempted; reconcile original target; never repeat",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T15:19:17.643Z",
+  "last_summary": "§2309 W-GROUP-SIDEBAR-NEWIN-RESULT-FENCE-2306/r1 RUN readback",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-SIDEBAR-NEWIN-RESULT-FENCE-2306/r1"
+  "task": null
 }
