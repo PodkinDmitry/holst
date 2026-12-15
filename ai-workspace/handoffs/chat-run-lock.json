@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-CENTER-20261214T2356Z",
-  "acquired_at": "2026-12-15T14:02:12.583Z",
-  "expires_at": "2026-12-15T14:04:12.583Z",
-  "heartbeat_at": "2026-12-15T14:02:12.583Z",
-  "last_completed_at": "2026-12-15T14:02:00.806Z",
-  "last_summary": "POOL-NATIVE-20261215T1121Z-7D81 returned W-GROUP-DB-HISTORY-JOIN-2231/r1 §2238",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:02:18.979Z",
+  "last_summary": "W-GROUP-RESTORE-ID-JOIN-2231/r1 return attempt",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-RESTORE-ID-JOIN-2231/r1"
+  "task": null
 }
