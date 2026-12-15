@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-bounded-task-cap",
-  "acquired_at": "2026-12-15T16:35:43.429Z",
-  "expires_at": "2026-12-15T16:39:43.429Z",
-  "heartbeat_at": "2026-12-15T16:35:43.429Z",
-  "last_completed_at": "2026-12-15T16:32:35.213Z",
-  "last_summary": "§2354 BLOCKER actual START 49590220092; no replay",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T16:35:58.067Z",
+  "last_summary": "§2355 broker EAGAIN receipt and bounded candidate verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "terminal receipt and bounded resource diagnostic candidate"
+  "task": null
 }
