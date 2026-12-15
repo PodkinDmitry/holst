@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "MAIN-ATR-20261215T175329Z",
-  "acquired_at": "2026-12-15T17:53:29Z",
-  "expires_at": "2026-12-15T18:00:00Z",
-  "heartbeat_at": "2026-12-15T17:53:29Z",
-  "last_completed_at": "2026-12-15T17:45:35.590Z",
-  "last_summary": "§2363 resource controller source verified; actual launch and disk pending",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T17:53:29Z",
+  "last_summary": "§2364 MAIN source ACK, resource-first strategy; protected stop",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2364 MAIN receipt and next-window strategy"
+  "task": null
 }
