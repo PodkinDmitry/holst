@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "MAIN-2190-HOST-LATE-15DEC",
+  "acquired_at": "2026-12-15T12:56:55.029Z",
+  "expires_at": "2026-12-15T13:01:55.029Z",
+  "heartbeat_at": "2026-12-15T12:56:55.029Z",
   "last_completed_at": "2026-12-15T12:55:11.189Z",
   "last_summary": "W-GROUP-IMPORT-2184/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2190 MAIN dispatch"
 }
