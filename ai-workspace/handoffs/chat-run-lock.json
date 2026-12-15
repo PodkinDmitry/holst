@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-20261215",
+  "acquired_at": "2026-12-15T15:31:19.908Z",
+  "expires_at": "2026-12-15T15:33:19.908Z",
+  "heartbeat_at": "2026-12-15T15:31:19.908Z",
   "last_completed_at": "2026-12-15T15:30:50.919Z",
   "last_summary": "BLOCKER-FX-SYSTEMD-2317 attempted; reconcile original target; never repeat",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "BLOCKER-FX-SYSTEMD-2317 START receipt"
 }
