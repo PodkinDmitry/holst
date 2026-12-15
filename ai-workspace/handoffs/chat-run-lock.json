@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-01-app-admission-gap",
+  "acquired_at": "2026-12-15T16:42:46.041Z",
+  "expires_at": "2026-12-15T16:46:46.041Z",
+  "heartbeat_at": "2026-12-15T16:42:46.041Z",
   "last_completed_at": "2026-12-15T16:39:23.333Z",
   "last_summary": "§2358 native sandbox two-phase success verified",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "post-pass application admission compatibility"
 }
