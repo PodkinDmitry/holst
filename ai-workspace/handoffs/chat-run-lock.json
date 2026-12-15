@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-PASTE-20261213-1710Z",
+  "acquired_at": "2026-12-15T11:09:57.381Z",
+  "expires_at": "2026-12-15T11:11:57.381Z",
+  "heartbeat_at": "2026-12-15T11:09:57.381Z",
   "last_completed_at": "2026-12-15T11:09:35.529Z",
   "last_summary": "W-GROUP-PRODUCER-2156/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-LATE-CALLER-2156/r1"
 }
