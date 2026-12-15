@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "BLOCKER-ENV-01-20261215T195756Z-NATIVE",
-  "acquired_at": "2026-12-15T19:57:56Z",
-  "expires_at": "2026-12-15T20:02:56Z",
-  "heartbeat_at": "2026-12-15T19:57:56Z",
-  "last_completed_at": "2026-12-15T19:47:30Z",
-  "last_summary": "§2413 physical census source result; actual admission HOLD",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T19:58:10Z",
+  "last_summary": "BLOCKER native joined source receipt verified; actual admission HOLD",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "native harness and workflow source integration receipt"
+  "task": null
 }
