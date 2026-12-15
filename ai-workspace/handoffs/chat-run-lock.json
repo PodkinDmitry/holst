@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-NATIVE-20261215T1121Z-7D81",
+  "acquired_at": "2026-12-15T18:19:25.761Z",
+  "expires_at": "2026-12-15T18:22:25.761Z",
+  "heartbeat_at": "2026-12-15T18:19:25.761Z",
   "last_completed_at": "2026-12-15T18:18:06.144Z",
   "last_summary": "§2375 MAIN history witnesses and READY",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-NEXT-NAV-OPEN-RECEIPT-2372/r1"
 }
