@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-PASTE-20261213-1710Z",
+  "acquired_at": "2026-12-15T10:51:53.999Z",
+  "expires_at": "2026-12-15T10:53:53.999Z",
+  "heartbeat_at": "2026-12-15T10:51:53.999Z",
   "last_completed_at": "2026-12-15T10:51:07.444Z",
   "last_summary": "POOL return W-GROUP-SAVE-2127/r1",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-SLOT-PACK-2127/r1"
 }
