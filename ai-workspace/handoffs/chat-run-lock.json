@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "BLOCKER-ENV-01-resource-controller",
+  "acquired_at": "2026-12-15T17:45:27.777Z",
+  "expires_at": "2026-12-15T17:49:27.777Z",
+  "heartbeat_at": "2026-12-15T17:45:27.777Z",
   "last_completed_at": "2026-12-15T17:34:50.536Z",
   "last_summary": "§2362 exact app adapter source verified, physical provider pending",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "resource controller source receipt"
 }
