@@ -1,5 +1,5 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=2309 · SCHEMA=2 · 15.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1294-1295](archive/work-resume-1294-through-1295.md) exact `673fd125afa9c3772c01f0eb9021c447b38d81df`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903. Other SOL_STATE/WORK_EXECUTION UNKNOWN. No automatic trigger.
+**CHECKPOINT_SECTION=2310 · SCHEMA=2 · 15.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** [§§1294-1295](archive/work-resume-1294-through-1295.md) exact `673fd125afa9c3772c01f0eb9021c447b38d81df`. USER → ASTRA §1150 → MAIN §732/1109/1177. SOL §903. Other SOL_STATE/WORK_EXECUTION UNKNOWN. No automatic trigger.
 **§2140 USER · постоянно.** Сам MAIN до длинной операции и после каждого результата сводит готовое и пополняет POOL и отдельную цепочку dot. §2126 о выдаче через ASTRA отменён. Не ждать ASTRA. При каждом вызове ASTRA улучшает способ самостоятельной выдачи MAIN и проверяет на пропущенном случае. Сохранять при свёртке.
 **FLOW-2 §§1289,1296 · [worker §0.10.4](../protocols/xod-autonomous-worker.md) и [проверка](../tools/xod_flow.py).** MAIN первым делом сводит готовое. Можно частями, при остатке JOIN=ID следующего RETURN. Не ждать всех. Параллельно свой шаг C и все полезные выдачи. Если READY < 2, пополнить либо доказать thin на этот ход. Без Python — числа и факты. Независимый подхват только по worker и gate, WIP1. Чужие строки не терять. Общая команда POOL × READY, затем MAIN. Мандаты §§1279,1289,1296 через индекс.
 **§2127 ASTRA · 15.12 до 21 МСК.** R8 у ASTRA и MAIN §2126, U1 отдельно, см. §2127 и MAIN. Ночной WAIT §2125 снят. Дневной dot отдельно два риска записи, старт проверить. Задания по рабочей №2 в §2127. При новом выходе dot проверить LIFE OS по ID и хешу до WAIT. §§2125–2126 786416e7bcd600f34f33ce8222867ea09b0844f2.
@@ -187,3 +187,6 @@ Run49573576868 job152645396143 completed FAILURE, exit1. Actual 15:17:07Z pinned
 
 ## 2309. POOL — W-GROUP-SIDEBAR-NEWIN-RESULT-FENCE-2306/r1 RUN
 POOL-OPENID-20261214T2329Z; §2306 assignment. HAO2.24.31 raw617068f7. Two exact ZIP SHA/CRC/full manifests app113/index5600a66f, organizer disjoint anchor. G k2 D2/O6/V2 planned. Only sidebar fallback, no organizer replay/writer/app/rights/spend. Manual FLOW checker NOT_RUN; SOL/WORK UNKNOWN.
+
+## 2310. BLOCKER-ENV-01 · corrected probe START
+§2308 effect reconciled: expected-parent update success, exact HEAD6de5b039670799ec75547081fa31a434ffbf86da, actual GitHub run49574191872 in_progress. Cycle17 reserve10c; hard-zero unchanged, actual charge unknown. No duplicate trigger. Await terminal logs; no browser/data/sandbox/cleanup pass yet. MAIN reads here; #3/#2 HOLD; FLOW unchanged.
