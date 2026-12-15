@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "XOD-ASTRA-2140-MXOKWMDA",
-  "acquired_at": "2026-12-15T10:48:49.726Z",
-  "expires_at": "2026-12-15T10:52:49.726Z",
-  "heartbeat_at": "2026-12-15T10:48:49.726Z",
-  "last_completed_at": "2026-12-15T10:48:35.715Z",
-  "last_summary": "POOL U1 claim attempt finished",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T10:49:25.773Z",
+  "last_summary": "ASTRA §2140 MAIN owns dispatch permanently · early refill · preserve all claims and receipts",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "MAIN owns dispatch permanently · early refill · preserve all claims and receipts"
+  "task": null
 }

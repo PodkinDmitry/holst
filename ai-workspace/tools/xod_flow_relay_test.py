@@ -65,6 +65,18 @@ def run_cli(files,*args):
     return buf.getvalue().decode(),err.getvalue()
 
 class Flow(unittest.TestCase):
+    def test_fence_recovery(self):
+        pair=original()
+        good=journal(pair)
+        broken=good.replace(f.END,f.END[1:])
+        with self.assertRaises(ValueError): f.parse(broken)
+        self.assertEqual(f.normalize_fence(good),good)
+        self.assertEqual(f.normalize_fence(broken),good)
+        self.assertEqual(f.normalize_fence(broken+broken),broken+broken)
+        bad=broken.replace(f.BEGIN,f.BEGIN+'{')
+        with self.assertRaises(ValueError): f.parse(f.normalize_fence(bad))
+        self.assertIn('MAIN сам пополняет',f.advice(pair[1]))
+
     def setUp(self):
         self.base=original()
         self.first=propose(self.base,key='ONE/r1')

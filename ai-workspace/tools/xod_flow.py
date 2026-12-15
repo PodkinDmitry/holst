@@ -36,6 +36,18 @@ def unique(pairs):
     need(len(d) == len(pairs), 'DUPLICATE_KEY')
     return d
 
+def normalize_fence(raw):
+    # Some manual writers append the existing closing fence to the JSON.
+    # Only restore the missing newline. Every semantic check remains strict.
+    joined='}'+END[1:]
+    if (raw.count(BEGIN)==1 and END not in raw and raw.count(joined)==1
+            and raw.count(END[1:])==1):
+        fixed=raw.replace(joined,'}'+END,1)
+        if fixed.index(BEGIN)<fixed.index(END):
+            print('FLOW: восстановлена строка закрытия JSON. Сохраните её при записи.',file=sys.stderr)
+            return fixed
+    return raw
+
 def parse(text,legacy=False):
     start, end = '<!-- XOD_LIVE_START -->', '<!-- XOD_LIVE_END -->'
     need(text.count(start)==text.count(end)==1, 'LIVE')
@@ -323,7 +335,7 @@ def advice(d):
         todo.append('ПОПОЛНИТЬ ИЛИ ДОКАЗАТЬ · '+label+' IN= EDIT= SAVE= BUILD=')
     elif mode=='DO' and ready<=target:
         # Early signal only. Never infer actual starts, promise availability or demand filler.
-        todo.append('ДО ДЛИННОГО ШАГА · выдать доступные независимые части сейчас, не ждать исчерпания READY')
+        todo.append('ДО ДЛИННОГО ШАГА · MAIN сам пополняет POOL и планирует следующий участок dot, не ждёт исчерпания READY или ASTRA')
     if not ready and d['gate']['rescue']!='-' and (not waiting or ' VERIFY ' in d['gate']['rescue']):
         todo.append('ДОПУЩЕН УЗКИЙ КОНТРОЛЬ '+d['gate']['rescue'])
     return ' · '.join(todo) or 'ПРОДОЛЖАТЬ'
@@ -499,6 +511,7 @@ def prepare(old, raw, actor, small=False):
         out=json.dumps([n,shape(d,actor)],ensure_ascii=False,separators=(',',':'))
         new=compact(out)
     else:
+        raw=normalize_fence(raw)
         need(raw.count(BEGIN)==1 and raw.count(END)==1,'MISSING_FLOW')
         prefix,part=raw.split(BEGIN)
         obj,suffix=part.split(END)
@@ -531,7 +544,7 @@ def cli():
         need(a.claim and a.return_key and a.receipt and a.actor in (None,a.claim)
              and a.rescue is None and not any((a.next,a.answer,a.prepare)),'RETURN_ARGS')
     raw=a.live.read_bytes()
-    old=compact(raw.decode()) if a.compact else parse(raw.decode(),legacy=bool(a.next and a.actor=='ASTRA'))
+    old=compact(raw.decode()) if a.compact else parse(normalize_fence(raw.decode()),legacy=bool(a.next and a.actor=='ASTRA'))
     if a.prepare:
         need(a.next and a.actor and not any((a.pick,a.answer,a.claim,a.rescue,a.key,a.evidence)),'PREPARE_ARGS')
         out=prepare(old,a.next.read_bytes().decode('utf-8'),a.actor,a.compact)
