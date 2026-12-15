@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-DB-20261215T1339Z-A73C",
-  "acquired_at": "2026-12-15T14:40:39.382Z",
-  "expires_at": "2026-12-15T14:42:39.382Z",
-  "heartbeat_at": "2026-12-15T14:40:39.382Z",
-  "last_completed_at": "2026-12-15T14:40:34.585Z",
-  "last_summary": "§2277 W-GROUP-BOARD-SWITCH-FENCE-2269/r1 returned",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T14:40:46.042Z",
+  "last_summary": "split-exit return",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-SPLIT-EXIT-FENCE-2269/r1"
+  "task": null
 }
