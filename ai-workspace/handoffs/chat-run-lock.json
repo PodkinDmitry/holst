@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "POOL-OPENID-20261214T2329Z",
+  "acquired_at": "2026-12-15T12:25:34.060Z",
+  "expires_at": "2026-12-15T12:27:34.060Z",
+  "heartbeat_at": "2026-12-15T12:25:34.060Z",
   "last_completed_at": "2026-12-15T12:24:39.165Z",
   "last_summary": "W-SLOT2-MAINT-PACK-2174/r1 claim attempt finished",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-GROUP-MODEL-2174/r1"
 }
