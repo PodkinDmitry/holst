@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "POOL-NATIVE-20261215T1121Z-7D81",
-  "acquired_at": "2026-12-15T13:15:54.108Z",
-  "expires_at": "2026-12-15T13:18:54.108Z",
-  "heartbeat_at": "2026-12-15T13:15:54.108Z",
-  "last_completed_at": "2026-12-15T13:15:14.141Z",
-  "last_summary": "§2211 W-GROUP-MATCH-TARGET-2205/r1 RUN readback",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-15T13:16:05.395Z",
+  "last_summary": "POOL-NATIVE-20261215T1121Z-7D81 returned W-GROUP-MATCH-SOURCE-2205/r1 §2212",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-GROUP-MATCH-SOURCE-2205/r1"
+  "task": null
 }
