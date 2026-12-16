@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-START-20261216T1352",
-  "acquired_at": "2026-12-16T10:51:52.960Z",
-  "expires_at": "2026-12-16T10:57:52.960Z",
-  "heartbeat_at": "2026-12-16T10:51:52.960Z",
-  "last_completed_at": "2026-12-16T10:46:36Z",
-  "last_summary": "§2441 and AGENTS verified. 4 READY, DOT paused. ASTRA compiling portable evidence.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T10:52:09.341Z",
+  "last_summary": "DOT START receipts published: 2442, 2443, 2444, 2445. MAIN can consume returns as they arrive.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2441 DOT START receipts only"
+  "task": null
 }
