@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "ASTRA-MID-2526-1797452598000",
-  "acquired_at": "2026-12-16T20:23:18.000Z",
-  "expires_at": "2026-12-16T20:25:18.000Z",
-  "heartbeat_at": "2026-12-16T20:23:18.000Z",
-  "last_completed_at": "2026-12-16T20:20:18Z",
-  "last_summary": "§2525 ASTRA isolated host evidence",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T20:23:23Z",
+  "last_summary": "§2526 ASTRA isolated host evidence",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "§2526 XOD coordination"
+  "task": null
 }
