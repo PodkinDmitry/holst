@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "DOT-DOC-2461-1797420768686",
+  "acquired_at": "2026-12-16T11:32:48.686Z",
+  "expires_at": "2026-12-16T11:37:48.686Z",
+  "heartbeat_at": "2026-12-16T11:32:48.686Z",
   "last_completed_at": "2026-12-16T11:31:19.091Z",
   "last_summary": "§2460 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "DOT source evidence DOT · STAGE_ONLY · пара XOD-Y и единый возврат"
 }
