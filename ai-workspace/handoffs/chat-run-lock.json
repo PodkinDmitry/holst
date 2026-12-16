@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2509-1797445865888",
-  "acquired_at": "2026-12-16T18:31:05.888Z",
-  "expires_at": "2026-12-16T18:36:05.888Z",
-  "heartbeat_at": "2026-12-16T18:31:05.888Z",
-  "last_completed_at": "2026-12-16T18:25:32.315Z",
-  "last_summary": "§2508 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T18:31:11.501Z",
+  "last_summary": "§2509 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT: Firefox r1b2 — штатная очистка, процесс вкладки независимо не подтверждён"
+  "task": null
 }
