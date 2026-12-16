@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-RETURN-2446-1797418366850",
-  "acquired_at": "2026-12-16T10:52:46.850Z",
-  "expires_at": "2026-12-16T10:57:46.850Z",
-  "heartbeat_at": "2026-12-16T10:52:46.850Z",
-  "last_completed_at": "2026-12-16T10:52:09.341Z",
-  "last_summary": "DOT START receipts published: 2442, 2443, 2444, 2445. MAIN can consume returns as they arrive.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T10:52:50.238Z",
+  "last_summary": "§2446 W-Y-ORIGIN-2441/r1 RETURN, MAIN verify independently.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-Y-ORIGIN-2441/r1"
+  "task": null
 }
