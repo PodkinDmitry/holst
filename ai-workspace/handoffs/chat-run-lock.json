@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ASTRA-MID-2523-1797451764000",
+  "acquired_at": "2026-12-16T20:09:24.000Z",
+  "expires_at": "2026-12-16T20:11:24.000Z",
+  "heartbeat_at": "2026-12-16T20:09:24.000Z",
   "last_completed_at": "2026-12-16T19:22:11.796Z",
   "last_summary": "§2521 independent DOT evidence; no implied admission.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2523 XOD coordination"
 }
