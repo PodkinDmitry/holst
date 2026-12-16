@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ASTRA-Y-2527-1797457328000",
+  "acquired_at": "2026-12-16T21:42:08.000Z",
+  "expires_at": "2026-12-16T21:44:08.000Z",
+  "heartbeat_at": "2026-12-16T21:42:08.000Z",
   "last_completed_at": "2026-12-16T20:23:23Z",
   "last_summary": "§2526 ASTRA isolated host evidence",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2527 Y"
 }
