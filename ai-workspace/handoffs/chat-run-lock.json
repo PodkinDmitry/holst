@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2486-1797433945062",
-  "acquired_at": "2026-12-16T15:12:25.062Z",
-  "expires_at": "2026-12-16T15:17:25.062Z",
-  "heartbeat_at": "2026-12-16T15:12:25.062Z",
-  "last_completed_at": "2026-12-16T14:53:33.368Z",
-  "last_summary": "§2485 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T15:12:28.971Z",
+  "last_summary": "§2486 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT — XOD-Y Track 1: сквозной офлайн-стык сверён, живой тест ещё не допущен"
+  "task": null
 }
