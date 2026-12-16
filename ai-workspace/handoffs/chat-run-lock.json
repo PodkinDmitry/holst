@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2498-1797443136761",
-  "acquired_at": "2026-12-16T17:45:36.761Z",
-  "expires_at": "2026-12-16T17:50:36.761Z",
-  "heartbeat_at": "2026-12-16T17:45:36.761Z",
-  "last_completed_at": "2026-12-16T17:29:19.613Z",
-  "last_summary": "§2497 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T17:45:42.416Z",
+  "last_summary": "§2498 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT: проверен исходный Windows-мост, живой запуск не допущен"
+  "task": null
 }
