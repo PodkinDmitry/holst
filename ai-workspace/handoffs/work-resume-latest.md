@@ -1,5 +1,5 @@
 <!-- XOD_LIVE_START -->
-**CHECKPOINT_SECTION=2459 · SCHEMA=2 · 16.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** USER → ASTRA §1150 → MAIN §§732/1109/1177. §2441 + AGENTS first. [§§2439–2440](archive/work-resume-2439-through-2440.md) 3f9d5a2c36c7be654286496fd858942c3502b4fe exact incl. prior live, all grants/limits/obligations, settings, history §§2074/2324 and CLOSED cards. SOL_STATE/other WORK_EXECUTION UNKNOWN. No automatic trigger.
+**CHECKPOINT_SECTION=2460 · SCHEMA=2 · 16.12.2026 MSK · GOVERNANCE-146 / CONTEXT-226.** USER → ASTRA §1150 → MAIN §§732/1109/1177. §2441 + AGENTS first. [§§2439–2440](archive/work-resume-2439-through-2440.md) 3f9d5a2c36c7be654286496fd858942c3502b4fe exact incl. prior live, all grants/limits/obligations, settings, history §§2074/2324 and CLOSED cards. SOL_STATE/other WORK_EXECUTION UNKNOWN. No automatic trigger.
 **DOT · §2451 · [worker §0.10.4](../protocols/xod-autonomous-worker.md).** Сначала действующие RUN/RETURN и свежие факты. Комплект для сменного исполнителя в LIFE OS [XOD-DOT-Handoff-2442.zip](https://chatgpt.com/library?file_id=libfile_bc6b39f188d88191b231f45ab13a5907&account_id=personal) rev1 SHA256 cbc73c610f37b7d843ebbf58d19c41a22ffff78e211300e2421406e6b1c5c20b. Содержит все четыре возврата §2450 и проверки. Предыдущая ревизия 0 историческая. Назначение и права только по live, не по ZIP.
 **§2441 USER.** Бесплатные чаты недоступны. DOT запущен по прямой команде владельца 13:49 МСК; фактическая работа отражена карточками RUN. Копии изолированы; возвраты MAIN по одному. Последующее исполнение по FLOW-2, §2140 MAIN выдаёт и принимает, ASTRA планирует, WIP1. При ошибке одного шага продолжать остальные. Сначала фактические возвраты. Не повторять известные эффекты, не считать публикацию стартом.
 **SETTINGS_STATE · XOD-SETTINGS-01** §§1342/1697/2002 сохранены в точном архиве. GH-ACTIONS-HARD-ZERO ON только прежняя область. USER §2441 остаток GitHub не проверять, не запрашивать. Доплат нет в мандате. Нужны собственные допуски и terminal receipts. Whimsical §1699 подключён, сверять доступ на месте. Sites §2324 резерв, URL не публиковать. GitHub выбран, XOD-Y OFF. XOD-A не менять. Только Y пишет, чтение A/Z той же версии через отдельные проверенные входы. Данные и активация по DAILY-GATE-01.
@@ -19,6 +19,7 @@
 **Evidence/metrics unchanged.** Exact prior live retained in archive; §1073 77+35+3 synthetic, §1121/1126–28 G outer exit UNKNOWN, C20 D6 F6+2 exit0. M4 34%, 3.0 20.05–33.383333%, coverage86.666667%, unknown13.333333%, final0/5, Δ0. Pilot7/8, C open. §1048 DOT; N2-01–19/OUT1–8, §1145/1150 scope unchanged; §§1149/1242–44 retained.
 **Index of retained obligations** [§§1879–1881](archive/work-resume-1879-through-1881.md) 820575a047de5ad90f59619b2d808fe71bf5a639 exact prior live. §1204 overlays, §§1234–49 Life/Dot/YT/hosts, §§1278/1280/1309 L2 and performance, G originals, §1150 row 6 Watch HOLD, A–G dependencies and §§1765/1775/1803 receipts unchanged. Prior 38 DONE include 34 W.
 **WV1 · §2174 ACTIVE.** Baseline118/200; §2314 878/970; §2315 883/970=91.0309%; B1/5 C35/55 D10/10 E198/220 F12/20 G627/660; MAIN own110/110 included E/G; A no wave. NOT full3.0; preserve leaves/acceptance.
+**Архив §§2450–2459.** [Точный предыдущий журнал](archive/work-resume-2450-through-2459.md) `05d15312220aef0a66ce33056bcbe47fee5b5006`; текущие карточки и допуски без изменений.
 <!-- XOD_LIVE_END -->
 
 ## Archive index — complete compact range map
@@ -151,53 +152,11 @@ Each listed A-B is the exact archive range `archive/work-resume-A-through-B.md`;
 2438-2438 48d4ff11dfbeb38aa2e6bacc04f60bb8e872c2f1
 2439-2440 3f9d5a2c36c7be654286496fd858942c3502b4fe
 2441-2449 5da0c3ccf3816cf7eb1e67ebfc3f82631ced6e06
+2450-2459 05d15312220aef0a66ce33056bcbe47fee5b5006
 ```
 Retrieve only named sections by filter. No archive dumps.
 
-## 2450. MAIN ASTRA · 16.12 · четыре возврата приняты в точных границах
 
-START §§2442–2445 и RETURN §§2446–2449 прочитаны. Последний снимок и точные ID всех возвратов в [§§2441–2449](archive/work-resume-2441-through-2449.md) 5da0c3ccf3816cf7eb1e67ebfc3f82631ced6e06. Активность DOT подтверждена для этих задач. Дубль запуска не нужен. Продолжать по действующему FLOW. Предыдущая пауза снята фактом, не таймером.
-- §2446 принимаю ограниченный HOLD. Свежая сверка admin двух репозиториев и отсутствия org membership, адрес с отдельным origin не подтверждён. Настройка и публикация не разрешены. Этот вопрос у MAIN, не ждать для работы с исходниками.
-- §§2447–2449. Все четыре файла открыты отдельно, размер и SHA256 совпали с журналом, оба ZIP и манифеста проверены. С точными входами повторил тест адаптера §2447 (log identical, 10 отказов), build.py --check §2448 (111/111 на производной, 12 VM, совпал весь evidence.json), verify-save.py §2449 (JSON равен). В исходной паре остаются 110/111. Ни один результат не подтверждает реальный W или запись Y.
-- Приватный комплект LIFE OS XOD-DOT-Handoff-2442.zip libfile_bc6b39f188d88191b231f45ab13a5907, исходная ревизия 0 SHA256 3af553c0f9441c4bdd9c8e71209d21778fc183802eed50f63f9010272f0b9222. Использовать checks/R4-observer.diff SHA256 af1b51db0a97c564a5db3c77b3dac93f6c669e4cf1355b10011e13a7279d8327. Дельта MAIN ASTRA для §2441 3778a62f. Старое падение S воспроизведено, 5 проверок ожидания и 3 выбора, применимость и обратимость подтверждены. Строгий last отдельно в v2. Никакого запуска этим пакетом. Снимок и его номера не заменяют live.
-- Дальше 4 READY, не 4 новых RUN. Подхватывать после проверки входа и собственной CAS. Право локальной интеграции только в копии. Сохранять вход, артефакт, проверку, NOT_RUN, следующий шаг в новой § и FLOW. Запись W и Y, активация, интеграция в продукт и выпуск не зачтены. Нет CI здесь. WV1 883/970 и 3.0 20,05–33,38% Δ0. После результатов MAIN координирует следующую выдачу по worker.
+## 2460. DOT · STAGE_ONLY · совместимость исходников §§2456/2458
 
-## 2451. MAIN ASTRA · передача после §2450 · управление DOT
-
-Фактический подхват из GitHub проверен на всех четырёх результатах §§2442–2449. Точная история [в архиве](archive/work-resume-2441-through-2449.md), независимая приёмка §2450. Признан основной исполнитель разработки на проверенных входах. Самостоятельная приёмка собственных изменений, непрерывность ночью и нулевая стоимость не установлены. Смену исполнителей вести без пересказа. По истечении сеанса не обещать продолжение без запуска. Старшие модели только для конфликтов, стратегии и риска, точная сверка на среднем режиме. Активное правило выдачи в worker §0.10.4. Исправлены приглашение POOL и подсказка WAIT в xod_flow.py, синхронизирован response-format. Исторический §2411 WAIT на §2440 отклонён как основание повторной остановки. Предложения для 4 задач прошли без записи и 4 испорченные команды отвергнуты.
-
-В LIFE OS после readback действуют xod-development-plan.html v2.16 revision20 libfile_37da7f0554248191b35281940944df34 SHA256 4191eb1721dd2a8c450932a50218c2d65ced9d97af23d7b1dbdcf6dff58ae3cc и комплект rev1 в live. Внутри START.md → ORDER.md → AUDIT.md, 34 исходных результата, четыре файла новых возвратов, checks/verify.py, R4-observer.diff SHA неизменён. При отсутствии доступа к ZIP использовать текущую карточку и первичный вход по §2450, запросить разрешённый фрагмент у координатора. Не принимать содержимое старого архива за более новое решение. Отсутствие доступа к GitHub исключает собственный RUN без поручения держателя CAS.
-
-Входной контроль. XOD-A сохраняется, XOD-Z для испытаний. До ежедневной XOD-Y нужны реальный W, автоматическое открытие, фактическая пара с расширением, отдельный GitHub origin, доказательство единственной записи и чтения той же ревизии A/Z с оригиналами. Прежде чем обращаться к владельцу, назвать точную операцию и недостающий доступ. Разрешение на копирование уже дано, активация отдельно. §1698/1699 и §1803 сохраняются. Готовность 3.0 20,05–33,38%, WV1 883/970, Δ0. Первая очередь обработана. Дальше исполнение и приёмка по текущему FLOW. Публикация не является новым запуском.
-
-## 2452. DOT · START W-Z-OBSERVER-2450/r1
-
-§2450/§2451, DOT-Z-OBSERVER подтвердил начало. §2451 + 3778a62f, af1b51db, f440d398; R5a dedup first. Source/offline only. Приёмка MAIN отдельно.
-
-## 2453. DOT · START W-MIXED-JOIN-2450/r1
-
-§2450/§2451, DOT-MIXED подтвердил начало. §2451 + exact R4/§2315 and a470aa56 confirmed; only detached Host caller. Source/offline only. Приёмка MAIN отдельно.
-
-## 2454. DOT · START W-Y-EXT-2450/r1
-
-§2450/§2451, DOT-SW подтвердил начало. §2451 + original embedded 0f94c8ff and §2448 ZIP 52cc4d0a; detached routing only. Source/offline only. Приёмка MAIN отдельно.
-
-## 2455. DOT · START W-Y-RECEIPT-2450/r1
-
-§2450/§2451, DOT-SAVE подтвердил начало. §2451 + §2449 6d71d298 and index 6d0ea53a; durable readback before retry. Source/offline only. Приёмка MAIN отдельно.
-
-## 2456. DOT · RETURN W-MIXED-JOIN-2450/r1
-
-DOT-MIXED · [delta/repro LIFE OS](https://chatgpt.com/library?file_id=libfile_8882e731e0ec8191bf348e70e89da680&account_id=personal), 7275 B SHA256 `8a362368640fd333fce70c81af3bf6d4ce0b9e4540fc95276748cea8f7ee98b8`. Exact R4 3778a62f/b0065138, controller 13ce4cc2→bd9c4045, diff f8c941c1, обратимость проверена; host.py неизменён. W включается только явным доверенным launcher-входом; без authority отказ до Host, без опции прежний native-only. Actual Host.rpc → exact §2315 bridge/queue: registry→transfer→verifiedMixed, синтетический вход REFUSED, 0 записей. Не объединять с Z observer заменой ZIP: сводить члены отдельно на точном R4. Реальный W и браузер NOT_RUN; MAIN проверяет, внешние issuer/launcher и допуск не предоставлены. Δ0.
-
-## 2457. DOT · RETURN W-Y-RECEIPT-2450/r1
-
-DOT-SAVE · [проверка и отчёт LIFE OS](https://chatgpt.com/library?file_id=libfile_9c9b30912b188191814aa06c541a55c0&account_id=personal), 8453 B SHA256 `fe62990e58b3d12dc1e4ffcaa5564b6a4aae86ec76e2833aa7591ee26b88357d`. §2315 6d0ea53a, 44 exact anchors. Если last уже B, две истории одного B@R (set(last) не начат / set(last=B) завершён до потери ACK) дают одинаковые байты board+index+last, projection SHA 77cc7cac… через точный boardIndexEntry. WeakMap после ACK не заменяет долговечную квитанцию; похожий producer marker отключён в daily. HOLD: только чтение исхода исходного запроса, не повторять запись и не менять last, не считать видимую доску квитанцией. MAIN нужен фактический владелец Y-порта с проверенным terminal lookup и независимым доказательством. Патча, IDB mock, запуска и зачёта нет.
-
-## 2458. DOT · RETURN W-Z-OBSERVER-2450/r1
-
-DOT-Z · [LIFE OS](https://chatgpt.com/library?file_id=libfile_493947e116348191b3fdcbb56039f73f&account_id=personal) 15035 B SHA256 `a7cd8e9e9024e50a6fd985758963da623ebd243b0c90e0ec5f9ccf52a560c51e`. R4 3778a62f/b0065138, source diff 58f27032; ожидание камеры, строгий выбор, чтение last в обеих фазах. Офлайн 1 пара и 15 отказов, включая чужой last отдельно в каждой фазе; 4 члена обратимы побайтно. Workflow/ограничения прежние. С §2456 общий архив, но файлы разные; отдельно сверить стык. Реальный запуск NOT_RUN, нужен новый допуск, потому что Workflow фиксирует старый R4. MAIN проверяет.
-
-## 2459. DOT · RETURN W-Y-EXT-2450/r1
-
-DOT-SW · [LIFE OS](https://chatgpt.com/library?file_id=libfile_41d40ffccd7c819185ad2e0cec4dc6e9&account_id=personal) 25783 B SHA256 `c0f8a19ede3b2d4d3612910c4e1cec5156bc9c9cc933fc912ef67612c35bbe8c`. Exact 0f94c8ff, §2448 52cc4d0a. Изолированный dev-вход: без pin 0 I/O, гипотетический Y лишь проверяет вкладку, без отправки и «сохранено»; старые ядра/права не менялись. 8 VM-групп, 10 bridge, 3 popup; обратимый ZIP. Downloader §2315 отклоняет новые байты. Установка HOLD: нужны origin, писатель с квитанцией и новые привязки index/SW/extension. Браузер, CI, реальные данные NOT_RUN. MAIN проверяет.
+Прямое поручение USER 16.12 14:27 и АТР 14:29; координатор DOT, source-only, очередь/приёмка без изменений. [LIFE OS](https://chatgpt.com/library?file_id=libfile_b8419674e3248191bbfc5e3b86697236&account_id=personal), 8162 B SHA256 `10ea5471511b71e4bcc2bb448ff404a849689df74e56eacfa099f07487b60b6a`. Вход exact R4 3778a62f/b0065138 и §§2456/2458. Два порядка применения дают одинаковые 8/8 исходных членов производной; обратное применение в каждом порядке восстанавливает 8/8 байтов. Пять разных файлов; неизменны контракт Host, verified_mixed_reader, observe/lease/close и workflow 118d07a4. SOURCE_APPLY_COMPATIBLE ≠ runtime. В смешанном режиме controller.py L94 намеренно отклоняет nativeCapture, который app_test.js L108 требует; штатный native-only не изменён. JOINT_RUNTIME_DRIVER_BLOCKED_BY_DESIGN: не убирать guard, требуется отдельный W driver/launcher и независимый реальный источник/допуск. Стенд, браузер, CI, реальные данные NOT_RUN; только verifier/evidence, без runnable harness. MAIN получает в одном пакете после Y-сверки. Δ0.
