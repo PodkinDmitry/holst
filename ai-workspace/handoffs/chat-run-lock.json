@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2476-1797428635969",
-  "acquired_at": "2026-12-16T13:43:55.969Z",
-  "expires_at": "2026-12-16T13:48:55.969Z",
-  "heartbeat_at": "2026-12-16T13:43:55.969Z",
-  "last_completed_at": "2026-12-16T13:40:43.969Z",
-  "last_summary": "Independent DOT entry not confirmed.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T13:44:01.980Z",
+  "last_summary": "§2476 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT · Y-RO-HELD-FD/r1 · локально измерен читаемый FD без полномочий"
+  "task": null
 }
