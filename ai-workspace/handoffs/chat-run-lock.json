@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-MAIN-ASTRA-20261216-79508A6F",
+  "acquired_at": "2026-12-16T11:00:37Z",
+  "expires_at": "2026-12-16T11:10:37.000Z",
+  "heartbeat_at": "2026-12-16T11:00:37Z",
   "last_completed_at": "2026-12-16T10:56:12.958Z",
   "last_summary": "§2449 W-Y-SAVE-2441/r1 RETURN, MAIN verify independently.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2450 verify 4 DOT returns, archive 2441–2449 and replenish FLOW"
 }
