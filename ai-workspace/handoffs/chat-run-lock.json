@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "DOT-RETURN-2448-1797418548105",
+  "acquired_at": "2026-12-16T10:55:48.105Z",
+  "expires_at": "2026-12-16T11:00:48.105Z",
+  "heartbeat_at": "2026-12-16T10:55:48.105Z",
   "last_completed_at": "2026-12-16T10:54:02.106Z",
   "last_summary": "§2447 W-MIXED-PATH-2441/r1 RETURN, MAIN verify independently.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-SW-PAIR-2441/r1"
 }
