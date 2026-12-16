@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "DOT-DOC-2510-1797446104601",
+  "acquired_at": "2026-12-16T18:35:04.601Z",
+  "expires_at": "2026-12-16T18:40:04.601Z",
+  "heartbeat_at": "2026-12-16T18:35:04.601Z",
   "last_completed_at": "2026-12-16T18:31:11.501Z",
   "last_summary": "§2509 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "DOT source evidence DOT: LIFE OS отклоняет второе занятие версии; историческое чтение не подтверждено"
 }
