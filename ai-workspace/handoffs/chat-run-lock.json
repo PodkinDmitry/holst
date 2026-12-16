@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2462-1797422169798",
-  "acquired_at": "2026-12-16T11:56:09.798Z",
-  "expires_at": "2026-12-16T12:01:09.798Z",
-  "heartbeat_at": "2026-12-16T11:56:09.798Z",
-  "last_completed_at": "2026-12-16T11:32:52.487Z",
-  "last_summary": "§2461 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T11:56:13.244Z",
+  "last_summary": "§2462 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT · W-DRIVER-BOUNDARY/r1 · STAGE_ONLY"
+  "task": null
 }
