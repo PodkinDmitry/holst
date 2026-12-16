@@ -372,7 +372,7 @@ def advice(d,checkpoint=None):
         if checkpoint is not None and checkpoint>d['gate']['at']:
             todo.append('После решения §'+str(d['gate']['at'])+' появились записи. Сверь новый факт с условием WAIT до следующей остановки. Запись сама по себе не даёт допуска.')
         else:
-            todo.append('ТОЛЬКО ПРИ НОВОМ СОБЫТИИ · проверить условия возврата')
+            todo.append('Сверь IN/EDIT/SAVE/BUILD и владельца каждого HOLD. Если вход можно получить самому, действуй. Иначе зафиксируй событие и нужного участника.')
     elif review(d):
         label='thin' if d['split']=='SERIAL' else 'подсказка для thin'
         todo.append('ПОПОЛНИТЬ ИЛИ ДОКАЗАТЬ · '+label+' IN= EDIT= SAVE= BUILD=')
@@ -499,11 +499,11 @@ def recovery(old,actor,key,goal,evidence,axis='T'):
 POOL_CMD=('АТР XOD POOL. Живые HAO и PodkinDmitry/holst@ai-workspace, AGENTS, журнал, lock, worker §0.10.4. '
           'Продолжи свой RUN или возьми одну совместимую READY под короткой CAS. При гонке перечитай. '
           'Проверь, верни результат и подхвати следующую. Если READY нет, только разрешённая независимая проверка. '
-          'Обычный бесплатный чат, без Work/Codex, CI, расходов, новых прав и изменений продукта.')
+          'Доступный исполнитель DOT или назначенный участник. Если нет права CAS, действуй через координатора. Без запуска Work/Codex, CI, доплат, новых прав и изменений продукта этим приглашением.')
 
 def prompt(r):
     key,lane,state,who,base,goal,_=r
-    prefix='Если ещё не запущено · '+lane if state=='OFFER' else 'Свободный чат'
+    prefix='Если ещё не запущено · '+lane if state=='OFFER' else 'Исполнитель POOL'
     return (prefix+' · '+key+'\nАТР XOD '+lane+' '+key+'. По живым HAO и PodkinDmitry/holst@ai-workspace '
             'прочти AGENTS, live, CAS и worker §0.10.4. '+base+' — '+goal+
             '. Только действующий мандат, сверить возврат и владельца. RUN под CAS до работы. '
@@ -514,7 +514,7 @@ def invites(d):
     p=project(d)
     out=[prompt(r) for r in p['OFFER']]
     if p['READY']:
-        out.append('Свободные чаты ×'+str(free(d))+' · '+', '.join(r[0] for r in p['READY'])+'\n'+POOL_CMD)
+        out.append('Готовые задачи POOL ×'+str(free(d))+' · '+', '.join(r[0] for r in p['READY'])+'\n'+POOL_CMD)
     return out
 
 def answer(d,s):
