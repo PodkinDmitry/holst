@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2503-1797444345445",
-  "acquired_at": "2026-12-16T18:05:45.445Z",
-  "expires_at": "2026-12-16T18:10:45.445Z",
-  "heartbeat_at": "2026-12-16T18:05:45.445Z",
-  "last_completed_at": "2026-12-16T18:02:17.847Z",
-  "last_summary": "§2502 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T18:05:51.840Z",
+  "last_summary": "§2503 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT: одноразовая проверка новой площадки и нормализация Whimsical подготовлены офлайн"
+  "task": null
 }
