@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-RETURN-2447-1797418439080",
-  "acquired_at": "2026-12-16T10:53:59.080Z",
-  "expires_at": "2026-12-16T10:58:59.080Z",
-  "heartbeat_at": "2026-12-16T10:53:59.080Z",
-  "last_completed_at": "2026-12-16T10:52:50.238Z",
-  "last_summary": "§2446 W-Y-ORIGIN-2441/r1 RETURN, MAIN verify independently.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T10:54:02.106Z",
+  "last_summary": "§2447 W-MIXED-PATH-2441/r1 RETURN, MAIN verify independently.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-MIXED-PATH-2441/r1"
+  "task": null
 }
