@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2511-1797446233475",
-  "acquired_at": "2026-12-16T18:37:13.475Z",
-  "expires_at": "2026-12-16T18:42:13.475Z",
-  "heartbeat_at": "2026-12-16T18:37:13.475Z",
-  "last_completed_at": "2026-12-16T18:35:08.288Z",
-  "last_summary": "§2510 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T18:37:17.234Z",
+  "last_summary": "§2511 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT: процесс вкладки Firefox найден; осталась независимая проверка сети"
+  "task": null
 }
