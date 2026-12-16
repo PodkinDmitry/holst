@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "DOT-XOD-HANDOFF-20261216-2440-1315",
+  "acquired_at": "2026-12-16T10:15:41.776Z",
+  "expires_at": "2026-12-16T10:25:41.776Z",
+  "heartbeat_at": "2026-12-16T10:15:41.776Z",
   "last_completed_at": "2026-12-15T21:46:14.863Z",
   "last_summary": "§2439 exact full effect published; reconcile no replay",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD §2440 handoff journal only"
 }
