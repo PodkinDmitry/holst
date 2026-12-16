@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2484-1797432728567",
-  "acquired_at": "2026-12-16T14:52:08.567Z",
-  "expires_at": "2026-12-16T14:57:08.567Z",
-  "heartbeat_at": "2026-12-16T14:52:08.567Z",
-  "last_completed_at": "2026-12-16T14:12:18.449Z",
-  "last_summary": "§2483 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T14:52:12.415Z",
+  "last_summary": "§2484 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT — XOD-Y: подготовлен ограничитель тестового входа, реальный запуск не начат"
+  "task": null
 }
