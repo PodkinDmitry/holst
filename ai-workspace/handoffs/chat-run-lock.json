@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2499-1797443583988",
-  "acquired_at": "2026-12-16T17:53:03.988Z",
-  "expires_at": "2026-12-16T17:58:03.988Z",
-  "heartbeat_at": "2026-12-16T17:53:03.988Z",
-  "last_completed_at": "2026-12-16T17:45:42.416Z",
-  "last_summary": "§2498 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T17:53:08.601Z",
+  "last_summary": "§2499 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT: подготовлен отключённый короткий GitHub-тест стенда Y"
+  "task": null
 }
