@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2478-1797428899645",
-  "acquired_at": "2026-12-16T13:48:19.645Z",
-  "expires_at": "2026-12-16T13:53:19.645Z",
-  "heartbeat_at": "2026-12-16T13:48:19.645Z",
-  "last_completed_at": "2026-12-16T13:45:30.237Z",
-  "last_summary": "§2477 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T13:48:23.336Z",
+  "last_summary": "§2478 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT · Whimsical SVG: подтверждён видимый порядок одной пары"
+  "task": null
 }
