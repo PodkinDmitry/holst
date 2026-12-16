@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "DOT-2529-live-856e8ccd",
-  "acquired_at": "2026-12-16T22:25:04.187Z",
-  "expires_at": "2026-12-16T22:30:04.187Z",
-  "heartbeat_at": "2026-12-16T22:25:04.187Z",
-  "last_completed_at": "2026-12-16T22:01:37.000Z",
-  "last_summary": "§2529 ASTRA Y evidence",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T22:25:18.208Z",
+  "last_summary": "DOT-2529 isolated test submitted; exact status by commit",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT-2529 single corrected isolated test per USER 856e8ccd; no parallel dispatch"
+  "task": null
 }
