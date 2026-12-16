@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "XOD-MAIN-ASTRA-20261216-79508A6F",
+  "acquired_at": "2026-12-16T11:03:47Z",
+  "expires_at": "2026-12-16T11:13:47.000Z",
+  "heartbeat_at": "2026-12-16T11:03:47Z",
   "last_completed_at": "2026-12-16T11:00:46Z",
   "last_summary": "§2450 DOT results verified offline, 4 next READY. No runtime authorization.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2451 publish DOT execution protocol and verified transfer"
 }
