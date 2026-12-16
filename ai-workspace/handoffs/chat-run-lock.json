@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2474-1797428326539",
-  "acquired_at": "2026-12-16T13:38:46.539Z",
-  "expires_at": "2026-12-16T13:43:46.539Z",
-  "heartbeat_at": "2026-12-16T13:38:46.539Z",
-  "last_completed_at": "2026-12-16T13:36:56.291Z",
-  "last_summary": "§2473 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T13:38:50.376Z",
+  "last_summary": "§2474 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT · W-ACTUAL-FIXTURE-CAPTURE/r1 · закреплён состав закрытого источника"
+  "task": null
 }
