@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2496-1797441957713",
-  "acquired_at": "2026-12-16T17:25:57.713Z",
-  "expires_at": "2026-12-16T17:30:57.713Z",
-  "heartbeat_at": "2026-12-16T17:25:57.713Z",
-  "last_completed_at": "2026-12-16T17:22:30.798Z",
-  "last_summary": "§2495 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T17:26:01.942Z",
+  "last_summary": "§2496 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT: срочная параллельная смена — проверка владельца Drive и точный стоп импорта"
+  "task": null
 }
