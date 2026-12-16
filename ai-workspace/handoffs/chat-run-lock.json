@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "DOT-DOC-2460-1797420673767",
+  "acquired_at": "2026-12-16T11:31:13.767Z",
+  "expires_at": "2026-12-16T11:36:13.767Z",
+  "heartbeat_at": "2026-12-16T11:31:13.767Z",
   "last_completed_at": "2026-12-16T11:12:26.070Z",
   "last_summary": "§2459 W-Y-EXT-2450/r1 RETURN, MAIN verify independently.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "DOT source evidence DOT · STAGE_ONLY · совместимость исходников §§2456/2458"
 }
