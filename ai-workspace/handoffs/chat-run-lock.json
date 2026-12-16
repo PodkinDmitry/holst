@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "DOT-DOC-2506-1797445179506",
+  "acquired_at": "2026-12-16T18:19:39.506Z",
+  "expires_at": "2026-12-16T18:24:39.506Z",
+  "heartbeat_at": "2026-12-16T18:19:39.506Z",
   "last_completed_at": "2026-12-16T18:11:23.546Z",
   "last_summary": "§2505 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "DOT source evidence DOT: один Firefox-тест остановился без квитанции очистки, повтор закрыт"
 }
