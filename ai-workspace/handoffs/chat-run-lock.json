@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "DOT-RETURN-2458-1797419536994",
+  "acquired_at": "2026-12-16T11:12:16.994Z",
+  "expires_at": "2026-12-16T11:17:16.994Z",
+  "heartbeat_at": "2026-12-16T11:12:16.994Z",
   "last_completed_at": "2026-12-16T11:09:19.846Z",
   "last_summary": "§2457 W-Y-RECEIPT-2450/r1 RETURN, MAIN verify independently.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "W-Z-OBSERVER-2450/r1"
 }
