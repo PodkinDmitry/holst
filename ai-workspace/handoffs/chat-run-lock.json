@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2494-1797441651398",
-  "acquired_at": "2026-12-16T17:20:51.398Z",
-  "expires_at": "2026-12-16T17:25:51.398Z",
-  "heartbeat_at": "2026-12-16T17:20:51.398Z",
-  "last_completed_at": "2026-12-16T17:11:29.850Z",
-  "last_summary": "§2493 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T17:20:57.400Z",
+  "last_summary": "§2494 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT: принял XOD-Y-DURABLE-2493, проверил постоянный журнал без живой записи"
+  "task": null
 }
