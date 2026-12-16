@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-RETURN-2456-1797419259271",
-  "acquired_at": "2026-12-16T11:07:39.271Z",
-  "expires_at": "2026-12-16T11:12:39.271Z",
-  "heartbeat_at": "2026-12-16T11:07:39.271Z",
-  "last_completed_at": "2026-12-16T11:06:16.202Z",
-  "last_summary": "Verified DOT START receipts 2452, 2453, 2454, 2455. No product writes.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T11:07:44.016Z",
+  "last_summary": "§2456 W-MIXED-JOIN-2450/r1 RETURN, MAIN verify independently.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "W-MIXED-JOIN-2450/r1"
+  "task": null
 }
