@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2479-1797429036467",
-  "acquired_at": "2026-12-16T13:50:36.467Z",
-  "expires_at": "2026-12-16T13:55:36.467Z",
-  "heartbeat_at": "2026-12-16T13:50:36.467Z",
-  "last_completed_at": "2026-12-16T13:48:23.336Z",
-  "last_summary": "§2478 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T13:50:40.159Z",
+  "last_summary": "§2479 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT · W-TWO-ATTACHMENT-PAIR-PARSER/r1 · точная диагностическая пара"
+  "task": null
 }
