@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2502-1797444133751",
-  "acquired_at": "2026-12-16T18:02:13.751Z",
-  "expires_at": "2026-12-16T18:07:13.751Z",
-  "heartbeat_at": "2026-12-16T18:02:13.751Z",
-  "last_completed_at": "2026-12-16T17:55:20.156Z",
-  "last_summary": "§2501 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T18:02:17.847Z",
+  "last_summary": "§2502 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT: закрытый тестовый репозиторий XOD-Y создан, ручная кнопка видна, запусков ноль"
+  "task": null
 }
