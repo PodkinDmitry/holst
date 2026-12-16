@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ASTRA-Y-2529-1797458492000",
+  "acquired_at": "2026-12-16T22:01:32.000Z",
+  "expires_at": "2026-12-16T22:03:32.000Z",
+  "heartbeat_at": "2026-12-16T22:01:32.000Z",
   "last_completed_at": "2026-12-16T21:57:27.000Z",
   "last_summary": "§2528 ASTRA Y evidence",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "§2529 Y"
 }
