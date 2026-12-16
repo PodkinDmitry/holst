@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2507-1797445349366",
-  "acquired_at": "2026-12-16T18:22:29.366Z",
-  "expires_at": "2026-12-16T18:27:29.366Z",
-  "heartbeat_at": "2026-12-16T18:22:29.366Z",
-  "last_completed_at": "2026-12-16T18:19:45.197Z",
-  "last_summary": "§2506 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T18:22:32.890Z",
+  "last_summary": "§2507 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT: исправлен конфликт закрытого каталога в Firefox-сценарии, r1a без повтора"
+  "task": null
 }
