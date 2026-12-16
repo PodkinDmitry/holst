@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "DOT-DOC-2477-1797428726448",
+  "acquired_at": "2026-12-16T13:45:26.448Z",
+  "expires_at": "2026-12-16T13:50:26.448Z",
+  "heartbeat_at": "2026-12-16T13:45:26.448Z",
   "last_completed_at": "2026-12-16T13:44:01.980Z",
   "last_summary": "§2476 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "DOT source evidence DOT · W-TWO-ATTACHMENT-NATIVE-PROJECTION/r1 · парсер сохраняет байты и геометрию"
 }
