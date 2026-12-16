@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2473-1797428212696",
-  "acquired_at": "2026-12-16T13:36:52.696Z",
-  "expires_at": "2026-12-16T13:41:52.696Z",
-  "heartbeat_at": "2026-12-16T13:36:52.696Z",
-  "last_completed_at": "2026-12-16T13:36:17.086Z",
-  "last_summary": "§2472 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T13:36:56.291Z",
+  "last_summary": "§2473 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT · Y-EXTERNAL-CONTROLLER-DRAFT/r1 · контроллер не выдаёт допуск"
+  "task": null
 }
