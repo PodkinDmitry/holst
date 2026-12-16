@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2497-1797442155894",
-  "acquired_at": "2026-12-16T17:29:15.894Z",
-  "expires_at": "2026-12-16T17:34:15.894Z",
-  "heartbeat_at": "2026-12-16T17:29:15.894Z",
-  "last_completed_at": "2026-12-16T17:26:01.942Z",
-  "last_summary": "§2496 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T17:29:19.613Z",
+  "last_summary": "§2497 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT: возврат параллельной смены — мост SQLite и проверка изоляции Y"
+  "task": null
 }
