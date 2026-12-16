@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "locked",
+  "owner": "DOT-DOC-2465-1797426500772",
+  "acquired_at": "2026-12-16T13:08:20.772Z",
+  "expires_at": "2026-12-16T13:13:20.772Z",
+  "heartbeat_at": "2026-12-16T13:08:20.772Z",
   "last_completed_at": "2026-12-16T13:04:42.558Z",
   "last_summary": "§2464 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "DOT source evidence DOT · XOD-Y: тестовая запись владельца и чтение Viewer подтверждены"
 }
