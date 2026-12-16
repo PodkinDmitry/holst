@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2505-1797444679539",
-  "acquired_at": "2026-12-16T18:11:19.539Z",
-  "expires_at": "2026-12-16T18:16:19.539Z",
-  "heartbeat_at": "2026-12-16T18:11:19.539Z",
-  "last_completed_at": "2026-12-16T18:07:56.463Z",
-  "last_summary": "§2504 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T18:11:23.546Z",
+  "last_summary": "§2505 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT: реальный пустой тест GitHub прошёл — изоляция и полная остановка процесса подтверждены"
+  "task": null
 }
