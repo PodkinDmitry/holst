@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2464-1797426277482",
-  "acquired_at": "2026-12-16T13:04:37.482Z",
-  "expires_at": "2026-12-16T13:09:37.482Z",
-  "heartbeat_at": "2026-12-16T13:04:37.482Z",
-  "last_completed_at": "2026-12-16T12:57:25.932Z",
-  "last_summary": "§2463 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T13:04:42.558Z",
+  "last_summary": "§2464 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT · XOD-Y: отдельный HTTPS-адрес подтверждён"
+  "task": null
 }
