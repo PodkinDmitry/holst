@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2501-1797443716587",
-  "acquired_at": "2026-12-16T17:55:16.587Z",
-  "expires_at": "2026-12-16T18:00:16.587Z",
-  "heartbeat_at": "2026-12-16T17:55:16.587Z",
-  "last_completed_at": "2026-12-16T17:54:22.230Z",
-  "last_summary": "§2500 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T17:55:20.156Z",
+  "last_summary": "§2501 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT: актуализирован Windows dry r1a и остановочная причина Actions"
+  "task": null
 }
