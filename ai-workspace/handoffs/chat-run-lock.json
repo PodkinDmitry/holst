@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "locked",
-  "owner": "DOT-DOC-2483-1797430334841",
-  "acquired_at": "2026-12-16T14:12:14.841Z",
-  "expires_at": "2026-12-16T14:17:14.841Z",
-  "heartbeat_at": "2026-12-16T14:12:14.841Z",
-  "last_completed_at": "2026-12-16T14:08:22.339Z",
-  "last_summary": "§2482 independent DOT source-only evidence; no acceptance or product change.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-16T14:12:18.449Z",
+  "last_summary": "§2483 independent DOT source-only evidence; no acceptance or product change.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "DOT source evidence DOT — фактическая проверка площадок для Y-KERNEL-RO-SMOKE r1a"
+  "task": null
 }
