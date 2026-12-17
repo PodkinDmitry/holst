@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ASTRA-MAIN-1797507025733",
+  "acquired_at": "2026-12-17T11:30:25.733Z",
+  "expires_at": "2026-12-17T11:32:25.733Z",
+  "heartbeat_at": "2026-12-17T11:30:25.733Z",
   "last_completed_at": "2026-12-17T11:28:43.256Z",
   "last_summary": "MAIN §2533 U test closed, see file candidate.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-Y delivery"
 }
