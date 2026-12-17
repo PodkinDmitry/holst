@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "ASTRA-MAIN-1797507383692",
-  "acquired_at": "2026-12-17T11:36:23.692Z",
-  "expires_at": "2026-12-17T11:38:23.692Z",
-  "heartbeat_at": "2026-12-17T11:36:23.692Z",
-  "last_completed_at": "2026-12-17T11:30:31.867Z",
-  "last_summary": "XOD Files isolated synthetic document round-trip with private clean reader single submission. Observe only.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-17T11:36:33.267Z",
+  "last_summary": "MAIN §2534 Files 1.0 checked, Y remains separate.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-Y delivery"
+  "task": null
 }
