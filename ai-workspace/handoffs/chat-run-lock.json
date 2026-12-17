@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ASTRA-MAIN-1797519385051",
+  "acquired_at": "2026-12-17T14:56:25.051Z",
+  "expires_at": "2026-12-17T14:58:25.051Z",
+  "heartbeat_at": "2026-12-17T14:56:25.051Z",
   "last_completed_at": "2026-12-17T14:51:17.029Z",
   "last_summary": "§2536 Offline bridge. Y OFF.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-Y compatibility"
 }
