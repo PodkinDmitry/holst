@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "ASTRA-MAIN-1797528275052",
-  "acquired_at": "2026-12-17T17:24:35.052Z",
-  "expires_at": "2026-12-17T17:26:35.052Z",
-  "heartbeat_at": "2026-12-17T17:24:35.052Z",
-  "last_completed_at": "2026-12-17T17:14:02.659Z",
-  "last_summary": "§2539 v4 structure · Y OFF",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-17T17:24:50.869Z",
+  "last_summary": "§2540 V4 local test · Y OFF",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "XOD-Y compatibility"
+  "task": null
 }
