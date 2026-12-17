@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ASTRA-MAIN-1797506896132",
+  "acquired_at": "2026-12-17T11:28:16.132Z",
+  "expires_at": "2026-12-17T11:30:16.132Z",
+  "heartbeat_at": "2026-12-17T11:28:16.132Z",
   "last_completed_at": "2026-12-17T11:24:54.694Z",
   "last_summary": "XOD Y card read only, separate denied non-data GET accounting single submission. Observe only.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-Y delivery"
 }
