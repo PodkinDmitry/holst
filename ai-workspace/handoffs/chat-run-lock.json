@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ASTRA-MAIN-1797519746835",
+  "acquired_at": "2026-12-17T15:02:26.835Z",
+  "expires_at": "2026-12-17T15:04:26.835Z",
+  "heartbeat_at": "2026-12-17T15:02:26.835Z",
   "last_completed_at": "2026-12-17T14:56:35.187Z",
   "last_summary": "§2537 Private Windows launcher. Y OFF.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-Y compatibility"
 }
