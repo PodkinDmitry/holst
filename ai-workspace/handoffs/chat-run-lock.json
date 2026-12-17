@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "running",
-  "owner": "ASTRA-MAIN-1797470357594",
-  "acquired_at": "2026-12-17T01:19:17.594Z",
-  "expires_at": "2026-12-17T01:21:17.594Z",
-  "heartbeat_at": "2026-12-17T01:19:17.594Z",
-  "last_completed_at": "2026-12-17T01:16:49.347Z",
-  "last_summary": "ASTRA §2530 DOT-17 v1 published. Awaiting receipt.",
+  "state": "idle",
+  "owner": null,
+  "acquired_at": null,
+  "expires_at": null,
+  "heartbeat_at": null,
+  "last_completed_at": "2026-12-17T01:19:24.226Z",
+  "last_summary": "ASTRA F1 private check read back. Independent integration pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": "private handoff planning"
+  "task": null
 }
