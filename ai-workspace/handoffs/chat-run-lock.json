@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "DOT-TX2-20261217T0013Z",
+  "acquired_at": "2026-12-17T00:14:16.509Z",
+  "expires_at": "2026-12-17T00:18:16.509Z",
+  "heartbeat_at": "2026-12-17T00:14:16.509Z",
   "last_completed_at": "2026-12-16T22:47:07.198Z",
   "last_summary": "DOT Y-VIEW2531 single test submitted; identify run by exact commit",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "DOT-TX2 single synthetic private test submission"
 }
