@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ASTRA-MAIN-1797506495615",
+  "acquired_at": "2026-12-17T11:21:35.615Z",
+  "expires_at": "2026-12-17T11:23:35.615Z",
+  "heartbeat_at": "2026-12-17T11:21:35.615Z",
   "last_completed_at": "2026-12-17T11:19:00.972Z",
   "last_summary": "MAIN §2532 returned · v2 published, DOT receipt pending.",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-Y delivery"
 }
