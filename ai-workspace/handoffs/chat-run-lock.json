@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "state": "idle",
-  "owner": null,
-  "acquired_at": null,
-  "expires_at": null,
-  "heartbeat_at": null,
+  "state": "running",
+  "owner": "ASTRA-MAIN-1797535784134",
+  "acquired_at": "2026-12-17T19:29:44.134Z",
+  "expires_at": "2026-12-17T19:31:44.134Z",
+  "heartbeat_at": "2026-12-17T19:29:44.134Z",
   "last_completed_at": "2026-12-17T19:23:37.650Z",
   "last_summary": "§2541 Local demo handed to owner · shared Y OFF",
   "checkpoint": "ai-workspace/handoffs/work-resume-latest.md",
-  "task": null
+  "task": "XOD-Y scope and handoff"
 }
